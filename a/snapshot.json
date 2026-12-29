@@ -1,16 +1,16 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-29T15:53:23+08:00",
+  "generated_at": "2026-12-29T16:28:26+08:00",
   "trade_date": "2026-12-29",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-29 15:50:46",
+    "at": "2026-12-29 16:27:37",
     "p0_count": 7,
-    "other_count": 50
+    "other_count": 53
   },
   "market_temp": {
-    "status": "ok",
+    "status": "stale_date",
     "day": "2026-12-28",
     "up": 2030,
     "down": 3355,
@@ -381,8 +381,23 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-29T15:18:10+08:00",
+    "global_news_published": "2026-12-29T16:14:56+08:00",
     "global_news": [
+      {
+        "topic": "上纬新材家用机器人量产交付报道",
+        "step": "20261229上纬新材家用机器人量产交付报道",
+        "time": "2026-12-29T15:47:15+08:00"
+      },
+      {
+        "topic": "利君股份辊磨机交货期限调整",
+        "step": "20261229利君股份辊磨机交货期限调整",
+        "time": "2026-12-29T15:49:07+08:00"
+      },
+      {
+        "topic": "粤万年青万宏智算服务合同",
+        "step": "20261229粤万年青万宏智算服务合同",
+        "time": "2026-12-29T15:49:54+08:00"
+      },
       {
         "topic": "赤霄聚变材料试验装置参数突破",
         "step": "20261229赤霄聚变材料试验装置参数突破",
@@ -407,21 +422,6 @@
         "topic": "华自科技光储充示范及固态电池设备联测",
         "step": "20261229华自科技光储充示范及固态电池设备联测",
         "time": "2026-12-29T13:15:54+08:00"
-      },
-      {
-        "topic": "新研股份托卡马克偏滤器支撑模组交付",
-        "step": "20261229新研股份托卡马克偏滤器支撑模组交付",
-        "time": "2026-12-29T13:18:54+08:00"
-      },
-      {
-        "topic": "雅迪控股电动自行车换证与业绩",
-        "step": "20261229预计全年纯利14至16亿元换证影响四季度产销",
-        "time": "2026-12-29T12:21:44+08:00"
-      },
-      {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "step": "20261229报道Bu Samra液化天然气船受损",
-        "time": "2026-12-29T12:51:32+08:00"
       }
     ]
   },
@@ -492,6 +492,1047 @@
       "versions_recorded": 0,
       "signals_recorded": 0,
       "completed_t5_outcomes": 0
+    }
+  },
+  "dragon_workbench": {
+    "status": "ok",
+    "trade_date": "2026-12-28",
+    "regime": {
+      "trade_date": "2026-12-28",
+      "state_code": "MAIN_RISE",
+      "state_label": "主升期",
+      "prev_zt_premium_pct": 8.55,
+      "break_rate_pct": 26.7,
+      "max_board_height": 3,
+      "max_board_broken": false,
+      "top_sector_premium_pct": 10.06,
+      "promotion_rate_pct": 50.0,
+      "max_exposure_pct": 75.0,
+      "notes": "赚钱效应较好，可按常规分仓"
+    },
+    "top_picks": [
+      {
+        "code": "SZ.002520",
+        "name": "日发精机",
+        "grade": "A",
+        "channel": "STAR",
+        "score": 82.4,
+        "sector": "昨日首板",
+        "theme": "[\"人形机器人\", \"工业母机\", \"轴承装备\"]",
+        "close_px": 7.93,
+        "pct_chg": 9.99,
+        "amount_yi": 3.91,
+        "turnover_pct": 7.1,
+        "dim_sector": 29.0,
+        "dim_volume": 30.0,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 flow=94 触发保底",
+          "交叉加成 flow|structure+2.23,leader|sector+2.65"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.002522",
+        "name": "浙江众成",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 79.6,
+        "sector": "昨日首板",
+        "theme": "[\"众立增资\", \"光纤油膏\", \"OF热收缩膜\"]",
+        "close_px": 4.63,
+        "pct_chg": 9.98,
+        "amount_yi": 1.89,
+        "turnover_pct": 4.6,
+        "dim_sector": 31.0,
+        "dim_volume": 26.5,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.23,leader|sector+2.24"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.000890",
+        "name": "法尔胜",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 78.6,
+        "sector": "昨日首板",
+        "theme": "[\"光纤概念\", \"光通信\", \"环境治理\"]",
+        "close_px": 3.78,
+        "pct_chg": 9.88,
+        "amount_yi": 0.88,
+        "turnover_pct": 5.7,
+        "dim_sector": 31.0,
+        "dim_volume": 24.5,
+        "dim_hot": 6.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.23,leader|sector+2.24"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.002491",
+        "name": "通鼎互联",
+        "grade": "A",
+        "channel": "STAR",
+        "score": 78.1,
+        "sector": "光纤概念",
+        "theme": "[\"信息安全\", \"光纤光缆\", \"零碳工厂\"]",
+        "close_px": 12.31,
+        "pct_chg": 10.01,
+        "amount_yi": 8.76,
+        "turnover_pct": 6.2,
+        "dim_sector": 27.5,
+        "dim_volume": 30.0,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 flow=100 触发保底",
+          "交叉加成 flow|structure+2.0,leader|sector+2.19"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.603169",
+        "name": "兰石重装",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 77.4,
+        "sector": "昨日首板",
+        "theme": "[\"可控核聚变\", \"机器人\", \"国企改革\"]",
+        "close_px": 6.28,
+        "pct_chg": 9.98,
+        "amount_yi": 3.72,
+        "turnover_pct": 4.7,
+        "dim_sector": 27.5,
+        "dim_volume": 26.5,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.0,leader|sector+2.5"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.002579",
+        "name": "中京电子",
+        "grade": "A",
+        "channel": "STAR",
+        "score": 76.1,
+        "sector": "昨日首板",
+        "theme": "[\"芯片\", \"高端PCB\", \"存储算力\"]",
+        "close_px": 13.94,
+        "pct_chg": 10.02,
+        "amount_yi": 7.99,
+        "turnover_pct": 10.2,
+        "dim_sector": 29.5,
+        "dim_volume": 30.0,
+        "dim_hot": 11.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 flow=94 触发保底",
+          "交叉加成 flow|structure+1.89,leader|sector+2.03"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.600135",
+        "name": "乐凯胶片",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 75.7,
+        "sector": "昨日首板",
+        "theme": "[\"TAC膜\", \"锂电隔膜\", \"实控人航天科技\"]",
+        "close_px": 7.14,
+        "pct_chg": 10.02,
+        "amount_yi": 0.59,
+        "turnover_pct": 1.5,
+        "dim_sector": 29.0,
+        "dim_volume": 19.0,
+        "dim_hot": 6.0,
+        "dim_lhb": 4.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+1.85,leader|sector+2.62"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.603595",
+        "name": "东尼电子",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 75.6,
+        "sector": "昨日首板",
+        "theme": "[\"碳化硅衬底\", \"三季报扭亏\", \"消费电子\"]",
+        "close_px": 31.55,
+        "pct_chg": 10.01,
+        "amount_yi": 1.53,
+        "turnover_pct": 2.1,
+        "dim_sector": 29.0,
+        "dim_volume": 24.0,
+        "dim_hot": 3.5,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.06,leader|sector+2.39"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.000695",
+        "name": "滨海能源",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 74.6,
+        "sector": "昨日首板",
+        "theme": "[\"固态电池\", \"负极材料\", \"源网荷储\"]",
+        "close_px": 10.43,
+        "pct_chg": 10.02,
+        "amount_yi": 0.87,
+        "turnover_pct": 3.8,
+        "dim_sector": 29.0,
+        "dim_volume": 24.5,
+        "dim_hot": 6.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.03,leader|sector+2.4"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.605006",
+        "name": "山东玻纤",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 74.0,
+        "sector": "昨日首板",
+        "theme": "[\"玻璃玻纤\", \"玻纤纱\", \"风电纱\"]",
+        "close_px": 10.73,
+        "pct_chg": 10.05,
+        "amount_yi": 2.03,
+        "turnover_pct": 3.0,
+        "dim_sector": 27.5,
+        "dim_volume": 25.5,
+        "dim_hot": 13.0,
+        "dim_lhb": 11.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.0,leader|sector+2.31"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.605011",
+        "name": "杭州热电",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 74.0,
+        "sector": "昨日首板",
+        "theme": "[\"电力\", \"热电联产\", \"国企改革\"]",
+        "close_px": 16.4,
+        "pct_chg": 9.99,
+        "amount_yi": 2.16,
+        "turnover_pct": 3.4,
+        "dim_sector": 27.5,
+        "dim_volume": 26.5,
+        "dim_hot": 6.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.0,leader|sector+2.25"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.600371",
+        "name": "万向德农",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 72.8,
+        "sector": "昨日首板",
+        "theme": "[\"玉米种业\", \"转基因玉米\", \"新品研发\"]",
+        "close_px": 11.46,
+        "pct_chg": 9.98,
+        "amount_yi": 3.05,
+        "turnover_pct": 9.4,
+        "dim_sector": 27.5,
+        "dim_volume": 26.5,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.0,leader|sector+1.94"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.605566",
+        "name": "福莱蒽特",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 72.5,
+        "sector": "昨日首板",
+        "theme": "[\"柔性触觉传感器\", \"机器人皮肤\", \"分散染料\"]",
+        "close_px": 24.21,
+        "pct_chg": 10.0,
+        "amount_yi": 0.55,
+        "turnover_pct": 1.7,
+        "dim_sector": 29.0,
+        "dim_volume": 22.0,
+        "dim_hot": 2.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+1.94,leader|sector+2.29"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.002255",
+        "name": "海陆重工",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 72.1,
+        "sector": "昨日首板",
+        "theme": "[\"核电核能\", \"可控核聚变\", \"余热锅炉\"]",
+        "close_px": 7.26,
+        "pct_chg": 10.0,
+        "amount_yi": 2.68,
+        "turnover_pct": 6.0,
+        "dim_sector": 27.5,
+        "dim_volume": 26.5,
+        "dim_hot": 6.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.0,leader|sector+1.86"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.003036",
+        "name": "泰坦股份",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 71.4,
+        "sector": "昨日首板",
+        "theme": "[\"机器人概念\", \"纺织机械\", \"固态电池\"]",
+        "close_px": 25.21,
+        "pct_chg": 9.99,
+        "amount_yi": 0.89,
+        "turnover_pct": 1.7,
+        "dim_sector": 27.5,
+        "dim_volume": 23.5,
+        "dim_hot": 3.5,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.0,leader|sector+1.97"
+        ],
+        "conflicts": []
+      }
+    ],
+    "sectors": [
+      {
+        "name": "昨日首板",
+        "pct_chg": 5.43,
+        "count": 38
+      },
+      {
+        "name": "光纤概念",
+        "pct_chg": 3.0,
+        "count": 77
+      },
+      {
+        "name": "HALO",
+        "pct_chg": 2.22,
+        "count": 51
+      },
+      {
+        "name": "光通信",
+        "pct_chg": 2.12,
+        "count": 84
+      },
+      {
+        "name": "F5G",
+        "pct_chg": 2.11,
+        "count": 37
+      },
+      {
+        "name": "电子树脂",
+        "pct_chg": 2.08,
+        "count": 12
+      },
+      {
+        "name": "盾构机",
+        "pct_chg": 1.98,
+        "count": 24
+      },
+      {
+        "name": "光芯片",
+        "pct_chg": 1.87,
+        "count": 16
+      },
+      {
+        "name": "太赫兹",
+        "pct_chg": 1.72,
+        "count": 30
+      },
+      {
+        "name": "超硬材料",
+        "pct_chg": 1.7,
+        "count": 25
+      }
+    ],
+    "lhb": [
+      {
+        "code": "SZ.000555",
+        "name": "神州信息",
+        "seats": 20,
+        "net_wan": 60390.8,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SH.600120",
+        "name": "浙江东方",
+        "seats": 20,
+        "net_wan": 31797.6,
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%"
+      },
+      {
+        "code": "SZ.002212",
+        "name": "天融信",
+        "seats": 8,
+        "net_wan": 30643.7,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.000837",
+        "name": "秦川机床",
+        "seats": 17,
+        "net_wan": 29951.9,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "SZ.002045",
+        "name": "国光电器",
+        "seats": 18,
+        "net_wan": 27451.2,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.002235",
+        "name": "安妮股份",
+        "seats": 9,
+        "net_wan": 15810.5,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "SZ.002645",
+        "name": "华宏科技",
+        "seats": 8,
+        "net_wan": 15523.9,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "SZ.301190",
+        "name": "善水科技",
+        "seats": 7,
+        "net_wan": 12892.1,
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "SH.600868",
+        "name": "梅雁吉祥",
+        "seats": 10,
+        "net_wan": 11974.1,
+        "reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%"
+      },
+      {
+        "code": "SZ.002487",
+        "name": "大金重工",
+        "seats": 5,
+        "net_wan": 9818.6,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      }
+    ]
+  },
+  "paper_sim": {
+    "virtual_only": true,
+    "disclaimer": "10万元纯虚拟模拟盘（A 盘现行策略 vs B 盘新策略），与个人实盘完全隔离",
+    "plan_a": {
+      "label": "现行策略模拟盘（A 盘）",
+      "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
+      "status": "ok",
+      "asof": "2026-12-29 15:00:00",
+      "updated": "2026-12-29T15:04:23+08:00",
+      "sim_initial": 100000.0,
+      "sim_nav": 96487.21,
+      "sim_cash": 8124.21,
+      "sim_return_pct": -3.51,
+      "sim_max_dd_pct": -5.41,
+      "sim_realized": 0.0,
+      "sim_floating": -3512.79,
+      "sim_fees": 91.79,
+      "sim_exposure_pct": 91.6,
+      "sim_curve": [
+        {
+          "day": "2026-12-23",
+          "sim_nav": 99036.67,
+          "sim_exposure_pct": 51.9
+        },
+        {
+          "day": "2026-12-24",
+          "sim_nav": 98962.21,
+          "sim_exposure_pct": 91.8
+        },
+        {
+          "day": "2026-12-25",
+          "sim_nav": 96879.21,
+          "sim_exposure_pct": 91.6
+        },
+        {
+          "day": "2026-12-28",
+          "sim_nav": 94586.21,
+          "sim_exposure_pct": 91.4
+        },
+        {
+          "day": "2026-12-29",
+          "sim_nav": 96487.21,
+          "sim_exposure_pct": 91.6
+        }
+      ],
+      "sim_strategies": [
+        {
+          "source": "缠论",
+          "signals": 11,
+          "fills": 0,
+          "closed": 0,
+          "won": 0,
+          "sim_realized": 0.0,
+          "sim_floating": 0.0,
+          "open_count": 0
+        },
+        {
+          "source": "Pivot",
+          "signals": 16,
+          "fills": 5,
+          "closed": 0,
+          "won": 0,
+          "sim_realized": 0.0,
+          "sim_floating": -3512.79,
+          "open_count": 5
+        },
+        {
+          "source": "分时",
+          "signals": 13,
+          "fills": 0,
+          "closed": 0,
+          "won": 0,
+          "sim_realized": 0.0,
+          "sim_floating": 0.0,
+          "open_count": 0
+        }
+      ],
+      "sim_open_items": [
+        {
+          "code": "SZ.300339",
+          "name": "润和软件",
+          "entry_day": "2026-12-23",
+          "lot_units": 500,
+          "entry_px": 35.02,
+          "mark_px": 33.54,
+          "market_val": 16770.0,
+          "sim_pnl": -757.51,
+          "sim_ret_pct": -4.32,
+          "source": "Pivot",
+          "stop_rule": "信号触发止盈止损"
+        },
+        {
+          "code": "SZ.300047",
+          "name": "天源迪科",
+          "entry_day": "2026-12-23",
+          "lot_units": 2100,
+          "entry_px": 9.41,
+          "mark_px": 9.07,
+          "market_val": 19047.0,
+          "sim_pnl": -733.76,
+          "sim_ret_pct": -3.71,
+          "source": "Pivot",
+          "stop_rule": "信号触发止盈止损"
+        },
+        {
+          "code": "SZ.301316",
+          "name": "慧博云通",
+          "entry_day": "2026-12-23",
+          "lot_units": 300,
+          "entry_px": 50.2,
+          "mark_px": 45.53,
+          "market_val": 13659.0,
+          "sim_pnl": -1416.06,
+          "sim_ret_pct": -9.39,
+          "source": "Pivot",
+          "stop_rule": "信号触发止盈止损"
+        },
+        {
+          "code": "SZ.002379",
+          "name": "宏桥控股",
+          "entry_day": "2026-12-24",
+          "lot_units": 1600,
+          "entry_px": 12.18,
+          "mark_px": 11.62,
+          "market_val": 18592.0,
+          "sim_pnl": -915.49,
+          "sim_ret_pct": -4.69,
+          "source": "Pivot",
+          "stop_rule": "信号触发止盈止损"
+        },
+        {
+          "code": "SH.600928",
+          "name": "西安银行",
+          "entry_day": "2026-12-24",
+          "lot_units": 5500,
+          "entry_px": 3.63,
+          "mark_px": 3.69,
+          "market_val": 20295.0,
+          "sim_pnl": 310.03,
+          "sim_ret_pct": 1.55,
+          "source": "Pivot",
+          "stop_rule": "信号触发止盈止损"
+        }
+      ],
+      "sim_pending": [],
+      "sim_trade_log": [
+        {
+          "signal_at": "2026-12-29 14:12:08",
+          "code": "SZ.003043",
+          "name": "华亚智能",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-29 13:58:09",
+          "code": "SZ.003021",
+          "name": "兆威机电",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-29 13:30:07",
+          "code": "SZ.002522",
+          "name": "浙江众成",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 15:00:57",
+          "code": "SZ.003040",
+          "name": "SZ.003040",
+          "side": "卖点",
+          "source": "缠论",
+          "result": "收市不追单",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 14:30:39",
+          "code": "SZ.002709",
+          "name": "天赐材料",
+          "side": "卖点",
+          "source": "缠论",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 14:03:12",
+          "code": "SH.603906",
+          "name": "龙蟠科技",
+          "side": "卖点",
+          "source": "Pivot",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 13:56:08",
+          "code": "SZ.300348",
+          "name": "长亮科技",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 11:30:44",
+          "code": "SZ.003040",
+          "name": "楚天龙",
+          "side": "卖点",
+          "source": "缠论",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 11:30:44",
+          "code": "SH.600031",
+          "name": "三一重工",
+          "side": "卖点",
+          "source": "缠论",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 11:01:07",
+          "code": "SZ.300139",
+          "name": "晓程科技",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 11:00:45",
+          "code": "SZ.003021",
+          "name": "兆威机电",
+          "side": "买点",
+          "source": "缠论",
+          "result": "仓位或现金不足",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 11:00:41",
+          "code": "SZ.300348",
+          "name": "长亮科技",
+          "side": "卖点",
+          "source": "缠论",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 10:37:09",
+          "code": "SH.603906",
+          "name": "龙蟠科技",
+          "side": "买点",
+          "source": "分时",
+          "result": "仓位或现金不足",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 10:30:45",
+          "code": "SH.600967",
+          "name": "内蒙一机",
+          "side": "买点",
+          "source": "缠论",
+          "result": "仓位或现金不足",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 10:30:44",
+          "code": "SZ.000682",
+          "name": "东方电子",
+          "side": "买点",
+          "source": "缠论",
+          "result": "仓位或现金不足",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-28 09:48:09",
+          "code": "SH.603080",
+          "name": "新疆火炬",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 15:01:07",
+          "code": "SZ.003021",
+          "name": "SZ.003021",
+          "side": "买点",
+          "source": "缠论",
+          "result": "非交易时段",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 15:01:06",
+          "code": "SZ.002709",
+          "name": "SZ.002709",
+          "side": "卖点",
+          "source": "缠论",
+          "result": "非交易时段",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 14:54:09",
+          "code": "SZ.300121",
+          "name": "阳谷华泰",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 14:54:09",
+          "code": "SH.603687",
+          "name": "大胜达",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 14:30:36",
+          "code": "SZ.002368",
+          "name": "太极股份",
+          "side": "买点",
+          "source": "Pivot",
+          "result": "仓位或现金不足",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 13:48:48",
+          "code": "SZ.300014",
+          "name": "亿纬锂能",
+          "side": "卖点",
+          "source": "Pivot",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 13:42:25",
+          "code": "SZ.300139",
+          "name": "晓程科技",
+          "side": "Pivot结构失效",
+          "source": "Pivot",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 13:40:53",
+          "code": "SH.588170",
+          "name": "科创半导体ETF华夏",
+          "side": "Pivot结构失效",
+          "source": "Pivot",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 13:34:45",
+          "code": "SZ.002268",
+          "name": "电科网安",
+          "side": "卖点",
+          "source": "Pivot",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 11:20:11",
+          "code": "SZ.003021",
+          "name": "兆威机电",
+          "side": "买点",
+          "source": "Pivot",
+          "result": "仓位或现金不足",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 11:02:36",
+          "code": "SH.603009",
+          "name": "北特科技",
+          "side": "买点",
+          "source": "Pivot",
+          "result": "仓位或现金不足",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 11:00:41",
+          "code": "SH.600867",
+          "name": "通化东宝",
+          "side": "卖点",
+          "source": "缠论",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 11:00:07",
+          "code": "SZ.300363",
+          "name": "博腾股份",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-25 10:42:08",
+          "code": "SH.588170",
+          "name": "科创半导体ETF华夏",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        }
+      ]
+    },
+    "plan_b": {
+      "label": "新策略模拟盘（B 盘）",
+      "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
+      "status": "ok",
+      "asof": "2026-12-29 16:28",
+      "updated": "2026-12-29T16:28:26+08:00",
+      "sim_initial": 100000.0,
+      "sim_nav": 100000.0,
+      "sim_cash": 100000.0,
+      "sim_return_pct": 0.0,
+      "sim_max_dd_pct": 0.0,
+      "sim_realized": 0.0,
+      "sim_floating": 0.0,
+      "sim_fees": 0.0,
+      "sim_exposure_pct": 0.0,
+      "sim_curve": [
+        {
+          "day": "2026-12-29",
+          "sim_nav": 100000.0,
+          "sim_exposure_pct": 0.0
+        }
+      ],
+      "sim_strategies": [],
+      "sim_open_items": [],
+      "sim_pending": [
+        {
+          "signal_day": "2026-12-29",
+          "code": "SZ.000635",
+          "name": "英力特",
+          "score": 45.0,
+          "source": "缠论低位",
+          "status": "待下交易日开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-29",
+          "code": "SZ.002179",
+          "name": "中航光电",
+          "score": 45.0,
+          "source": "缠论低位",
+          "status": "待下交易日开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-29",
+          "code": "SZ.002238",
+          "name": "天威视讯",
+          "score": 45.0,
+          "source": "缠论低位",
+          "status": "待下交易日开盘撮合"
+        }
+      ],
+      "sim_trade_log": [
+        {
+          "signal_at": "2026-12-29 15:00",
+          "code": "SZ.002238",
+          "name": "天威视讯",
+          "side": "计划买入",
+          "source": "缠论低位",
+          "result": "已挂单 · 待下交易日开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-29 15:00",
+          "code": "SZ.002179",
+          "name": "中航光电",
+          "side": "计划买入",
+          "source": "缠论低位",
+          "result": "已挂单 · 待下交易日开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-29 15:00",
+          "code": "SZ.000635",
+          "name": "英力特",
+          "side": "计划买入",
+          "source": "缠论低位",
+          "result": "已挂单 · 待下交易日开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        }
+      ]
     }
   }
 }
