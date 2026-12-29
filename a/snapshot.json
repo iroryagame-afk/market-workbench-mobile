@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-29T20:54:36+08:00",
+  "generated_at": "2026-12-29T22:05:03+08:00",
   "trade_date": "2026-12-29",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-29 20:54:15",
+    "at": "2026-12-29 22:00:50",
     "p0_count": 9,
-    "other_count": 55
+    "other_count": 57
   },
   "market_temp": {
     "status": "ok",
@@ -648,7 +648,7 @@
   },
   "active_pool_summary": {
     "effective_date": "2026-12-30",
-    "stage": "prelim",
+    "stage": "final",
     "count": 7,
     "rows": [
       {
@@ -2098,8 +2098,35 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-29T20:20:38+08:00",
+    "global_news_published": "2026-12-29T21:20:44+08:00",
     "global_news": [
+      {
+        "topic": "Rigetti印度量子计算机验收线索",
+        "headline": "Rigetti印度量子计算机验收线索：原定交付进展，非新增订单",
+        "detail": "待核验收范围、收入确认与回款，若已计入指引则预期差有限，未证实追加采购",
+        "step": "印度108量子比特系统验收消息",
+        "time": "2026-12-29T21:00:00+08:00",
+        "major": false,
+        "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
+      },
+      {
+        "topic": "京东方墨西哥二期整机厂火灾",
+        "headline": "京东方墨西哥二期整机厂火灾：保险范围和比例待定，上限不能作净损失",
+        "detail": "关注交付调整和客户转单，若调产覆盖则冲击收窄；非面板产线停产证据，不外推面板涨价",
+        "step": "初估损失上限待理赔",
+        "time": "2026-12-29T20:19:13+08:00",
+        "major": false,
+        "url": "https://data.eastmoney.com/notices/detail/000725/AN202612291833323614.html"
+      },
+      {
+        "topic": "中环领先合肥大硅片扩产拟议",
+        "headline": "中环领先合肥大硅片扩产拟议：项目尚需股东会审议，建设期60个月，启动后预计第16个月设备进场",
+        "detail": "先跟踪设备招标，再核客户认证和稼动率；订单不足或延期会增加折旧压力，无供应商中标证据，不作短期盈利上修",
+        "step": "合肥82亿元方案待股东会",
+        "time": "2026-12-29T20:52:06+08:00",
+        "major": false,
+        "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324644.html"
+      },
       {
         "topic": "永信至诚实控人董事长被留置",
         "headline": "永信至诚实控人董事长被留置：独立风险｜永信至诚于19:43:42披露实控人、董事长蔡晶晶被留置，19:48:02采到公告索引",
@@ -2180,33 +2207,6 @@
         "time": "2026-12-29T16:52:15+08:00",
         "major": false,
         "url": "https://finance.eastmoney.com/a/202612293966827696.html"
-      },
-      {
-        "topic": "利安隆船用气缸油添加剂获无异议函",
-        "headline": "利安隆船用气缸油添加剂获无异议函：来源 页面 2026-12-29 16:49:56+08:00，采集 2026-12-29 16:53:09+08:00",
-        "detail": "媒体称锦州康泰KT35332取得Everllence配方无异议函，适用指定二冲程发动机，有效期至2029年12月18日；技术准入可能降低进入配套体系门槛，尚未证明油企采购和份额替代",
-        "step": "20261229利安隆船用气缸油添加剂获无异议函",
-        "time": "2026-12-29T16:49:56+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvve9801164.d.html"
-      },
-      {
-        "topic": "Taylor Devices财报订单转化",
-        "headline": "Taylor Devices财报订单转化：Tickzen日历于北京时间12月28日22:02更新，列为29日盘前，估营收1400万美元、EPS 0.92美元",
-        "detail": "公司时点及EPS调整口径未确认，单源预测不能视为一致预期；上季公告显示营收730万美元，在手订单5520万美元创纪录",
-        "step": "20261229盘前第三方日历预研",
-        "time": "2026-12-28T22:02:00+08:00",
-        "major": false,
-        "url": "https://tickzen.app/stock-analysis/earnings-calendar/before-market-open"
-      },
-      {
-        "topic": "上纬新材家用机器人量产交付报道",
-        "headline": "上纬新材家用机器人量产交付报道：调研报道提及Q1与T1已在国内外销售，未核新增销量、渠道库存与毛利，不能认定当日首次交付",
-        "detail": "售后与推广费用可能抵消增量",
-        "step": "20261229上纬新材家用机器人量产交付报道",
-        "time": "2026-12-29T15:47:15+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612293966749877.html"
       }
     ]
   },
@@ -3311,8 +3311,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-29 20:54",
-      "updated": "2026-12-29T20:54:36+08:00",
+      "asof": "2026-12-29 22:05",
+      "updated": "2026-12-29T22:05:03+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
