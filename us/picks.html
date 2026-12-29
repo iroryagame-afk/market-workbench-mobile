@@ -1,0 +1,1230 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="市场工作台">
+<meta name="theme-color" content="#F5F5F7" id="metaThemeColor">
+<title>今美精选与 1x ETF · 美股动态工作台</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --font-sans: "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.0625rem;
+  --text-xl: clamp(1.35rem, 1.8vw, 1.6rem);
+  --text-2xl: clamp(1.75rem, 2.4vw, 2.125rem);
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 160ms;
+}
+:root, html[data-theme="light"] {
+  --bg-canvas: #F5F5F7; --bg-sidebar: #EFEFF2; --bg-surface: #FFFFFF; --bg-elevated: #F7F7FA; --bg-hover: #EFEFF4;
+  --text-primary: #141416; --text-secondary: #4E4F59; --text-muted: #767885;
+  --border-subtle: rgba(20, 20, 22, 0.085); --border-strong: rgba(20, 20, 22, 0.17);
+  --accent: #18181B; --accent-contrast: #FAFAFA; --accent-soft: rgba(20, 20, 22, 0.07);
+  --shadow-sm: 0 1px 2px rgba(9, 9, 11, 0.035), 0 4px 12px rgba(9, 9, 11, 0.03);
+  --shadow-md: 0 10px 28px rgba(9, 9, 11, 0.06);
+  --up: #D92D20; --up-bg: rgba(217, 45, 32, 0.08);
+  --dn: #079455; --dn-bg: rgba(7, 148, 85, 0.08);
+  --ok: #079455; --ok-bg: rgba(7, 148, 85, 0.09);
+  --warn: #B54708; --warn-bg: rgba(220, 104, 3, 0.09);
+  --bad: #D92D20; --bad-bg: rgba(217, 45, 32, 0.08);
+  --blue: #175CD3; --blue-bg: rgba(23, 92, 211, 0.08);
+}
+html[data-theme="dark"] {
+  --bg-canvas: #09090B; --bg-sidebar: #0E0E11; --bg-surface: #121216; --bg-elevated: #1A1A20; --bg-hover: #22222A;
+  --text-primary: #F4F4F6; --text-secondary: #A6A8B4; --text-muted: #767885;
+  --border-subtle: rgba(255, 255, 255, 0.085); --border-strong: rgba(255, 255, 255, 0.18);
+  --accent: #FAFAFA; --accent-contrast: #09090B; --accent-soft: rgba(255, 255, 255, 0.09);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35); --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.48);
+  --up: #F97066; --up-bg: rgba(249, 112, 102, 0.14);
+  --dn: #32D583; --dn-bg: rgba(50, 213, 131, 0.14);
+  --ok: #32D583; --ok-bg: rgba(50, 213, 131, 0.13);
+  --warn: #FDB022; --warn-bg: rgba(253, 176, 34, 0.13);
+  --bad: #F97066; --bad-bg: rgba(249, 112, 102, 0.14);
+  --blue: #53B1FD; --blue-bg: rgba(83, 177, 253, 0.14);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+html, body { margin: 0; padding: 0; background: var(--bg-canvas); color: var(--text-primary); }
+body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.6; -webkit-font-smoothing: antialiased; padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
+.tnum { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+.up { color: var(--up); } .dn { color: var(--dn); } .neu { color: var(--text-secondary); } .muted { color: var(--text-muted); }
+.small { font-size: var(--text-xs); line-height: 1.5; } .fw-600 { font-weight: 600; } .unit { font-size: var(--text-sm); font-weight: 400; color: var(--text-muted); }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; } }
+
+.app-shell { display: flex; min-height: 100vh; }
+.sidebar { display: none; width: 232px; flex-shrink: 0; position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--bg-sidebar); border-right: 1px solid var(--border-subtle); padding: 20px 14px 16px; flex-direction: column; justify-content: space-between; gap: 18px; }
+.side-brand { display: flex; align-items: center; padding: 2px 10px 14px; font-size: var(--text-base); font-weight: 600; gap: 9px; }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--ok); flex-shrink: 0; }
+.mkt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; padding: 3px; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); margin-bottom: 16px; }
+.mkt-btn { text-align: center; text-decoration: none; color: var(--text-muted); font-size: var(--text-xs); font-weight: 500; padding: 5px 4px; border-radius: 6px; }
+.mkt-btn.active { background: var(--accent-soft); color: var(--text-primary); font-weight: 600; }
+.side-nav { display: flex; flex-direction: column; gap: 3px; }
+.nav-link { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-secondary); padding: 9px 10px; border-radius: var(--radius-sm); font-size: var(--text-sm); font-weight: 500; }
+.nav-link:hover { background: var(--bg-hover); color: var(--text-primary); }
+.nav-link.active { background: var(--bg-surface); color: var(--text-primary); font-weight: 600; box-shadow: var(--shadow-sm); }
+.nav-ic { display: inline-flex; width: 16px; height: 16px; flex-shrink: 0; opacity: 0.72; }
+.nav-link.active .nav-ic { opacity: 1; }
+.nav-ic svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.7; }
+.side-foot { border-top: 1px solid var(--border-subtle); padding: 14px 4px 0; display: flex; flex-direction: column; gap: 12px; font-size: var(--text-xs); color: var(--text-muted); }
+.foot-row { display: flex; justify-content: space-between; align-items: center; padding: 0 4px; }
+.theme-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); }
+.theme-seg button { display: inline-flex; align-items: center; justify-content: center; gap: 5px; background: none; border: none; color: var(--text-muted); font-size: var(--text-xs); font-weight: 500; padding: 5px 8px; border-radius: 6px; cursor: pointer; }
+.theme-seg button.active { background: var(--accent-soft); color: var(--text-primary); font-weight: 600; }
+.th-ic { width: 13.5px; height: 13.5px; stroke: currentColor; fill: none; stroke-width: 1.75; }
+
+.mob-bar { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--bg-surface) 92%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border-subtle); padding: calc(10px + env(safe-area-inset-top)) 14px 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mob-title { font-size: var(--text-base); font-weight: 600; display: flex; align-items: center; gap: 7px; }
+.mob-right { display: flex; align-items: center; gap: 6px; }
+.back-pill { text-decoration: none; color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; padding: 4px 9px; border-radius: 6px; background: var(--bg-elevated); border: 1px solid var(--border-subtle); }
+.refresh-btn { height: 28px; padding: 0 9px; border-radius: 6px; cursor: pointer; background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; }
+
+.main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.page-wrap { max-width: 1320px; width: 100%; margin: 0 auto; padding: 20px 16px 32px; }
+.page-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 14px; flex-wrap: wrap; margin-bottom: 22px; }
+.page-header h1 { margin: 0; font-size: var(--text-2xl); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; }
+.page-header p { margin: 6px 0 0; font-size: var(--text-sm); color: var(--text-muted); max-width: 68ch; }
+.hdr-meta { font-size: var(--text-xs); color: var(--text-muted); display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+
+.metric-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; margin-bottom: 22px; }
+.metric-cell { padding: 16px 18px; display: flex; flex-direction: column; gap: 7px; border-bottom: 1px solid var(--border-subtle); border-right: 1px solid var(--border-subtle); }
+.m-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: var(--text-xs); color: var(--text-muted); }
+.m-val { font-size: var(--text-xl); font-weight: 700; letter-spacing: -0.025em; line-height: 1.2; }
+.m-sub { font-size: var(--text-xs); color: var(--text-muted); }
+
+.ov-grid, .col-stack, .bento-grid, .sim-grid-2, .radar-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; }
+.panel-head { padding: 15px 20px; border-bottom: 1px solid var(--border-subtle); display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.panel-title { font-size: var(--text-lg); font-weight: 600; letter-spacing: -0.015em; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.panel-body { padding: 16px 20px; } .panel-body.flush-y { padding-top: 6px; padding-bottom: 6px; }
+.more-link { text-decoration: none; color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; }
+.more-link:hover { color: var(--text-primary); }
+
+.flat-list { display: flex; flex-direction: column; }
+.flat-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border-subtle); }
+.flat-row:last-child { border-bottom: none; }
+.flat-left { display: flex; align-items: baseline; gap: 7px; min-width: 0; flex: 1; flex-wrap: wrap; }
+.flat-right { display: flex; align-items: baseline; gap: 8px; flex-shrink: 0; font-size: var(--text-sm); }
+.dual-split { display: grid; grid-template-columns: 1fr; }
+.dual-cell { padding: 16px 20px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid var(--border-subtle); }
+.dual-cell:last-child { border-bottom: none; }
+.dual-nav { font-size: var(--text-xl); font-weight: 700; letter-spacing: -0.025em; }
+
+.ech-preview-row { padding: 13px 0; border-bottom: 1px solid var(--border-subtle); display: flex; flex-direction: column; gap: 6px; }
+.ech-preview-row:last-child { border-bottom: none; }
+.ech-prev-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.ech-prev-grid { display: flex; flex-direction: column; gap: 4px; font-size: var(--text-sm); }
+.ep-item { display: flex; align-items: baseline; gap: 7px; }
+.ep-val { color: var(--text-secondary); }
+.role-dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; flex-shrink: 0; position: relative; top: -1px; }
+.dot-up { background: var(--up); } .dot-blue { background: var(--blue); } .dot-dn { background: var(--dn); }
+
+.toolbar-row { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+.toolbar-title { display: flex; flex-direction: column; gap: 2px; font-size: var(--text-base); font-weight: 600; }
+.theme-name { font-size: var(--text-lg); font-weight: 600; } .theme-pct { font-size: var(--text-base); font-weight: 600; }
+.ech-cols { display: grid; grid-template-columns: 1fr; }
+.ech-col { padding: 15px 20px; display: flex; flex-direction: column; gap: 9px; border-bottom: 1px solid var(--border-subtle); }
+.ech-col:last-child { border-bottom: none; }
+.ech-col-head { display: flex; align-items: center; gap: 7px; font-size: var(--text-xs); font-weight: 600; color: var(--text-secondary); }
+.ech-stock { display: flex; flex-direction: column; gap: 2px; padding: 7px 0; border-top: 1px solid var(--border-subtle); }
+.ech-stock:first-of-type { border-top: none; padding-top: 0; }
+.ech-s-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ech-val { font-size: var(--text-sm); font-weight: 600; }
+
+.code-btn { font-family: var(--font-mono); font-variant-numeric: tabular-nums; background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-primary); font-size: var(--text-xs); font-weight: 600; padding: 1px 6px; border-radius: 5px; cursor: pointer; }
+.code-btn:hover { background: var(--bg-hover); }
+.tag-accent { font-size: var(--text-xs); color: var(--blue); background: var(--blue-bg); padding: 2px 7px; border-radius: 5px; font-weight: 500; }
+.inline-stock-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.sub-lbl { font-size: var(--text-xs); font-weight: 600; color: var(--text-muted); }
+.radar-reason { font-size: var(--text-sm); color: var(--text-secondary); line-height: 1.55; }
+
+.ticker-list { display: flex; flex-direction: column; }
+.ticker-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--border-subtle); }
+.ticker-row:last-child { border-bottom: none; }
+.ticker-main { display: flex; align-items: flex-start; gap: 10px; min-width: 0; flex: 1; }
+.ticker-rank { font-size: var(--text-xs); color: var(--text-muted); font-weight: 500; width: 22px; flex-shrink: 0; padding-top: 2px; }
+.ticker-id { min-width: 0; flex: 1; }
+.ticker-title { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.t-name { font-size: var(--text-base); font-weight: 600; }
+.row-sub { font-size: var(--text-xs); margin-top: 3px; }
+.swing-plan { font-size: var(--text-xs); color: var(--text-secondary); margin-top: 5px; }
+.ticker-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.row-metric { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
+.score-num { font-size: var(--text-base); font-weight: 600; }
+.pool-section-lbl { font-size: var(--text-xs); font-weight: 600; color: var(--text-muted); margin: 14px 0 4px; display: flex; justify-content: space-between; align-items: center; }
+.pool-section-lbl:first-child { margin-top: 0; }
+
+.seg-group { display: inline-flex; gap: 3px; padding: 3px; border-radius: var(--radius-sm); background: var(--bg-elevated); border: 1px solid var(--border-subtle); flex-wrap: wrap; }
+.seg-btn { background: none; border: none; color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; padding: 5px 10px; border-radius: 6px; cursor: pointer; }
+.seg-btn.active { background: var(--bg-surface); color: var(--text-primary); font-weight: 600; box-shadow: var(--shadow-sm); }
+.search-box { position: relative; min-width: 220px; max-width: 300px; flex: 1; }
+.search-box input { width: 100%; height: 34px; padding: 0 12px 0 34px; border-radius: var(--radius-sm); background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-primary); font-size: var(--text-sm); outline: none; }
+.search-box .s-ic { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; stroke: var(--text-muted); fill: none; stroke-width: 1.75; pointer-events: none; }
+
+.act-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 10px; }
+.act-chip { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); background: var(--bg-elevated); }
+.act-top { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; font-size: var(--text-sm); }
+
+.stat-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.stat-cell { border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 12px 14px; background: var(--bg-elevated); }
+.stat-cell .lbl { font-size: var(--text-xs); color: var(--text-muted); }
+.stat-cell .val { font-size: var(--text-lg); font-weight: 600; margin-top: 4px; }
+
+.wire-list { display: flex; flex-direction: column; }
+.wire-row { display: grid; grid-template-columns: 50px 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--border-subtle); }
+.wire-row:last-child { border-bottom: none; }
+.wire-ts { font-size: var(--text-xs); color: var(--text-muted); padding-top: 2px; }
+.wire-title { font-size: var(--text-sm); font-weight: 500; line-height: 1.5; }
+.wire-sub { font-size: var(--text-xs); color: var(--text-secondary); margin-top: 3px; line-height: 1.55; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+th { text-align: left; font-size: var(--text-xs); color: var(--text-muted); font-weight: 500; padding: 9px 8px; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+td { padding: 10px 8px; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+th.num, td.num { text-align: right; }
+
+.chip { display: inline-flex; align-items: center; font-size: var(--text-xs); font-weight: 500; padding: 2px 7px; border-radius: 6px; white-space: nowrap; }
+.chip-ok { background: var(--ok-bg); color: var(--ok); }
+.chip-warn { background: var(--warn-bg); color: var(--warn); }
+.chip-blue { background: var(--blue-bg); color: var(--blue); }
+.chip-muted { background: var(--bg-elevated); color: var(--text-secondary); }
+.empty-box { text-align: center; padding: 20px 12px; font-size: var(--text-sm); color: var(--text-muted); }
+
+.mobile-dock { position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 50; background: color-mix(in srgb, var(--bg-surface) 94%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); display: grid; grid-template-columns: repeat(5, 1fr); padding: 4px; }
+.mobile-dock a { text-decoration: none; color: var(--text-muted); display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 7px 2px; border-radius: 10px; font-size: 11px; font-weight: 500; }
+.mobile-dock a.active { color: var(--text-primary); background: var(--accent-soft); font-weight: 600; }
+.mobile-dock svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.75; }
+
+.toast { position: fixed; top: 20px; right: 24px; z-index: 90; background: var(--accent); color: var(--accent-contrast); padding: 9px 16px; border-radius: var(--radius-sm); font-size: var(--text-xs); font-weight: 500; box-shadow: var(--shadow-md); opacity: 0; transform: translateY(-6px); transition: all var(--duration-fast) var(--ease-out); pointer-events: none; }
+.toast.show { opacity: 1; transform: translateY(0); }
+
+@media (min-width: 1024px) {
+  body { padding-bottom: 0; }
+  .sidebar { display: flex; }
+  .mob-bar, .mobile-dock { display: none; }
+  .page-wrap { padding: 28px 36px 48px; }
+  .metric-strip.metric-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .metric-cell { border-bottom: none; }
+  .metric-cell:last-child { border-right: none; }
+  .ov-grid { grid-template-columns: 7fr 5fr; gap: 22px; align-items: start; }
+  .dual-split { grid-template-columns: 1fr 1fr; }
+  .dual-cell { border-bottom: none; border-right: 1px solid var(--border-subtle); }
+  .dual-cell:last-child { border-right: none; }
+  .ech-cols { grid-template-columns: 1fr 1fr 1fr; }
+  .ech-col { border-bottom: none; border-right: 1px solid var(--border-subtle); }
+  .ech-col:last-child { border-right: none; }
+  .bento-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 22px; align-items: start; }
+  .span-6 { grid-column: span 6; } .span-12 { grid-column: span 12; }
+  .sim-grid-2, .radar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div>
+      <div class="side-brand"><span class="live-dot"></span><span>美股动态工作台</span></div>
+      <div class="mkt-row">
+        <a class="mkt-btn" href="../index.html">总入口</a>
+        <a class="mkt-btn" href="../a/index.html">A 股</a>
+        <a class="mkt-btn active" href="index.html">美 股</a>
+      </div>
+      <nav class="side-nav"><a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">美股总览</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">主线板块与概念梯队</span></a><a class="nav-link active" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">今美精选与 1x ETF</span></a><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">跨市场先导与夜盘盘前</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟盘与复盘电讯</span></a></nav>
+    </div>
+    <div class="side-foot">
+      <div class="foot-row"><span>SPY 安全阀 · 进攻</span><span class="tnum">2026-12-29</span></div>
+      <div class="theme-seg">
+        <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')"><svg class="th-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>浅色</span></button>
+        <button type="button" data-set-theme="dark" onclick="setTheme('dark')"><svg class="th-ic" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>深色</span></button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="mob-bar">
+      <a class="back-pill" href="../index.html">← 总入口</a>
+      <div class="mob-title"><span class="live-dot"></span><span>今美精选与 1x ETF</span></div>
+      <div class="mob-right">
+        <a class="back-pill" href="../a/index.html">A股</a>
+        <button type="button" class="refresh-btn" onclick="refreshApp()">刷新</button>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <div class="page-header">
+        <div>
+          <h1>今美精选与 1x ETF</h1>
+          <p>先看板块分层：主线强板块优先占位，弱势板块显式降级，1x ETF 直接可交易</p>
+        </div>
+        <div class="hdr-meta tnum">
+          <span>美股日 2026-12-29</span>
+          <span>·</span>
+          <span>北京 07:05</span>
+          <span>·</span>
+          <span>脱敏版</span>
+        </div>
+      </div>
+      
+    <div class="bento-grid">
+      <section class="panel span-6">
+        <div class="panel-head">
+          <div class="panel-title"><span>「今美」自选池 · 板块先行重排</span><span class="small muted">点击备注可一键复制</span></div>
+        </div>
+        <div class="panel-body">
+          <div class="pool-section-lbl"><span>第一档 · 主线强板块优选（6 只）</span><span class="chip chip-ok">优先抢槽</span></div>
+          <div class="ticker-list">
+        <div class="ticker-row" data-tier="strong">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#1</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">PANW</span>
+                <span class="small muted">Palo Alto Networks</span>
+                <span class="chip chip-ok">优 · 主线前三</span>
+                <span class="tag-accent">网络安全 (CIBR)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="up">+18.50%</span> · 个股 RS20 <span class="up">+24.90%</span> · MA20 463.09 (站上) · 成交 2681.5M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="优·网络安全 PANW｜突破513.68买">优·网络安全 PANW｜突破513.68买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">507.71</span>
+              <span class="small up fw-600">+1.52%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">513.68</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="strong">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#2</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">CRWD</span>
+                <span class="small muted">CrowdStrike</span>
+                <span class="chip chip-ok">优 · 主线前三</span>
+                <span class="tag-accent">网络安全 (CIBR)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="up">+18.50%</span> · 个股 RS20 <span class="up">+11.08%</span> · MA20 248.27 (站上) · 成交 1657.6M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="优·网络安全 CRWD｜突破278.37买">优·网络安全 CRWD｜突破278.37买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">263.13</span>
+              <span class="small up fw-600">+1.48%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">278.37</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="strong">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#3</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">NBIS</span>
+                <span class="small muted">NEBIUS</span>
+                <span class="chip chip-ok">优 · 主线前三</span>
+                <span class="tag-accent">AI云基建 (SKYY)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="up">+8.93%</span> · 个股 RS20 <span class="dn">-5.21%</span> · MA20 96.15 (跌破) · 成交 1019.2M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="优·AI云基建 NBIS｜突破116.93买">优·AI云基建 NBIS｜突破116.93买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">91.11</span>
+              <span class="small dn fw-600">-2.93%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">116.93</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="strong">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#4</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">SEDG</span>
+                <span class="small muted">SolarEdge Technologi</span>
+                <span class="chip chip-ok">主线优选</span>
+                <span class="tag-accent">光伏太阳能 (TAN)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="up">+3.04%</span> · 个股 RS20 <span class="dn">-1.54%</span> · MA20 20.44 (站上) · 成交 30.9M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="光伏太阳能 SEDG｜突破22.58买">光伏太阳能 SEDG｜突破22.58买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">20.88</span>
+              <span class="small up fw-600">+0.29%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">22.58</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="strong">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#5</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">SPCX</span>
+                <span class="small muted">SpaceX</span>
+                <span class="chip chip-ok">主线优选</span>
+                <span class="tag-accent">商业航天 (UFO)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="up">+2.51%</span> · 个股 RS20 <span class="up">+11.24%</span> · MA20 145.22 (站上) · 成交 13227.1M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="商业航天 SPCX｜突破159.9买">商业航天 SPCX｜突破159.9买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">154.50</span>
+              <span class="small up fw-600">+0.02%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">159.90</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="strong">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#6</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">RKLB</span>
+                <span class="small muted">Rocket Lab</span>
+                <span class="chip chip-ok">主线优选</span>
+                <span class="tag-accent">商业航天 (UFO)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="up">+2.51%</span> · 个股 RS20 <span class="dn">-1.89%</span> · MA20 56.92 (跌破) · 成交 703.4M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="商业航天 RKLB｜突破65.17买">商业航天 RKLB｜突破65.17买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">53.67</span>
+              <span class="small dn fw-600">-0.99%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">65.17</span>
+            </div>
+          </div>
+        </div></div>
+
+          <div class="pool-section-lbl"><span>第二档 · 轮动观察（5 只）</span><span class="chip chip-blue">次级替补</span></div>
+          <div class="ticker-list">
+        <div class="ticker-row" data-tier="watch">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#7</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">NVDA</span>
+                <span class="small muted">英伟达</span>
+                <span class="chip chip-blue">轮动观察</span>
+                <span class="tag-accent">AI芯片 (SMH)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-1.64%</span> · 个股 RS20 <span class="dn">-8.79%</span> · MA20 136.51 (站上) · 成交 19053.9M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="AI芯片 NVDA｜突破159.72买">AI芯片 NVDA｜突破159.72买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">140.11</span>
+              <span class="small dn fw-600">-1.23%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">159.72</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="watch">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#8</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">MELI</span>
+                <span class="small muted">MercadoLibre</span>
+                <span class="chip chip-blue">轮动观察</span>
+                <span class="tag-accent">拉美电商 (XLY)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-2.11%</span> · 个股 RS20 <span class="dn">-3.91%</span> · MA20 1476.45 (站上) · 成交 429.2M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="拉美电商 MELI｜突破1559.86买">拉美电商 MELI｜突破1559.86买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">1493.68</span>
+              <span class="small dn fw-600">-1.45%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">1559.86</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="watch">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#9</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">TSLA</span>
+                <span class="small muted">特斯拉</span>
+                <span class="chip chip-blue">轮动观察</span>
+                <span class="tag-accent">电车/机器人 (XLY)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-2.11%</span> · 个股 RS20 <span class="dn">-7.91%</span> · MA20 383.32 (站上) · 成交 6024.1M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="电车/机器人 TSLA｜突破430.5买">电车/机器人 TSLA｜突破430.5买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">384.24</span>
+              <span class="small dn fw-600">-0.41%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">430.50</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="watch">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#10</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">COIN</span>
+                <span class="small muted">Coinbase</span>
+                <span class="chip chip-blue">轮动观察</span>
+                <span class="tag-accent">加密货币 (BLOK)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-3.63%</span> · 个股 RS20 <span class="dn">-8.01%</span> · MA20 97.78 (跌破) · 成交 594.0M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="加密货币 COIN｜突破113.62买">加密货币 COIN｜突破113.62买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">96.40</span>
+              <span class="small dn fw-600">-1.71%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">113.62</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="watch">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#11</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">CORZ</span>
+                <span class="small muted">Core Scientific</span>
+                <span class="chip chip-blue">轮动观察</span>
+                <span class="tag-accent">AI算力/矿企 (BLOK)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-3.63%</span> · 个股 RS20 <span class="dn">-8.33%</span> · MA20 11.43 (跌破) · 成交 89.6M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="AI算力/矿企 CORZ｜突破13.43买">AI算力/矿企 CORZ｜突破13.43买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">11.38</span>
+              <span class="small dn fw-600">-2.90%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">13.43</span>
+            </div>
+          </div>
+        </div></div>
+
+          <div class="pool-section-lbl"><span>第三档 · 逆板块降级（7 只）</span><span class="chip chip-warn">不抢优选前三</span></div>
+          <div class="ticker-list">
+        <div class="ticker-row" data-tier="weak">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#12</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">QBTS</span>
+                <span class="small muted">D-Wave Quantum</span>
+                <span class="chip chip-warn">逆板块·降级</span>
+                <span class="tag-accent">量子计算 (QTUM)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="up">+1.63%</span> · 个股 RS20 <span class="up">+9.93%</span> · MA20 9.37 (跌破) · 成交 219.6M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="量子计算 QBTS｜突破11.19买">量子计算 QBTS｜突破11.19买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">8.99</span>
+              <span class="small up fw-600">+3.10%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">11.19</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="weak">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#13</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">Q</span>
+                <span class="small muted">Qnity Electronics</span>
+                <span class="chip chip-warn">逆板块·降级</span>
+                <span class="tag-accent">量子计算 (QTUM)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="up">+1.63%</span> · 个股 RS20 <span class="dn">-6.08%</span> · MA20 111.08 (跌破) · 成交 99.1M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="量子计算 Q｜突破122.69买">量子计算 Q｜突破122.69买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">108.53</span>
+              <span class="small dn fw-600">-1.07%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">122.69</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="weak">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#14</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">PDD</span>
+                <span class="small muted">拼多多</span>
+                <span class="chip chip-warn">逆板块·降级</span>
+                <span class="tag-accent">中概互联 (KWEB)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-1.42%</span> · 个股 RS20 <span class="dn">-0.79%</span> · MA20 87.86 (站上) · 成交 292.2M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="中概互联 PDD｜突破93.03买">中概互联 PDD｜突破93.03买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">88.15</span>
+              <span class="small dn fw-600">-1.33%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">93.03</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="weak">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#15</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">FUTU</span>
+                <span class="small muted">富途控股</span>
+                <span class="chip chip-warn">逆板块·降级</span>
+                <span class="tag-accent">中概券商 (KWEB)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-1.42%</span> · 个股 RS20 <span class="dn">-4.36%</span> · MA20 90.23 (跌破) · 成交 59.8M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="中概券商 FUTU｜突破94.95买">中概券商 FUTU｜突破94.95买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">88.05</span>
+              <span class="small dn fw-600">-0.82%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">94.95</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="weak">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#16</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">UAL</span>
+                <span class="small muted">联合大陆航空</span>
+                <span class="chip chip-warn">逆板块·降级</span>
+                <span class="tag-accent">航空 (JETS)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-3.22%</span> · 个股 RS20 <span class="neu">—</span> · MA20 — (跌破) · 成交 229.1M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="航空 UAL">航空 UAL</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">107.88</span>
+              <span class="small dn fw-600">-0.20%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">—</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="weak">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#17</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">AEM</span>
+                <span class="small muted">伊格尔矿业</span>
+                <span class="chip chip-warn">逆板块·降级</span>
+                <span class="tag-accent">金矿 (GDX)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-3.27%</span> · 个股 RS20 <span class="dn">-2.45%</span> · MA20 172.18 (跌破) · 成交 320.0M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="金矿 AEM｜突破185.53买">金矿 AEM｜突破185.53买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">166.67</span>
+              <span class="small dn fw-600">-1.90%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">185.53</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row" data-tier="weak">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#18</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">VRTX</span>
+                <span class="small muted">福泰制药</span>
+                <span class="chip chip-warn">逆板块·降级</span>
+                <span class="tag-accent">生物科技 (XBI)</span>
+              </div>
+              <div class="row-sub muted tnum">
+                板块 RS20 <span class="dn">-4.24%</span> · 个股 RS20 <span class="up">+0.09%</span> · MA20 528.32 (跌破) · 成交 357.5M
+              </div>
+              <div class="swing-plan">
+                备注参考：<button type="button" class="code-btn" data-copy="生物科技 VRTX｜突破548.42买">生物科技 VRTX｜突破548.42买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">522.24</span>
+              <span class="small dn fw-600">-0.05%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">20日突破</span>
+              <span class="fw-600">548.42</span>
+            </div>
+          </div>
+        </div></div>
+        </div>
+      </section>
+
+      <section class="panel span-6">
+        <div class="panel-head">
+          <div class="panel-title"><span>主线 1x 美股 ETF 精选（17 只达标）</span><span class="small muted">直接吃主线红利 · 零单股财报雷</span></div>
+        </div>
+        <div class="panel-body">
+          <div class="ticker-list">
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">CIBR</span>
+                <span class="fw-600">网络安全</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +19.28% · 相对SPY <span class="up">+18.50%</span> · MA20 111.38 · 距20日高 -0.64%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="网络安全 CIBR｜突破121.42买">网络安全 CIBR｜突破121.42买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">120.64</span>
+              <span class="small up fw-600">+1.35%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">121.42</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">SKYY</span>
+                <span class="fw-600">云基建</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +9.71% · 相对SPY <span class="up">+8.93%</span> · MA20 154.73 · 距20日高 -0.82%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="云基建 SKYY｜突破163.83买">云基建 SKYY｜突破163.83买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">162.48</span>
+              <span class="small up fw-600">+0.36%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">163.83</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">IGV</span>
+                <span class="fw-600">软件/SaaS</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +5.98% · 相对SPY <span class="up">+5.20%</span> · MA20 101.12 · 距20日高 -1.26%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="软件/SaaS IGV｜突破106.0买">软件/SaaS IGV｜突破106.0买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">104.66</span>
+              <span class="small up fw-600">+0.43%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">106.00</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">XLC</span>
+                <span class="fw-600">通信与互联网</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">一级行业</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +6.53% · 相对SPY <span class="up">+5.75%</span> · MA20 111.83 · 距20日高 -1.75%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="通信与互联网 XLC｜突破118.09买">通信与互联网 XLC｜突破118.09买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">116.02</span>
+              <span class="small dn fw-600">-0.84%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">118.09</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">WCLD</span>
+                <span class="fw-600">云计算</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +3.91% · 相对SPY <span class="up">+3.13%</span> · MA20 42.17 · 距20日高 -2.28%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="云计算 WCLD｜突破44.36买">云计算 WCLD｜突破44.36买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">43.35</span>
+              <span class="small up fw-600">+0.98%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">44.36</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">XLE</span>
+                <span class="fw-600">传统能源</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">一级行业</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +2.11% · 相对SPY <span class="up">+1.33%</span> · MA20 60.88 · 距20日高 -1.10%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="传统能源 XLE｜突破63.81买">传统能源 XLE｜突破63.81买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">63.11</span>
+              <span class="small up fw-600">+1.30%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">63.81</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">ITA</span>
+                <span class="fw-600">国防军工</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +5.55% · 相对SPY <span class="up">+4.77%</span> · MA20 73.22 · 距20日高 -1.42%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="国防军工 ITA｜突破76.12买">国防军工 ITA｜突破76.12买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">75.04</span>
+              <span class="small dn fw-600">-0.64%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">76.12</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">TAN</span>
+                <span class="fw-600">光伏太阳能</span>
+                <span class="chip chip-blue">主线趋势</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +3.82% · 相对SPY <span class="up">+3.04%</span> · MA20 37.95 · 距20日高 -2.89%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="光伏太阳能 TAN｜突破39.79买">光伏太阳能 TAN｜突破39.79买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">38.64</span>
+              <span class="small up fw-600">+0.49%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">39.79</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">XLRE</span>
+                <span class="fw-600">房地产</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">一级行业</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +3.70% · 相对SPY <span class="up">+2.92%</span> · MA20 43.82 · 距20日高 -0.92%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="房地产 XLRE｜突破45.29买">房地产 XLRE｜突破45.29买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">44.87</span>
+              <span class="small dn fw-600">-0.69%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">45.29</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">XME</span>
+                <span class="fw-600">金属矿业</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +1.42% · 相对SPY <span class="up">+0.64%</span> · MA20 87.30 · 距20日高 -2.00%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="金属矿业 XME｜突破91.94买">金属矿业 XME｜突破91.94买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">90.10</span>
+              <span class="small dn fw-600">-0.17%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">91.94</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">ARKX</span>
+                <span class="fw-600">太空探索</span>
+                <span class="chip chip-blue">主线趋势</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +4.45% · 相对SPY <span class="up">+3.67%</span> · MA20 28.34 · 距20日高 -4.15%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="太空探索 ARKX｜突破30.1买">太空探索 ARKX｜突破30.1买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">28.85</span>
+              <span class="small dn fw-600">-0.93%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">30.10</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">XLI</span>
+                <span class="fw-600">工业/电力设备</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">一级行业</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +1.64% · 相对SPY <span class="up">+0.86%</span> · MA20 166.29 · 距20日高 -1.93%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="工业/电力设备 XLI｜突破172.47买">工业/电力设备 XLI｜突破172.47买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num">169.13</span>
+              <span class="small dn fw-600">-0.31%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">突破买点</span>
+              <span class="fw-600">172.47</span>
+            </div>
+          </div>
+        </div></div>
+        </div>
+      </section>
+    </div>
+    </main>
+  </div>
+</div>
+
+<nav class="mobile-dock"><a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>总览</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>板块梯队</span></a><a class="active" href="picks.html"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>今美精选</span></a><a class="" href="extended.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg><span>夜盘跨市</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>模拟复盘</span></a></nav>
+<div id="toast" class="toast"></div>
+
+<script>
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(window.__tt);
+  window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
+}
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  const txt = btn.getAttribute('data-copy');
+  if (navigator.clipboard && txt) navigator.clipboard.writeText(txt).then(() => showToast('已复制 ' + txt)).catch(() => {});
+});
+function filterThemes() {
+  const q = ((document.getElementById('themeSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.theme-card').forEach(c => {
+    c.style.display = (!q || (c.getAttribute('data-tsearch') || '').includes(q)) ? '' : 'none';
+  });
+  document.querySelectorAll('.etf-row').forEach(r => {
+    r.style.display = (!q || (r.getAttribute('data-esearch') || '').includes(q)) ? '' : 'none';
+  });
+}
+function filterEtfs(tier, btn) {
+  document.querySelectorAll('#etfSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.etf-row').forEach(r => {
+    r.style.display = (tier === 'all' || r.getAttribute('data-tier') === tier) ? '' : 'none';
+  });
+}
+function setTheme(theme) {
+  const t = theme === 'dark' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+  document.querySelectorAll('[data-set-theme]').forEach(btn => btn.classList.toggle('active', btn.getAttribute('data-set-theme') === t));
+  const mt = document.getElementById('metaThemeColor');
+  if (mt) mt.setAttribute('content', t === 'dark' ? '#09090B' : '#F5F5F7');
+  try { localStorage.setItem('mw_theme_v2', t); } catch (e) {}
+}
+function refreshApp() {
+  showToast('正在刷新…');
+  const u = new URL(location.href);
+  u.searchParams.set('_t', String(Date.now()));
+  location.replace(u.toString());
+}
+(function() {
+  let saved = 'light';
+  try { const s = localStorage.getItem('mw_theme_v2'); if (s === 'dark' || s === 'light') saved = s; } catch (e) {}
+  setTheme(saved);
+})();
+document.addEventListener('keydown', (e) => {
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  if (e.key === '/') {
+    const inp = document.getElementById('themeSearch');
+    if (inp) { e.preventDefault(); inp.focus(); }
+  }
+});
+</script>
+</body>
+</html>
