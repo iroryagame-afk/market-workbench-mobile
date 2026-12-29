@@ -288,6 +288,22 @@ body {
 }
 .radar-reason { font-size:11.5px; color:var(--text-2); line-height:1.5; }
 
+/* Mainline Echelons (/themes) */
+.ech-cols { display:grid; grid-template-columns:1fr; gap:10px; }
+.ech-col {
+  background:var(--surface-2); border:1px solid var(--border); border-radius:9px;
+  padding:9px 11px; display:flex; flex-direction:column; gap:7px;
+}
+.ech-dragon { border-top:2px solid var(--up); }
+.ech-core { border-top:2px solid var(--blue); }
+.ech-fol { border-top:2px solid var(--dn); }
+.ech-col-head { display:flex; justify-content:space-between; align-items:center; gap:6px; font-size:12px; font-weight:600; padding-bottom:5px; border-bottom:1px solid var(--border); }
+.ech-stock { display:flex; flex-direction:column; gap:2px; padding:5px 0; border-bottom:1px solid var(--border); }
+.ech-stock:last-child { border-bottom:none; padding-bottom:0; }
+.ech-s-top { display:flex; justify-content:space-between; align-items:center; gap:6px; font-size:12.5px; }
+.ech-s-meta { font-size:11px; }
+.ech-others { margin-top:9px; padding-top:8px; border-top:1px dashed var(--border-strong); display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+
 .stat-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-bottom:10px; }
 .stat-cell { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:8px 10px; }
 .stat-cell .lbl { font-size:11px; color:var(--muted); font-weight:500; } .stat-cell .val { font-size:14.5px; font-weight:600; margin-top:2px; font-variant-numeric:tabular-nums; }
@@ -318,7 +334,7 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
   backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
   border:1px solid var(--border-strong); border-radius:16px;
   box-shadow:0 8px 28px rgba(15,23,42,0.12);
-  display:grid; grid-template-columns:repeat(5,1fr); padding:5px;
+  display:grid; grid-template-columns:repeat(6,1fr); padding:5px;
 }
 .mobile-dock a {
   text-decoration:none; color:var(--text-2);
@@ -343,6 +359,7 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
   .sim-grid-2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .sim-grid-chart { grid-template-columns:1.35fr 1fr; align-items:start; }
   .radar-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .ech-cols { grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; }
   .stat-row { grid-template-columns:repeat(4,minmax(0,1fr)); }
 }
 
@@ -364,18 +381,18 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
       <div class="side-brand"><span class="live-dot"></span><span>A 股动态工作台</span></div>
       <div class="mkt-row"><a class="mkt-btn" href="../index.html">总入口</a><a class="mkt-btn active" href="./index.html">A 股</a><a class="mkt-btn" href="../us/index.html">美股</a></div>
       <nav class="side-nav" aria-label="主导航">
-        <a class="nav-link active" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-badge mono">3</span></a><a class="nav-link" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-badge mono">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-badge mono">A/B</span></a><a class="nav-link" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-badge mono">18</span></a>
+        <a class="nav-link active" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></span><span class="nav-txt">主线梯队</span><span class="nav-badge mono">8</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-badge mono">3</span></a><a class="nav-link" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-badge mono">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-badge mono">A/B</span></a><a class="nav-link" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-badge mono">17</span></a>
       </nav>
     </div>
     <div class="side-foot">
       <div style="display:flex;justify-content:space-between;align-items:center">
         <span class="muted">数据源状态</span>
-        <span class="mono muted">17:22</span>
+        <span class="mono muted">17:33</span>
       </div>
       <div class="feed-grid"><span class="feed-pill"><span class="dot dot-warn"></span>主线热点</span><span class="feed-pill"><span class="dot dot-ok"></span>板块热力</span><span class="feed-pill"><span class="dot dot-ok"></span>市场温度</span><span class="feed-pill"><span class="dot dot-ok"></span>缠论收盘</span><span class="feed-pill"><span class="dot dot-warn"></span>低位形态</span></div>
       <div style="display:flex;justify-content:space-between;align-items:center;padding-top:4px;border-top:1px solid var(--border)">
-        <span class="muted">风控: <b>防守</b></span>
-        <a class="chip chip-bad" style="text-decoration:none" href="open.html#audit">异常 8 ↗</a>
+        <span class="muted">风控: <b>均衡</b></span>
+        <a class="chip chip-bad" style="text-decoration:none" href="open.html#audit">异常 7 ↗</a>
       </div>
       <div class="theme-seg" style="width:100%;display:grid;grid-template-columns:1fr 1fr">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')">☀ 浅色</button>
@@ -400,11 +417,11 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
       <div class="page-header">
         <div>
           <h1>总览首页</h1>
-          <p>市场温度、重点关注、实时买卖信号与双盘模拟摘要</p>
+          <p>市场温度、主线梯队速览、重点关注、实时信号与双盘模拟摘要</p>
         </div>
         <div class="hdr-meta">
           <span class="chip chip-muted mono">交易日 2026-12-29</span>
-          <span class="chip chip-muted mono">更新 2026-12-29 17:22:18</span>
+          <span class="chip chip-muted mono">更新 2026-12-29 17:33:29</span>
           <span class="chip chip-ok">严格脱敏只读</span>
           <div class="theme-seg" aria-label="明暗主题切换">
             <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')">☀ 浅色</button>
@@ -417,36 +434,36 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
     
     <section class="kpi-strip">
       <div class="kpi-card">
-        <div class="kpi-head"><span>市场风控建议</span><span class="chip chip-warn">防守</span></div>
-        <div class="kpi-val tnum">0–20%</div>
+        <div class="kpi-head"><span>市场风控建议</span><span class="chip chip-blue">均衡</span></div>
+        <div class="kpi-val tnum">40–50%</div>
         <div class="kpi-sub">建议仓位参考 · 不自动下单</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-head"><span>全市场涨跌 (2026-12-28)</span><span class="tnum dn">上涨 36.4%</span></div>
-        <div class="kpi-val tnum"><span class="up">2,030</span> <span class="muted">/</span> <span class="dn">3,355</span></div>
-        <div class="split-bar" title="涨 2030 / 平 190 / 跌 3355">
-          <div class="sb-up" style="width:36.4%"></div>
-          <div class="sb-fl" style="width:3.4%"></div>
-          <div class="sb-dn" style="width:60.2%"></div>
+        <div class="kpi-head"><span>全市场涨跌 (2026-12-29)</span><span class="tnum up">上涨 62.3%</span></div>
+        <div class="kpi-val tnum"><span class="up">3,472</span> <span class="muted">/</span> <span class="dn">1,954</span></div>
+        <div class="split-bar" title="涨 3472 / 平 150 / 跌 1954">
+          <div class="sb-up" style="width:62.3%"></div>
+          <div class="sb-fl" style="width:2.7%"></div>
+          <div class="sb-dn" style="width:35.0%"></div>
         </div>
       </div>
       <div class="kpi-card">
         <div class="kpi-head"><span>两市成交额</span><span class="muted">全市场</span></div>
-        <div class="kpi-val tnum">1.14 <span class="unit">万亿</span></div>
-        <div class="kpi-sub" title="沪深京合计，较上日缩量近千亿元">沪深京合计，较上日缩量近千亿元</div>
+        <div class="kpi-val tnum">1.17 <span class="unit">万亿</span></div>
+        <div class="kpi-sub" title="沪深京三市收盘约数">沪深京三市收盘约数</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-head"><span>涨停 / 跌停家数</span><span class="tnum muted">涨停占比 47%</span></div>
-        <div class="kpi-val tnum"><span class="up">54</span> <span class="muted">/</span> <span class="dn">61</span></div>
+        <div class="kpi-head"><span>涨停 / 跌停家数</span><span class="tnum muted">涨停占比 70%</span></div>
+        <div class="kpi-val tnum"><span class="up">69</span> <span class="muted">/</span> <span class="dn">30</span></div>
         <div class="split-bar">
-          <div class="sb-up" style="width:47.0%"></div>
-          <div class="sb-dn" style="width:53.0%"></div>
+          <div class="sb-up" style="width:69.7%"></div>
+          <div class="sb-dn" style="width:30.3%"></div>
         </div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-head"><span>后台数据巡检</span><a class="chip chip-bad" style="text-decoration:none" href="open.html#audit" title="点击查看后台巡检明细">待处理 8 ↗</a></div>
+        <div class="kpi-head"><span>后台数据巡检</span><a class="chip chip-bad" style="text-decoration:none" href="open.html#audit" title="点击查看后台巡检明细">待处理 7 ↗</a></div>
         <div class="kpi-val tnum">3 <span class="unit">/ 3 重点关注</span></div>
-        <div class="kpi-sub">巡检 <span class="mono">17:18</span> · 常规提示 54 条</div>
+        <div class="kpi-sub">巡检 <span class="mono">17:29</span> · 常规提示 54 条</div>
       </div>
     </section>
 
@@ -557,21 +574,25 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
 
         <section class="panel">
           <div class="panel-head">
-            <div class="panel-title"><span>盘中异动与龙头带后排</span><span class="chip chip-blue">10 条</span><span class="chip chip-muted">盘后回放演示</span></div>
-            <a class="more-link" href="open.html#radar">全部雷达与反例 →</a>
+            <div class="panel-title"><span>主线梯队速览（龙头 · 中军 · 后排）</span><span class="chip chip-ok">8 条主线</span></div>
+            <a class="more-link" href="themes.html">完整主线梯队名单 →</a>
           </div>
           <div class="panel-body">
-            <div class="mini-line" style="flex-direction:column;align-items:stretch;gap:3px"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><div class="ticker-title"><span class="chip chip-cyan">尾盘抢筹</span><span class="chip chip-muted">汽车零部</span><b>豪能股份</b> <button type="button" class="code-btn mono" data-copy="603809">603809</button></div><div class="tnum"><span class="up"><b>+9.0%</b></span> <span class="muted small mono">14:35</span></div></div><div class="small muted" style="margin-top:3px">可跟进后排：<b>豪能股份 +9.0%</b></div></div><div class="mini-line" style="flex-direction:column;align-items:stretch;gap:3px"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><div class="ticker-title"><span class="chip chip-cyan">尾盘抢筹</span><span class="chip chip-muted">电池</span><b>科达利</b> <button type="button" class="code-btn mono" data-copy="002850">002850</button></div><div class="tnum"><span class="up"><b>+9.1%</b></span> <span class="muted small mono">14:35</span></div></div><div class="small muted" style="margin-top:3px">可跟进后排：<b>科达利 +9.1%</b></div></div><div class="mini-line" style="flex-direction:column;align-items:stretch;gap:3px"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><div class="ticker-title"><span class="chip chip-cyan">尾盘抢筹</span><span class="chip chip-muted">龙头股</span><b>峨眉山Ａ</b> <button type="button" class="code-btn mono" data-copy="000888">000888</button></div><div class="tnum"><span class="up"><b>+10.0%</b></span> <span class="muted small mono">14:35</span></div></div><div class="small muted" style="margin-top:3px">可跟进后排：<b>峨眉山Ａ +10.0%</b></div></div>
+            <div class="mini-line" style="flex-direction:column;align-items:stretch;gap:4px"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><div class="ticker-title"><b>数字水印</b><span class="chip chip-blue">涨停 11只</span></div><span class="tnum up"><b>+5.62%</b></span></div><div class="small" style="display:flex;flex-direction:column;gap:2px"><div><span class="up">🔥 龙头：</span><b>天融信(4连板高标) · 通鼎互联(2连板高标)</b></div><div><span style="color:var(--blue)">🛡 中军：</span>电科网安 65.9亿 · 润和软件 52.8亿</div><div><span class="dn">⚡ 后排：</span>京北方 +4.4% · 神州数码 · 荣联科技</div></div></div><div class="mini-line" style="flex-direction:column;align-items:stretch;gap:4px"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><div class="ticker-title"><b>华为算力</b><span class="chip chip-blue">涨停 3只</span></div><span class="tnum up"><b>+2.74%</b></span></div><div class="small" style="display:flex;flex-direction:column;gap:2px"><div><span class="up">🔥 龙头：</span><b>天融信(4连板高标) · 星网锐捷(日内首封前排)</b></div><div><span style="color:var(--blue)">🛡 中军：</span>神州数码 44.6亿 · 东华软件 30.5亿</div><div><span class="dn">⚡ 后排：</span>神州信息 · 绿盟科技 · 太极股份</div></div></div><div class="mini-line" style="flex-direction:column;align-items:stretch;gap:4px"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><div class="ticker-title"><b>华为欧拉</b><span class="chip chip-blue">涨停 9只</span></div><span class="tnum up"><b>+3.72%</b></span></div><div class="small" style="display:flex;flex-direction:column;gap:2px"><div><span class="up">🔥 龙头：</span><b>启明星辰(日内首封前排) · 星网宇达(日内首封前排)</b></div><div><span style="color:var(--blue)">🛡 中军：</span>四川长虹 89.6亿 · 中国长城 26.08亿</div><div><span class="dn">⚡ 后排：</span>大唐电信 +7.1% · 华丰科技 · 凡拓数创</div></div></div><div class="mini-line" style="flex-direction:column;align-items:stretch;gap:4px"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap"><div class="ticker-title"><b>交换机</b><span class="chip chip-blue">涨停 3只</span></div><span class="tnum up"><b>+3.67%</b></span></div><div class="small" style="display:flex;flex-direction:column;gap:2px"><div><span class="up">🔥 龙头：</span><b>星网锐捷(日内首封前排) · 恒为科技(日内首封前排)</b></div><div><span style="color:var(--blue)">🛡 中军：</span>紫光股份 42.06亿 · 剑桥科技 55.2亿</div><div><span class="dn">⚡ 后排：</span>华工科技 · 中京电子 · 烽火通信</div></div></div>
           </div>
         </section>
 
         <section class="panel">
           <div class="panel-head">
-            <div class="panel-title"><span>实时买卖信号 & 开盘核验</span><span class="chip chip-blue">已触发 8 条</span><span class="chip chip-bad">数据缺失 · 已暂停</span></div>
-            <a class="more-link" href="open.html">全部信号与复盘 →</a>
+            <div class="panel-title"><span>盘中个股异动 & 实时买卖信号</span><span class="chip chip-blue">异动 9 / 信号 8</span><span class="chip chip-muted">盘后回放</span><span class="chip chip-bad">数据缺失 · 已暂停</span></div>
+            <a class="more-link" href="open.html#radar">全部异动与复盘 →</a>
           </div>
           <div class="panel-body">
-            <div class="mini-line"><div class="ticker-title"><span class="muted mono">14:12</span><b>华亚智能</b> <span class="code-btn">003043</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">半导体设备</span></div><div class="tnum"><span class="muted small">分时回踩</span> <b>47.76</b> <span class="chip chip-blue">已触发</span></div></div><div class="mini-line"><div class="ticker-title"><span class="muted mono">13:30</span><b>浙江众成</b> <span class="code-btn">002522</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">光纤概念</span></div><div class="tnum"><span class="muted small">分时回踩</span> <b>4.74</b> <span class="chip chip-blue">已触发</span></div></div><div class="mini-line"><div class="ticker-title"><span class="muted mono">15:00</span><b>楚天龙</b> <span class="code-btn">003040</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">eSIM</span></div><div class="tnum"><span class="muted small">缠论信号</span> <b>14.51</b> <span class="chip chip-blue">已触发</span></div></div><div class="mini-line"><div class="ticker-title"><span class="muted mono">14:30</span><b>天赐材料</b> <span class="code-btn">002709</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">顺周期</span></div><div class="tnum"><span class="muted small">缠论信号</span> <b>24.60</b> <span class="chip chip-blue">已触发</span></div></div><div class="mini-line"><div class="ticker-title"><span class="muted mono">14:03</span><b>龙蟠科技</b> <span class="code-btn">603906</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">固态电池</span></div><div class="tnum"><span class="muted small">Pivot 突破</span> <b>16.01</b> <span class="chip chip-blue">已触发</span></div></div>
+            <div class="muted small" style="margin-bottom:5px">个股异动（仅表个股走强，不代表板块总龙头；板块龙头/中军/后排见上方主线梯队）</div>
+            <div class="mini-line"><div class="ticker-title"><span class="chip chip-cyan">尾盘个股异动</span><span class="chip chip-muted">汽车零部</span><b>豪能股份</b> <button type="button" class="code-btn mono" data-copy="603809">603809</button></div><div class="tnum"><span class="up"><b>+9.0%</b></span> <span class="muted small mono">14:35</span></div></div><div class="mini-line"><div class="ticker-title"><span class="chip chip-cyan">尾盘个股异动</span><span class="chip chip-muted">电池</span><b>科达利</b> <button type="button" class="code-btn mono" data-copy="002850">002850</button></div><div class="tnum"><span class="up"><b>+9.1%</b></span> <span class="muted small mono">14:35</span></div></div><div class="mini-line"><div class="ticker-title"><span class="chip chip-cyan">尾盘个股异动</span><span class="chip chip-muted">旅游及景</span><b>峨眉山Ａ</b> <button type="button" class="code-btn mono" data-copy="000888">000888</button></div><div class="tnum"><span class="up"><b>+10.0%</b></span> <span class="muted small mono">14:35</span></div></div>
+            <div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--border)">
+              <div class="mini-line"><div class="ticker-title"><span class="muted mono">14:12</span><b>华亚智能</b> <span class="code-btn">003043</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">半导体设备</span></div><div class="tnum"><span class="muted small">分时回踩</span> <b>47.76</b> <span class="chip chip-blue">已触发</span></div></div><div class="mini-line"><div class="ticker-title"><span class="muted mono">13:30</span><b>浙江众成</b> <span class="code-btn">002522</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">光纤概念</span></div><div class="tnum"><span class="muted small">分时回踩</span> <b>4.74</b> <span class="chip chip-blue">已触发</span></div></div><div class="mini-line"><div class="ticker-title"><span class="muted mono">15:00</span><b>楚天龙</b> <span class="code-btn">003040</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">eSIM</span></div><div class="tnum"><span class="muted small">缠论信号</span> <b>14.51</b> <span class="chip chip-blue">已触发</span></div></div><div class="mini-line"><div class="ticker-title"><span class="muted mono">14:30</span><b>天赐材料</b> <span class="code-btn">002709</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">顺周期</span></div><div class="tnum"><span class="muted small">缠论信号</span> <b>24.60</b> <span class="chip chip-blue">已触发</span></div></div><div class="mini-line"><div class="ticker-title"><span class="muted mono">14:03</span><b>龙蟠科技</b> <span class="code-btn">603906</span><span class="chip chip-bad">卖点</span> <span class="chip chip-muted">固态电池</span></div><div class="tnum"><span class="muted small">Pivot 突破</span> <b>16.01</b> <span class="chip chip-blue">已触发</span></div></div>
+            </div>
             <div class="muted small" style="margin-top:8px;padding-top:7px;border-top:1px solid var(--border)">
               历史总体参考：样本 2303 · T+1 胜率 <b>62.5%</b> · 均值 <b>+0.85%</b> · 实盘提醒 (live · 买点) T+1 <b class="up">+0.29%</b>
             </div>
@@ -585,7 +606,7 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
 
 <!-- Mobile Bottom Navigation -->
 <nav class="mobile-dock" aria-label="手机底部导航">
-  <a class="active" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>总览</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span>精选</span></a><a class="" href="dragon.html"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>擒龙</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>模拟盘</span></a><a class="" href="open.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>复盘</span></a>
+  <a class="active" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>总览</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>梯队</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span>精选</span></a><a class="" href="dragon.html"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>擒龙</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>模拟</span></a><a class="" href="open.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>复盘</span></a>
 </nav>
 
 <div id="toast" class="toast"></div>
@@ -633,6 +654,12 @@ function filterDragon() {
   const q = ((document.getElementById('dgSearch') || {}).value || '').trim().toLowerCase();
   document.querySelectorAll('.dg-row').forEach(r => {
     r.style.display = (!q || (r.getAttribute('data-dgsearch') || '').includes(q)) ? '' : 'none';
+  });
+}
+function filterThemes() {
+  const q = ((document.getElementById('themeSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.theme-card').forEach(c => {
+    c.style.display = (!q || (c.getAttribute('data-tsearch') || '').includes(q)) ? '' : 'none';
   });
 }
 function filterRadar(cat, btn) {
@@ -685,7 +712,7 @@ function toggleTheme() {
 document.addEventListener('keydown', (e) => {
   if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
   if (e.key === '/') {
-    const inp = document.getElementById('poolSearch') || document.getElementById('dgSearch');
+    const inp = document.getElementById('themeSearch') || document.getElementById('poolSearch') || document.getElementById('dgSearch');
     if (inp) { e.preventDefault(); inp.focus(); }
   }
 });

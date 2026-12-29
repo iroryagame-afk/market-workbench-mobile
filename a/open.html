@@ -288,6 +288,22 @@ body {
 }
 .radar-reason { font-size:11.5px; color:var(--text-2); line-height:1.5; }
 
+/* Mainline Echelons (/themes) */
+.ech-cols { display:grid; grid-template-columns:1fr; gap:10px; }
+.ech-col {
+  background:var(--surface-2); border:1px solid var(--border); border-radius:9px;
+  padding:9px 11px; display:flex; flex-direction:column; gap:7px;
+}
+.ech-dragon { border-top:2px solid var(--up); }
+.ech-core { border-top:2px solid var(--blue); }
+.ech-fol { border-top:2px solid var(--dn); }
+.ech-col-head { display:flex; justify-content:space-between; align-items:center; gap:6px; font-size:12px; font-weight:600; padding-bottom:5px; border-bottom:1px solid var(--border); }
+.ech-stock { display:flex; flex-direction:column; gap:2px; padding:5px 0; border-bottom:1px solid var(--border); }
+.ech-stock:last-child { border-bottom:none; padding-bottom:0; }
+.ech-s-top { display:flex; justify-content:space-between; align-items:center; gap:6px; font-size:12.5px; }
+.ech-s-meta { font-size:11px; }
+.ech-others { margin-top:9px; padding-top:8px; border-top:1px dashed var(--border-strong); display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+
 .stat-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-bottom:10px; }
 .stat-cell { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:8px 10px; }
 .stat-cell .lbl { font-size:11px; color:var(--muted); font-weight:500; } .stat-cell .val { font-size:14.5px; font-weight:600; margin-top:2px; font-variant-numeric:tabular-nums; }
@@ -318,7 +334,7 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
   backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
   border:1px solid var(--border-strong); border-radius:16px;
   box-shadow:0 8px 28px rgba(15,23,42,0.12);
-  display:grid; grid-template-columns:repeat(5,1fr); padding:5px;
+  display:grid; grid-template-columns:repeat(6,1fr); padding:5px;
 }
 .mobile-dock a {
   text-decoration:none; color:var(--text-2);
@@ -343,6 +359,7 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
   .sim-grid-2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .sim-grid-chart { grid-template-columns:1.35fr 1fr; align-items:start; }
   .radar-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .ech-cols { grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; }
   .stat-row { grid-template-columns:repeat(4,minmax(0,1fr)); }
 }
 
@@ -364,18 +381,18 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
       <div class="side-brand"><span class="live-dot"></span><span>A 股动态工作台</span></div>
       <div class="mkt-row"><a class="mkt-btn" href="../index.html">总入口</a><a class="mkt-btn active" href="./index.html">A 股</a><a class="mkt-btn" href="../us/index.html">美股</a></div>
       <nav class="side-nav" aria-label="主导航">
-        <a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-badge mono">3</span></a><a class="nav-link" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-badge mono">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-badge mono">A/B</span></a><a class="nav-link active" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-badge mono">18</span></a>
+        <a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></span><span class="nav-txt">主线梯队</span><span class="nav-badge mono">8</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-badge mono">3</span></a><a class="nav-link" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-badge mono">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-badge mono">A/B</span></a><a class="nav-link active" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-badge mono">17</span></a>
       </nav>
     </div>
     <div class="side-foot">
       <div style="display:flex;justify-content:space-between;align-items:center">
         <span class="muted">数据源状态</span>
-        <span class="mono muted">17:22</span>
+        <span class="mono muted">17:33</span>
       </div>
       <div class="feed-grid"><span class="feed-pill"><span class="dot dot-warn"></span>主线热点</span><span class="feed-pill"><span class="dot dot-ok"></span>板块热力</span><span class="feed-pill"><span class="dot dot-ok"></span>市场温度</span><span class="feed-pill"><span class="dot dot-ok"></span>缠论收盘</span><span class="feed-pill"><span class="dot dot-warn"></span>低位形态</span></div>
       <div style="display:flex;justify-content:space-between;align-items:center;padding-top:4px;border-top:1px solid var(--border)">
-        <span class="muted">风控: <b>防守</b></span>
-        <a class="chip chip-bad" style="text-decoration:none" href="open.html#audit">异常 8 ↗</a>
+        <span class="muted">风控: <b>均衡</b></span>
+        <a class="chip chip-bad" style="text-decoration:none" href="open.html#audit">异常 7 ↗</a>
       </div>
       <div class="theme-seg" style="width:100%;display:grid;grid-template-columns:1fr 1fr">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')">☀ 浅色</button>
@@ -400,11 +417,11 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
       <div class="page-header">
         <div>
           <h1>实时信号与复盘</h1>
-          <p>盘中买卖信号流、开盘分时核验、历史信号复盘与全球电讯</p>
+          <p>盘中异动雷达、买卖信号流、开盘分时核验、历史信号复盘与全球电讯</p>
         </div>
         <div class="hdr-meta">
           <span class="chip chip-muted mono">交易日 2026-12-29</span>
-          <span class="chip chip-muted mono">更新 2026-12-29 17:22:18</span>
+          <span class="chip chip-muted mono">更新 2026-12-29 17:33:29</span>
           <span class="chip chip-ok">严格脱敏只读</span>
           <div class="theme-seg" aria-label="明暗主题切换">
             <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')">☀ 浅色</button>
@@ -419,15 +436,15 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
         <div class="panel-head">
           <div class="panel-title">
             <span>盘中异动与梯队雷达</span>
-            <span class="chip chip-blue">异动 10 条</span>
+            <span class="chip chip-blue">异动 9 条</span>
             <span class="chip chip-muted">盘后回放演示 · 交易时段自动切换实时</span>
           </div>
           <div class="seg-group" id="radarSeg">
-            <button type="button" class="seg-btn active" onclick="filterRadar('all',this)">全部 (12)</button>
-            <button type="button" class="seg-btn" onclick="filterRadar('leader_follow',this)">龙头带后排 (4)</button>
-            <button type="button" class="seg-btn" onclick="filterRadar('sector_surge',this)">板块异动 (3)</button>
+            <button type="button" class="seg-btn active" onclick="filterRadar('all',this)">全部 (11)</button>
+            <button type="button" class="seg-btn" onclick="filterRadar('leader_follow',this)">前排带后排 (3)</button>
+            <button type="button" class="seg-btn" onclick="filterRadar('sector_surge',this)">板块共振 (3)</button>
             <button type="button" class="seg-btn" onclick="filterRadar('trend_core',this)">逆势/守线 (0)</button>
-            <button type="button" class="seg-btn" onclick="filterRadar('tail_rush',this)">尾盘抢筹 (3)</button>
+            <button type="button" class="seg-btn" onclick="filterRadar('tail_rush',this)">尾盘个股异动 (3)</button>
             <button type="button" class="seg-btn" onclick="filterRadar('control',this)">对照反例 (2)</button>
           </div>
         </div>
@@ -437,192 +454,173 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
     <article class="radar-card" data-rtype="tail_rush" data-ctrl="0">
       <div class="radar-top">
         <div class="ticker-title">
-          <span class="chip chip-cyan">尾盘抢筹</span>
+          <span class="chip chip-cyan">尾盘个股异动</span>
           <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">汽车零部</span>
         </div>
         <span class="muted small mono">运行 14:35</span>
       </div>
       <div class="radar-title">尾盘抢筹：豪能股份（汽车零部）收近高点，日内拉升 +9.0%</div>
       <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
+        <span class="muted small">异动个股：</span>
         <b>豪能股份</b>
         <button type="button" class="code-btn mono" data-copy="603809" title="点击复制代码">603809</button>
         <span class="tnum up"><b>+9.0%</b></span>
         
       </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>豪能股份</b><button type="button" class="code-plain mono" data-copy="603809" title="点击复制代码">603809</button><span class="tnum up">+9.0%</span><span class="muted small tnum"> · 8.6亿</span></span></div>
-      <div class="radar-reason">收盘价 11.17 逼近全天最高 11.28，较开盘走强 +9.0%（成交 8.63 亿），次日若跌破尾盘起涨区则降级。</div>
+      
+      <div class="radar-reason">收盘价 11.17 逼近全天最高 11.28，较开盘走强 +9.0%（成交 8.63 亿），属尾盘个股异动抢筹，次日若跌破尾盘起涨区则降级。</div>
     </article>
     <article class="radar-card" data-rtype="tail_rush" data-ctrl="0">
       <div class="radar-top">
         <div class="ticker-title">
-          <span class="chip chip-cyan">尾盘抢筹</span>
+          <span class="chip chip-cyan">尾盘个股异动</span>
           <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">电池</span>
         </div>
         <span class="muted small mono">运行 14:35</span>
       </div>
       <div class="radar-title">尾盘抢筹：科达利（电池）收近高点，日内拉升 +9.1%</div>
       <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
+        <span class="muted small">异动个股：</span>
         <b>科达利</b>
         <button type="button" class="code-btn mono" data-copy="002850" title="点击复制代码">002850</button>
         <span class="tnum up"><b>+9.1%</b></span>
         
       </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>科达利</b><button type="button" class="code-plain mono" data-copy="002850" title="点击复制代码">002850</button><span class="tnum up">+9.1%</span><span class="muted small tnum"> · 17.6亿</span></span></div>
-      <div class="radar-reason">收盘价 168.21 逼近全天最高 169.61，较开盘走强 +9.1%（成交 17.57 亿），次日若跌破尾盘起涨区则降级。</div>
+      
+      <div class="radar-reason">收盘价 168.21 逼近全天最高 169.61，较开盘走强 +9.1%（成交 17.57 亿），属尾盘个股异动抢筹，次日若跌破尾盘起涨区则降级。</div>
     </article>
     <article class="radar-card" data-rtype="tail_rush" data-ctrl="0">
       <div class="radar-top">
         <div class="ticker-title">
-          <span class="chip chip-cyan">尾盘抢筹</span>
-          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">龙头股</span>
+          <span class="chip chip-cyan">尾盘个股异动</span>
+          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">旅游及景</span>
         </div>
         <span class="muted small mono">运行 14:35</span>
       </div>
-      <div class="radar-title">尾盘抢筹：峨眉山Ａ（龙头股）收近高点，日内拉升 +10.0%</div>
+      <div class="radar-title">尾盘抢筹：峨眉山Ａ（旅游及景）收近高点，日内拉升 +10.0%</div>
       <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
+        <span class="muted small">异动个股：</span>
         <b>峨眉山Ａ</b>
         <button type="button" class="code-btn mono" data-copy="000888" title="点击复制代码">000888</button>
         <span class="tnum up"><b>+10.0%</b></span>
         
       </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>峨眉山Ａ</b><button type="button" class="code-plain mono" data-copy="000888" title="点击复制代码">000888</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 28.0亿</span></span></div>
-      <div class="radar-reason">收盘价 23.37 逼近全天最高 23.38，较开盘走强 +10.0%（成交 28.04 亿），次日若跌破尾盘起涨区则降级。</div>
+      
+      <div class="radar-reason">收盘价 23.37 逼近全天最高 23.38，较开盘走强 +10.0%（成交 28.04 亿），属尾盘个股异动抢筹，次日若跌破尾盘起涨区则降级。</div>
     </article>
     <article class="radar-card" data-rtype="sector_surge" data-ctrl="0">
       <div class="radar-top">
         <div class="ticker-title">
-          <span class="chip chip-warn">板块异动</span>
-          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">财税改革</span>
+          <span class="chip chip-warn">板块共振</span>
+          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">VPN</span>
         </div>
         <span class="muted small mono">运行 14:35</span>
       </div>
-      <div class="radar-title">板块异动：「财税改革」拉升 +4.63%（4只涨停 / 4只大涨）</div>
+      <div class="radar-title">板块共振：「VPN」拉升 +4.62%（2只涨停 / 2只大涨）</div>
       <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
-        <b>普联软件</b>
-        <button type="button" class="code-btn mono" data-copy="300996" title="点击复制代码">300996</button>
-        <span class="tnum up"><b>+20.0%</b></span>
-        
-      </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>普联软件</b><button type="button" class="code-plain mono" data-copy="300996" title="点击复制代码">300996</button><span class="tnum up">+20.0%</span><span class="muted small tnum"> · 3.6亿</span></span><span class="fol-pill"><b>航天信息</b><button type="button" class="code-plain mono" data-copy="600271" title="点击复制代码">600271</button><span class="tnum up">+10.1%</span><span class="muted small tnum"> · 5.6亿</span></span><span class="fol-pill"><b>中科金财</b><button type="button" class="code-plain mono" data-copy="002657" title="点击复制代码">002657</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 5.0亿</span></span><span class="fol-pill"><b>天融信</b><button type="button" class="code-plain mono" data-copy="002212" title="点击复制代码">002212</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 22.6亿</span></span></div>
-      <div class="radar-reason">同题材多股同步放量走强，共 4 只涨幅超 5%，前排由 普联软件 领涨。</div>
-    </article>
-    <article class="radar-card" data-rtype="sector_surge" data-ctrl="0">
-      <div class="radar-top">
-        <div class="ticker-title">
-          <span class="chip chip-warn">板块异动</span>
-          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">电子身份证</span>
-        </div>
-        <span class="muted small mono">运行 14:35</span>
-      </div>
-      <div class="radar-title">板块异动：「电子身份证」拉升 +4.68%（5只涨停 / 5只大涨）</div>
-      <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
-        <b>航天信息</b>
-        <button type="button" class="code-btn mono" data-copy="600271" title="点击复制代码">600271</button>
-        <span class="tnum up"><b>+10.1%</b></span>
-        
-      </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>航天信息</b><button type="button" class="code-plain mono" data-copy="600271" title="点击复制代码">600271</button><span class="tnum up">+10.1%</span><span class="muted small tnum"> · 5.6亿</span></span><span class="fol-pill"><b>启明星辰</b><button type="button" class="code-plain mono" data-copy="002439" title="点击复制代码">002439</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 16.0亿</span></span><span class="fol-pill"><b>吉大正元</b><button type="button" class="code-plain mono" data-copy="003029" title="点击复制代码">003029</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 8.9亿</span></span><span class="fol-pill"><b>东方中科</b><button type="button" class="code-plain mono" data-copy="002819" title="点击复制代码">002819</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 0.9亿</span></span></div>
-      <div class="radar-reason">同题材多股同步放量走强，共 5 只涨幅超 5%，前排由 航天信息 领涨。</div>
-    </article>
-    <article class="radar-card" data-rtype="sector_surge" data-ctrl="0">
-      <div class="radar-top">
-        <div class="ticker-title">
-          <span class="chip chip-warn">板块异动</span>
-          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">数字水印</span>
-        </div>
-        <span class="muted small mono">运行 14:35</span>
-      </div>
-      <div class="radar-title">板块异动：「数字水印」拉升 +5.62%（5只涨停 / 5只大涨）</div>
-      <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
-        <b>证通电子</b>
-        <button type="button" class="code-btn mono" data-copy="002197" title="点击复制代码">002197</button>
-        <span class="tnum up"><b>+10.0%</b></span>
-        
-      </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>证通电子</b><button type="button" class="code-plain mono" data-copy="002197" title="点击复制代码">002197</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 12.6亿</span></span><span class="fol-pill"><b>吉大正元</b><button type="button" class="code-plain mono" data-copy="003029" title="点击复制代码">003029</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 8.9亿</span></span><span class="fol-pill"><b>东方中科</b><button type="button" class="code-plain mono" data-copy="002819" title="点击复制代码">002819</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 0.9亿</span></span><span class="fol-pill"><b>通鼎互联</b><button type="button" class="code-plain mono" data-copy="002491" title="点击复制代码">002491</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 17.9亿</span></span></div>
-      <div class="radar-reason">同题材多股同步放量走强，共 5 只涨幅超 5%，前排由 证通电子 领涨。</div>
-    </article>
-    <article class="radar-card" data-rtype="leader_follow" data-ctrl="0">
-      <div class="radar-top">
-        <div class="ticker-title">
-          <span class="chip chip-ok">龙头带后排</span>
-          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">军工信息化</span>
-        </div>
-        <span class="muted small mono">运行 14:35</span>
-      </div>
-      <div class="radar-title">「军工信息化」龙头 启明星辰 上板，后排 1 只可关注跟进</div>
-      <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
-        <b>启明星辰</b>
-        <button type="button" class="code-btn mono" data-copy="002439" title="点击复制代码">002439</button>
-        <span class="tnum up"><b>+10.0%</b></span>
-        
-      </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>大唐电信</b><button type="button" class="code-plain mono" data-copy="600198" title="点击复制代码">600198</button><span class="tnum up">+7.1%</span><span class="muted small tnum"> · 7.3亿</span></span></div>
-      <div class="radar-reason">板块涨幅 +2.62%（共 8 只涨停），龙头 启明星辰 首板领涨（首封 09:32），同概念后排尚未涨停且成交活跃。</div>
-    </article>
-    <article class="radar-card" data-rtype="leader_follow" data-ctrl="0">
-      <div class="radar-top">
-        <div class="ticker-title">
-          <span class="chip chip-ok">龙头带后排</span>
-          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">算力一体机</span>
-        </div>
-        <span class="muted small mono">运行 14:35</span>
-      </div>
-      <div class="radar-title">「算力一体机」龙头 深桑达Ａ 上板，后排 1 只可关注跟进</div>
-      <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
-        <b>深桑达Ａ</b>
-        <button type="button" class="code-btn mono" data-copy="000032" title="点击复制代码">000032</button>
-        <span class="tnum up"><b>+10.0%</b></span>
-        
-      </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>紫光股份</b><button type="button" class="code-plain mono" data-copy="000938" title="点击复制代码">000938</button><span class="tnum up">+7.1%</span><span class="muted small tnum"> · 42.1亿</span></span></div>
-      <div class="radar-reason">板块涨幅 +2.93%（共 3 只涨停），龙头 深桑达Ａ 首板领涨（首封 09:33），同概念后排尚未涨停且成交活跃。</div>
-    </article>
-    <article class="radar-card" data-rtype="leader_follow" data-ctrl="0">
-      <div class="radar-top">
-        <div class="ticker-title">
-          <span class="chip chip-ok">龙头带后排</span>
-          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">交换机</span>
-        </div>
-        <span class="muted small mono">运行 14:35</span>
-      </div>
-      <div class="radar-title">「交换机」龙头 星网锐捷 上板，后排 1 只可关注跟进</div>
-      <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
-        <b>星网锐捷</b>
-        <button type="button" class="code-btn mono" data-copy="002396" title="点击复制代码">002396</button>
-        <span class="tnum up"><b>+10.0%</b></span>
-        
-      </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>紫光股份</b><button type="button" class="code-plain mono" data-copy="000938" title="点击复制代码">000938</button><span class="tnum up">+7.1%</span><span class="muted small tnum"> · 42.1亿</span></span></div>
-      <div class="radar-reason">板块涨幅 +3.67%（共 3 只涨停），龙头 星网锐捷 首板领涨（首封 09:56），同概念后排尚未涨停且成交活跃。</div>
-    </article>
-    <article class="radar-card" data-rtype="leader_follow" data-ctrl="0">
-      <div class="radar-top">
-        <div class="ticker-title">
-          <span class="chip chip-ok">龙头带后排</span>
-          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">电子身份证</span>
-        </div>
-        <span class="muted small mono">运行 14:35</span>
-      </div>
-      <div class="radar-title">「电子身份证」龙头 天融信 上板，后排 1 只可关注跟进</div>
-      <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
+        <span class="muted small">板块最高标：</span>
         <b>天融信</b>
         <button type="button" class="code-btn mono" data-copy="002212" title="点击复制代码">002212</button>
         <span class="tnum up"><b>+10.0%</b></span>
         
       </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>京北方</b><button type="button" class="code-plain mono" data-copy="002987" title="点击复制代码">002987</button><span class="tnum up">+4.4%</span><span class="muted small tnum"> · 9.8亿</span></span></div>
-      <div class="radar-reason">板块涨幅 +4.68%（共 5 只涨停），龙头 天融信 4连板（首封 09:37），同概念后排尚未涨停且成交活跃。</div>
+      <div class="radar-fol"><span class="muted small">同板块强势梯队：</span><span class="fol-pill"><b>启明星辰</b><button type="button" class="code-plain mono" data-copy="002439" title="点击复制代码">002439</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 16.0亿 · 涨停</span></span></div>
+      <div class="radar-reason">同题材多股同步放量走强，共 2 只涨幅超 5%，当前最高标/前排为 天融信(4连板)（详细龙头/中军/后排见主线梯队页）。</div>
+    </article>
+    <article class="radar-card" data-rtype="sector_surge" data-ctrl="0">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-warn">板块共振</span>
+          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">财税改革</span>
+        </div>
+        <span class="muted small mono">运行 14:35</span>
+      </div>
+      <div class="radar-title">板块共振：「财税改革」拉升 +4.63%（4只涨停 / 4只大涨）</div>
+      <div class="radar-leader">
+        <span class="muted small">板块最高标：</span>
+        <b>天融信</b>
+        <button type="button" class="code-btn mono" data-copy="002212" title="点击复制代码">002212</button>
+        <span class="tnum up"><b>+10.0%</b></span>
+        
+      </div>
+      <div class="radar-fol"><span class="muted small">同板块强势梯队：</span><span class="fol-pill"><b>普联软件</b><button type="button" class="code-plain mono" data-copy="300996" title="点击复制代码">300996</button><span class="tnum up">+20.0%</span><span class="muted small tnum"> · 3.6亿 · 涨停</span></span><span class="fol-pill"><b>中科金财</b><button type="button" class="code-plain mono" data-copy="002657" title="点击复制代码">002657</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 5.0亿 · 涨停</span></span><span class="fol-pill"><b>航天信息</b><button type="button" class="code-plain mono" data-copy="600271" title="点击复制代码">600271</button><span class="tnum up">+10.1%</span><span class="muted small tnum"> · 5.6亿 · 涨停</span></span></div>
+      <div class="radar-reason">同题材多股同步放量走强，共 4 只涨幅超 5%，当前最高标/前排为 天融信(4连板)（详细龙头/中军/后排见主线梯队页）。</div>
+    </article>
+    <article class="radar-card" data-rtype="sector_surge" data-ctrl="0">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-warn">板块共振</span>
+          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">数字水印</span>
+        </div>
+        <span class="muted small mono">运行 14:35</span>
+      </div>
+      <div class="radar-title">板块共振：「数字水印」拉升 +5.62%（5只涨停 / 5只大涨）</div>
+      <div class="radar-leader">
+        <span class="muted small">板块最高标：</span>
+        <b>天融信</b>
+        <button type="button" class="code-btn mono" data-copy="002212" title="点击复制代码">002212</button>
+        <span class="tnum up"><b>+10.0%</b></span>
+        
+      </div>
+      <div class="radar-fol"><span class="muted small">同板块强势梯队：</span><span class="fol-pill"><b>通鼎互联</b><button type="button" class="code-plain mono" data-copy="002491" title="点击复制代码">002491</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 17.9亿 · 2连板</span></span><span class="fol-pill"><b>东方中科</b><button type="button" class="code-plain mono" data-copy="002819" title="点击复制代码">002819</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 0.9亿 · 涨停</span></span><span class="fol-pill"><b>吉大正元</b><button type="button" class="code-plain mono" data-copy="003029" title="点击复制代码">003029</button><span class="tnum up">+10.0%</span><span class="muted small tnum"> · 8.9亿 · 涨停</span></span></div>
+      <div class="radar-reason">同题材多股同步放量走强，共 5 只涨幅超 5%，当前最高标/前排为 天融信(4连板)（详细龙头/中军/后排见主线梯队页）。</div>
+    </article>
+    <article class="radar-card" data-rtype="leader_follow" data-ctrl="0">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-ok">前排带后排</span>
+          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">军工信息化</span>
+        </div>
+        <span class="muted small mono">运行 14:35</span>
+      </div>
+      <div class="radar-title">「军工信息化」日内首封前排 启明星辰 封板，同概念 1 只未封异动</div>
+      <div class="radar-leader">
+        <span class="muted small">前排封板：</span>
+        <b>启明星辰</b>
+        <button type="button" class="code-btn mono" data-copy="002439" title="点击复制代码">002439</button>
+        <span class="tnum up"><b>+10.0%</b></span>
+        
+      </div>
+      <div class="radar-fol"><span class="muted small">同板块未封跟进：</span><span class="fol-pill"><b>大唐电信</b><button type="button" class="code-plain mono" data-copy="600198" title="点击复制代码">600198</button><span class="tnum up">+7.1%</span><span class="muted small tnum"> · 7.3亿 · 炸板1次·换手7.9%</span></span></div>
+      <div class="radar-reason">板块涨幅 +2.62%（共 8 只涨停），日内首封前排 启明星辰（首封 09:32），以下为同概念未涨停且不重复的活跃跟进标的。</div>
+    </article>
+    <article class="radar-card" data-rtype="leader_follow" data-ctrl="0">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-ok">前排带后排</span>
+          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">交换机</span>
+        </div>
+        <span class="muted small mono">运行 14:35</span>
+      </div>
+      <div class="radar-title">「交换机」日内首封前排 星网锐捷 封板，同概念 1 只未封异动</div>
+      <div class="radar-leader">
+        <span class="muted small">前排封板：</span>
+        <b>星网锐捷</b>
+        <button type="button" class="code-btn mono" data-copy="002396" title="点击复制代码">002396</button>
+        <span class="tnum up"><b>+10.0%</b></span>
+        
+      </div>
+      <div class="radar-fol"><span class="muted small">同板块未封跟进：</span><span class="fol-pill"><b>紫光股份</b><button type="button" class="code-plain mono" data-copy="000938" title="点击复制代码">000938</button><span class="tnum up">+7.1%</span><span class="muted small tnum"> · 42.1亿 · 炸板1次·换手6.1%</span></span></div>
+      <div class="radar-reason">板块涨幅 +3.67%（共 3 只涨停），日内首封前排 星网锐捷（首封 09:56），以下为同概念未涨停且不重复的活跃跟进标的。</div>
+    </article>
+    <article class="radar-card" data-rtype="leader_follow" data-ctrl="0">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-ok">前排带后排</span>
+          <span class="chip chip-muted">盘后回放</span><span class="chip chip-muted">电子身份证</span>
+        </div>
+        <span class="muted small mono">运行 14:35</span>
+      </div>
+      <div class="radar-title">「电子身份证」4连板高标 天融信 封板，后排 1 只未封跟进</div>
+      <div class="radar-leader">
+        <span class="muted small">前排封板：</span>
+        <b>天融信</b>
+        <button type="button" class="code-btn mono" data-copy="002212" title="点击复制代码">002212</button>
+        <span class="tnum up"><b>+10.0%</b></span>
+        
+      </div>
+      <div class="radar-fol"><span class="muted small">同板块未封跟进：</span><span class="fol-pill"><b>京北方</b><button type="button" class="code-plain mono" data-copy="002987" title="点击复制代码">002987</button><span class="tnum up">+4.4%</span><span class="muted small tnum"> · 9.8亿 · 炸板1次·换手7.5%</span></span></div>
+      <div class="radar-reason">板块涨幅 +4.68%（共 5 只涨停），4连板高标 天融信（首封 09:37），以下为同概念未涨停且不重复的活跃跟进标的。</div>
     </article>
     <article class="radar-card radar-ctrl" data-rtype="tail_rush" data-ctrl="1">
       <div class="radar-top">
@@ -634,13 +632,13 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
       </div>
       <div class="radar-title">对照反例：飞天诚信（国产操作系统）冲高回落（距高点 -2.7%）</div>
       <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
+        <span class="muted small">反例标的：</span>
         <b>飞天诚信</b>
         <button type="button" class="code-btn mono" data-copy="300386" title="点击复制代码">300386</button>
         <span class="tnum up"><b>+16.7%</b></span>
         
       </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>飞天诚信</b><button type="button" class="code-plain mono" data-copy="300386" title="点击复制代码">300386</button><span class="tnum up">+16.7%</span><span class="muted small tnum"> · 13.5亿</span></span></div>
+      
       <div class="radar-reason">盘中一度走强但尾盘回落（最高 16.81 → 收 16.35），留作对照样本验证次日差异。</div>
     </article>
     <article class="radar-card radar-ctrl" data-rtype="tail_rush" data-ctrl="1">
@@ -653,13 +651,13 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
       </div>
       <div class="radar-title">对照反例：志晟信息（IT服务Ⅱ）冲高回落（距高点 -6.4%）</div>
       <div class="radar-leader">
-        <span class="muted small">领涨标的：</span>
+        <span class="muted small">反例标的：</span>
         <b>志晟信息</b>
         <button type="button" class="code-btn mono" data-copy="920171" title="点击复制代码">920171</button>
         <span class="tnum up"><b>+21.7%</b></span>
         
       </div>
-      <div class="radar-fol"><span class="muted small">可跟进后排：</span><span class="fol-pill"><b>志晟信息</b><button type="button" class="code-plain mono" data-copy="920171" title="点击复制代码">920171</button><span class="tnum up">+21.7%</span><span class="muted small tnum"> · 1.9亿</span></span></div>
+      
       <div class="radar-reason">盘中一度走强但尾盘回落（最高 15.65 → 收 14.65），留作对照样本验证次日差异。</div>
     </article></div>
         </div>
@@ -755,7 +753,7 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
 
 <!-- Mobile Bottom Navigation -->
 <nav class="mobile-dock" aria-label="手机底部导航">
-  <a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>总览</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span>精选</span></a><a class="" href="dragon.html"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>擒龙</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>模拟盘</span></a><a class="active" href="open.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>复盘</span></a>
+  <a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>总览</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>梯队</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span>精选</span></a><a class="" href="dragon.html"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>擒龙</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>模拟</span></a><a class="active" href="open.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>复盘</span></a>
 </nav>
 
 <div id="toast" class="toast"></div>
@@ -803,6 +801,12 @@ function filterDragon() {
   const q = ((document.getElementById('dgSearch') || {}).value || '').trim().toLowerCase();
   document.querySelectorAll('.dg-row').forEach(r => {
     r.style.display = (!q || (r.getAttribute('data-dgsearch') || '').includes(q)) ? '' : 'none';
+  });
+}
+function filterThemes() {
+  const q = ((document.getElementById('themeSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.theme-card').forEach(c => {
+    c.style.display = (!q || (c.getAttribute('data-tsearch') || '').includes(q)) ? '' : 'none';
   });
 }
 function filterRadar(cat, btn) {
@@ -855,7 +859,7 @@ function toggleTheme() {
 document.addEventListener('keydown', (e) => {
   if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
   if (e.key === '/') {
-    const inp = document.getElementById('poolSearch') || document.getElementById('dgSearch');
+    const inp = document.getElementById('themeSearch') || document.getElementById('poolSearch') || document.getElementById('dgSearch');
     if (inp) { e.preventDefault(); inp.focus(); }
   }
 });
