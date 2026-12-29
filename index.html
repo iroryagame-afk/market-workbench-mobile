@@ -36,7 +36,8 @@ html[data-theme="dark"] {
 * { box-sizing:border-box; }
 body {
   margin:0; min-height:100vh; background:var(--bg); background-image:var(--bg-glow); background-attachment:fixed;
-  color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC",sans-serif;
+  color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","PingFang SC","Hiragino Sans GB","Inter","Microsoft YaHei",sans-serif;
+  font-size:14px; line-height:1.6; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
   display:flex; flex-direction:column;
 }
 .mono { font-family:"SF Mono","JetBrains Mono",ui-monospace,Menlo,monospace; font-variant-numeric:tabular-nums; }
@@ -117,9 +118,9 @@ body {
   <div class="top-inner">
     <div class="brand"><span class="dot"></span><span>Market Workbench · 双市场研究终端</span></div>
     <div class="top-right">
-      <span class="pill pill-muted mono">2026-12-29 16:35 北京时间</span>
+      <span class="pill pill-muted mono">2026-12-29 16:43 北京时间</span>
       <span class="pill pill-ok">严格脱敏只读</span>
-      <button type="button" class="theme-btn" onclick="toggleTheme()">◐</button>
+      <button type="button" class="theme-btn" id="hubThemeBtn" onclick="toggleTheme()">🌙 深色</button>
     </div>
   </div>
 </header>
@@ -196,14 +197,20 @@ body {
 </footer>
 
 <script>
+function applyHubTheme(t){
+  document.documentElement.setAttribute('data-theme',t);
+  const b=document.getElementById('hubThemeBtn');
+  if(b)b.textContent=t==='dark'?'☀ 浅色':'🌙 深色';
+  try{localStorage.setItem('mw_theme_v2',t)}catch(e){}
+}
 function toggleTheme(){
   const cur=document.documentElement.getAttribute('data-theme')||'light';
-  const nxt=cur==='light'?'dark':'light';
-  document.documentElement.setAttribute('data-theme',nxt);
-  try{localStorage.setItem('mw_theme_v2',nxt)}catch(e){}
+  applyHubTheme(cur==='light'?'dark':'light');
 }
 (function(){
-  try{const s=localStorage.getItem('mw_theme_v2');if(s==='light'||s==='dark')document.documentElement.setAttribute('data-theme',s)}catch(e){}
+  let s='light';
+  try{const v=localStorage.getItem('mw_theme_v2');if(v==='light'||v==='dark')s=v}catch(e){}
+  applyHubTheme(s);
 })();
 </script>
 </body>
