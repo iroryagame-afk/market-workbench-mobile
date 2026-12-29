@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="市场工作台">
+<meta name="theme-color" content="#F5F5F7" id="hubThemeColor">
 <title>双市场动态工作台 · 终端入口</title>
 <style>
 :root, html[data-theme="light"] {
@@ -47,7 +53,16 @@ body {
   border-bottom:1px solid var(--border);
   background:color-mix(in srgb, var(--bg) 88%, transparent);
   backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  padding-top:env(safe-area-inset-top);
 }
+.pwa-tip {
+  margin:0 0 14px; padding:10px 14px; border-radius:10px;
+  background:var(--surface); border:1px solid var(--border);
+  display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+  font-size:12px; color:var(--text2);
+}
+.pwa-tip strong { color:var(--text); }
+.pwa-tip.hidden { display:none; }
 .top-inner {
   max-width:1120px; margin:0 auto; padding:10px 16px;
   display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;
@@ -118,14 +133,19 @@ body {
   <div class="top-inner">
     <div class="brand"><span class="dot"></span><span>Market Workbench · 双市场研究终端</span></div>
     <div class="top-right">
-      <span class="pill pill-muted mono">2026-12-29 18:17 北京时间</span>
+      <span class="pill pill-muted mono">2026-12-29 18:21 北京时间</span>
       <span class="pill pill-ok">严格脱敏只读</span>
-      <button type="button" class="theme-btn" id="hubThemeBtn" onclick="toggleTheme()">🌙 深色</button>
+      <button type="button" class="theme-btn" onclick="refreshHub()">刷新</button>
+      <button type="button" class="theme-btn" id="hubThemeBtn" onclick="toggleTheme()">深色</button>
     </div>
   </div>
 </header>
 
 <main class="main">
+  <div class="pwa-tip hidden" id="iosInstallTip">
+    <span><strong>安装到 iPhone 主屏：</strong>在 Safari 底部点「分享」→「添加到主屏幕」，即可以无地址栏独立 App 打开（自动同步最新数据）。</span>
+    <button type="button" class="theme-btn" onclick="dismissIosTip()">知道了</button>
+  </div>
   <div class="hero">
     <h1>跨市场动态工作台</h1>
     <p>桌面端全景终端 + 手机端精简视图自适应 · 同一书签直达 A 股与美股脱敏研究面板</p>
@@ -155,7 +175,7 @@ body {
         <div class="m-box">
           <div class="m-lbl">两市成交</div>
           <div class="m-val mono">1.17万亿</div>
-          <div class="muted small mono" style="margin-top:4px">待处理 8</div>
+          <div class="muted small mono" style="margin-top:4px">待处理 7</div>
         </div>
       </div>
 
@@ -200,17 +220,35 @@ body {
 function applyHubTheme(t){
   document.documentElement.setAttribute('data-theme',t);
   const b=document.getElementById('hubThemeBtn');
-  if(b)b.textContent=t==='dark'?'☀ 浅色':'🌙 深色';
+  if(b)b.textContent=t==='dark'?'浅色':'深色';
+  const m=document.getElementById('hubThemeColor');
+  if(m)m.setAttribute('content',t==='dark'?'#09090b':'#F5F5F7');
   try{localStorage.setItem('mw_theme_v2',t)}catch(e){}
 }
 function toggleTheme(){
   const cur=document.documentElement.getAttribute('data-theme')||'light';
   applyHubTheme(cur==='light'?'dark':'light');
 }
+function refreshHub(){
+  const u=new URL(location.href);u.searchParams.set('_t',String(Date.now()));location.replace(u.toString());
+}
+function dismissIosTip(){
+  const el=document.getElementById('iosInstallTip');if(el)el.classList.add('hidden');
+  try{localStorage.setItem('mw_ios_tip_seen','1')}catch(e){}
+}
 (function(){
   let s='light';
   try{const v=localStorage.getItem('mw_theme_v2');if(v==='light'||v==='dark')s=v}catch(e){}
   applyHubTheme(s);
+  const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  let seen = false;
+  try{seen = localStorage.getItem('mw_ios_tip_seen') === '1'}catch(e){}
+  if(!isStandalone && !seen){
+    const el=document.getElementById('iosInstallTip');if(el)el.classList.remove('hidden');
+  }
+  if('serviceWorker' in navigator){
+    window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+  }
 })();
 </script>
 </body>
