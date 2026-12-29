@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>热点擒龙 · A 股动态工作台</title>
+<style>
+:root, html[data-theme="light"] {
+  --bg:#f8fafc;
+  --surface:#ffffff;
+  --surface-2:#f1f5f9;
+  --surface-hover:#e2e8f0;
+  --border:rgba(15,23,42,0.085);
+  --border-strong:rgba(15,23,42,0.16);
+  --text:#0f172a;
+  --text-2:#475569;
+  --muted:#64748b;
+  --up:#e11d48;
+  --up-bg:rgba(225,29,72,0.10);
+  --dn:#059669;
+  --dn-bg:rgba(5,150,105,0.10);
+  --ok:#059669;
+  --ok-bg:rgba(5,150,105,0.11);
+  --warn:#d97706;
+  --warn-bg:rgba(217,119,6,0.12);
+  --bad:#dc2626;
+  --bad-bg:rgba(220,38,38,0.11);
+  --blue:#0284c7;
+  --blue-bg:rgba(2,132,199,0.10);
+  --cyan:#0891b2;
+  --cyan-bg:rgba(8,145,178,0.10);
+  --shadow:0 1px 2px rgba(15,23,42,0.04), 0 4px 16px rgba(15,23,42,0.035);
+}
+html[data-theme="dark"] {
+  --bg:#09090b;
+  --surface:#111216;
+  --surface-2:#16181f;
+  --surface-hover:#1e222d;
+  --border:rgba(255,255,255,0.08);
+  --border-strong:rgba(255,255,255,0.15);
+  --text:#f4f4f5;
+  --text-2:#a1a1aa;
+  --muted:#71717a;
+  --up:#f43f5e;
+  --up-bg:rgba(244,63,94,0.14);
+  --dn:#10b981;
+  --dn-bg:rgba(16,185,129,0.14);
+  --ok:#10b981;
+  --ok-bg:rgba(16,185,129,0.14);
+  --warn:#f59e0b;
+  --warn-bg:rgba(245,158,11,0.14);
+  --bad:#ef4444;
+  --bad-bg:rgba(239,68,68,0.14);
+  --blue:#38bdf8;
+  --blue-bg:rgba(56,189,248,0.14);
+  --cyan:#22d3ee;
+  --cyan-bg:rgba(34,211,238,0.14);
+  --shadow:inset 0 1px 0 rgba(255,255,255,0.04), 0 8px 24px rgba(0,0,0,0.32);
+}
+* { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html, body { margin:0; padding:0; background:var(--bg); color:var(--text); }
+body {
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",sans-serif;
+  font-size:13px; line-height:1.5;
+  padding-bottom:calc(76px + env(safe-area-inset-bottom));
+}
+.mono { font-family:"SF Mono","JetBrains Mono",ui-monospace,Menlo,monospace; font-variant-numeric:tabular-nums; }
+.up { color:var(--up); } .dn { color:var(--dn); } .neu { color:var(--text-2); }
+.muted { color:var(--muted); } .small { font-size:12px; }
+.unit { font-size:13px; font-weight:500; color:var(--text-2); }
+
+/* App Shell: Sidebar (PC) + Content */
+.app-shell { display:flex; min-height:100vh; }
+.sidebar {
+  display:none; width:240px; flex-shrink:0;
+  position:sticky; top:0; height:100vh; overflow-y:auto;
+  background:var(--surface); border-right:1px solid var(--border);
+  padding:16px 12px; flex-direction:column; justify-content:space-between; gap:16px;
+}
+.side-brand { display:flex; align-items:center; gap:9px; padding:4px 8px 10px; font-size:14px; font-weight:700; letter-spacing:-0.01em; }
+.live-dot { width:8px; height:8px; border-radius:50%; background:var(--ok); box-shadow:0 0 0 4px var(--ok-bg); flex-shrink:0; }
+.side-meta-pill { font-size:11px; color:var(--blue); background:var(--blue-bg); padding:4px 9px; border-radius:7px; margin:0 4px 8px; font-weight:600; text-align:center; }
+.mkt-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:4px; padding:3px; background:var(--surface-2); border:1px solid var(--border); border-radius:10px; margin-bottom:14px; }
+.mkt-btn { text-align:center; text-decoration:none; color:var(--text-2); font-size:12px; font-weight:600; padding:5px 6px; border-radius:7px; }
+.mkt-btn.active { background:var(--surface); color:var(--text); box-shadow:0 1px 2px rgba(15,23,42,0.08); }
+.side-nav { display:flex; flex-direction:column; gap:3px; }
+.nav-link {
+  display:flex; align-items:center; gap:9px; text-decoration:none; color:var(--text-2);
+  padding:8px 10px; border-radius:9px; font-size:13px; font-weight:600; transition:all .14s ease;
+}
+.nav-link:hover { background:var(--surface-2); color:var(--text); }
+.nav-link.active { background:var(--blue-bg); color:var(--blue); }
+.nav-ic { display:inline-flex; width:17px; height:17px; flex-shrink:0; }
+.nav-ic svg { width:17px; height:17px; stroke:currentColor; fill:none; stroke-width:1.9; }
+.nav-txt { flex:1; }
+.nav-badge { font-size:11px; padding:1px 6px; border-radius:999px; background:var(--surface-2); color:var(--muted); }
+.nav-link.active .nav-badge { background:var(--surface); color:var(--blue); }
+.side-foot {
+  background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:11px;
+  display:flex; flex-direction:column; gap:8px; font-size:11px;
+}
+.feed-grid { display:flex; flex-wrap:wrap; gap:5px; }
+.feed-pill { display:inline-flex; align-items:center; gap:4px; background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:2px 6px; font-size:11px; color:var(--text-2); }
+.dot { width:6px; height:6px; border-radius:50%; display:inline-block; }
+.dot-ok { background:var(--ok); } .dot-warn { background:var(--warn); } .dot-bad { background:var(--bad); } .dot-cyan { background:var(--cyan); }
+.theme-toggle {
+  width:100%; height:30px; border-radius:8px; cursor:pointer;
+  background:var(--surface); border:1px solid var(--border); color:var(--text-2); font-size:12px; font-weight:600;
+}
+.theme-toggle:hover { color:var(--text); border-color:var(--border-strong); }
+
+/* Mobile Topbar */
+.mob-bar {
+  position:sticky; top:0; z-index:40;
+  background:color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+  padding:10px 14px; display:flex; align-items:center; justify-content:space-between; gap:8px;
+}
+.mob-title { font-size:15px; font-weight:700; display:flex; align-items:center; gap:6px; }
+.back-pill {
+  text-decoration:none; color:var(--text-2); font-size:12px; font-weight:600;
+  padding:4px 9px; border-radius:8px; background:var(--surface-2); border:1px solid var(--border);
+}
+.icon-btn {
+  height:28px; padding:0 9px; border-radius:8px; background:var(--surface-2);
+  border:1px solid var(--border); color:var(--text-2); font-size:12px; font-weight:600; cursor:pointer;
+}
+
+/* Main Workspace Area */
+.main-col { flex:1; min-width:0; display:flex; flex-direction:column; }
+.page-wrap { max-width:1320px; width:100%; margin:0 auto; padding:16px 14px 28px; }
+.page-header {
+  display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap;
+  margin-bottom:16px; padding-bottom:12px; border-bottom:1px solid var(--border);
+}
+.page-header h1 { margin:0; font-size:20px; font-weight:700; letter-spacing:-0.02em; }
+.page-header p { margin:3px 0 0; font-size:12px; color:var(--muted); }
+.hdr-meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+
+/* KPI & Grids */
+.kpi-strip { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-bottom:16px; }
+.kpi-card {
+  background:var(--surface); border:1px solid var(--border); border-radius:14px;
+  padding:13px 14px; box-shadow:var(--shadow); display:flex; flex-direction:column; justify-content:space-between; gap:7px;
+}
+.kpi-head { display:flex; justify-content:space-between; align-items:center; gap:6px; font-size:11px; color:var(--muted); font-weight:600; }
+.kpi-val { font-size:21px; font-weight:700; letter-spacing:-0.02em; line-height:1.15; }
+.kpi-sub { font-size:11px; color:var(--text-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.split-bar { height:6px; border-radius:999px; background:var(--surface-2); overflow:hidden; display:flex; gap:1px; }
+.sb-up { background:var(--up); height:100%; } .sb-fl { background:var(--muted); opacity:.4; height:100%; } .sb-dn { background:var(--dn); height:100%; }
+
+.ov-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+.col-stack { display:flex; flex-direction:column; gap:14px; }
+.bento-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+.side-stack { display:flex; flex-direction:column; gap:14px; }
+.panel {
+  background:var(--surface); border:1px solid var(--border); border-radius:14px;
+  box-shadow:var(--shadow); overflow:hidden; display:flex; flex-direction:column;
+}
+.panel-head {
+  padding:12px 15px; border-bottom:1px solid var(--border);
+  display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;
+  background:color-mix(in srgb, var(--surface-2) 45%, var(--surface));
+}
+.panel-title { font-size:13px; font-weight:700; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.panel-body { padding:13px 15px; }
+.more-link { text-decoration:none; color:var(--blue); font-size:12px; font-weight:600; white-space:nowrap; }
+.more-link:hover { text-decoration:underline; }
+
+/* Overview Mini Components */
+.dual-mini { display:grid; grid-template-columns:1fr; gap:10px; }
+@media (min-width:560px) { .dual-mini { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+.mini-kpi-link {
+  display:flex; flex-direction:column; gap:6px; text-decoration:none; color:inherit;
+  background:var(--surface-2); border:1px solid var(--border); border-radius:11px; padding:12px;
+  transition:border-color .15s ease;
+}
+.mini-kpi-link:hover { border-color:var(--blue); }
+.mini-line { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:7px 0; border-bottom:1px solid var(--border); font-size:12px; }
+.mini-line:last-child { border-bottom:none; }
+.mini-pills { display:flex; flex-wrap:wrap; gap:6px; }
+
+/* Shared Widget Classes (Picks / Dragon / Paper / Open / Holdings) */
+.sub-card { background:var(--surface-2); border:1px solid var(--border); border-radius:12px; padding:12px 13px; }
+.dg-grid, .sim-grid-2, .sim-grid-chart { display:grid; grid-template-columns:1fr; gap:14px; }
+.svg-wrap { width:100%; overflow-x:auto; }
+.pool-controls { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+.seg-group { display:inline-flex; gap:2px; padding:3px; border-radius:9px; background:var(--surface-2); border:1px solid var(--border); flex-wrap:wrap; }
+.seg-btn { background:none; border:none; color:var(--text-2); font-size:12px; font-weight:600; padding:4px 9px; border-radius:6px; cursor:pointer; }
+.seg-btn.active { background:var(--surface); color:var(--text); box-shadow:0 1px 2px rgba(15,23,42,0.08); }
+.search-box { position:relative; flex:1; min-width:160px; max-width:250px; }
+.search-box input { width:100%; height:30px; padding:0 10px 0 28px; border-radius:8px; background:var(--surface); border:1px solid var(--border); color:var(--text); font-size:12px; outline:none; }
+.search-box input:focus { border-color:var(--blue); }
+.search-box .s-ic { position:absolute; left:9px; top:50%; transform:translateY(-50%); color:var(--muted); font-size:12px; pointer-events:none; }
+.pool-section-lbl { font-size:11px; font-weight:700; color:var(--muted); margin:12px 2px 6px; display:flex; justify-content:space-between; align-items:center; }
+.pool-section-lbl:first-child { margin-top:0; }
+.ticker-list { display:flex; flex-direction:column; gap:7px; }
+.ticker-row {
+  display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;
+  padding:10px 12px; border-radius:11px; background:var(--surface-2); border:1px solid var(--border);
+  transition:border-color .15s ease;
+}
+.ticker-row:hover { border-color:var(--border-strong); }
+.ticker-main { display:flex; align-items:flex-start; gap:10px; min-width:0; flex:1; }
+.ticker-rank { font-size:11px; color:var(--muted); background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:2px 6px; margin-top:2px; flex-shrink:0; }
+.ticker-id { min-width:0; flex:1; }
+.ticker-title { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.t-name { font-size:14px; font-weight:700; }
+.code-btn { background:var(--surface); border:1px solid var(--border); color:var(--text-2); font-size:11px; padding:1px 6px; border-radius:5px; cursor:pointer; }
+.code-btn:hover { color:var(--blue); border-color:var(--blue); }
+.ticker-ev { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+.ev-item { font-size:12px; color:var(--text-2); }
+.ticker-right { display:flex; align-items:center; gap:10px; flex-shrink:0; }
+.ticker-legs { display:flex; gap:5px; flex-wrap:wrap; }
+.score-wrap { width:74px; }
+.score-top { display:flex; justify-content:flex-end; margin-bottom:3px; }
+.score-num { font-size:13px; font-weight:700; }
+.mini-bar { height:5px; border-radius:999px; background:var(--surface); overflow:hidden; }
+.mini-fill { height:100%; border-radius:999px; }
+.bar-ok { background:var(--ok); } .bar-blue { background:var(--blue); } .bar-warn { background:var(--warn); }
+
+.sec-list { display:flex; flex-direction:column; gap:10px; }
+.sec-row { display:flex; flex-direction:column; gap:4px; }
+.sec-meta { display:grid; grid-template-columns:1fr auto 64px; align-items:center; gap:8px; font-size:12px; }
+.sec-name { font-weight:600; } .sec-heat { font-size:11px; color:var(--muted); } .sec-chg { text-align:right; font-weight:700; }
+.sec-track { height:6px; border-radius:999px; background:var(--surface-2); overflow:hidden; }
+.sec-fill { height:100%; border-radius:999px; }
+.fill-up { background:linear-gradient(90deg, rgba(225,29,72,0.35), var(--up)); }
+.fill-dn { background:linear-gradient(90deg, rgba(5,150,105,0.35), var(--dn)); }
+.fill-neu { background:var(--muted); }
+
+.act-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(122px,1fr)); gap:7px; }
+.act-chip { display:flex; align-items:center; justify-content:space-between; gap:6px; padding:7px 9px; border-radius:9px; background:var(--surface-2); border:1px solid var(--border); font-size:12px; }
+.act-hit { border-color:rgba(8,145,178,0.45); background:var(--cyan-bg); }
+.code-plain { background:none; border:none; color:var(--text); font-size:12px; font-weight:600; padding:0; cursor:pointer; }
+.act-name { font-size:11px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+.pos-card, .stage-card { padding:12px 13px; border-radius:11px; background:var(--surface-2); border:1px solid var(--border); margin-bottom:10px; }
+.warn-box { border-color:var(--warn); }
+.row-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+.meta-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:8px 12px; margin-top:10px; padding-top:10px; border-top:1px solid var(--border); font-size:12px; }
+.meta-grid > div { display:flex; flex-direction:column; gap:2px; }
+
+.stage-stack { display:flex; flex-direction:column; gap:10px; }
+.stage-head { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px; }
+.stage-l, .stage-r { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.stage-no { font-size:11px; color:var(--blue); background:var(--blue-bg); padding:1px 6px; border-radius:5px; font-weight:700; }
+.stage-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; padding:8px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+.sm-item { display:flex; flex-direction:column; gap:2px; font-size:12px; }
+.pip-row { display:inline-flex; align-items:center; gap:4px; }
+.idx-pip { width:8px; height:8px; border-radius:2px; display:inline-block; }
+.pip-ok { background:var(--ok); } .pip-bad { background:var(--bad); }
+.stage-foot { margin-top:8px; font-size:12px; color:var(--text-2); display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.foot-bad { color:var(--warn); }
+
+.wire-list { display:flex; flex-direction:column; }
+.wire-row { display:grid; grid-template-columns:46px 1fr; gap:10px; padding:8px 2px; border-bottom:1px solid var(--border); }
+.wire-row:last-child { border-bottom:none; }
+.wire-ts { font-size:11px; color:var(--muted); padding-top:2px; }
+.wire-title { font-size:13px; font-weight:600; } .wire-sub { font-size:12px; color:var(--text-2); margin-top:2px; }
+
+.stat-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-bottom:10px; }
+.stat-cell { background:var(--surface); border:1px solid var(--border); border-radius:9px; padding:9px 11px; }
+.stat-cell .lbl { font-size:11px; color:var(--muted); } .stat-cell .val { font-size:15px; font-weight:700; margin-top:2px; }
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:12px; }
+th { text-align:left; font-size:11px; color:var(--muted); font-weight:600; padding:7px 8px; border-bottom:1px solid var(--border); white-space:nowrap; }
+td { padding:8px 8px; border-bottom:1px solid var(--border); white-space:nowrap; }
+tr:last-child td { border-bottom:none; }
+th.num, td.num { text-align:right; }
+
+.chip { display:inline-flex; align-items:center; gap:4px; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; white-space:nowrap; }
+.chip-ok { background:var(--ok-bg); color:var(--ok); }
+.chip-warn { background:var(--warn-bg); color:var(--warn); }
+.chip-bad { background:var(--bad-bg); color:var(--bad); }
+.chip-blue { background:var(--blue-bg); color:var(--blue); }
+.chip-cyan { background:var(--cyan-bg); color:var(--cyan); }
+.chip-muted { background:var(--surface); border:1px solid var(--border); color:var(--text-2); }
+.empty-box { text-align:center; padding:18px 12px; font-size:12px; color:var(--muted); border:1px dashed var(--border-strong); border-radius:10px; }
+a.ext { color:var(--blue); text-decoration:none; font-size:12px; font-weight:600; }
+.err-list { color:var(--bad); margin:0; padding-left:18px; font-size:12px; }
+.info-list { color:var(--text-2); margin:6px 0 0; padding-left:18px; font-size:12px; }
+summary { cursor:pointer; font-size:12px; font-weight:600; color:var(--blue); }
+
+/* Mobile Bottom Nav */
+.mobile-dock {
+  position:fixed; left:10px; right:10px; bottom:calc(10px + env(safe-area-inset-bottom)); z-index:50;
+  background:color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  border:1px solid var(--border-strong); border-radius:16px;
+  box-shadow:0 8px 28px rgba(15,23,42,0.12);
+  display:grid; grid-template-columns:repeat(5,1fr); padding:5px;
+}
+.mobile-dock a {
+  text-decoration:none; color:var(--text-2);
+  display:flex; flex-direction:column; align-items:center; gap:3px;
+  padding:7px 4px; border-radius:11px; font-size:11px; font-weight:600;
+}
+.mobile-dock a.active { color:var(--blue); background:var(--blue-bg); }
+.mobile-dock svg { width:17px; height:17px; stroke:currentColor; fill:none; stroke-width:1.9; }
+
+/* PC Desktop (>= 1024px) */
+@media (min-width: 1024px) {
+  body { padding-bottom:0; }
+  .sidebar { display:flex; }
+  .mob-bar, .mobile-dock { display:none; }
+  .page-wrap { padding:22px 28px 36px; }
+  .kpi-strip { grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; }
+  .ov-grid { grid-template-columns:1.15fr 1fr; gap:16px; align-items:start; }
+  .bento-grid { grid-template-columns:repeat(12,minmax(0,1fr)); gap:16px; align-items:start; }
+  .span-8 { grid-column:span 8; } .span-4 { grid-column:span 4; }
+  .span-6 { grid-column:span 6; } .span-12 { grid-column:span 12; }
+  .dg-grid { grid-template-columns:1.45fr 1fr; align-items:start; }
+  .sim-grid-2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .sim-grid-chart { grid-template-columns:1.35fr 1fr; align-items:start; }
+  .stat-row { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+
+.toast {
+  position:fixed; top:18px; right:20px; z-index:90;
+  background:var(--surface); border:1px solid var(--blue); color:var(--text);
+  padding:8px 13px; border-radius:9px; font-size:12px; font-weight:600;
+  box-shadow:0 8px 24px rgba(15,23,42,0.16); opacity:0; transform:translateY(-6px);
+  transition:all .18s ease; pointer-events:none;
+}
+.toast.show { opacity:1; transform:translateY(0); }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <!-- PC Persistent Left Sidebar -->
+  <aside class="sidebar">
+    <div>
+      <div class="side-brand"><span class="live-dot"></span><span>A 股动态工作台</span></div>
+      <div class="mkt-row"><a class="mkt-btn" href="../index.html">总入口</a><a class="mkt-btn active" href="./index.html">A 股</a><a class="mkt-btn" href="../us/index.html">美股</a></div>
+      <nav class="side-nav" aria-label="主导航">
+        <a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-badge mono">3</span></a><a class="nav-link active" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-badge mono">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-badge mono">A/B</span></a><a class="nav-link" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">开盘与复盘</span></a>
+      </nav>
+    </div>
+    <div class="side-foot">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="muted">数据源状态</span>
+        <span class="mono muted">16:35</span>
+      </div>
+      <div class="feed-grid"><span class="feed-pill"><span class="dot dot-warn"></span>主线热点</span><span class="feed-pill"><span class="dot dot-ok"></span>板块热力</span><span class="feed-pill"><span class="dot dot-ok"></span>市场温度</span><span class="feed-pill"><span class="dot dot-ok"></span>缠论收盘</span><span class="feed-pill"><span class="dot dot-warn"></span>低位形态</span></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;padding-top:4px;border-top:1px solid var(--border)">
+        <span class="muted">风控: <b>防守</b></span>
+        <span class="chip chip-bad">异常 7</span>
+      </div>
+      <button type="button" class="theme-toggle" onclick="toggleTheme()">◐ 切换浅色 / 深色</button>
+    </div>
+  </aside>
+
+  <!-- Main Content Column -->
+  <div class="main-col">
+    <!-- Mobile Topbar -->
+    <header class="mob-bar">
+      <a class="back-pill" href="../index.html">← 总入口</a>
+      <div class="mob-title"><span class="live-dot"></span><span>热点擒龙</span></div>
+      <button type="button" class="icon-btn" onclick="toggleTheme()" title="切换明暗主题">◐</button>
+    </header>
+
+    <main class="page-wrap">
+      <div class="page-header">
+        <div>
+          <h1>热点擒龙</h1>
+          <p>市场情绪周期、Top 15 专家五维评分榜、题材梯队与龙虎榜</p>
+        </div>
+        <div class="hdr-meta">
+          <span class="chip chip-muted mono">交易日 2026-12-29</span>
+          <span class="chip chip-muted mono">更新 2026-12-29 16:35:46</span>
+          <span class="chip chip-ok">严格脱敏只读</span>
+        </div>
+      </div>
+
+      <div class="bento-grid">
+    <section class="panel span-12 view-panel" data-view="dragon" data-mview="dragon">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span>热点擒龙 · 情绪周期与龙头榜</span>
+          <span class="chip chip-ok">主升期</span>
+          <span class="chip chip-muted mono">数据日 2026-12-28</span>
+        </div>
+        <div class="title-r" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          
+          <div class="search-box" style="max-width:210px">
+            <span class="s-ic">⌕</span>
+            <input id="dgSearch" type="search" placeholder="筛选擒龙代码/题材" oninput="filterDragon()">
+          </div>
+        </div>
+      </div>
+      <div class="panel-body">
+        <div class="stat-row" style="margin-bottom:12px">
+          <div class="stat-cell">
+            <div class="lbl">情绪周期 / 建议仓位上限</div>
+            <div class="val mono">主升期 · 75%</div>
+            <div class="muted small" style="margin-top:2px">赚钱效应较好，可按常规分仓</div>
+          </div>
+          <div class="stat-cell">
+            <div class="lbl">最高连板 / 高位晋级率</div>
+            <div class="val mono">3 板 <span class="muted small">(连板延续)</span></div>
+            <div class="muted small mono" style="margin-top:2px">高位晋级率 50.0%</div>
+          </div>
+          <div class="stat-cell">
+            <div class="lbl">昨涨停今日溢价</div>
+            <div class="val mono up">+8.55%</div>
+            <div class="muted small mono" style="margin-top:2px">主线次日溢价 <span class="up">+10.06%</span></div>
+          </div>
+          <div class="stat-cell">
+            <div class="lbl">全市场炸板率</div>
+            <div class="val mono neu">26.7%</div>
+            <div class="muted small" style="margin-top:2px">炸板率处于可控区间</div>
+          </div>
+        </div>
+
+        <div class="dg-grid">
+          <div>
+            <div class="pool-section-lbl"><span>专家五维综合评分榜（Top 15）</span><span class="muted">综合分 / 涨跌幅 / 成交额</span></div>
+            <div class="ticker-list" id="dgList">
+        <article class="ticker-row dg-row" data-grade="A" data-dgsearch="sz.002520 002520 日发精机 昨日首板 [&quot;人形机器人&quot;, &quot;工业母机&quot;, &quot;轴承装备&quot;] a 单维突出">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">01</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">日发精机</span>
+                <button type="button" class="code-btn mono" data-copy="002520" title="点击复制代码">SZ.002520</button>
+                <span class="chip chip-ok">A级</span>
+                <span class="chip chip-blue">单维突出</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;人形机器人&quot;, &quot;工业母机&quot;, &quot;轴承装备&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块29 · 量价30 · 人气13 · 龙虎6 · 安全2 ｜ 单维卓越 flow=94 触发保底 · 交叉加成 flow|structure+2.23,leader|sector+2.65</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+9.99%</span> <span class="muted small">7.93</span></div>
+              <div class="muted small mono">3.91亿 换手 7.1%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">82.4</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-ok" style="width:82%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="A" data-dgsearch="sz.002522 002522 浙江众成 昨日首板 [&quot;众立增资&quot;, &quot;光纤油膏&quot;, &quot;of热收缩膜&quot;] a 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">02</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">浙江众成</span>
+                <button type="button" class="code-btn mono" data-copy="002522" title="点击复制代码">SZ.002522</button>
+                <span class="chip chip-ok">A级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;众立增资&quot;, &quot;光纤油膏&quot;, &quot;OF热收缩膜&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块31 · 量价26 · 人气13 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.23,leader|sector+2.24</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+9.98%</span> <span class="muted small">4.63</span></div>
+              <div class="muted small mono">1.89亿 换手 4.6%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">79.6</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-ok" style="width:80%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="A" data-dgsearch="sz.000890 000890 法尔胜 昨日首板 [&quot;光纤概念&quot;, &quot;光通信&quot;, &quot;环境治理&quot;] a 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">03</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">法尔胜</span>
+                <button type="button" class="code-btn mono" data-copy="000890" title="点击复制代码">SZ.000890</button>
+                <span class="chip chip-ok">A级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;光纤概念&quot;, &quot;光通信&quot;, &quot;环境治理&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块31 · 量价24 · 人气6 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.23,leader|sector+2.24</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+9.88%</span> <span class="muted small">3.78</span></div>
+              <div class="muted small mono">0.88亿 换手 5.7%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">78.6</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-ok" style="width:79%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="A" data-dgsearch="sz.002491 002491 通鼎互联 光纤概念 [&quot;信息安全&quot;, &quot;光纤光缆&quot;, &quot;零碳工厂&quot;] a 单维突出">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">04</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">通鼎互联</span>
+                <button type="button" class="code-btn mono" data-copy="002491" title="点击复制代码">SZ.002491</button>
+                <span class="chip chip-ok">A级</span>
+                <span class="chip chip-blue">单维突出</span>
+                <span class="chip chip-muted">光纤概念</span>
+                <span class="chip chip-cyan">[&quot;信息安全&quot;, &quot;光纤光缆&quot;, &quot;零碳工厂&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块28 · 量价30 · 人气13 · 龙虎6 · 安全2 ｜ 单维卓越 flow=100 触发保底 · 交叉加成 flow|structure+2.0,leader|sector+2.19</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+10.01%</span> <span class="muted small">12.31</span></div>
+              <div class="muted small mono">8.76亿 换手 6.2%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">78.1</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-ok" style="width:78%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="A" data-dgsearch="sh.603169 603169 兰石重装 昨日首板 [&quot;可控核聚变&quot;, &quot;机器人&quot;, &quot;国企改革&quot;] a 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">05</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">兰石重装</span>
+                <button type="button" class="code-btn mono" data-copy="603169" title="点击复制代码">SH.603169</button>
+                <span class="chip chip-ok">A级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;可控核聚变&quot;, &quot;机器人&quot;, &quot;国企改革&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块28 · 量价26 · 人气13 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.0,leader|sector+2.5</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+9.98%</span> <span class="muted small">6.28</span></div>
+              <div class="muted small mono">3.72亿 换手 4.7%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">77.4</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-ok" style="width:77%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="A" data-dgsearch="sz.002579 002579 中京电子 昨日首板 [&quot;芯片&quot;, &quot;高端pcb&quot;, &quot;存储算力&quot;] a 单维突出">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">06</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">中京电子</span>
+                <button type="button" class="code-btn mono" data-copy="002579" title="点击复制代码">SZ.002579</button>
+                <span class="chip chip-ok">A级</span>
+                <span class="chip chip-blue">单维突出</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;芯片&quot;, &quot;高端PCB&quot;, &quot;存储算力&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块30 · 量价30 · 人气11 · 龙虎6 · 安全2 ｜ 单维卓越 flow=94 触发保底 · 交叉加成 flow|structure+1.89,leader|sector+2.03</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+10.02%</span> <span class="muted small">13.94</span></div>
+              <div class="muted small mono">7.99亿 换手 10.2%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">76.1</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-ok" style="width:76%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="A" data-dgsearch="sh.600135 600135 乐凯胶片 昨日首板 [&quot;tac膜&quot;, &quot;锂电隔膜&quot;, &quot;实控人航天科技&quot;] a 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">07</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">乐凯胶片</span>
+                <button type="button" class="code-btn mono" data-copy="600135" title="点击复制代码">SH.600135</button>
+                <span class="chip chip-ok">A级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;TAC膜&quot;, &quot;锂电隔膜&quot;, &quot;实控人航天科技&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块29 · 量价19 · 人气6 · 龙虎4 · 安全2 ｜ 交叉加成 flow|structure+1.85,leader|sector+2.62</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+10.02%</span> <span class="muted small">7.14</span></div>
+              <div class="muted small mono">0.59亿 换手 1.5%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">75.7</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-ok" style="width:76%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="A" data-dgsearch="sh.603595 603595 东尼电子 昨日首板 [&quot;碳化硅衬底&quot;, &quot;三季报扭亏&quot;, &quot;消费电子&quot;] a 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">08</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">东尼电子</span>
+                <button type="button" class="code-btn mono" data-copy="603595" title="点击复制代码">SH.603595</button>
+                <span class="chip chip-ok">A级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;碳化硅衬底&quot;, &quot;三季报扭亏&quot;, &quot;消费电子&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块29 · 量价24 · 人气4 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.06,leader|sector+2.39</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+10.01%</span> <span class="muted small">31.55</span></div>
+              <div class="muted small mono">1.53亿 换手 2.1%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">75.6</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-ok" style="width:76%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="B" data-dgsearch="sz.000695 000695 滨海能源 昨日首板 [&quot;固态电池&quot;, &quot;负极材料&quot;, &quot;源网荷储&quot;] b 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">09</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">滨海能源</span>
+                <button type="button" class="code-btn mono" data-copy="000695" title="点击复制代码">SZ.000695</button>
+                <span class="chip chip-ok">B级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;固态电池&quot;, &quot;负极材料&quot;, &quot;源网荷储&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块29 · 量价24 · 人气6 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.03,leader|sector+2.4</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+10.02%</span> <span class="muted small">10.43</span></div>
+              <div class="muted small mono">0.87亿 换手 3.8%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">74.6</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-blue" style="width:75%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="B" data-dgsearch="sh.605006 605006 山东玻纤 昨日首板 [&quot;玻璃玻纤&quot;, &quot;玻纤纱&quot;, &quot;风电纱&quot;] b 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">10</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">山东玻纤</span>
+                <button type="button" class="code-btn mono" data-copy="605006" title="点击复制代码">SH.605006</button>
+                <span class="chip chip-ok">B级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;玻璃玻纤&quot;, &quot;玻纤纱&quot;, &quot;风电纱&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块28 · 量价26 · 人气13 · 龙虎11 · 安全2 ｜ 交叉加成 flow|structure+2.0,leader|sector+2.31</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+10.05%</span> <span class="muted small">10.73</span></div>
+              <div class="muted small mono">2.03亿 换手 3.0%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">74.0</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-blue" style="width:74%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="B" data-dgsearch="sh.605011 605011 杭州热电 昨日首板 [&quot;电力&quot;, &quot;热电联产&quot;, &quot;国企改革&quot;] b 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">11</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">杭州热电</span>
+                <button type="button" class="code-btn mono" data-copy="605011" title="点击复制代码">SH.605011</button>
+                <span class="chip chip-ok">B级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;电力&quot;, &quot;热电联产&quot;, &quot;国企改革&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块28 · 量价26 · 人气6 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.0,leader|sector+2.25</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+9.99%</span> <span class="muted small">16.40</span></div>
+              <div class="muted small mono">2.16亿 换手 3.4%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">74.0</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-blue" style="width:74%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="B" data-dgsearch="sh.600371 600371 万向德农 昨日首板 [&quot;玉米种业&quot;, &quot;转基因玉米&quot;, &quot;新品研发&quot;] b 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">12</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">万向德农</span>
+                <button type="button" class="code-btn mono" data-copy="600371" title="点击复制代码">SH.600371</button>
+                <span class="chip chip-ok">B级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;玉米种业&quot;, &quot;转基因玉米&quot;, &quot;新品研发&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块28 · 量价26 · 人气13 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.0,leader|sector+1.94</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+9.98%</span> <span class="muted small">11.46</span></div>
+              <div class="muted small mono">3.05亿 换手 9.4%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">72.8</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-blue" style="width:73%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="B" data-dgsearch="sh.605566 605566 福莱蒽特 昨日首板 [&quot;柔性触觉传感器&quot;, &quot;机器人皮肤&quot;, &quot;分散染料&quot;] b 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">13</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">福莱蒽特</span>
+                <button type="button" class="code-btn mono" data-copy="605566" title="点击复制代码">SH.605566</button>
+                <span class="chip chip-ok">B级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;柔性触觉传感器&quot;, &quot;机器人皮肤&quot;, &quot;分散染料&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块29 · 量价22 · 人气2 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+1.94,leader|sector+2.29</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+10.00%</span> <span class="muted small">24.21</span></div>
+              <div class="muted small mono">0.55亿 换手 1.7%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">72.5</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-blue" style="width:72%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="B" data-dgsearch="sz.002255 002255 海陆重工 昨日首板 [&quot;核电核能&quot;, &quot;可控核聚变&quot;, &quot;余热锅炉&quot;] b 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">14</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">海陆重工</span>
+                <button type="button" class="code-btn mono" data-copy="002255" title="点击复制代码">SZ.002255</button>
+                <span class="chip chip-ok">B级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;核电核能&quot;, &quot;可控核聚变&quot;, &quot;余热锅炉&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块28 · 量价26 · 人气6 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.0,leader|sector+1.86</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+10.00%</span> <span class="muted small">7.26</span></div>
+              <div class="muted small mono">2.68亿 换手 6.0%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">72.1</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-blue" style="width:72%"></div></div>
+            </div>
+          </div>
+        </article>
+        <article class="ticker-row dg-row" data-grade="B" data-dgsearch="sz.003036 003036 泰坦股份 昨日首板 [&quot;机器人概念&quot;, &quot;纺织机械&quot;, &quot;固态电池&quot;] b 综合共振">
+          <div class="ticker-main">
+            <span class="ticker-rank mono">15</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">泰坦股份</span>
+                <button type="button" class="code-btn mono" data-copy="003036" title="点击复制代码">SZ.003036</button>
+                <span class="chip chip-ok">B级</span>
+                <span class="chip chip-blue">综合共振</span>
+                <span class="chip chip-muted">昨日首板</span>
+                <span class="chip chip-cyan">[&quot;机器人概念&quot;, &quot;纺织机械&quot;, &quot;固态电池&quot;]</span>
+              </div>
+              <div class="muted small" style="margin-top:4px">板块28 · 量价24 · 人气4 · 龙虎6 · 安全2 ｜ 交叉加成 flow|structure+2.0,leader|sector+1.97</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            <div style="text-align:right">
+              <div class="mono" style="font-weight:700"><span class="up">+9.99%</span> <span class="muted small">25.21</span></div>
+              <div class="muted small mono">0.89亿 换手 1.7%</div>
+            </div>
+            <div class="score-wrap">
+              <div class="score-top"><span class="mono score-num">71.4</span></div>
+              <div class="mini-bar"><div class="mini-fill bar-blue" style="width:71%"></div></div>
+            </div>
+          </div>
+        </article></div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div class="sub-card">
+              <div class="pool-section-lbl" style="margin-top:0"><span>题材板块梯队（Top 10）</span><span class="muted">涨幅 / 成分股</span></div>
+              <div class="sec-list"><div class="sec-row"><div class="sec-meta"><span class="sec-name">昨日首板</span><span class="sec-heat mono">38股</span><span class="sec-chg mono up">+5.43%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:100.0%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">光纤概念</span><span class="sec-heat mono">77股</span><span class="sec-chg mono up">+3.00%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:55.2%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">HALO</span><span class="sec-heat mono">51股</span><span class="sec-chg mono up">+2.22%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:40.9%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">光通信</span><span class="sec-heat mono">84股</span><span class="sec-chg mono up">+2.12%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:39.0%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">F5G</span><span class="sec-heat mono">37股</span><span class="sec-chg mono up">+2.11%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:38.9%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">电子树脂</span><span class="sec-heat mono">12股</span><span class="sec-chg mono up">+2.08%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:38.3%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">盾构机</span><span class="sec-heat mono">24股</span><span class="sec-chg mono up">+1.98%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:36.5%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">光芯片</span><span class="sec-heat mono">16股</span><span class="sec-chg mono up">+1.87%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:34.4%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">太赫兹</span><span class="sec-heat mono">30股</span><span class="sec-chg mono up">+1.72%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:31.7%"></div></div></div><div class="sec-row"><div class="sec-meta"><span class="sec-name">超硬材料</span><span class="sec-heat mono">25股</span><span class="sec-chg mono up">+1.70%</span></div><div class="sec-track"><div class="sec-fill fill-up" style="width:31.3%"></div></div></div></div>
+            </div>
+            <div class="sub-card">
+              <div class="pool-section-lbl" style="margin-top:0"><span>龙虎榜净买入前十</span><span class="muted">席位数 / 净买额</span></div>
+              <div class="table-wrap">
+                <table>
+                  <thead><tr><th>股票</th><th class="num">席位</th><th class="num">净买额</th><th>上榜原因</th></tr></thead>
+                  <tbody><tr><td><b>神州信息</b> <button type="button" class="code-btn mono" data-copy="000555">000555</button></td><td class="num mono">20</td><td class="num mono up" style="font-weight:700">+6.04亿</td><td class="muted small">日涨幅偏离值达到7%的前5只证券</td></tr><tr><td><b>浙江东方</b> <button type="button" class="code-btn mono" data-copy="600120">600120</button></td><td class="num mono">20</td><td class="num mono up" style="font-weight:700">+3.18亿</td><td class="muted small">非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%</td></tr><tr><td><b>天融信</b> <button type="button" class="code-btn mono" data-copy="002212">002212</button></td><td class="num mono">8</td><td class="num mono up" style="font-weight:700">+3.06亿</td><td class="muted small">日涨幅偏离值达到7%的前5只证券</td></tr><tr><td><b>秦川机床</b> <button type="button" class="code-btn mono" data-copy="000837">000837</button></td><td class="num mono">17</td><td class="num mono up" style="font-weight:700">+3.00亿</td><td class="muted small">连续三个交易日内，涨幅偏离值累计达到20%的证券</td></tr><tr><td><b>国光电器</b> <button type="button" class="code-btn mono" data-copy="002045">002045</button></td><td class="num mono">18</td><td class="num mono up" style="font-weight:700">+2.75亿</td><td class="muted small">日涨幅偏离值达到7%的前5只证券</td></tr><tr><td><b>安妮股份</b> <button type="button" class="code-btn mono" data-copy="002235">002235</button></td><td class="num mono">9</td><td class="num mono up" style="font-weight:700">+1.58亿</td><td class="muted small">连续三个交易日内，涨幅偏离值累计达到20%的证券</td></tr><tr><td><b>华宏科技</b> <button type="button" class="code-btn mono" data-copy="002645">002645</button></td><td class="num mono">8</td><td class="num mono up" style="font-weight:700">+1.55亿</td><td class="muted small">连续三个交易日内，涨幅偏离值累计达到20%的证券</td></tr><tr><td><b>善水科技</b> <button type="button" class="code-btn mono" data-copy="301190">301190</button></td><td class="num mono">7</td><td class="num mono up" style="font-weight:700">+1.29亿</td><td class="muted small">日涨幅达到15%的前5只证券</td></tr><tr><td><b>梅雁吉祥</b> <button type="button" class="code-btn mono" data-copy="600868">600868</button></td><td class="num mono">10</td><td class="num mono up" style="font-weight:700">+1.20亿</td><td class="muted small">非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%</td></tr><tr><td><b>大金重工</b> <button type="button" class="code-btn mono" data-copy="002487">002487</button></td><td class="num mono">5</td><td class="num mono up" style="font-weight:700">+9819万</td><td class="muted small">日涨幅偏离值达到7%的前5只证券</td></tr></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section></div>
+    </main>
+  </div>
+</div>
+
+<!-- Mobile Bottom Navigation -->
+<nav class="mobile-dock" aria-label="手机底部导航">
+  <a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>总览</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span>精选</span></a><a class="active" href="dragon.html"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>擒龙</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>模拟盘</span></a><a class="" href="open.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>复盘</span></a>
+</nav>
+
+<div id="toast" class="toast"></div>
+
+<script>
+let currentCat = 'all';
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(window.__tt);
+  window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
+}
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  const txt = btn.getAttribute('data-copy');
+  if (navigator.clipboard && txt) {
+    navigator.clipboard.writeText(txt).then(() => showToast('已复制代码 ' + txt)).catch(() => {});
+  }
+});
+function setPoolCat(cat, btn) {
+  currentCat = cat;
+  document.querySelectorAll('#poolSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  filterPool();
+}
+function filterPool() {
+  const inp = document.getElementById('poolSearch');
+  const q = ((inp || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.pool-block').forEach(block => {
+    const blkCat = block.getAttribute('data-block');
+    const catOk = currentCat === 'all' || currentCat === blkCat;
+    let visibleCount = 0;
+    block.querySelectorAll('.ticker-row').forEach(row => {
+      const hit = catOk && (!q || (row.getAttribute('data-search') || '').includes(q));
+      row.style.display = hit ? '' : 'none';
+      if (hit) visibleCount++;
+    });
+    const hasRows = block.querySelectorAll('.ticker-row').length > 0;
+    block.style.display = catOk && (!q || visibleCount > 0 || !hasRows) ? '' : 'none';
+  });
+}
+function filterDragon() {
+  const q = ((document.getElementById('dgSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.dg-row').forEach(r => {
+    r.style.display = (!q || (r.getAttribute('data-dgsearch') || '').includes(q)) ? '' : 'none';
+  });
+}
+function filterSimLog(mode, btn) {
+  document.querySelectorAll('#simLogSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.sim-log-row').forEach(r => {
+    r.style.display = (mode === 'all' || r.getAttribute('data-filled') === '1') ? '' : 'none';
+  });
+}
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-theme') || 'light';
+  const nxt = cur === 'light' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', nxt);
+  try { localStorage.setItem('mw_theme_v2', nxt); } catch (e) {}
+}
+(function initTheme() {
+  try {
+    const saved = localStorage.getItem('mw_theme_v2');
+    if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+})();
+document.addEventListener('keydown', (e) => {
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  if (e.key === '/') {
+    const inp = document.getElementById('poolSearch') || document.getElementById('dgSearch');
+    if (inp) { e.preventDefault(); inp.focus(); }
+  }
+});
+</script>
+</body>
+</html>

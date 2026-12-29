@@ -1,12 +1,25 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>双市场动态工作台 · 终端入口</title>
 <style>
-:root {
+:root, html[data-theme="light"] {
+  --bg:#f8fafc;
+  --bg-glow:radial-gradient(900px 420px at 15% -12%, rgba(2,132,199,0.06), transparent 60%);
+  --surface:#ffffff; --surface2:#f1f5f9; --hover:#e2e8f0;
+  --border:rgba(15,23,42,0.09); --border-strong:rgba(15,23,42,0.18);
+  --text:#0f172a; --text2:#475569; --muted:#64748b;
+  --up:#e11d48; --dn:#059669;
+  --ok:#059669; --ok-bg:rgba(5,150,105,0.11);
+  --warn:#d97706; --warn-bg:rgba(217,119,6,0.11);
+  --bad:#dc2626; --bad-bg:rgba(220,38,38,0.11);
+  --blue:#0284c7; --blue-bg:rgba(2,132,199,0.10);
+  --shadow:0 1px 2px rgba(15,23,42,0.05), 0 8px 24px rgba(15,23,42,0.05);
+}
+html[data-theme="dark"] {
   --bg:#09090b;
   --bg-glow:radial-gradient(960px 440px at 15% -12%, rgba(56,189,248,0.10), transparent 60%),
             radial-gradient(840px 420px at 88% -10%, rgba(244,63,94,0.07), transparent 58%);
@@ -19,19 +32,6 @@
   --bad:#ef4444; --bad-bg:rgba(239,68,68,0.14);
   --blue:#38bdf8; --blue-bg:rgba(56,189,248,0.14);
   --shadow:inset 0 1px 0 rgba(255,255,255,0.05), 0 14px 36px rgba(0,0,0,0.42);
-}
-html[data-theme="light"] {
-  --bg:#f4f5f7;
-  --bg-glow:radial-gradient(900px 420px at 15% -12%, rgba(14,165,233,0.10), transparent 60%);
-  --surface:#ffffff; --surface2:#f8fafc; --hover:#f1f5f9;
-  --border:rgba(15,23,42,0.09); --border-strong:rgba(15,23,42,0.18);
-  --text:#09090b; --text2:#3f3f46; --muted:#71717a;
-  --up:#e11d48; --dn:#059669;
-  --ok:#059669; --ok-bg:rgba(5,150,105,0.11);
-  --warn:#d97706; --warn-bg:rgba(217,119,6,0.11);
-  --bad:#dc2626; --bad-bg:rgba(220,38,38,0.11);
-  --blue:#0284c7; --blue-bg:rgba(2,132,199,0.11);
-  --shadow:0 1px 2px rgba(15,23,42,0.05), 0 10px 28px rgba(15,23,42,0.06);
 }
 * { box-sizing:border-box; }
 body {
@@ -117,7 +117,7 @@ body {
   <div class="top-inner">
     <div class="brand"><span class="dot"></span><span>Market Workbench · 双市场研究终端</span></div>
     <div class="top-right">
-      <span class="pill pill-muted mono">2026-12-29 16:29 北京时间</span>
+      <span class="pill pill-muted mono">2026-12-29 16:35 北京时间</span>
       <span class="pill pill-ok">严格脱敏只读</span>
       <button type="button" class="theme-btn" onclick="toggleTheme()">◐</button>
     </div>
@@ -197,13 +197,13 @@ body {
 
 <script>
 function toggleTheme(){
-  const cur=document.documentElement.getAttribute('data-theme')||'dark';
-  const nxt=cur==='dark'?'light':'dark';
+  const cur=document.documentElement.getAttribute('data-theme')||'light';
+  const nxt=cur==='light'?'dark':'light';
   document.documentElement.setAttribute('data-theme',nxt);
-  try{localStorage.setItem('mw_theme',nxt)}catch(e){}
+  try{localStorage.setItem('mw_theme_v2',nxt)}catch(e){}
 }
 (function(){
-  try{const s=localStorage.getItem('mw_theme');if(s==='light'||s==='dark')document.documentElement.setAttribute('data-theme',s)}catch(e){}
+  try{const s=localStorage.getItem('mw_theme_v2');if(s==='light'||s==='dark')document.documentElement.setAttribute('data-theme',s)}catch(e){}
 })();
 </script>
 </body>
