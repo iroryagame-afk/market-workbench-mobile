@@ -1,0 +1,483 @@
+{
+  "schema": "a_workbench_mobile_public_v1",
+  "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
+  "generated_at": "2026-12-29T15:02:22+08:00",
+  "trade_date": "2026-12-29",
+  "system_health": {
+    "status": "ok",
+    "at": "2026-12-29 14:57:46",
+    "p0_count": 7,
+    "other_count": 47
+  },
+  "market_temp": {
+    "status": "ok",
+    "day": "2026-12-28",
+    "up": 2030,
+    "down": 3355,
+    "flat": 190,
+    "up_ratio_pct": 36.4,
+    "limit_up": 54,
+    "limit_down": 61,
+    "turnover_trillion": 1.14,
+    "turnover_scope": "沪深京合计，较上日缩量近千亿元",
+    "posture": "防守",
+    "position_cap_research": "0–20%"
+  },
+  "shadow_pool": {
+    "rule_note": "主选股仅腿1(主线热点)+腿2(缠论/低位)，按代码去重，核心≤3只(允许0只)；四外部源零名额不加塞",
+    "sources": {
+      "tracking_workbench": {
+        "status": "asof_missing_shadow_only",
+        "day": "2026-12-28",
+        "asof": null,
+        "note": "截点缺失或未通过收盘口径核验·仅影子观察"
+      },
+      "sector_hot": {
+        "status": "ok",
+        "day": null,
+        "asof": "2026-12-29 14:59",
+        "note": null
+      },
+      "a_activity": {
+        "status": "ok",
+        "day": "2026-12-28",
+        "asof": null,
+        "note": null
+      },
+      "chan_close": {
+        "status": "ok",
+        "day": null,
+        "asof": "2026-12-28 收盘",
+        "note": null
+      },
+      "picks_low2": {
+        "status": "ok",
+        "day": null,
+        "asof": "2026-12-28 15:00",
+        "note": null
+      }
+    },
+    "hot_sectors": [
+      {
+        "name": "软件开发",
+        "change_pct": 2.42,
+        "heat": 96.8,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "change_pct": 2.53,
+        "heat": 96.8,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "通信设备",
+        "change_pct": 2.39,
+        "heat": 96.7,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "计算机设备",
+        "change_pct": 2.1,
+        "heat": 93.4,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "电池",
+        "change_pct": -1.78,
+        "heat": 92.8,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "通用设备",
+        "change_pct": 1.58,
+        "heat": 91.8,
+        "driver": "成交活跃"
+      }
+    ],
+    "core_top3": [
+      {
+        "code": "SH.601908",
+        "name": "京运通",
+        "sector": "",
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 45.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔二买（已确认）"
+        ]
+      },
+      {
+        "code": "SH.688153",
+        "name": "唯捷创芯",
+        "sector": "",
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 45.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔二买（已确认）"
+        ]
+      },
+      {
+        "code": "SZ.000635",
+        "name": "英力特",
+        "sector": "",
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 45.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔类二买（已确认）"
+        ]
+      }
+    ],
+    "reserve_pool": [
+      {
+        "code": "SZ.300346",
+        "name": "南大光电",
+        "sector": "",
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 45.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔类二买（已确认）"
+        ]
+      },
+      {
+        "code": "SZ.000001",
+        "name": "平安银行",
+        "sector": "银行Ⅱ",
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 40.5,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "low2 重点关注(73.7)"
+        ]
+      },
+      {
+        "code": "SH.600010",
+        "name": "包钢股份",
+        "sector": "普钢",
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 37.6,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "low2 潜伏观察(68.4)"
+        ]
+      },
+      {
+        "code": "SH.688702",
+        "name": "盛科通信-U",
+        "sector": "半导体",
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 35.8,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "low2 潜伏观察(65.0)"
+        ]
+      }
+    ],
+    "shadow_asof_pending": [
+      {
+        "code": "SH.600120",
+        "name": "浙江东方",
+        "sector": "",
+        "legs": [
+          "腿1·主线热点(待补截点)"
+        ],
+        "score": 0.0,
+        "asof_verified": false,
+        "shadow_only_reason": "腿1截点待补·仅影子观察",
+        "evidences": [
+          "[未核截点] 热点擒龙 STAR_RESCUE(62.5)"
+        ]
+      },
+      {
+        "code": "SH.600241",
+        "name": "时代万恒",
+        "sector": "昨日首板",
+        "legs": [
+          "腿1·主线热点(待补截点)"
+        ],
+        "score": 0.0,
+        "asof_verified": false,
+        "shadow_only_reason": "腿1截点待补·仅影子观察",
+        "evidences": [
+          "[未核截点] 热点擒龙 ACTIONABLE(70.0)"
+        ]
+      },
+      {
+        "code": "SH.600371",
+        "name": "万向德农",
+        "sector": "昨日首板",
+        "legs": [
+          "腿1·主线热点(待补截点)"
+        ],
+        "score": 0.0,
+        "asof_verified": false,
+        "shadow_only_reason": "腿1截点待补·仅影子观察",
+        "evidences": [
+          "[未核截点] 热点擒龙 ACTIONABLE(73.7)"
+        ]
+      },
+      {
+        "code": "SH.600868",
+        "name": "梅雁吉祥",
+        "sector": "",
+        "legs": [
+          "腿1·主线热点(待补截点)"
+        ],
+        "score": 0.0,
+        "asof_verified": false,
+        "shadow_only_reason": "腿1截点待补·仅影子观察",
+        "evidences": [
+          "[未核截点] 热点擒龙 STAR_RESCUE(60.2)"
+        ]
+      },
+      {
+        "code": "SH.603169",
+        "name": "兰石重装",
+        "sector": "昨日首板",
+        "legs": [
+          "腿1·主线热点(待补截点)"
+        ],
+        "score": 0.0,
+        "asof_verified": false,
+        "shadow_only_reason": "腿1截点待补·仅影子观察",
+        "evidences": [
+          "[未核截点] 热点擒龙 ACTIONABLE(75.8)"
+        ]
+      },
+      {
+        "code": "SH.603595",
+        "name": "东尼电子",
+        "sector": "昨日首板",
+        "legs": [
+          "腿1·主线热点(待补截点)"
+        ],
+        "score": 0.0,
+        "asof_verified": false,
+        "shadow_only_reason": "腿1截点待补·仅影子观察",
+        "evidences": [
+          "[未核截点] 热点擒龙 ACTIONABLE(69.2)"
+        ]
+      }
+    ]
+  },
+  "active_pool_summary": {
+    "effective_date": "2026-12-29",
+    "stage": "final",
+    "count": 9,
+    "rows": [
+      {
+        "code": "SH.600010",
+        "name": "",
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SH.601908",
+        "name": "",
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SH.688096",
+        "name": "",
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SZ.000001",
+        "name": "",
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SZ.000635",
+        "name": "",
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SZ.002522",
+        "name": "",
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SZ.002579",
+        "name": "",
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SZ.003012",
+        "name": "",
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SZ.003043",
+        "name": "",
+        "lane": "现役今日组"
+      }
+    ]
+  },
+  "open_discipline": {
+    "day": "2026-12-29",
+    "slot_25": {
+      "status": "data_error",
+      "created_at": "2026-12-29T09:25:14.233473+08:00",
+      "blocked": "指数或昨日梯队或当日竞价缺失",
+      "coverage": 4948,
+      "indices_count": 2,
+      "missing_indices": [
+        "SH.000001"
+      ],
+      "observation_mode": null,
+      "watch_count": 0,
+      "observation_watch_count": 0
+    },
+    "slot_35": {
+      "status": "data_error",
+      "created_at": "2026-12-29T09:35:19.111129+08:00",
+      "blocked": "指数或昨日梯队或当日竞价缺失",
+      "coverage": 4948,
+      "indices_count": 2,
+      "missing_indices": [
+        "SH.000001"
+      ],
+      "observation_mode": null,
+      "watch_count": 0,
+      "observation_watch_count": 0
+    }
+  },
+  "external_radar": {
+    "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
+    "global_news_published": "2026-12-29T14:15:05+08:00",
+    "global_news": [
+      {
+        "topic": "华自科技光储充示范及固态电池设备联测",
+        "step": "20261229华自科技光储充示范及固态电池设备联测",
+        "time": "2026-12-29T13:15:54+08:00"
+      },
+      {
+        "topic": "新研股份托卡马克偏滤器支撑模组交付",
+        "step": "20261229新研股份托卡马克偏滤器支撑模组交付",
+        "time": "2026-12-29T13:18:54+08:00"
+      },
+      {
+        "topic": "雅迪控股电动自行车换证与业绩",
+        "step": "20261229预计全年纯利14至16亿元换证影响四季度产销",
+        "time": "2026-12-29T12:21:44+08:00"
+      },
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "step": "20261229报道Bu Samra液化天然气船受损",
+        "time": "2026-12-29T12:51:32+08:00"
+      },
+      {
+        "topic": "麦科医药MT1013血透继发性甲旁亢",
+        "step": "20261229三期对照西那卡塞双主要终点优效",
+        "time": "2026-12-29T06:57:47+08:00"
+      },
+      {
+        "topic": "摩尔线程训练推理新品",
+        "step": "20261229发布S6000及C256并展示庐山首片晶圆",
+        "time": "2026-12-29T10:41:06+08:00"
+      },
+      {
+        "topic": "长鑫科技关联方入股云栖极耀报道",
+        "step": "20261229长鑫科技关联方入股云栖极耀报道",
+        "time": "2026-12-29T09:42:31+08:00"
+      },
+      {
+        "topic": "诺瓦一号首次等离子体点亮",
+        "step": "20261229诺瓦一号首次等离子体点亮",
+        "time": "2026-12-29T09:59:13+08:00"
+      }
+    ]
+  },
+  "review_summary": {
+    "active": {
+      "status": "ok",
+      "scope": "现役 review11（仅 T+1 / T+3，MFE/MAE 为次日口径；已按百分数原值展示）",
+      "total_events": 944,
+      "t1_count": 24,
+      "t1_win_pct": 16.7,
+      "t1_avg_pct": -2.2,
+      "t3_count": 5,
+      "t3_win_pct": 0.0,
+      "t3_avg_pct": -8.62,
+      "next_day_mfe_avg": 0.52,
+      "next_day_mae_avg": -3.88,
+      "cohorts": [
+        {
+          "origin": "live",
+          "side": "买点",
+          "count": 399,
+          "t1_count": 0,
+          "t1_avg_pct": null,
+          "t3_count": 0,
+          "t3_avg_pct": null
+        },
+        {
+          "origin": "live",
+          "side": "卖点",
+          "count": 512,
+          "t1_count": 0,
+          "t1_avg_pct": null,
+          "t3_count": 0,
+          "t3_avg_pct": null
+        },
+        {
+          "origin": "replay",
+          "side": "Pivot结构失效",
+          "count": 2,
+          "t1_count": 2,
+          "t1_avg_pct": -1.7,
+          "t3_count": 0,
+          "t3_avg_pct": null
+        },
+        {
+          "origin": "replay",
+          "side": "买点",
+          "count": 13,
+          "t1_count": 9,
+          "t1_avg_pct": -3.27,
+          "t3_count": 3,
+          "t3_avg_pct": -9.53
+        },
+        {
+          "origin": "replay",
+          "side": "卖点",
+          "count": 18,
+          "t1_count": 13,
+          "t1_avg_pct": -1.54,
+          "t3_count": 2,
+          "t3_avg_pct": -7.25
+        }
+      ]
+    },
+    "shadow": {
+      "status": "ok",
+      "scope": "新影子库（Phase 1 表结构已建，T+5 计算待 Phase 2；与现役分列）",
+      "versions_recorded": 0,
+      "signals_recorded": 0,
+      "completed_t5_outcomes": 0
+    }
+  }
+}
