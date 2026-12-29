@@ -268,6 +268,26 @@ body {
 .wire-ts { font-size:11.5px; color:var(--muted); padding-top:1px; }
 .wire-title { font-size:12.5px; font-weight:500; } .wire-sub { font-size:11.5px; color:var(--text-2); margin-top:2px; }
 
+/* Intraday Radar Cards */
+.radar-grid { display:grid; grid-template-columns:1fr; gap:10px; }
+.radar-card {
+  background:var(--surface-2); border:1px solid var(--border); border-radius:9px;
+  padding:10px 12px; display:flex; flex-direction:column; gap:6px;
+  transition:border-color .15s ease;
+}
+.radar-card:hover { border-color:var(--border-strong); }
+.radar-ctrl { border-style:dashed; opacity:0.9; }
+.radar-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+.radar-title { font-size:13px; font-weight:600; line-height:1.35; }
+.radar-leader { display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-size:12px; }
+.radar-fol { display:flex; align-items:center; gap:6px; flex-wrap:wrap; padding-top:5px; border-top:1px solid var(--border); }
+.fol-pill {
+  display:inline-flex; align-items:center; gap:5px;
+  background:var(--surface); border:1px solid var(--border); border-radius:7px;
+  padding:2px 8px; font-size:12px;
+}
+.radar-reason { font-size:11.5px; color:var(--text-2); line-height:1.5; }
+
 .stat-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-bottom:10px; }
 .stat-cell { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:8px 10px; }
 .stat-cell .lbl { font-size:11px; color:var(--muted); font-weight:500; } .stat-cell .val { font-size:14.5px; font-weight:600; margin-top:2px; font-variant-numeric:tabular-nums; }
@@ -322,6 +342,7 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
   .dg-grid { grid-template-columns:1.45fr 1fr; align-items:start; }
   .sim-grid-2 { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .sim-grid-chart { grid-template-columns:1.35fr 1fr; align-items:start; }
+  .radar-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .stat-row { grid-template-columns:repeat(4,minmax(0,1fr)); }
 }
 
@@ -343,18 +364,18 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
       <div class="side-brand"><span class="live-dot"></span><span>A 股动态工作台</span></div>
       <div class="mkt-row"><a class="mkt-btn" href="../index.html">总入口</a><a class="mkt-btn active" href="./index.html">A 股</a><a class="mkt-btn" href="../us/index.html">美股</a></div>
       <nav class="side-nav" aria-label="主导航">
-        <a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-badge mono">3</span></a><a class="nav-link active" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-badge mono">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-badge mono">A/B</span></a><a class="nav-link" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-badge mono">8</span></a>
+        <a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-badge mono">3</span></a><a class="nav-link active" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-badge mono">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-badge mono">A/B</span></a><a class="nav-link" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-badge mono">18</span></a>
       </nav>
     </div>
     <div class="side-foot">
       <div style="display:flex;justify-content:space-between;align-items:center">
         <span class="muted">数据源状态</span>
-        <span class="mono muted">17:07</span>
+        <span class="mono muted">17:22</span>
       </div>
       <div class="feed-grid"><span class="feed-pill"><span class="dot dot-warn"></span>主线热点</span><span class="feed-pill"><span class="dot dot-ok"></span>板块热力</span><span class="feed-pill"><span class="dot dot-ok"></span>市场温度</span><span class="feed-pill"><span class="dot dot-ok"></span>缠论收盘</span><span class="feed-pill"><span class="dot dot-warn"></span>低位形态</span></div>
       <div style="display:flex;justify-content:space-between;align-items:center;padding-top:4px;border-top:1px solid var(--border)">
         <span class="muted">风控: <b>防守</b></span>
-        <a class="chip chip-bad" style="text-decoration:none" href="open.html#audit">异常 7 ↗</a>
+        <a class="chip chip-bad" style="text-decoration:none" href="open.html#audit">异常 8 ↗</a>
       </div>
       <div class="theme-seg" style="width:100%;display:grid;grid-template-columns:1fr 1fr">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')">☀ 浅色</button>
@@ -383,7 +404,7 @@ summary { cursor:pointer; font-size:12px; font-weight:500; color:var(--blue); }
         </div>
         <div class="hdr-meta">
           <span class="chip chip-muted mono">交易日 2026-12-29</span>
-          <span class="chip chip-muted mono">更新 2026-12-29 17:07:20</span>
+          <span class="chip chip-muted mono">更新 2026-12-29 17:22:07</span>
           <span class="chip chip-ok">严格脱敏只读</span>
           <div class="theme-seg" aria-label="明暗主题切换">
             <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')">☀ 浅色</button>
@@ -884,6 +905,18 @@ function filterDragon() {
   const q = ((document.getElementById('dgSearch') || {}).value || '').trim().toLowerCase();
   document.querySelectorAll('.dg-row').forEach(r => {
     r.style.display = (!q || (r.getAttribute('data-dgsearch') || '').includes(q)) ? '' : 'none';
+  });
+}
+function filterRadar(cat, btn) {
+  document.querySelectorAll('#radarSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.radar-card').forEach(c => {
+    const isCtrl = c.getAttribute('data-ctrl') === '1';
+    const rtype = c.getAttribute('data-rtype') || '';
+    let show = true;
+    if (cat === 'control') show = isCtrl;
+    else if (cat !== 'all') show = !isCtrl && rtype === cat;
+    c.style.display = show ? '' : 'none';
   });
 }
 function filterLiveSig(mode, btn) {

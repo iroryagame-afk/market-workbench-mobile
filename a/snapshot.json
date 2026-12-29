@@ -1,12 +1,12 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-29T17:07:20+08:00",
+  "generated_at": "2026-12-29T17:22:07+08:00",
   "trade_date": "2026-12-29",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-29 17:03:31",
-    "p0_count": 7,
+    "at": "2026-12-29 17:18:53",
+    "p0_count": 8,
     "other_count": 54
   },
   "market_temp": {
@@ -695,10 +695,408 @@
       "display_state": "受理(仅服务回执，非手机送达)"
     }
   ],
+  "intraday_radar": {
+    "status": "ok",
+    "day": "2026-12-29",
+    "events": [
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "tail_rush",
+        "title": "尾盘抢筹：豪能股份（汽车零部）收近高点，日内拉升 +9.0%",
+        "sector": "汽车零部",
+        "leader_code": "SH.603809",
+        "leader_name": "豪能股份",
+        "leader_pct": 8.98,
+        "followers": [
+          {
+            "code": "SH.603809",
+            "name": "豪能股份",
+            "pct": 8.98,
+            "amount_yi": 8.63,
+            "note": "距高点-1.0%"
+          }
+        ],
+        "reason": "收盘价 11.17 逼近全天最高 11.28，较开盘走强 +9.0%（成交 8.63 亿），次日若跌破尾盘起涨区则降级。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "tail_rush",
+        "title": "尾盘抢筹：科达利（电池）收近高点，日内拉升 +9.1%",
+        "sector": "电池",
+        "leader_code": "SZ.002850",
+        "leader_name": "科达利",
+        "leader_pct": 9.09,
+        "followers": [
+          {
+            "code": "SZ.002850",
+            "name": "科达利",
+            "pct": 9.09,
+            "amount_yi": 17.57,
+            "note": "距高点-0.8%"
+          }
+        ],
+        "reason": "收盘价 168.21 逼近全天最高 169.61，较开盘走强 +9.1%（成交 17.57 亿），次日若跌破尾盘起涨区则降级。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "tail_rush",
+        "title": "尾盘抢筹：峨眉山Ａ（龙头股）收近高点，日内拉升 +10.0%",
+        "sector": "龙头股",
+        "leader_code": "SZ.000888",
+        "leader_name": "峨眉山Ａ",
+        "leader_pct": 9.98,
+        "followers": [
+          {
+            "code": "SZ.000888",
+            "name": "峨眉山Ａ",
+            "pct": 9.98,
+            "amount_yi": 28.04,
+            "note": "距高点-0.0%"
+          }
+        ],
+        "reason": "收盘价 23.37 逼近全天最高 23.38，较开盘走强 +10.0%（成交 28.04 亿），次日若跌破尾盘起涨区则降级。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "sector_surge",
+        "title": "板块异动：「财税改革」拉升 +4.63%（4只涨停 / 4只大涨）",
+        "sector": "财税改革",
+        "leader_code": "SZ.300996",
+        "leader_name": "普联软件",
+        "leader_pct": 20.0,
+        "followers": [
+          {
+            "code": "SZ.300996",
+            "name": "普联软件",
+            "pct": 20.0,
+            "amount_yi": 3.57,
+            "note": "已涨停"
+          },
+          {
+            "code": "SH.600271",
+            "name": "航天信息",
+            "pct": 10.06,
+            "amount_yi": 5.58,
+            "note": "已涨停"
+          },
+          {
+            "code": "SZ.002657",
+            "name": "中科金财",
+            "pct": 10.0,
+            "amount_yi": 4.96,
+            "note": "已涨停"
+          },
+          {
+            "code": "SZ.002212",
+            "name": "天融信",
+            "pct": 9.98,
+            "amount_yi": 22.58,
+            "note": "已涨停"
+          }
+        ],
+        "reason": "同题材多股同步放量走强，共 4 只涨幅超 5%，前排由 普联软件 领涨。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "sector_surge",
+        "title": "板块异动：「电子身份证」拉升 +4.68%（5只涨停 / 5只大涨）",
+        "sector": "电子身份证",
+        "leader_code": "SH.600271",
+        "leader_name": "航天信息",
+        "leader_pct": 10.06,
+        "followers": [
+          {
+            "code": "SH.600271",
+            "name": "航天信息",
+            "pct": 10.06,
+            "amount_yi": 5.58,
+            "note": "已涨停"
+          },
+          {
+            "code": "SZ.002439",
+            "name": "启明星辰",
+            "pct": 10.0,
+            "amount_yi": 16.0,
+            "note": "已涨停"
+          },
+          {
+            "code": "SZ.003029",
+            "name": "吉大正元",
+            "pct": 10.0,
+            "amount_yi": 8.91,
+            "note": "已涨停"
+          },
+          {
+            "code": "SZ.002819",
+            "name": "东方中科",
+            "pct": 10.0,
+            "amount_yi": 0.9,
+            "note": "已涨停"
+          }
+        ],
+        "reason": "同题材多股同步放量走强，共 5 只涨幅超 5%，前排由 航天信息 领涨。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "sector_surge",
+        "title": "板块异动：「数字水印」拉升 +5.62%（5只涨停 / 5只大涨）",
+        "sector": "数字水印",
+        "leader_code": "SZ.002197",
+        "leader_name": "证通电子",
+        "leader_pct": 10.0,
+        "followers": [
+          {
+            "code": "SZ.002197",
+            "name": "证通电子",
+            "pct": 10.0,
+            "amount_yi": 12.61,
+            "note": "已涨停"
+          },
+          {
+            "code": "SZ.003029",
+            "name": "吉大正元",
+            "pct": 10.0,
+            "amount_yi": 8.91,
+            "note": "已涨停"
+          },
+          {
+            "code": "SZ.002819",
+            "name": "东方中科",
+            "pct": 10.0,
+            "amount_yi": 0.9,
+            "note": "已涨停"
+          },
+          {
+            "code": "SZ.002491",
+            "name": "通鼎互联",
+            "pct": 9.99,
+            "amount_yi": 17.95,
+            "note": "已涨停"
+          }
+        ],
+        "reason": "同题材多股同步放量走强，共 5 只涨幅超 5%，前排由 证通电子 领涨。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "leader_follow",
+        "title": "「军工信息化」龙头 启明星辰 上板，后排 1 只可关注跟进",
+        "sector": "军工信息化",
+        "leader_code": "SZ.002439",
+        "leader_name": "启明星辰",
+        "leader_pct": 10.0,
+        "followers": [
+          {
+            "code": "SH.600198",
+            "name": "大唐电信",
+            "pct": 7.08,
+            "amount_yi": 7.34,
+            "note": "换手7.9%"
+          }
+        ],
+        "reason": "板块涨幅 +2.62%（共 8 只涨停），龙头 启明星辰 首板领涨（首封 09:32），同概念后排尚未涨停且成交活跃。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "leader_follow",
+        "title": "「算力一体机」龙头 深桑达Ａ 上板，后排 1 只可关注跟进",
+        "sector": "算力一体机",
+        "leader_code": "SZ.000032",
+        "leader_name": "深桑达Ａ",
+        "leader_pct": 9.96,
+        "followers": [
+          {
+            "code": "SZ.000938",
+            "name": "紫光股份",
+            "pct": 7.07,
+            "amount_yi": 42.06,
+            "note": "换手6.1%"
+          }
+        ],
+        "reason": "板块涨幅 +2.93%（共 3 只涨停），龙头 深桑达Ａ 首板领涨（首封 09:33），同概念后排尚未涨停且成交活跃。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "leader_follow",
+        "title": "「交换机」龙头 星网锐捷 上板，后排 1 只可关注跟进",
+        "sector": "交换机",
+        "leader_code": "SZ.002396",
+        "leader_name": "星网锐捷",
+        "leader_pct": 10.0,
+        "followers": [
+          {
+            "code": "SZ.000938",
+            "name": "紫光股份",
+            "pct": 7.07,
+            "amount_yi": 42.06,
+            "note": "换手6.1%"
+          }
+        ],
+        "reason": "板块涨幅 +3.67%（共 3 只涨停），龙头 星网锐捷 首板领涨（首封 09:56），同概念后排尚未涨停且成交活跃。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "leader_follow",
+        "title": "「电子身份证」龙头 天融信 上板，后排 1 只可关注跟进",
+        "sector": "电子身份证",
+        "leader_code": "SZ.002212",
+        "leader_name": "天融信",
+        "leader_pct": 9.98,
+        "followers": [
+          {
+            "code": "SZ.002987",
+            "name": "京北方",
+            "pct": 4.41,
+            "amount_yi": 9.84,
+            "note": "换手7.5%"
+          }
+        ],
+        "reason": "板块涨幅 +4.68%（共 5 只涨停），龙头 天融信 4连板（首封 09:37），同概念后排尚未涨停且成交活跃。",
+        "is_control": false,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      }
+    ],
+    "controls": [
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "tail_rush",
+        "title": "对照反例：飞天诚信（国产操作系统）冲高回落（距高点 -2.7%）",
+        "sector": "国产操作系统",
+        "leader_code": "SZ.300386",
+        "leader_name": "飞天诚信",
+        "leader_pct": 16.7,
+        "followers": [
+          {
+            "code": "SZ.300386",
+            "name": "飞天诚信",
+            "pct": 16.7,
+            "amount_yi": 13.54,
+            "note": "回落-2.7%"
+          }
+        ],
+        "reason": "盘中一度走强但尾盘回落（最高 16.81 → 收 16.35），留作对照样本验证次日差异。",
+        "is_control": true,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      },
+      {
+        "day": "2026-12-29",
+        "mode": "replay",
+        "display_mode": "replay",
+        "alert_type": "tail_rush",
+        "title": "对照反例：志晟信息（IT服务Ⅱ）冲高回落（距高点 -6.4%）",
+        "sector": "IT服务Ⅱ",
+        "leader_code": "SH.920171",
+        "leader_name": "志晟信息",
+        "leader_pct": 21.68,
+        "followers": [
+          {
+            "code": "SH.920171",
+            "name": "志晟信息",
+            "pct": 21.68,
+            "amount_yi": 1.9,
+            "note": "回落-6.4%"
+          }
+        ],
+        "reason": "盘中一度走强但尾盘回落（最高 15.65 → 收 14.65），留作对照样本验证次日差异。",
+        "is_control": true,
+        "rule_version": "radar_v1",
+        "source_asof": "run_ts:2026-12-29T14:35:01+08:00",
+        "first_seen_at": "2026-12-29T17:20:29+08:00"
+      }
+    ]
+  },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-29T16:31:16+08:00",
+    "global_news_published": "2026-12-29T17:16:50+08:00",
     "global_news": [
+      {
+        "topic": "新东方第二财季业绩排期",
+        "headline": "新东方第二财季业绩排期：来源 页面 2026-12-29 17:00:00+08:00，采集 2026-12-29 17:03:06+08:00",
+        "detail": "公司新闻稿列示2027年1月27日发布第二财季业绩；具体时刻及一致预期待核，关注收入、利润率与下季指引，排期本身无方向性",
+        "step": "20261229新东方第二财季业绩排期",
+        "time": "2026-12-29T17:00:00+08:00",
+        "major": false,
+        "url": "https://www.prnewswire.com/news-releases/new-oriental-to-report-second-quarter-2027-financial-results-on-january-27-2027-302975716.html"
+      },
+      {
+        "topic": "三未信安与腾讯云战略合作",
+        "headline": "三未信安与腾讯云战略合作：来源 页面 2026-12-29 16:52:15+08:00，采集 2026-12-29 16:56:35+08:00",
+        "detail": "媒体报道合作涉及云上密码服务及迁移，未披露付费合同与收入分配，渠道合作能否转成采购待核；天融信另行澄清自身业务收入，相关表述12月26日已有披露，不作为新节点",
+        "step": "20261229三未信安与腾讯云战略合作",
+        "time": "2026-12-29T16:52:15+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202612293966827696.html"
+      },
+      {
+        "topic": "利安隆船用气缸油添加剂获无异议函",
+        "headline": "利安隆船用气缸油添加剂获无异议函：来源 页面 2026-12-29 16:49:56+08:00，采集 2026-12-29 16:53:09+08:00",
+        "detail": "媒体称锦州康泰KT35332取得Everllence配方无异议函，适用指定二冲程发动机，有效期至2029年12月18日；技术准入可能降低进入配套体系门槛，尚未证明油企采购和份额替代",
+        "step": "20261229利安隆船用气缸油添加剂获无异议函",
+        "time": "2026-12-29T16:49:56+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvve9801164.d.html"
+      },
       {
         "topic": "Taylor Devices财报订单转化",
         "headline": "Taylor Devices财报订单转化：Tickzen日历于北京时间12月28日22:02更新，列为29日盘前，估营收1400万美元、EPS 0.92美元",
@@ -779,33 +1177,6 @@
         "time": "2026-12-29T13:15:54+08:00",
         "major": false,
         "url": "https://finance.eastmoney.com/a/202612293966674790.html"
-      },
-      {
-        "topic": "新研股份托卡马克偏滤器支撑模组交付",
-        "headline": "新研股份托卡马克偏滤器支撑模组交付：证券时报亦引述公司称近日交付",
-        "detail": "由结构件加工向聚变装备延伸，若验收通过有望争取后续批次；未核客户、金额、交付日，不与诺瓦一号强行关联",
-        "step": "20261229新研股份托卡马克偏滤器支撑模组交付",
-        "time": "2026-12-29T13:18:54+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612293966675084.html"
-      },
-      {
-        "topic": "雅迪控股电动自行车换证与业绩",
-        "headline": "雅迪控股电动自行车换证与业绩：全球重大资讯监控｜12月29日13时（北京时间） 雅迪控股（港股01585）盈利预警",
-        "detail": "公司预计2026年纯利14亿至16亿元，较上年29.116亿元下降约45%至52%；四季度认证换证已影响生产和销售，暂未确认同行承接订单",
-        "step": "20261229预计全年纯利14至16亿元换证影响四季度产销",
-        "time": "2026-12-29T12:21:44+08:00",
-        "major": true,
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612291833299171_1.pdf"
-      },
-      {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：另一报道引述船东称28日Bu Samra液化天然气船受损，无人受伤",
-        "detail": "与此前油轮伤情不同，未确认重复或独立，不累计船数；无已核实停供或受益方",
-        "step": "20261229报道Bu Samra液化天然气船受损",
-        "time": "2026-12-29T12:51:32+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612293966663328.html"
       }
     ]
   },
@@ -1588,8 +1959,8 @@
         },
         {
           "signal_at": "2026-12-29 13:58:09",
-          "code": "SZ.003021",
-          "name": "兆威机电",
+          "code": "[已脱敏]",
+          "name": "[已脱敏]",
           "side": "卖点",
           "source": "分时",
           "result": "无模拟持仓",
@@ -1687,8 +2058,8 @@
         },
         {
           "signal_at": "2026-12-28 11:00:45",
-          "code": "SZ.003021",
-          "name": "兆威机电",
+          "code": "[已脱敏]",
+          "name": "[已脱敏]",
           "side": "买点",
           "source": "缠论",
           "result": "仓位或现金不足",
@@ -1720,8 +2091,8 @@
         },
         {
           "signal_at": "2026-12-28 10:30:45",
-          "code": "SH.600967",
-          "name": "内蒙一机",
+          "code": "[已脱敏]",
+          "name": "[已脱敏]",
           "side": "买点",
           "source": "缠论",
           "result": "仓位或现金不足",
@@ -1753,8 +2124,8 @@
         },
         {
           "signal_at": "2026-12-25 15:01:07",
-          "code": "SZ.003021",
-          "name": "SZ.003021",
+          "code": "[已脱敏]",
+          "name": "[已脱敏]",
           "side": "买点",
           "source": "缠论",
           "result": "非交易时段",
@@ -1830,8 +2201,8 @@
         },
         {
           "signal_at": "2026-12-25 13:40:53",
-          "code": "SH.588170",
-          "name": "科创半导体ETF华夏",
+          "code": "[已脱敏]",
+          "name": "[已脱敏]",
           "side": "Pivot结构失效",
           "source": "Pivot",
           "result": "无模拟持仓",
@@ -1852,8 +2223,8 @@
         },
         {
           "signal_at": "2026-12-25 11:20:11",
-          "code": "SZ.003021",
-          "name": "兆威机电",
+          "code": "[已脱敏]",
+          "name": "[已脱敏]",
           "side": "买点",
           "source": "Pivot",
           "result": "仓位或现金不足",
@@ -1896,8 +2267,8 @@
         },
         {
           "signal_at": "2026-12-25 10:42:08",
-          "code": "SH.588170",
-          "name": "科创半导体ETF华夏",
+          "code": "[已脱敏]",
+          "name": "[已脱敏]",
           "side": "卖点",
           "source": "分时",
           "result": "无模拟持仓",
@@ -1911,8 +2282,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-29 17:07",
-      "updated": "2026-12-29T17:07:20+08:00",
+      "asof": "2026-12-29 17:22",
+      "updated": "2026-12-29T17:22:07+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
