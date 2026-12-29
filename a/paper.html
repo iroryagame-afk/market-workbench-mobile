@@ -551,6 +551,12 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
   opacity: 0; transform: translateY(-6px); transition: all var(--duration-fast) var(--ease-out); pointer-events: none;
 }
 .toast.show { opacity: 1; transform: translateY(0); }
+.stale-banner {
+  display: none; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 9px 14px; margin-bottom: 14px; border-radius: var(--radius-sm);
+  background: var(--warn-bg); color: var(--warn); font-size: var(--text-xs); font-weight: 500;
+}
+.stale-banner.show { display: flex; }
 </style>
 </head>
 <body>
@@ -593,6 +599,10 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
     </header>
 
     <main class="page-wrap">
+      <div id="staleBanner" class="stale-banner">
+        <span id="staleText"></span>
+        <button type="button" class="refresh-btn" onclick="refreshApp()">立即刷新</button>
+      </div>
       <div class="page-header">
         <div>
           <h1>模拟交易双盘</h1>
@@ -601,7 +611,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-29</span>
           <span>·</span>
-          <span>更新 18:21</span>
+          <span>更新 18:23</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -645,7 +655,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
               <b style="font-size:14px">新策略模拟盘（B 盘）</b>
               <div class="muted small">10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损</div>
             </div>
-            <span class="chip chip-ok">B 盘 · 2026-12-29 18:21</span>
+            <span class="chip chip-ok">B 盘 · 2026-12-29 18:23</span>
           </div>
           <div class="stat-row" style="margin-bottom:0">
             <div class="stat-cell"><div class="lbl">模拟总净值</div><div class="val mono">100,000.00</div></div>
@@ -835,10 +845,26 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('../sw.js').catch(() => {}));
 }
 (function checkStale() {
-  const ts = Date.parse('2026-12-29T18:21:46+08:00');
-  if (!isNaN(ts) && (Date.now() - ts) > 36 * 3600 * 1000) {
-    setTimeout(() => showToast('快照距今超过 36 小时，点右上角刷新核对'), 900);
+  const banner = document.getElementById('staleBanner');
+  const txt = document.getElementById('staleText');
+  function updateBanner() {
+    if (!banner || !txt) return;
+    if (!navigator.onLine) {
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-29T18:23:31+08:00），请勿据此下单';
+      banner.classList.add('show');
+      return;
+    }
+    const ts = Date.parse('2026-12-29T18:23:31+08:00');
+    if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-29T18:23:31+08:00），点右侧刷新获取最新数据';
+      banner.classList.add('show');
+    } else {
+      banner.classList.remove('show');
+    }
   }
+  updateBanner();
+  window.addEventListener('offline', updateBanner);
+  window.addEventListener('online', updateBanner);
 })();
 
 document.addEventListener('keydown', (e) => {
