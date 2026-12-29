@@ -372,6 +372,7 @@ body {
 .ticker-title { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
 .t-name { font-size: var(--text-base); font-weight: 600; color: var(--text-primary); letter-spacing: -0.01em; }
 .row-sub { font-size: var(--text-xs); margin-top: 3px; line-height: 1.5; }
+.swing-plan { font-size: var(--text-xs); color: var(--text-secondary); margin-top: 4px; line-height: 1.5; }
 .ticker-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
 .row-metric { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
 .score-num { font-size: var(--text-base); font-weight: 600; }
@@ -583,7 +584,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-29</span>
           <span>·</span>
-          <span>更新 17:55</span>
+          <span>更新 17:59</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -595,7 +596,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="panel-head">
           <div class="panel-title">
             <span>今日策略精选池</span>
-            <span class="muted micro tnum">2026-12-29 收盘 · 重点 3/3 · 备选 5 · 待确认 6</span>
+            <span class="muted micro tnum">2026-12-29 收盘 · 重点 3/3 · 波段 11 · 备选 8 · 待确认 6</span>
           </div>
           <div class="search-box">
             <svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -605,9 +606,10 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="panel-body">
           <div class="pool-controls">
             <div class="seg-group" id="poolSeg">
-              <button type="button" class="seg-btn active" onclick="setPoolCat('all',this)">全部 (14)</button>
+              <button type="button" class="seg-btn active" onclick="setPoolCat('all',this)">全部 (17)</button>
               <button type="button" class="seg-btn" onclick="setPoolCat('core',this)">重点关注 (3)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('reserve',this)">备选池 (5)</button>
+              <button type="button" class="seg-btn" onclick="setPoolCat('swing',this)">波段持有 · 数天–数周 (11)</button>
+              <button type="button" class="seg-btn" onclick="setPoolCat('reserve',this)">备选池 (8)</button>
               <button type="button" class="seg-btn" onclick="setPoolCat('pending',this)">待收盘确认 (6)</button>
             </div>
             <span class="muted micro">点击代码即复制 6 位数字</span>
@@ -616,15 +618,16 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
           <div class="pool-block" data-block="core">
             <div class="pool-section-lbl"><span>重点关注 · 最多 3 只（收盘数据已对齐）</span><span class="tnum">3 只</span></div>
             <div class="ticker-list">
-        <article class="ticker-row" data-group="core" data-search="sz.000635 000635 英力特 电力改革 pvc 消毒液 缠论day 笔类二买（已确认）">
+        <article class="ticker-row" data-group="core" data-horizon="swing" data-search="sz.000635 000635 英力特 电力改革 pvc 消毒液 缠论day 笔类二买（已确认） 波段 · 数天–数周 回踩买区">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">英力特</span>
                 <button type="button" class="code-btn" data-copy="000635" title="点击复制代码">000635</button>
-                 <span class="tag-accent">双策略重合</span>
+                <span class="chip chip-ok">波段 · 数天–数周</span> <span class="tag-accent">双策略重合</span>
               </div>
               <div class="row-sub muted">电力改革 · PVC · 缠论日线 笔类二买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-25 · 现价 6.42 · 防守位 6.30 · 目标 8.81 (+37.2%) · 回踩买区</div>
             </div>
           </div>
           <div class="ticker-right">
@@ -632,15 +635,16 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
           </div>
         </article>
-        <article class="ticker-row" data-group="core" data-search="sz.002179 002179 中航光电 超节点 光纤概念 印巴冲突概念 缠论day 笔类二买（已确认）">
+        <article class="ticker-row" data-group="core" data-horizon="swing" data-search="sz.002179 002179 中航光电 超节点 光纤概念 印巴冲突概念 缠论day 笔类二买（已确认） 波段 · 数天–数周 临近目标">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">中航光电</span>
                 <button type="button" class="code-btn" data-copy="002179" title="点击复制代码">002179</button>
-                
+                <span class="chip chip-ok">波段 · 数天–数周</span>
               </div>
               <div class="row-sub muted">超节点 · 光纤概念 · 缠论日线 笔类二买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-28 · 现价 34.88 · 防守位 33.13 · 目标 35.35 (+1.3%) · 临近目标</div>
             </div>
           </div>
           <div class="ticker-right">
@@ -648,15 +652,16 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
           </div>
         </article>
-        <article class="ticker-row" data-group="core" data-search="sz.002238 002238 天威视讯 vpn 缠论day 笔一买（已确认）">
+        <article class="ticker-row" data-group="core" data-horizon="swing" data-search="sz.002238 002238 天威视讯 vpn 缠论day 笔一买（已确认） 波段 · 数天–数周 临近目标">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">天威视讯</span>
                 <button type="button" class="code-btn" data-copy="002238" title="点击复制代码">002238</button>
-                
+                <span class="chip chip-ok">波段 · 数天–数周</span>
               </div>
               <div class="row-sub muted">VPN · 缠论日线 笔一买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-28 · 现价 5.46 · 防守位 5.11 · 目标 5.83 (+6.8%) · 临近目标</div>
             </div>
           </div>
           <div class="ticker-right">
@@ -666,17 +671,18 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         </article></div>
           </div>
           <div class="pool-block" data-block="reserve">
-            <div class="pool-section-lbl"><span>备选观察池（收盘数据已对齐）</span><span class="tnum">5 只</span></div>
+            <div class="pool-section-lbl"><span>备选观察池（收盘数据已对齐）</span><span class="tnum">8 只</span></div>
             <div class="ticker-list">
-        <article class="ticker-row" data-group="reserve" data-search="sz.002256 002256 兆新股份  缠论day 笔盘背一买（已确认）">
+        <article class="ticker-row" data-group="reserve" data-horizon="swing" data-search="sz.002256 002256 兆新股份  缠论day 笔盘背一买（已确认） 波段 · 数天–数周 守线持有">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">兆新股份</span>
                 <button type="button" class="code-btn" data-copy="002256" title="点击复制代码">002256</button>
-                
+                <span class="chip chip-ok">波段 · 数天–数周</span>
               </div>
               <div class="row-sub muted">缠论日线 笔盘背一买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-28 · 现价 2.11 · 防守位 1.99 · 目标 2.56 (+21.3%) · 守线持有</div>
             </div>
           </div>
           <div class="ticker-right">
@@ -684,15 +690,16 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
           </div>
         </article>
-        <article class="ticker-row" data-group="reserve" data-search="sz.002298 002298 中电鑫龙 军工信息化 华为算力 光纤概念 缠论day 笔二买（已确认）">
+        <article class="ticker-row" data-group="reserve" data-horizon="swing" data-search="sz.002298 002298 中电鑫龙 军工信息化 华为算力 光纤概念 缠论day 笔二买（已确认） 波段 · 数天–数周 回踩买区">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">中电鑫龙</span>
                 <button type="button" class="code-btn" data-copy="002298" title="点击复制代码">002298</button>
-                
+                <span class="chip chip-ok">波段 · 数天–数周</span>
               </div>
               <div class="row-sub muted">军工信息化 · 华为算力 · 缠论日线 笔二买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-28 · 现价 7.27 · 防守位 7.03 · 目标 8.69 (+19.5%) · 回踩买区</div>
             </div>
           </div>
           <div class="ticker-right">
@@ -700,15 +707,16 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
           </div>
         </article>
-        <article class="ticker-row" data-group="reserve" data-search="sz.002384 002384 东山精密  缠论day 笔一买（已确认）">
+        <article class="ticker-row" data-group="reserve" data-horizon="swing" data-search="sz.002384 002384 东山精密  缠论day 笔一买（已确认） 波段 · 数天–数周 临近目标">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">东山精密</span>
                 <button type="button" class="code-btn" data-copy="002384" title="点击复制代码">002384</button>
-                
+                <span class="chip chip-ok">波段 · 数天–数周</span>
               </div>
               <div class="row-sub muted">缠论日线 笔一买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-28 · 现价 67.09 · 防守位 62.90 · 目标 70.01 (+4.4%) · 临近目标</div>
             </div>
           </div>
           <div class="ticker-right">
@@ -716,15 +724,16 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
           </div>
         </article>
-        <article class="ticker-row" data-group="reserve" data-search="sz.002436 002436 兴森科技 cpu概念 光通信 共封装光模块(cpo) 缠论day 笔二买（已确认）">
+        <article class="ticker-row" data-group="reserve" data-horizon="swing" data-search="sz.002436 002436 兴森科技 cpu概念 光通信 共封装光模块(cpo) 缠论day 笔二买（已确认） 波段 · 数天–数周 临近目标">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">兴森科技</span>
                 <button type="button" class="code-btn" data-copy="002436" title="点击复制代码">002436</button>
-                
+                <span class="chip chip-ok">波段 · 数天–数周</span>
               </div>
               <div class="row-sub muted">CPU概念 · 光通信 · 缠论日线 笔二买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-25 · 现价 26.56 · 防守位 24.65 · 目标 27.31 (+2.8%) · 临近目标</div>
             </div>
           </div>
           <div class="ticker-right">
@@ -732,15 +741,67 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
           </div>
         </article>
-        <article class="ticker-row" data-group="reserve" data-search="sz.002843 002843 泰嘉股份 军工 快充概念 商业航天 缠论day 笔类二买（已确认）">
+        <article class="ticker-row" data-group="reserve" data-horizon="swing" data-search="sz.002843 002843 泰嘉股份 军工 快充概念 商业航天 缠论day 笔类二买（已确认） 波段 · 数天–数周 临近目标">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">泰嘉股份</span>
                 <button type="button" class="code-btn" data-copy="002843" title="点击复制代码">002843</button>
-                
+                <span class="chip chip-ok">波段 · 数天–数周</span>
               </div>
               <div class="row-sub muted">军工 · 快充概念 · 缠论日线 笔类二买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-28 · 现价 13.72 · 防守位 13.05 · 目标 14.91 (+8.7%) · 临近目标</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            
+            <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
+          </div>
+        </article>
+        <article class="ticker-row" data-group="reserve" data-horizon="swing" data-search="sz.300223 300223 君正股份 cpu概念 3d打印 缠论day 笔一买（已确认） 波段 · 数天–数周 回踩买区">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">君正股份</span>
+                <button type="button" class="code-btn" data-copy="300223" title="点击复制代码">300223</button>
+                <span class="chip chip-ok">波段 · 数天–数周</span>
+              </div>
+              <div class="row-sub muted">CPU概念 · 3D打印 · 缠论日线 笔一买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-28 · 现价 78.51 · 防守位 76.46 · 目标 94.45 (+20.3%) · 回踩买区</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            
+            <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
+          </div>
+        </article>
+        <article class="ticker-row" data-group="reserve" data-horizon="swing" data-search="sz.300308 300308 中际旭创 光芯片 光通信 f5g 缠论day 笔一买（已确认） 波段 · 数天–数周 守线持有">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">中际旭创</span>
+                <button type="button" class="code-btn" data-copy="300308" title="点击复制代码">300308</button>
+                <span class="chip chip-ok">波段 · 数天–数周</span>
+              </div>
+              <div class="row-sub muted">光芯片 · 光通信 · 缠论日线 笔一买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-28 · 现价 382.32 · 防守位 359.00 · 目标 427.34 (+11.8%) · 守线持有</div>
+            </div>
+          </div>
+          <div class="ticker-right">
+            
+            <div class="row-metric"><span class="tnum score-num">45.0</span><span class="muted micro">缠论低位</span></div>
+          </div>
+        </article>
+        <article class="ticker-row" data-group="reserve" data-horizon="swing" data-search="sz.300346 300346 南大光电 氟化工概念 磷化工 第四代半导体 缠论day 笔类二买（已确认） 波段 · 数天–数周 临近目标">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">南大光电</span>
+                <button type="button" class="code-btn" data-copy="300346" title="点击复制代码">300346</button>
+                <span class="chip chip-ok">波段 · 数天–数周</span>
+              </div>
+              <div class="row-sub muted">氟化工概念 · 磷化工 · 缠论日线 笔类二买（已确认）</div>
+              <div class="swing-plan tnum">首次触发 2026-12-24 · 现价 45.00 · 防守位 42.60 · 目标 46.47 (+3.3%) · 临近目标</div>
             </div>
           </div>
           <div class="ticker-right">
@@ -752,7 +813,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
           <div class="pool-block" data-block="pending">
             <div class="pool-section-lbl"><span>待收盘确认 · 暂仅观察（尚未对齐今日收盘）</span><span class="tnum">6 只</span></div>
             <div class="ticker-list">
-        <article class="ticker-row" data-group="pending" data-search="sh.600271 600271 航天信息 财税改革 电子身份证 征信 [未核截点] 热点擒龙 actionable(74.7)">
+        <article class="ticker-row" data-group="pending" data-horizon="short" data-search="sh.600271 600271 航天信息 财税改革 电子身份证 征信 [未核截点] 热点擒龙 actionable(74.7) 短线 · 1–3天 ">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
@@ -761,6 +822,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 
               </div>
               <div class="row-sub muted">财税改革 · 电子身份证 · 热点擒龙 · 达标候选（74.7分）</div>
+              
             </div>
           </div>
           <div class="ticker-right">
@@ -768,7 +830,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <span class="chip chip-warn">待收盘确认</span>
           </div>
         </article>
-        <article class="ticker-row" data-group="pending" data-search="sh.601579 601579 会稽山  [未核截点] 热点擒龙 star_rescue(56.3)">
+        <article class="ticker-row" data-group="pending" data-horizon="short" data-search="sh.601579 601579 会稽山  [未核截点] 热点擒龙 star_rescue(56.3) 短线 · 1–3天 ">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
@@ -777,6 +839,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 
               </div>
               <div class="row-sub muted">热点擒龙 · 强反抽候补（56.3分）</div>
+              
             </div>
           </div>
           <div class="ticker-right">
@@ -784,7 +847,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <span class="chip chip-warn">待收盘确认</span>
           </div>
         </article>
-        <article class="ticker-row" data-group="pending" data-search="sh.603169 603169 兰石重装 可控核聚变 机器人 [未核截点] 热点擒龙 star_rescue(60.7)">
+        <article class="ticker-row" data-group="pending" data-horizon="short" data-search="sh.603169 603169 兰石重装 可控核聚变 机器人 [未核截点] 热点擒龙 star_rescue(60.7) 短线 · 1–3天 ">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
@@ -793,6 +856,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 
               </div>
               <div class="row-sub muted">可控核聚变 · 机器人 · 热点擒龙 · 强反抽候补（60.7分）</div>
+              
             </div>
           </div>
           <div class="ticker-right">
@@ -800,7 +864,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <span class="chip chip-warn">待收盘确认</span>
           </div>
         </article>
-        <article class="ticker-row" data-group="pending" data-search="sh.603496 603496 恒为科技 国产操作系统 超节点 算力一体机 [未核截点] 热点擒龙 actionable(69.9)">
+        <article class="ticker-row" data-group="pending" data-horizon="short" data-search="sh.603496 603496 恒为科技 国产操作系统 超节点 算力一体机 [未核截点] 热点擒龙 actionable(69.9) 短线 · 1–3天 ">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
@@ -809,6 +873,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 
               </div>
               <div class="row-sub muted">国产操作系统 · 超节点 · 热点擒龙 · 达标候选（69.9分）</div>
+              
             </div>
           </div>
           <div class="ticker-right">
@@ -816,7 +881,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <span class="chip chip-warn">待收盘确认</span>
           </div>
         </article>
-        <article class="ticker-row" data-group="pending" data-search="sh.605179 605179 一鸣食品 龙头股 [未核截点] 热点擒龙 actionable(72.5)">
+        <article class="ticker-row" data-group="pending" data-horizon="short" data-search="sh.605179 605179 一鸣食品 龙头股 [未核截点] 热点擒龙 actionable(72.5) 短线 · 1–3天 ">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
@@ -825,6 +890,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 
               </div>
               <div class="row-sub muted">龙头股 · 热点擒龙 · 达标候选（72.5分）</div>
+              
             </div>
           </div>
           <div class="ticker-right">
@@ -832,7 +898,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <span class="chip chip-warn">待收盘确认</span>
           </div>
         </article>
-        <article class="ticker-row" data-group="pending" data-search="sh.920171 920171 志晟信息  [未核截点] 热点擒龙 star_rescue(51.8)">
+        <article class="ticker-row" data-group="pending" data-horizon="short" data-search="sh.920171 920171 志晟信息  [未核截点] 热点擒龙 star_rescue(51.8) 短线 · 1–3天 ">
           <div class="ticker-main">
             <div class="ticker-id">
               <div class="ticker-title">
@@ -841,6 +907,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 
               </div>
               <div class="row-sub muted">热点擒龙 · 强反抽候补（51.8分）</div>
+              
             </div>
           </div>
           <div class="ticker-right">
@@ -901,15 +968,17 @@ function filterPool() {
   const q = ((inp || {}).value || '').trim().toLowerCase();
   document.querySelectorAll('.pool-block').forEach(block => {
     const blkCat = block.getAttribute('data-block');
-    const catOk = currentCat === 'all' || currentCat === blkCat;
+    const isSwingMode = currentCat === 'swing';
+    const catOk = currentCat === 'all' || (isSwingMode ? blkCat !== 'pending' : currentCat === blkCat);
     let visibleCount = 0;
     block.querySelectorAll('.ticker-row').forEach(row => {
-      const hit = catOk && (!q || (row.getAttribute('data-search') || '').includes(q));
+      const hOk = !isSwingMode || row.getAttribute('data-horizon') === 'swing';
+      const hit = catOk && hOk && (!q || (row.getAttribute('data-search') || '').includes(q));
       row.style.display = hit ? '' : 'none';
       if (hit) visibleCount++;
     });
     const hasRows = block.querySelectorAll('.ticker-row').length > 0;
-    block.style.display = catOk && (!q || visibleCount > 0 || !hasRows) ? '' : 'none';
+    block.style.display = catOk && ((!q && !isSwingMode) || visibleCount > 0 || (!isSwingMode && !hasRows)) ? '' : 'none';
   });
 }
 function filterDragon() {
