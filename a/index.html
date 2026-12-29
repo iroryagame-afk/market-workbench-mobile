@@ -1,279 +1,1053 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>A股动态工作台 · 手机脱敏版</title>
+<title>A 股动态工作台 · 双端终端版</title>
 <style>
 :root {
-  --bg:#0b1120; --surface:#131c31; --card:#1b2640; --line:#29385a;
-  --text:#f8fafc; --sub:#94a3b8; --ok:#22c55e; --warn:#f59e0b; --bad:#ef4444; --blue:#38bdf8;
+  --bg:#09090b;
+  --bg-glow:radial-gradient(900px 420px at 12% -8%, rgba(56,189,248,0.08), transparent 60%),
+            radial-gradient(760px 380px at 88% -10%, rgba(244,63,94,0.06), transparent 58%);
+  --surface:#111216;
+  --surface-2:#16181f;
+  --surface-hover:#1c1f29;
+  --border:rgba(255,255,255,0.08);
+  --border-strong:rgba(255,255,255,0.14);
+  --text:#f4f4f5;
+  --text-2:#a1a1aa;
+  --muted:#71717a;
+  --up:#f43f5e;
+  --up-bg:rgba(244,63,94,0.13);
+  --dn:#10b981;
+  --dn-bg:rgba(16,185,129,0.13);
+  --ok:#10b981;
+  --ok-bg:rgba(16,185,129,0.14);
+  --warn:#f59e0b;
+  --warn-bg:rgba(245,158,11,0.14);
+  --bad:#ef4444;
+  --bad-bg:rgba(239,68,68,0.14);
+  --blue:#38bdf8;
+  --blue-bg:rgba(56,189,248,0.14);
+  --cyan:#22d3ee;
+  --cyan-bg:rgba(34,211,238,0.14);
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:inset 0 1px 0 rgba(255,255,255,0.045), 0 8px 24px rgba(0,0,0,0.28);
+}
+html[data-theme="light"] {
+  --bg:#f4f5f7;
+  --bg-glow:radial-gradient(900px 420px at 12% -8%, rgba(14,165,233,0.08), transparent 60%);
+  --surface:#ffffff;
+  --surface-2:#f8fafc;
+  --surface-hover:#f1f5f9;
+  --border:rgba(15,23,42,0.09);
+  --border-strong:rgba(15,23,42,0.16);
+  --text:#09090b;
+  --text-2:#3f3f46;
+  --muted:#71717a;
+  --up:#e11d48;
+  --up-bg:rgba(225,29,72,0.10);
+  --dn:#059669;
+  --dn-bg:rgba(5,150,105,0.10);
+  --ok:#059669;
+  --ok-bg:rgba(5,150,105,0.11);
+  --warn:#d97706;
+  --warn-bg:rgba(217,119,6,0.11);
+  --bad:#dc2626;
+  --bad-bg:rgba(220,38,38,0.11);
+  --blue:#0284c7;
+  --blue-bg:rgba(2,132,199,0.11);
+  --cyan:#0891b2;
+  --cyan-bg:rgba(8,145,178,0.11);
+  --shadow:0 1px 2px rgba(15,23,42,0.05), 0 6px 20px rgba(15,23,42,0.04);
 }
 * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html, body { margin:0; padding:0; background:var(--bg); color:var(--text); }
 body {
-  margin:0; padding:0 0 calc(74px + env(safe-area-inset-bottom)) 0;
-  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","SF Pro Text",sans-serif;
-  background:var(--bg); color:var(--text); line-height:1.5;
+  background-image:var(--bg-glow);
+  background-attachment:fixed;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue",sans-serif;
+  font-size:13px; line-height:1.5;
+  padding-bottom:calc(78px + env(safe-area-inset-bottom));
 }
-.topbar {
-  position:sticky; top:0; z-index:20;
-  background:rgba(11,17,32,0.92); backdrop-filter:blur(10px);
-  border-bottom:1px solid var(--line); padding:12px 14px;
+.mono { font-family:"SF Mono","JetBrains Mono",ui-monospace,Menlo,monospace; font-variant-numeric:tabular-nums; }
+.up { color:var(--up); }
+.dn { color:var(--dn); }
+.neu { color:var(--text-2); }
+.muted { color:var(--muted); }
+.small { font-size:12px; }
+
+/* Sticky Top Command Bar */
+.cmd-bar {
+  position:sticky; top:0; z-index:40;
+  background:color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
 }
-.topbar h1 { margin:0; font-size:17px; display:flex; justify-content:space-between; align-items:center; }
-.notice { font-size:11px; color:var(--sub); margin-top:4px; }
-.container { max-width:680px; margin:0 auto; padding:12px 12px 0; }
-.tab-pane { display:none; }
-.tab-pane.active { display:block; }
-.kpi-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-bottom:12px; }
-.kpi { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:12px; }
-.kpi .lbl { font-size:11px; color:var(--sub); }
-.kpi .num { font-size:20px; font-weight:700; margin-top:3px; }
-.sec-title { font-size:14px; font-weight:700; margin:14px 2px 8px; display:flex; justify-content:space-between; align-items:center; }
-.sec-wrap { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
-.sec-chip { background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:6px 11px; font-size:12px; display:flex; gap:6px; }
-.stock-card { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:12px; margin-bottom:10px; }
-.stock-head { display:flex; justify-content:space-between; align-items:center; gap:8px; }
-.stock-name { font-size:15px; font-weight:700; }
-.stock-tags { display:flex; flex-wrap:wrap; gap:6px; margin:7px 0 5px; }
-.stock-ev { font-size:12px; color:#cbd5e1; }
-.mini-row { display:flex; justify-content:space-between; gap:8px; padding:8px 10px; border-bottom:1px solid var(--line); font-size:13px; }
-.mini-row:last-child { border-bottom:none; }
-.box { background:var(--surface); border:1px solid var(--line); border-radius:14px; overflow:hidden; margin-bottom:12px; }
-.tag { display:inline-block; font-size:11px; padding:2px 8px; border-radius:999px; background:#263451; color:#e2e8f0; font-weight:600; }
-.tag-ok { background:#14532d; color:#86efac; }
-.tag-warn { background:#78350f; color:#fde68a; }
-.tag-bad { background:#7f1d1d; color:#fca5a5; }
-.tag-blue { background:#0c4a6e; color:#bae6fd; }
-.mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; }
-.sub { font-size:12px; color:var(--sub); }
-.empty { text-align:center; padding:18px; color:var(--sub); font-size:13px; border:1px dashed var(--line); border-radius:12px; margin-bottom:10px; }
-.nav {
-  position:fixed; left:0; right:0; bottom:0; z-index:30;
-  background:rgba(19,28,49,0.96); backdrop-filter:blur(12px);
-  border-top:1px solid var(--line);
-  display:grid; grid-template-columns:repeat(4,1fr);
-  padding:6px 4px calc(6px + env(safe-area-inset-bottom));
+.cmd-inner {
+  max-width:1480px; margin:0 auto; padding:10px 16px;
+  display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
 }
-.nav button {
-  background:none; border:none; color:var(--sub); font-size:12px; font-weight:600;
-  padding:8px 4px; border-radius:10px; cursor:pointer;
+.brand-group { display:flex; align-items:center; gap:10px; min-width:0; }
+.back-pill {
+  display:inline-flex; align-items:center; gap:5px;
+  text-decoration:none; color:var(--text-2); font-size:12px; font-weight:600;
+  padding:5px 10px; border-radius:8px; background:var(--surface); border:1px solid var(--border);
+  transition:all .15s ease;
 }
-.nav button.active { color:var(--blue); background:rgba(56,189,248,0.12); }
+.back-pill:hover { color:var(--text); border-color:var(--border-strong); background:var(--surface-2); }
+.brand-title { display:flex; align-items:center; gap:8px; font-size:15px; font-weight:700; letter-spacing:-0.01em; }
+.live-dot { width:7px; height:7px; border-radius:50%; background:var(--ok); box-shadow:0 0 0 4px var(--ok-bg); }
+.market-switch {
+  display:none; align-items:center; gap:2px; padding:3px;
+  background:var(--surface); border:1px solid var(--border); border-radius:10px;
+}
+.market-switch a {
+  text-decoration:none; color:var(--text-2); font-size:12px; font-weight:600;
+  padding:4px 10px; border-radius:7px;
+}
+.market-switch a.active { background:var(--surface-hover); color:var(--text); }
+
+.cmd-actions { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.pc-tabs {
+  display:none; align-items:center; gap:2px; padding:3px;
+  background:var(--surface); border:1px solid var(--border); border-radius:10px;
+}
+.pc-tabs button {
+  background:none; border:none; color:var(--text-2); font-size:12px; font-weight:600;
+  padding:5px 11px; border-radius:7px; cursor:pointer; transition:all .15s ease;
+}
+.pc-tabs button:hover { color:var(--text); }
+.pc-tabs button.active { background:var(--surface-hover); color:var(--text); box-shadow:inset 0 1px 0 rgba(255,255,255,0.06); }
+.icon-btn {
+  display:inline-flex; align-items:center; justify-content:center; gap:5px;
+  height:30px; padding:0 10px; border-radius:8px;
+  background:var(--surface); border:1px solid var(--border); color:var(--text-2);
+  font-size:12px; cursor:pointer; font-weight:600;
+}
+.icon-btn:hover { color:var(--text); border-color:var(--border-strong); }
+
+/* Sub-ribbon: timestamp + feed telemetry */
+.telemetry-bar {
+  border-bottom:1px solid var(--border);
+  background:color-mix(in srgb, var(--surface) 55%, transparent);
+}
+.telemetry-inner {
+  max-width:1480px; margin:0 auto; padding:6px 16px;
+  display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+}
+.feeds-strip { display:flex; align-items:center; gap:6px; overflow-x:auto; scrollbar-width:none; }
+.feeds-strip::-webkit-scrollbar { display:none; }
+.feed-chip {
+  display:inline-flex; align-items:center; gap:5px; white-space:nowrap;
+  padding:2px 8px; border-radius:6px; background:var(--surface); border:1px solid var(--border);
+  font-size:11px;
+}
+.feed-name { color:var(--text-2); font-weight:600; }
+.feed-ts { color:var(--muted); }
+.dot { width:6px; height:6px; border-radius:50%; display:inline-block; flex-shrink:0; }
+.dot-ok { background:var(--ok); }
+.dot-warn { background:var(--warn); }
+.dot-bad { background:var(--bad); }
+.dot-cyan { background:var(--cyan); }
+
+/* Shell Container */
+.shell { max-width:1480px; margin:0 auto; padding:14px 14px 0; }
+
+/* KPI Strip */
+.kpi-strip {
+  display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; margin-bottom:14px;
+}
+.kpi-card {
+  background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+  padding:13px 14px; box-shadow:var(--shadow); display:flex; flex-direction:column; justify-content:space-between; gap:8px;
+}
+.kpi-head { display:flex; justify-content:space-between; align-items:center; gap:6px; font-size:11px; color:var(--muted); font-weight:600; letter-spacing:0.02em; }
+.kpi-val { font-size:21px; font-weight:700; letter-spacing:-0.02em; line-height:1.15; }
+.kpi-sub { font-size:11px; color:var(--text-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.split-bar { height:6px; border-radius:999px; background:var(--surface-2); overflow:hidden; display:flex; gap:1px; }
+.sb-up { background:var(--up); height:100%; }
+.sb-fl { background:var(--muted); opacity:.45; height:100%; }
+.sb-dn { background:var(--dn); height:100%; }
+
+/* Bento Panels */
+.bento-grid { display:grid; grid-template-columns:1fr; gap:14px; }
+.panel {
+  background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+  box-shadow:var(--shadow); overflow:hidden; display:flex; flex-direction:column;
+}
+.panel-head {
+  padding:12px 15px; border-bottom:1px solid var(--border);
+  display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;
+  background:color-mix(in srgb, var(--surface-2) 65%, transparent);
+}
+.panel-title { font-size:13px; font-weight:700; letter-spacing:-0.01em; display:flex; align-items:center; gap:8px; }
+.panel-body { padding:12px 14px; }
+
+/* Pool Controls */
+.pool-controls {
+  display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;
+  margin-bottom:10px;
+}
+.seg-group {
+  display:inline-flex; gap:2px; padding:3px; border-radius:9px;
+  background:var(--surface-2); border:1px solid var(--border); flex-wrap:wrap;
+}
+.seg-btn {
+  background:none; border:none; color:var(--text-2); font-size:12px; font-weight:600;
+  padding:4px 9px; border-radius:6px; cursor:pointer;
+}
+.seg-btn.active { background:var(--surface-hover); color:var(--text); }
+.search-box {
+  position:relative; flex:1; min-width:160px; max-width:260px;
+}
+.search-box input {
+  width:100%; height:30px; padding:0 10px 0 28px; border-radius:8px;
+  background:var(--surface-2); border:1px solid var(--border); color:var(--text);
+  font-size:12px; outline:none;
+}
+.search-box input:focus { border-color:var(--blue); }
+.search-box .s-ic { position:absolute; left:9px; top:50%; transform:translateY(-50%); color:var(--muted); font-size:12px; pointer-events:none; }
+
+/* Ticker Rows */
+.pool-section-lbl {
+  font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:0.04em;
+  margin:10px 2px 6px; display:flex; justify-content:space-between; align-items:center;
+}
+.pool-section-lbl:first-child { margin-top:0; }
+.ticker-list { display:flex; flex-direction:column; gap:7px; }
+.ticker-row {
+  display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;
+  padding:10px 12px; border-radius:11px;
+  background:var(--surface-2); border:1px solid var(--border);
+  transition:border-color .15s ease, background .15s ease;
+}
+.ticker-row:hover { border-color:var(--border-strong); background:var(--surface-hover); }
+.ticker-main { display:flex; align-items:flex-start; gap:10px; min-width:0; flex:1; }
+.ticker-rank {
+  font-size:11px; color:var(--muted); background:var(--surface); border:1px solid var(--border);
+  border-radius:6px; padding:2px 6px; margin-top:2px; flex-shrink:0;
+}
+.ticker-id { min-width:0; flex:1; }
+.ticker-title { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.t-name { font-size:14px; font-weight:700; }
+.code-btn {
+  background:var(--surface); border:1px solid var(--border); color:var(--text-2);
+  font-size:11px; padding:1px 6px; border-radius:5px; cursor:pointer;
+}
+.code-btn:hover { color:var(--blue); border-color:var(--blue); }
+.ticker-ev { display:flex; flex-wrap:wrap; gap:6px; margin-top:5px; }
+.ev-item { font-size:12px; color:var(--text-2); }
+.ticker-right { display:flex; align-items:center; gap:10px; flex-shrink:0; }
+.ticker-legs { display:flex; gap:5px; flex-wrap:wrap; }
+.score-wrap { width:78px; }
+.score-top { display:flex; justify-content:flex-end; margin-bottom:3px; }
+.score-num { font-size:13px; font-weight:700; color:var(--text); }
+.mini-bar { height:5px; border-radius:999px; background:var(--surface); overflow:hidden; }
+.mini-fill { height:100%; border-radius:999px; }
+.bar-ok { background:var(--ok); }
+.bar-blue { background:var(--blue); }
+.bar-warn { background:var(--warn); }
+
+/* Sector Bars */
+.sec-list { display:flex; flex-direction:column; gap:10px; }
+.sec-row { display:flex; flex-direction:column; gap:4px; }
+.sec-meta { display:grid; grid-template-columns:1fr auto 64px; align-items:center; gap:8px; font-size:12px; }
+.sec-name { font-weight:600; }
+.sec-heat { font-size:11px; color:var(--muted); }
+.sec-chg { text-align:right; font-weight:700; }
+.sec-track { height:6px; border-radius:999px; background:var(--surface-2); overflow:hidden; }
+.sec-fill { height:100%; border-radius:999px; }
+.fill-up { background:linear-gradient(90deg, rgba(244,63,94,0.45), var(--up)); }
+.fill-dn { background:linear-gradient(90deg, rgba(16,185,129,0.45), var(--dn)); }
+.fill-neu { background:var(--muted); }
+
+/* Active Pool Grid */
+.act-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(128px, 1fr)); gap:7px; }
+.act-chip {
+  display:flex; align-items:center; justify-content:space-between; gap:6px;
+  padding:7px 9px; border-radius:9px; background:var(--surface-2); border:1px solid var(--border);
+  font-size:12px;
+}
+.act-hit { border-color:rgba(34,211,238,0.45); background:rgba(34,211,238,0.06); }
+.code-plain { background:none; border:none; color:var(--text); font-size:12px; font-weight:600; padding:0; cursor:pointer; }
+.code-plain:hover { color:var(--blue); }
+.act-name { font-size:11px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+/* Opening Discipline Pipeline */
+.stage-stack { display:flex; flex-direction:column; gap:10px; }
+.stage-card {
+  padding:11px 12px; border-radius:11px; background:var(--surface-2); border:1px solid var(--border);
+}
+.stage-head { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px; }
+.stage-l, .stage-r { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.stage-no { font-size:11px; color:var(--blue); background:var(--blue-bg); padding:1px 6px; border-radius:5px; font-weight:700; }
+.stage-metrics { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px; padding:8px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+.sm-item { display:flex; flex-direction:column; gap:2px; font-size:12px; }
+.pip-row { display:inline-flex; align-items:center; gap:4px; }
+.idx-pip { width:8px; height:8px; border-radius:2px; display:inline-block; }
+.pip-ok { background:var(--ok); }
+.pip-bad { background:var(--bad); }
+.stage-foot { margin-top:8px; font-size:12px; color:var(--text-2); display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.foot-bad { color:var(--warn); }
+
+/* News Wire */
+.wire-list { display:flex; flex-direction:column; }
+.wire-row { display:grid; grid-template-columns:46px 1fr; gap:10px; padding:8px 2px; border-bottom:1px solid var(--border); }
+.wire-row:last-child { border-bottom:none; }
+.wire-ts { font-size:11px; color:var(--muted); padding-top:2px; }
+.wire-title { font-size:13px; font-weight:600; color:var(--text); }
+.wire-sub { font-size:12px; color:var(--text-2); margin-top:2px; }
+
+/* Review Summary & Table */
+.stat-row { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:8px; margin-bottom:10px; }
+.stat-cell { background:var(--surface-2); border:1px solid var(--border); border-radius:9px; padding:8px 10px; }
+.stat-cell .lbl { font-size:11px; color:var(--muted); }
+.stat-cell .val { font-size:15px; font-weight:700; margin-top:2px; }
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; font-size:12px; }
+th { text-align:left; font-size:11px; color:var(--muted); font-weight:600; padding:7px 8px; border-bottom:1px solid var(--border); white-space:nowrap; }
+td { padding:8px 8px; border-bottom:1px solid var(--border); white-space:nowrap; }
+tr:last-child td { border-bottom:none; }
+th.num, td.num { text-align:right; }
+
+/* Chips */
+.chip {
+  display:inline-flex; align-items:center; gap:4px;
+  font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; white-space:nowrap;
+}
+.chip-ok { background:var(--ok-bg); color:var(--ok); }
+.chip-warn { background:var(--warn-bg); color:var(--warn); }
+.chip-bad { background:var(--bad-bg); color:var(--bad); }
+.chip-blue { background:var(--blue-bg); color:var(--blue); }
+.chip-cyan { background:var(--cyan-bg); color:var(--cyan); }
+.chip-muted { background:var(--surface); border:1px solid var(--border); color:var(--text-2); }
+.empty-box {
+  text-align:center; padding:18px 12px; font-size:12px; color:var(--muted);
+  border:1px dashed var(--border-strong); border-radius:10px;
+}
+
+/* Mobile Bottom Dock */
+.mobile-dock {
+  position:fixed; left:10px; right:10px; bottom:calc(10px + env(safe-area-inset-bottom)); z-index:50;
+  background:color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
+  border:1px solid var(--border-strong); border-radius:16px;
+  box-shadow:0 12px 32px rgba(0,0,0,0.45);
+  display:grid; grid-template-columns:repeat(4,1fr); padding:5px;
+}
+.mobile-dock button {
+  background:none; border:none; color:var(--text-2);
+  display:flex; flex-direction:column; align-items:center; gap:3px;
+  padding:7px 4px; border-radius:11px; font-size:11px; font-weight:600; cursor:pointer;
+}
+.mobile-dock button.active { color:var(--blue); background:var(--blue-bg); }
+.mobile-dock svg { width:17px; height:17px; stroke:currentColor; fill:none; stroke-width:1.9; }
+
+/* Mobile view filtering */
+@media (max-width: 1023px) {
+  .view-panel { display:none; }
+  .view-panel.m-show { display:flex; }
+  .stat-row { grid-template-columns:repeat(2, minmax(0,1fr)); }
+}
+
+/* PC Desktop Layout (>= 1024px) */
+@media (min-width: 1024px) {
+  body { padding-bottom:28px; }
+  .mobile-dock { display:none; }
+  .market-switch, .pc-tabs { display:inline-flex; }
+  .shell { padding:16px 20px 0; }
+  .kpi-strip { grid-template-columns:repeat(5, minmax(0,1fr)); gap:12px; }
+  .bento-grid { grid-template-columns:repeat(12, minmax(0,1fr)); gap:14px; align-items:start; }
+  .span-7 { grid-column:span 7; }
+  .span-5 { grid-column:span 5; }
+  .span-6 { grid-column:span 6; }
+  .span-12 { grid-column:span 12; }
+  .side-stack { grid-column:span 5; display:flex; flex-direction:column; gap:14px; }
+  body.pc-focus-pool .view-panel:not([data-view="pool"]) { display:none; }
+  body.pc-focus-pool .view-panel[data-view="pool"] { grid-column:span 12; }
+  body.pc-focus-open .view-panel:not([data-view="open"]) { display:none; }
+  body.pc-focus-open .view-panel[data-view="open"] { grid-column:span 12; }
+  body.pc-focus-radar .view-panel:not([data-view="radar"]) { display:none; }
+  body.pc-focus-radar .view-panel[data-view="radar"] { grid-column:span 6; }
+}
+
+/* Toast */
+.toast {
+  position:fixed; top:64px; right:18px; z-index:90;
+  background:var(--surface-2); border:1px solid var(--blue); color:var(--text);
+  padding:7px 12px; border-radius:9px; font-size:12px; font-weight:600;
+  box-shadow:0 8px 24px rgba(0,0,0,0.4); opacity:0; transform:translateY(-6px);
+  transition:all .18s ease; pointer-events:none;
+}
+.toast.show { opacity:1; transform:translateY(0); }
 </style>
 </head>
 <body>
-<div class="topbar">
-  <h1>
-    <span>A股动态工作台</span>
-    <span class="tag tag-bad">P0 7 · 防守</span>
-  </h1>
-  <div class="notice">更新 2026-12-29T15:02:22+08:00 · 脱敏只读版（不含A仓持仓/成本/止损）</div>
+<header class="cmd-bar">
+  <div class="cmd-inner">
+    <div class="brand-group">
+      <a class="back-pill" href="../index.html">← 总入口</a>
+      <div class="brand-title">
+        <span class="live-dot"></span>
+        <span>A 股动态工作台</span>
+        <span class="chip chip-muted mono">2026-12-29</span>
+      </div>
+      <div class="market-switch">
+        <a href="./index.html" class="active">A 股</a>
+        <a href="../us/index.html">美股</a>
+      </div>
+    </div>
+    <div class="cmd-actions">
+      <div class="pc-tabs" role="tablist" aria-label="PC视图切换">
+        <button class="active" data-pcview="all" onclick="setPcView('all',this)">全景 <span class="muted mono">0</span></button>
+        <button data-pcview="pool" onclick="setPcView('pool',this)">核心池 <span class="muted mono">1</span></button>
+        <button data-pcview="open" onclick="setPcView('open',this)">开盘纪律 <span class="muted mono">2</span></button>
+        <button data-pcview="radar" onclick="setPcView('radar',this)">雷达复盘 <span class="muted mono">3</span></button>
+      </div>
+      <span class="chip chip-warn">姿态 防守 · 0–20%</span>
+      <span class="chip chip-bad">P0 7</span>
+      <button type="button" class="icon-btn" onclick="toggleTheme()" title="切换明暗主题">◐</button>
+    </div>
+  </div>
+</header>
+
+<div class="telemetry-bar">
+  <div class="telemetry-inner">
+    <div class="feeds-strip"><div class="feed-chip" title="截点缺失或未通过收盘口径核验·仅影子观察"><span class="dot dot-warn"></span><span class="feed-name">热点腿1</span><span class="feed-ts mono">2026-12-28</span></div><div class="feed-chip" title="ok"><span class="dot dot-ok"></span><span class="feed-name">板块热力</span><span class="feed-ts mono">2026-12-29 15:00</span></div><div class="feed-chip" title="ok"><span class="dot dot-ok"></span><span class="feed-name">市场温度</span><span class="feed-ts mono">2026-12-28</span></div><div class="feed-chip" title="ok"><span class="dot dot-ok"></span><span class="feed-name">缠论收盘</span><span class="feed-ts mono">2026-12-29 收盘</span></div><div class="feed-chip" title="unverified"><span class="dot dot-warn"></span><span class="feed-name">低位腿2</span><span class="feed-ts mono">2026-12-29 15:00</span></div></div>
+    <div class="muted small mono">更新 2026-12-29 15:53:23 · 严格脱敏只读</div>
+  </div>
 </div>
 
-<div class="container">
-  <section id="tab-overview" class="tab-pane active">
-    <div class="kpi-grid">
-      <div class="kpi"><div class="lbl">研究姿态 / 建议仓位</div><div class="num">防守 0–20%</div><div class="sub">仅研究参考，不下单</div></div>
-      <div class="kpi"><div class="lbl">市场温度 (2026-12-28)</div><div class="num">涨2030 / 跌3355</div><div class="sub">上涨比 36.4%</div></div>
-      <div class="kpi"><div class="lbl">两市成交额</div><div class="num">1.14 万亿</div><div class="sub">沪深京合计，较上日缩量近千亿元</div></div>
-      <div class="kpi"><div class="lbl">涨停 / 跌停</div><div class="num">54 / 61</div><div class="sub">巡检 2026-12-29 14:57:46</div></div>
+<main class="shell">
+  <!-- KPI Telemetry Strip -->
+  <section class="kpi-strip">
+    <div class="kpi-card">
+      <div class="kpi-head"><span>研究姿态 / 建议上限</span><span class="chip chip-warn">防守</span></div>
+      <div class="kpi-val mono">0–20%</div>
+      <div class="kpi-sub">仅作研究参考 · 不触发下单</div>
     </div>
-    <div class="sec-title"><span>领涨主线板块</span><span class="sub">腿1参考</span></div>
-    <div class="sec-wrap"><div class="sec-chip"><span>软件开发</span><b>2.42%</b></div><div class="sec-chip"><span>IT服务Ⅱ</span><b>2.53%</b></div><div class="sec-chip"><span>通信设备</span><b>2.39%</b></div><div class="sec-chip"><span>计算机设备</span><b>2.1%</b></div><div class="sec-chip"><span>电池</span><b>-1.78%</b></div><div class="sec-chip"><span>通用设备</span><b>1.58%</b></div></div>
-    <div class="sec-title"><span>今日影子核心（上限 3 只）</span><span class="sub">双腿去重</span></div>
-    
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">京运通</span> <span class="mono sub">SH.601908</span></div>
-                <div><span class="tag tag-ok">分 45.0</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span></div>
-              <div class="stock-ev">缠论day 笔二买（已确认）</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">唯捷创芯</span> <span class="mono sub">SH.688153</span></div>
-                <div><span class="tag tag-ok">分 45.0</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span></div>
-              <div class="stock-ev">缠论day 笔二买（已确认）</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">英力特</span> <span class="mono sub">SZ.000635</span></div>
-                <div><span class="tag tag-ok">分 45.0</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span></div>
-              <div class="stock-ev">缠论day 笔类二买（已确认）</div>
-            </div>
+    <div class="kpi-card">
+      <div class="kpi-head"><span>市场广度 (2026-12-28)</span><span class="mono dn">涨比 36.4%</span></div>
+      <div class="kpi-val mono"><span class="up">2030</span> <span class="muted">/</span> <span class="dn">3355</span></div>
+      <div class="split-bar" title="涨 2030 / 平 190 / 跌 3355">
+        <div class="sb-up" style="width:36.4%"></div>
+        <div class="sb-fl" style="width:3.4%"></div>
+        <div class="sb-dn" style="width:60.2%"></div>
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-head"><span>两市成交额</span><span class="muted">全市场</span></div>
+      <div class="kpi-val mono">1.14 <span style="font-size:13px;font-weight:500;color:var(--text-2)">万亿</span></div>
+      <div class="kpi-sub" title="沪深京合计，较上日缩量近千亿元">沪深京合计，较上日缩量近千亿元</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-head"><span>涨停 / 跌停情绪</span><span class="mono muted">比 47%</span></div>
+      <div class="kpi-val mono"><span class="up">54</span> <span class="muted">/</span> <span class="dn">61</span></div>
+      <div class="split-bar">
+        <div class="sb-up" style="width:47.0%"></div>
+        <div class="sb-dn" style="width:53.0%"></div>
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-head"><span>系统健康巡检</span><span class="chip chip-bad">P0 7</span></div>
+      <div class="kpi-val mono">3 <span style="font-size:13px;font-weight:500;color:var(--text-2)">/ 3 核心</span></div>
+      <div class="kpi-sub mono">巡检 15:50 · 非阻断 50</div>
+    </div>
   </section>
 
-  <section id="tab-pool" class="tab-pane">
-    <div class="sec-title"><span>核心池（Top 3 · 截点已核）</span><span class="sub">3 只</span></div>
-    
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">京运通</span> <span class="mono sub">SH.601908</span></div>
-                <div><span class="tag tag-ok">分 45.0</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span></div>
-              <div class="stock-ev">缠论day 笔二买（已确认）</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">唯捷创芯</span> <span class="mono sub">SH.688153</span></div>
-                <div><span class="tag tag-ok">分 45.0</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span></div>
-              <div class="stock-ev">缠论day 笔二买（已确认）</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">英力特</span> <span class="mono sub">SZ.000635</span></div>
-                <div><span class="tag tag-ok">分 45.0</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span></div>
-              <div class="stock-ev">缠论day 笔类二买（已确认）</div>
-            </div>
-    <div class="sec-title"><span>备选观察池</span><span class="sub">4 只</span></div>
-    
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">南大光电</span> <span class="mono sub">SZ.300346</span></div>
-                <div><span class="tag tag-ok">分 45.0</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span></div>
-              <div class="stock-ev">缠论day 笔类二买（已确认）</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">平安银行</span> <span class="mono sub">SZ.000001</span></div>
-                <div><span class="tag tag-ok">分 40.5</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span><span class="tag">银行Ⅱ</span></div>
-              <div class="stock-ev">low2 重点关注(73.7)</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">包钢股份</span> <span class="mono sub">SH.600010</span></div>
-                <div><span class="tag tag-ok">分 37.6</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span><span class="tag">普钢</span></div>
-              <div class="stock-ev">low2 潜伏观察(68.4)</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">盛科通信-U</span> <span class="mono sub">SH.688702</span></div>
-                <div><span class="tag tag-ok">分 35.8</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿2·缠论/低位</span><span class="tag">半导体</span></div>
-              <div class="stock-ev">low2 潜伏观察(65.0)</div>
-            </div>
-    <div class="sec-title"><span>截点待补·仅影子观察</span><span class="sub">不进正式排名</span></div>
-    
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">浙江东方</span> <span class="mono sub">SH.600120</span></div>
-                <div><span class="tag tag-warn">截点待补·仅影子</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿1·主线热点(待补截点)</span></div>
-              <div class="stock-ev">[未核截点] 热点擒龙 STAR_RESCUE(62.5)</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">时代万恒</span> <span class="mono sub">SH.600241</span></div>
-                <div><span class="tag tag-warn">截点待补·仅影子</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿1·主线热点(待补截点)</span><span class="tag">昨日首板</span></div>
-              <div class="stock-ev">[未核截点] 热点擒龙 ACTIONABLE(70.0)</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">万向德农</span> <span class="mono sub">SH.600371</span></div>
-                <div><span class="tag tag-warn">截点待补·仅影子</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿1·主线热点(待补截点)</span><span class="tag">昨日首板</span></div>
-              <div class="stock-ev">[未核截点] 热点擒龙 ACTIONABLE(73.7)</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">梅雁吉祥</span> <span class="mono sub">SH.600868</span></div>
-                <div><span class="tag tag-warn">截点待补·仅影子</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿1·主线热点(待补截点)</span></div>
-              <div class="stock-ev">[未核截点] 热点擒龙 STAR_RESCUE(60.2)</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">兰石重装</span> <span class="mono sub">SH.603169</span></div>
-                <div><span class="tag tag-warn">截点待补·仅影子</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿1·主线热点(待补截点)</span><span class="tag">昨日首板</span></div>
-              <div class="stock-ev">[未核截点] 热点擒龙 ACTIONABLE(75.8)</div>
-            </div>
-            <div class="stock-card">
-              <div class="stock-head">
-                <div><span class="stock-name">东尼电子</span> <span class="mono sub">SH.603595</span></div>
-                <div><span class="tag tag-warn">截点待补·仅影子</span></div>
-              </div>
-              <div class="stock-tags"><span class="tag tag-blue">腿1·主线热点(待补截点)</span><span class="tag">昨日首板</span></div>
-              <div class="stock-ev">[未核截点] 热点擒龙 ACTIONABLE(69.2)</div>
-            </div>
-    <div class="sec-title"><span>现役「今日」组对照</span><span class="sub">2026-12-29 · 9 只</span></div>
-    <div class="box"><div class="mini-row"><span class="mono">SH.600010</span><span></span><span class="sub">现役今日组</span></div><div class="mini-row"><span class="mono">SH.601908</span><span></span><span class="sub">现役今日组</span></div><div class="mini-row"><span class="mono">SH.688096</span><span></span><span class="sub">现役今日组</span></div><div class="mini-row"><span class="mono">SZ.000001</span><span></span><span class="sub">现役今日组</span></div><div class="mini-row"><span class="mono">SZ.000635</span><span></span><span class="sub">现役今日组</span></div><div class="mini-row"><span class="mono">SZ.002522</span><span></span><span class="sub">现役今日组</span></div><div class="mini-row"><span class="mono">SZ.002579</span><span></span><span class="sub">现役今日组</span></div><div class="mini-row"><span class="mono">SZ.003012</span><span></span><span class="sub">现役今日组</span></div><div class="mini-row"><span class="mono">SZ.003043</span><span></span><span class="sub">现役今日组</span></div></div>
-  </section>
-
-  <section id="tab-open" class="tab-pane">
-    <div class="sec-title"><span>开盘两段纪律 (2026-12-29)</span><span class="sub">缺指数只观察</span></div>
-    
-        <div class="stock-card">
-          <div class="stock-head"><b>09:26 竞价核验</b><div><span class="tag tag-bad">data_error</span> </div></div>
-          <div class="sub" style="margin-top:6px">覆盖 4948 股 · 指数 2/3 · 正式 0 · 降级观察 0</div>
-          <div class="sub" style="margin-top:4px">指数或昨日梯队或当日竞价缺失</div>
+  <!-- Main Multi-Panel Bento Terminal -->
+  <div class="bento-grid">
+    <!-- Panel 1: Core Battle Pool -->
+    <section class="panel span-7 view-panel m-show" data-view="pool" data-mview="overview pool">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span>双腿影子作战池</span>
+          <span class="chip chip-ok">核心 3/3</span>
+          <span class="chip chip-blue">备选 5</span>
+          <span class="chip chip-warn">待补截点 6</span>
         </div>
-        <div class="stock-card">
-          <div class="stock-head"><b>09:35 首柱交接</b><div><span class="tag tag-bad">data_error</span> </div></div>
-          <div class="sub" style="margin-top:6px">覆盖 4948 股 · 指数 2/3 · 正式 0 · 降级观察 0</div>
-          <div class="sub" style="margin-top:4px">指数或昨日梯队或当日竞价缺失</div>
+        <div class="search-box">
+          <span class="s-ic">⌕</span>
+          <input id="poolSearch" type="search" placeholder="筛选代码/名称/板块 (/)" oninput="filterPool()">
         </div>
-    <div class="stock-card">
-      <b>09:50 四根 5m 柱复核规则（Phase 2）</b>
-      <div class="sub" style="margin-top:6px">09:49:40–09:49:58 采行业截面（源时≤09:50）；09:50:15–09:52:00 单连接取 20 根 1m 柱聚合四柱 + 剔除竞价 VWAP，超时静默。</div>
-    </div>
-  </section>
+      </div>
+      <div class="panel-body">
+        <div class="pool-controls">
+          <div class="seg-group" id="poolSeg">
+            <button type="button" class="seg-btn active" data-cat="all" onclick="setPoolCat('all',this)">全部 (14)</button>
+            <button type="button" class="seg-btn" data-cat="core" onclick="setPoolCat('core',this)">核心 Top3 (3)</button>
+            <button type="button" class="seg-btn" data-cat="reserve" onclick="setPoolCat('reserve',this)">备选 (5)</button>
+            <button type="button" class="seg-btn" data-cat="pending" onclick="setPoolCat('pending',this)">截点待补 (6)</button>
+          </div>
+          <span class="muted small">点击代码即复制 6 位代码</span>
+        </div>
 
-  <section id="tab-radar" class="tab-pane">
-    <div class="sec-title"><span>外部参考雷达（零名额旁证）</span><span class="sub">2026-12-29T14:15:05+08:00</span></div>
-    <div class="stock-card"><div class="stock-name" style="font-size:14px">华自科技光储充示范及固态电池设备联测</div><div class="stock-ev">20261229华自科技光储充示范及固态电池设备联测</div><div class="sub" style="margin-top:4px">2026-12-29T13:15:54+08:00</div></div><div class="stock-card"><div class="stock-name" style="font-size:14px">新研股份托卡马克偏滤器支撑模组交付</div><div class="stock-ev">20261229新研股份托卡马克偏滤器支撑模组交付</div><div class="sub" style="margin-top:4px">2026-12-29T13:18:54+08:00</div></div><div class="stock-card"><div class="stock-name" style="font-size:14px">雅迪控股电动自行车换证与业绩</div><div class="stock-ev">20261229预计全年纯利14至16亿元换证影响四季度产销</div><div class="sub" style="margin-top:4px">2026-12-29T12:21:44+08:00</div></div><div class="stock-card"><div class="stock-name" style="font-size:14px">霍尔木兹海峡油轮通航风险</div><div class="stock-ev">20261229报道Bu Samra液化天然气船受损</div><div class="sub" style="margin-top:4px">2026-12-29T12:51:32+08:00</div></div><div class="stock-card"><div class="stock-name" style="font-size:14px">麦科医药MT1013血透继发性甲旁亢</div><div class="stock-ev">20261229三期对照西那卡塞双主要终点优效</div><div class="sub" style="margin-top:4px">2026-12-29T06:57:47+08:00</div></div><div class="stock-card"><div class="stock-name" style="font-size:14px">摩尔线程训练推理新品</div><div class="stock-ev">20261229发布S6000及C256并展示庐山首片晶圆</div><div class="sub" style="margin-top:4px">2026-12-29T10:41:06+08:00</div></div><div class="stock-card"><div class="stock-name" style="font-size:14px">长鑫科技关联方入股云栖极耀报道</div><div class="stock-ev">20261229长鑫科技关联方入股云栖极耀报道</div><div class="sub" style="margin-top:4px">2026-12-29T09:42:31+08:00</div></div><div class="stock-card"><div class="stock-name" style="font-size:14px">诺瓦一号首次等离子体点亮</div><div class="stock-ev">20261229诺瓦一号首次等离子体点亮</div><div class="sub" style="margin-top:4px">2026-12-29T09:59:13+08:00</div></div>
-    <div class="sec-title"><span>反事实复盘（现役 vs 影子分列）</span></div>
-    <div class="stock-card">
-      <b>现役 review11（按来源 × 方向分列）</b>
-      <div class="sub" style="margin-top:4px">总体参考（混合口径）：样本 944 · T+1 胜率 16.7%（均值 -2.2%）· T+3 胜率 0.0%（均值 -8.62%）</div>
-      <div class="box" style="margin-top:8px"><div class="mini-row"><span>live · 买点</span><span class="sub">n=399</span><span>T+1 % / T+3 %</span></div><div class="mini-row"><span>live · 卖点</span><span class="sub">n=512</span><span>T+1 % / T+3 %</span></div><div class="mini-row"><span>replay · Pivot结构失效</span><span class="sub">n=2</span><span>T+1 -1.7% / T+3 %</span></div><div class="mini-row"><span>replay · 买点</span><span class="sub">n=13</span><span>T+1 -3.27% / T+3 -9.53%</span></div><div class="mini-row"><span>replay · 卖点</span><span class="sub">n=18</span><span>T+1 -1.54% / T+3 -7.25%</span></div></div>
-    </div>
-    <div class="stock-card">
-      <b>新影子库（含 T+5 与多日 MFE/MAE）</b>
-      <div class="sub" style="margin-top:4px">版本记录 0 · 影子信号 0 · 完结 T+5 0</div>
-    </div>
-  </section>
-</div>
+        <div id="sec-core" class="pool-block" data-block="core">
+          <div class="pool-section-lbl"><span>核心精选 · Top 3（截点已核）</span><span class="mono">3 只</span></div>
+          <div class="ticker-list">
+            <article class="ticker-row" data-group="core" data-search="sz.000635 000635 英力特  缠论day 笔类二买（已确认）">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">01</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">英力特</span>
+                    <button type="button" class="code-btn mono" data-copy="000635" title="点击复制代码">SZ.000635</button>
+                    <span class="chip chip-cyan">现役重合</span>
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">缠论day 笔类二买（已确认）</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-blue">腿2·缠论/低位</span></div>
+                <div class="score-wrap"><div class="score-top"><span class="mono score-num">45.0</span></div><div class="mini-bar"><div class="mini-fill bar-blue" style="width:45%"></div></div></div>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="core" data-search="sz.002179 002179 中航光电  缠论day 笔类二买（已确认）">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">02</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">中航光电</span>
+                    <button type="button" class="code-btn mono" data-copy="002179" title="点击复制代码">SZ.002179</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">缠论day 笔类二买（已确认）</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-blue">腿2·缠论/低位</span></div>
+                <div class="score-wrap"><div class="score-top"><span class="mono score-num">45.0</span></div><div class="mini-bar"><div class="mini-fill bar-blue" style="width:45%"></div></div></div>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="core" data-search="sz.002238 002238 天威视讯  缠论day 笔一买（已确认）">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">03</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">天威视讯</span>
+                    <button type="button" class="code-btn mono" data-copy="002238" title="点击复制代码">SZ.002238</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">缠论day 笔一买（已确认）</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-blue">腿2·缠论/低位</span></div>
+                <div class="score-wrap"><div class="score-top"><span class="mono score-num">45.0</span></div><div class="mini-bar"><div class="mini-fill bar-blue" style="width:45%"></div></div></div>
+              </div>
+            </article></div>
+        </div>
 
-<nav class="nav">
-  <button class="active" onclick="showTab('overview',this)">概览</button>
-  <button onclick="showTab('pool',this)">核心池</button>
-  <button onclick="showTab('open',this)">开盘</button>
-  <button onclick="showTab('radar',this)">雷达复盘</button>
+        <div id="sec-reserve" class="pool-block" data-block="reserve">
+          <div class="pool-section-lbl"><span>备选观察池（截点已核）</span><span class="mono">5 只</span></div>
+          <div class="ticker-list">
+            <article class="ticker-row" data-group="reserve" data-search="sz.002256 002256 兆新股份  缠论day 笔盘背一买（已确认）">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">01</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">兆新股份</span>
+                    <button type="button" class="code-btn mono" data-copy="002256" title="点击复制代码">SZ.002256</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">缠论day 笔盘背一买（已确认）</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-blue">腿2·缠论/低位</span></div>
+                <div class="score-wrap"><div class="score-top"><span class="mono score-num">45.0</span></div><div class="mini-bar"><div class="mini-fill bar-blue" style="width:45%"></div></div></div>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="reserve" data-search="sz.002298 002298 中电鑫龙  缠论day 笔二买（已确认）">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">02</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">中电鑫龙</span>
+                    <button type="button" class="code-btn mono" data-copy="002298" title="点击复制代码">SZ.002298</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">缠论day 笔二买（已确认）</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-blue">腿2·缠论/低位</span></div>
+                <div class="score-wrap"><div class="score-top"><span class="mono score-num">45.0</span></div><div class="mini-bar"><div class="mini-fill bar-blue" style="width:45%"></div></div></div>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="reserve" data-search="sz.002384 002384 东山精密  缠论day 笔一买（已确认）">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">03</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">东山精密</span>
+                    <button type="button" class="code-btn mono" data-copy="002384" title="点击复制代码">SZ.002384</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">缠论day 笔一买（已确认）</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-blue">腿2·缠论/低位</span></div>
+                <div class="score-wrap"><div class="score-top"><span class="mono score-num">45.0</span></div><div class="mini-bar"><div class="mini-fill bar-blue" style="width:45%"></div></div></div>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="reserve" data-search="sz.002436 002436 兴森科技  缠论day 笔二买（已确认）">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">04</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">兴森科技</span>
+                    <button type="button" class="code-btn mono" data-copy="002436" title="点击复制代码">SZ.002436</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">缠论day 笔二买（已确认）</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-blue">腿2·缠论/低位</span></div>
+                <div class="score-wrap"><div class="score-top"><span class="mono score-num">45.0</span></div><div class="mini-bar"><div class="mini-fill bar-blue" style="width:45%"></div></div></div>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="reserve" data-search="sz.002843 002843 泰嘉股份  缠论day 笔类二买（已确认）">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">05</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">泰嘉股份</span>
+                    <button type="button" class="code-btn mono" data-copy="002843" title="点击复制代码">SZ.002843</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">缠论day 笔类二买（已确认）</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-blue">腿2·缠论/低位</span></div>
+                <div class="score-wrap"><div class="score-top"><span class="mono score-num">45.0</span></div><div class="mini-bar"><div class="mini-fill bar-blue" style="width:45%"></div></div></div>
+              </div>
+            </article></div>
+        </div>
+
+        <div id="sec-pending" class="pool-block" data-block="pending">
+          <div class="pool-section-lbl"><span>截点待补 · 仅影子观察（不入正式排名）</span><span class="mono">6 只</span></div>
+          <div class="ticker-list">
+            <article class="ticker-row" data-group="pending" data-search="sh.600120 600120 浙江东方  [未核截点] 热点擒龙 star_rescue(62.5)">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">01</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">浙江东方</span>
+                    <button type="button" class="code-btn mono" data-copy="600120" title="点击复制代码">SH.600120</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">[未核截点] 热点擒龙 STAR_RESCUE(62.5)</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-warn">腿1·主线热点(待补截点)</span></div>
+                <span class="chip chip-warn">截点待补·仅影子</span>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="pending" data-search="sh.600241 600241 时代万恒 昨日首板 [未核截点] 热点擒龙 actionable(70.0)">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">02</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">时代万恒</span>
+                    <button type="button" class="code-btn mono" data-copy="600241" title="点击复制代码">SH.600241</button>
+                    <span class="chip chip-muted">昨日首板</span>
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">[未核截点] 热点擒龙 ACTIONABLE(70.0)</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-warn">腿1·主线热点(待补截点)</span></div>
+                <span class="chip chip-warn">截点待补·仅影子</span>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="pending" data-search="sh.600371 600371 万向德农 昨日首板 [未核截点] 热点擒龙 actionable(73.7)">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">03</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">万向德农</span>
+                    <button type="button" class="code-btn mono" data-copy="600371" title="点击复制代码">SH.600371</button>
+                    <span class="chip chip-muted">昨日首板</span>
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">[未核截点] 热点擒龙 ACTIONABLE(73.7)</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-warn">腿1·主线热点(待补截点)</span></div>
+                <span class="chip chip-warn">截点待补·仅影子</span>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="pending" data-search="sh.600868 600868 梅雁吉祥  [未核截点] 热点擒龙 star_rescue(60.2)">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">04</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">梅雁吉祥</span>
+                    <button type="button" class="code-btn mono" data-copy="600868" title="点击复制代码">SH.600868</button>
+                    
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">[未核截点] 热点擒龙 STAR_RESCUE(60.2)</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-warn">腿1·主线热点(待补截点)</span></div>
+                <span class="chip chip-warn">截点待补·仅影子</span>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="pending" data-search="sh.603169 603169 兰石重装 昨日首板 [未核截点] 热点擒龙 actionable(75.8)">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">05</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">兰石重装</span>
+                    <button type="button" class="code-btn mono" data-copy="603169" title="点击复制代码">SH.603169</button>
+                    <span class="chip chip-muted">昨日首板</span>
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">[未核截点] 热点擒龙 ACTIONABLE(75.8)</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-warn">腿1·主线热点(待补截点)</span></div>
+                <span class="chip chip-warn">截点待补·仅影子</span>
+              </div>
+            </article>
+            <article class="ticker-row" data-group="pending" data-search="sh.603595 603595 东尼电子 昨日首板 [未核截点] 热点擒龙 actionable(69.2)">
+              <div class="ticker-main">
+                <div class="ticker-rank mono">06</div>
+                <div class="ticker-id">
+                  <div class="ticker-title">
+                    <span class="t-name">东尼电子</span>
+                    <button type="button" class="code-btn mono" data-copy="603595" title="点击复制代码">SH.603595</button>
+                    <span class="chip chip-muted">昨日首板</span>
+                  </div>
+                  <div class="ticker-ev"><span class="ev-item">[未核截点] 热点擒龙 ACTIONABLE(69.2)</span></div>
+                </div>
+              </div>
+              <div class="ticker-right">
+                <div class="ticker-legs"><span class="chip chip-warn">腿1·主线热点(待补截点)</span></div>
+                <span class="chip chip-warn">截点待补·仅影子</span>
+              </div>
+            </article></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Rail on PC: Hot Sectors + Active Benchmark -->
+    <div class="side-stack">
+      <section class="panel view-panel m-show" data-view="pool" data-mview="overview">
+        <div class="panel-head">
+          <div class="panel-title"><span>领涨主线板块热力</span><span class="chip chip-muted">腿1参考</span></div>
+          <span class="muted small mono">红涨绿跌</span>
+        </div>
+        <div class="panel-body">
+          <div class="sec-list">
+        <div class="sec-row">
+          <div class="sec-meta">
+            <span class="sec-name">软件开发</span>
+            <span class="sec-heat mono">热度 96.8</span>
+            <span class="sec-chg mono up">+2.47%</span>
+          </div>
+          <div class="sec-track"><div class="sec-fill fill-up" style="width:95.7%"></div></div>
+        </div>
+        <div class="sec-row">
+          <div class="sec-meta">
+            <span class="sec-name">IT服务Ⅱ</span>
+            <span class="sec-heat mono">热度 96.8</span>
+            <span class="sec-chg mono up">+2.58%</span>
+          </div>
+          <div class="sec-track"><div class="sec-fill fill-up" style="width:100.0%"></div></div>
+        </div>
+        <div class="sec-row">
+          <div class="sec-meta">
+            <span class="sec-name">通信设备</span>
+            <span class="sec-heat mono">热度 96.7</span>
+            <span class="sec-chg mono up">+2.42%</span>
+          </div>
+          <div class="sec-track"><div class="sec-fill fill-up" style="width:93.8%"></div></div>
+        </div>
+        <div class="sec-row">
+          <div class="sec-meta">
+            <span class="sec-name">计算机设备</span>
+            <span class="sec-heat mono">热度 93.4</span>
+            <span class="sec-chg mono up">+2.12%</span>
+          </div>
+          <div class="sec-track"><div class="sec-fill fill-up" style="width:82.2%"></div></div>
+        </div>
+        <div class="sec-row">
+          <div class="sec-meta">
+            <span class="sec-name">电池</span>
+            <span class="sec-heat mono">热度 92.4</span>
+            <span class="sec-chg mono dn">-1.74%</span>
+          </div>
+          <div class="sec-track"><div class="sec-fill fill-dn" style="width:67.4%"></div></div>
+        </div>
+        <div class="sec-row">
+          <div class="sec-meta">
+            <span class="sec-name">通用设备</span>
+            <span class="sec-heat mono">热度 91.8</span>
+            <span class="sec-chg mono up">+1.64%</span>
+          </div>
+          <div class="sec-track"><div class="sec-fill fill-up" style="width:63.6%"></div></div>
+        </div></div>
+        </div>
+      </section>
+
+      <section class="panel view-panel" data-view="pool" data-mview="pool">
+        <div class="panel-head">
+          <div class="panel-title"><span>现役「今日」组对照</span><span class="chip chip-muted mono">2026-12-29</span></div>
+          <span class="muted small mono">9 只 · 青点=重合</span>
+        </div>
+        <div class="panel-body">
+          <div class="act-grid"><div class="act-chip "><button type="button" class="code-plain mono" data-copy="600010">SH.600010</button><span class="act-name">现役</span></div><div class="act-chip "><button type="button" class="code-plain mono" data-copy="601908">SH.601908</button><span class="act-name">现役</span></div><div class="act-chip "><button type="button" class="code-plain mono" data-copy="688096">SH.688096</button><span class="act-name">现役</span></div><div class="act-chip "><button type="button" class="code-plain mono" data-copy="000001">SZ.000001</button><span class="act-name">现役</span></div><div class="act-chip act-hit"><button type="button" class="code-plain mono" data-copy="000635">SZ.000635</button><span class="act-name">现役</span><span class="dot dot-cyan" title="与影子池重合"></span></div><div class="act-chip "><button type="button" class="code-plain mono" data-copy="002522">SZ.002522</button><span class="act-name">现役</span></div><div class="act-chip "><button type="button" class="code-plain mono" data-copy="002579">SZ.002579</button><span class="act-name">现役</span></div><div class="act-chip "><button type="button" class="code-plain mono" data-copy="003012">SZ.003012</button><span class="act-name">现役</span></div><div class="act-chip "><button type="button" class="code-plain mono" data-copy="003043">SZ.003043</button><span class="act-name">现役</span></div></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Panel 2: Opening Discipline -->
+    <section class="panel span-6 view-panel" data-view="open" data-mview="open">
+      <div class="panel-head">
+        <div class="panel-title"><span>开盘三段纪律流程</span><span class="chip chip-muted mono">2026-12-29</span></div>
+        <span class="muted small">单缺指数只观察不发正式信号</span>
+      </div>
+      <div class="panel-body">
+        <div class="stage-stack">
+          
+        <div class="stage-card">
+          <div class="stage-head">
+            <div class="stage-l"><span class="stage-no mono">01</span><b>09:26 竞价核验</b></div>
+            <div class="stage-r"><span class="chip chip-bad">data_error</span></div>
+          </div>
+          <div class="stage-metrics">
+            <div class="sm-item"><span class="muted">全市场覆盖</span><b class="mono">4948</b></div>
+            <div class="sm-item"><span class="muted">三指数状态</span><span class="pip-row"><span class="idx-pip pip-ok"></span><span class="idx-pip pip-ok"></span><span class="idx-pip pip-bad"></span><b class="mono">2/3</b></span></div>
+            <div class="sm-item"><span class="muted">正式 / 观察</span><b class="mono">0 / 0</b></div>
+          </div>
+          <div class="stage-foot foot-bad">
+            <span>指数或昨日梯队或当日竞价缺失</span>
+            <span class="mono">缺失: SH.000001</span>
+          </div>
+        </div>
+        <div class="stage-card">
+          <div class="stage-head">
+            <div class="stage-l"><span class="stage-no mono">02</span><b>09:35 首柱交接</b></div>
+            <div class="stage-r"><span class="chip chip-bad">data_error</span></div>
+          </div>
+          <div class="stage-metrics">
+            <div class="sm-item"><span class="muted">全市场覆盖</span><b class="mono">4948</b></div>
+            <div class="sm-item"><span class="muted">三指数状态</span><span class="pip-row"><span class="idx-pip pip-ok"></span><span class="idx-pip pip-ok"></span><span class="idx-pip pip-bad"></span><b class="mono">2/3</b></span></div>
+            <div class="sm-item"><span class="muted">正式 / 观察</span><b class="mono">0 / 0</b></div>
+          </div>
+          <div class="stage-foot foot-bad">
+            <span>指数或昨日梯队或当日竞价缺失</span>
+            <span class="mono">缺失: SH.000001</span>
+          </div>
+        </div>
+          <div class="stage-card">
+            <div class="stage-head">
+              <div class="stage-l"><span class="stage-no mono">03</span><b>09:50 四根 5m 柱复核（Phase 2）</b></div>
+              <span class="chip chip-blue">已定规则</span>
+            </div>
+            <div class="muted small">09:49:40–09:49:58 采行业截面（源时≤09:50）；09:50:15–09:52:00 单连接取 20 根 1m 柱聚合四柱并剔除竞价 VWAP，超时静默不打扰。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel 3: Counterfactual Review -->
+    <section class="panel span-6 view-panel" data-view="radar" data-mview="radar">
+      <div class="panel-head">
+        <div class="panel-title"><span>反事实复盘归因</span><span class="chip chip-muted">现役 vs 影子分列</span></div>
+        <span class="muted small mono">样本 2303</span>
+      </div>
+      <div class="panel-body">
+        <div class="muted small" style="margin-bottom:8px">总体参考（混合口径）· 细分表现请看下表按来源 × 方向分列</div>
+        <div class="stat-row">
+          <div class="stat-cell"><div class="lbl">现役 T+1 胜率</div><div class="val mono">62.5%</div></div>
+          <div class="stat-cell"><div class="lbl">T+1 均值</div><div class="val mono up">+0.85%</div></div>
+          <div class="stat-cell"><div class="lbl">次日 MFE / MAE</div><div class="val mono" style="font-size:13px"><span class="up">+3.15%</span> / <span class="dn">-3.44%</span></div></div>
+          <div class="stat-cell"><div class="lbl">影子库 T+5 完结</div><div class="val mono">0 <span class="muted small">/ 0</span></div></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>来源 · 方向</th><th class="num">样本</th><th class="num">T+1 均值</th><th class="num">T+3 均值</th></tr></thead>
+            <tbody><tr><td><span class="chip chip-muted">live · 买点</span></td><td class="num mono">1136</td><td class="num mono up">+0.29%</td><td class="num mono neu">—</td></tr><tr><td><span class="chip chip-muted">live · 卖点</span></td><td class="num mono">1134</td><td class="num mono up">+1.43%</td><td class="num mono neu">—</td></tr><tr><td><span class="chip chip-muted">replay · Pivot结构失效</span></td><td class="num mono">2</td><td class="num mono dn">-1.70%</td><td class="num mono neu">—</td></tr><tr><td><span class="chip chip-muted">replay · 买点</span></td><td class="num mono">13</td><td class="num mono dn">-2.65%</td><td class="num mono dn">-6.36%</td></tr><tr><td><span class="chip chip-muted">replay · 卖点</span></td><td class="num mono">18</td><td class="num mono dn">-0.38%</td><td class="num mono dn">-5.36%</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel 4: External Reference Radar -->
+    <section class="panel span-12 view-panel" data-view="radar" data-mview="radar">
+      <div class="panel-head">
+        <div class="panel-title"><span>外部参考雷达 · 实时电讯</span><span class="chip chip-muted">零名额旁证·不插队</span></div>
+        <span class="muted small mono">发布 2026-12-29 15:18:10</span>
+      </div>
+      <div class="panel-body">
+        <div class="wire-list">
+        <div class="wire-row">
+          <span class="wire-ts mono">15:09</span>
+          <div class="wire-body">
+            <div class="wire-title">赤霄聚变材料试验装置参数突破</div>
+            
+          </div>
+        </div>
+        <div class="wire-row">
+          <span class="wire-ts mono">14:45</span>
+          <div class="wire-body">
+            <div class="wire-title">东安动力车用及航空转子发动机样机点火</div>
+            
+          </div>
+        </div>
+        <div class="wire-row">
+          <span class="wire-ts mono">14:45</span>
+          <div class="wire-body">
+            <div class="wire-title">老挝矿业命令与钾盐审批影响</div>
+            
+          </div>
+        </div>
+        <div class="wire-row">
+          <span class="wire-ts mono">14:49</span>
+          <div class="wire-body">
+            <div class="wire-title">存储器一季度合约价分化预测</div>
+            
+          </div>
+        </div>
+        <div class="wire-row">
+          <span class="wire-ts mono">13:15</span>
+          <div class="wire-body">
+            <div class="wire-title">华自科技光储充示范及固态电池设备联测</div>
+            
+          </div>
+        </div>
+        <div class="wire-row">
+          <span class="wire-ts mono">13:18</span>
+          <div class="wire-body">
+            <div class="wire-title">新研股份托卡马克偏滤器支撑模组交付</div>
+            
+          </div>
+        </div>
+        <div class="wire-row">
+          <span class="wire-ts mono">12:21</span>
+          <div class="wire-body">
+            <div class="wire-title">雅迪控股电动自行车换证与业绩</div>
+            <div class="wire-sub">20261229预计全年纯利14至16亿元换证影响四季度产销</div>
+          </div>
+        </div>
+        <div class="wire-row">
+          <span class="wire-ts mono">12:51</span>
+          <div class="wire-body">
+            <div class="wire-title">霍尔木兹海峡油轮通航风险</div>
+            <div class="wire-sub">20261229报道Bu Samra液化天然气船受损</div>
+          </div>
+        </div></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- Mobile Floating Glass Dock -->
+<nav class="mobile-dock" aria-label="手机端导航">
+  <button class="active" onclick="setMobileTab('overview',this)">
+    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+    <span>概览</span>
+  </button>
+  <button onclick="setMobileTab('pool',this)">
+    <svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+    <span>核心池</span>
+  </button>
+  <button onclick="setMobileTab('open',this)">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+    <span>开盘</span>
+  </button>
+  <button onclick="setMobileTab('radar',this)">
+    <svg viewBox="0 0 24 24"><path d="M4 19h16"/><path d="M7 15v-4"/><path d="M12 15V7"/><path d="M17 15v-6"/></svg>
+    <span>雷达复盘</span>
+  </button>
 </nav>
+
+<div id="toast" class="toast"></div>
+
 <script>
-function showTab(name, btn) {
-  document.querySelectorAll('.tab-pane').forEach(el => el.classList.remove('active'));
-  document.querySelectorAll('.nav button').forEach(el => el.classList.remove('active'));
-  document.getElementById('tab-' + name).classList.add('active');
-  btn.classList.add('active');
+let currentCat = 'all';
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(window.__tt);
+  window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
+}
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  const txt = btn.getAttribute('data-copy');
+  if (navigator.clipboard && txt) {
+    navigator.clipboard.writeText(txt).then(() => showToast('已复制代码 ' + txt)).catch(() => {});
+  }
+});
+function setPoolCat(cat, btn) {
+  currentCat = cat;
+  document.querySelectorAll('#poolSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  filterPool();
+}
+function filterPool() {
+  const q = (document.getElementById('poolSearch').value || '').trim().toLowerCase();
+  document.querySelectorAll('.pool-block').forEach(block => {
+    const blkCat = block.getAttribute('data-block');
+    const catOk = currentCat === 'all' || currentCat === blkCat;
+    let visibleCount = 0;
+    block.querySelectorAll('.ticker-row').forEach(row => {
+      const hit = catOk && (!q || (row.getAttribute('data-search') || '').includes(q));
+      row.style.display = hit ? '' : 'none';
+      if (hit) visibleCount++;
+    });
+    const hasRows = block.querySelectorAll('.ticker-row').length > 0;
+    block.style.display = catOk && (!q || visibleCount > 0 || !hasRows) ? '' : 'none';
+  });
+}
+function setPcView(mode, btn) {
+  document.body.classList.remove('pc-focus-pool','pc-focus-open','pc-focus-radar');
+  if (mode !== 'all') document.body.classList.add('pc-focus-' + mode);
+  document.querySelectorAll('.pc-tabs button').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+}
+function setMobileTab(tab, btn) {
+  document.querySelectorAll('.view-panel').forEach(el => {
+    const list = (el.getAttribute('data-mview') || '').split(' ');
+    el.classList.toggle('m-show', list.includes(tab));
+  });
+  document.querySelectorAll('.mobile-dock button').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
   window.scrollTo({top:0, behavior:'instant'});
 }
+function toggleTheme() {
+  const cur = document.documentElement.getAttribute('data-theme') || 'dark';
+  const nxt = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', nxt);
+  try { localStorage.setItem('mw_theme', nxt); } catch (e) {}
+}
+(function initTheme() {
+  try {
+    const saved = localStorage.getItem('mw_theme');
+    if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+  } catch (e) {}
+})();
+document.addEventListener('keydown', (e) => {
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  if (e.key === '/') { e.preventDefault(); document.getElementById('poolSearch').focus(); }
+  if (e.key === '0') setPcView('all', document.querySelector('[data-pcview="all"]'));
+  if (e.key === '1') setPcView('pool', document.querySelector('[data-pcview="pool"]'));
+  if (e.key === '2') setPcView('open', document.querySelector('[data-pcview="open"]'));
+  if (e.key === '3') setPcView('radar', document.querySelector('[data-pcview="radar"]'));
+});
 </script>
 </body>
 </html>
