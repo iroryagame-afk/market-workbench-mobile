@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-29T22:05:03+08:00",
+  "generated_at": "2026-12-29T22:26:53+08:00",
   "trade_date": "2026-12-29",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-29 22:00:50",
+    "at": "2026-12-29 22:26:30",
     "p0_count": 9,
-    "other_count": 57
+    "other_count": 59
   },
   "market_temp": {
     "status": "ok",
@@ -21,7 +21,58 @@
     "turnover_trillion": 1.17,
     "turnover_scope": "沪深京三市收盘约数",
     "posture": "均衡",
-    "position_cap_research": "40–50%"
+    "position_cap_research": "40–50%",
+    "strong_retention": {
+      "checked": true,
+      "day": "2026-12-29",
+      "latest_pct": 15.9,
+      "avg5_pct": 18.6,
+      "promoted_n": 7,
+      "prev_zt_n": 44,
+      "break_rate_pct": 20.0,
+      "avg5_break_rate_pct": 29.7,
+      "state": "weak",
+      "ban_chase": true,
+      "short_label": "电风扇轮动 · 禁追高打板",
+      "label": "涨停次日留存 15.9% (5日均 18.6%) · 电风扇轮动 · 禁追高打板",
+      "history": [
+        {
+          "day": "2026-12-29",
+          "stay_pct": 15.9,
+          "promoted_n": 7,
+          "prev_zt_n": 44,
+          "break_rate_pct": 20.0
+        },
+        {
+          "day": "2026-12-28",
+          "stay_pct": 25.0,
+          "promoted_n": 6,
+          "prev_zt_n": 24,
+          "break_rate_pct": 26.7
+        },
+        {
+          "day": "2026-12-25",
+          "stay_pct": 11.3,
+          "promoted_n": 7,
+          "prev_zt_n": 62,
+          "break_rate_pct": 38.5
+        },
+        {
+          "day": "2026-12-24",
+          "stay_pct": 25.0,
+          "promoted_n": 8,
+          "prev_zt_n": 32,
+          "break_rate_pct": 27.1
+        },
+        {
+          "day": "2026-12-23",
+          "stay_pct": 15.6,
+          "promoted_n": 5,
+          "prev_zt_n": 32,
+          "break_rate_pct": 36.0
+        }
+      ]
+    }
   },
   "shadow_pool": {
     "data_day": "2026-12-29",
@@ -96,6 +147,57 @@
         "driver": "成交活跃"
       }
     ],
+    "strong_retention": {
+      "checked": true,
+      "day": "2026-12-29",
+      "latest_pct": 15.9,
+      "avg5_pct": 18.6,
+      "promoted_n": 7,
+      "prev_zt_n": 44,
+      "break_rate_pct": 20.0,
+      "avg5_break_rate_pct": 29.7,
+      "state": "weak",
+      "ban_chase": true,
+      "short_label": "电风扇轮动 · 禁追高打板",
+      "label": "涨停次日留存 15.9% (5日均 18.6%) · 电风扇轮动 · 禁追高打板",
+      "history": [
+        {
+          "day": "2026-12-29",
+          "stay_pct": 15.9,
+          "promoted_n": 7,
+          "prev_zt_n": 44,
+          "break_rate_pct": 20.0
+        },
+        {
+          "day": "2026-12-28",
+          "stay_pct": 25.0,
+          "promoted_n": 6,
+          "prev_zt_n": 24,
+          "break_rate_pct": 26.7
+        },
+        {
+          "day": "2026-12-25",
+          "stay_pct": 11.3,
+          "promoted_n": 7,
+          "prev_zt_n": 62,
+          "break_rate_pct": 38.5
+        },
+        {
+          "day": "2026-12-24",
+          "stay_pct": 25.0,
+          "promoted_n": 8,
+          "prev_zt_n": 32,
+          "break_rate_pct": 27.1
+        },
+        {
+          "day": "2026-12-23",
+          "stay_pct": 15.6,
+          "promoted_n": 5,
+          "prev_zt_n": 32,
+          "break_rate_pct": 36.0
+        }
+      ]
+    },
     "mainline_regime": {
       "checked": true,
       "below_ma20": true,
@@ -110,7 +212,9 @@
         "name": "通鼎互联",
         "sector": "数字水印",
         "concepts": [
-          "数字水印"
+          "数字水印",
+          "光纤概念",
+          "光通信"
         ],
         "legs": [
           "主线中军回踩"
@@ -137,7 +241,9 @@
         "name": "中国长城",
         "sector": "华为欧拉",
         "concepts": [
-          "华为欧拉"
+          "华为欧拉",
+          "CPU概念",
+          "算力一体机"
         ],
         "legs": [
           "主线中军回踩"
@@ -164,7 +270,9 @@
         "name": "京北方",
         "sector": "数字水印",
         "concepts": [
-          "数字水印"
+          "数字水印",
+          "电子身份证",
+          "国产操作系统"
         ],
         "legs": [
           "龙头带后排"
@@ -185,6 +293,94 @@
         "upside_pct": null,
         "swing_status": null,
         "defense_note": "看次日龙头溢价与承接"
+      }
+    ],
+    "low_breakouts": [
+      {
+        "code": "SH.603906",
+        "name": "龙蟠科技",
+        "sector": "固态电池",
+        "concepts": [
+          "固态电池",
+          "磷酸铁锂",
+          "液冷"
+        ],
+        "legs": [
+          "低位放量突破"
+        ],
+        "score": 80.9,
+        "asof_verified": false,
+        "shadow_only_reason": null,
+        "evidences": [
+          "数据截至 2026-12-28 · 60日低位 39% · 放量 3.7x 破20日高(14.91) · +6.9%(未涨停)",
+          "硬止损 14.66(-8%) · 浮盈≥8%回撤5%移动止盈 · 弱市观察控仓 / 电风扇禁追高"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 15.94,
+        "defense_px": 14.66,
+        "target_px": null,
+        "upside_pct": null,
+        "swing_status": "放量起爆(非涨停)",
+        "defense_note": "硬止损 14.66(-8%) · 浮盈≥8%回撤5%移动止盈"
+      },
+      {
+        "code": "SZ.002882",
+        "name": "金龙羽",
+        "sector": "电网设备",
+        "concepts": [
+          "电网设备",
+          "固态电池",
+          "机器人电池"
+        ],
+        "legs": [
+          "低位放量突破"
+        ],
+        "score": 80.8,
+        "asof_verified": false,
+        "shadow_only_reason": null,
+        "evidences": [
+          "数据截至 2026-12-28 · 60日低位 37% · 放量 3.6x 破20日高(21.02) · +2.0%(未涨停)",
+          "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈 · 弱市观察控仓 / 电风扇禁追高"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 21.45,
+        "defense_px": 19.73,
+        "target_px": null,
+        "upside_pct": null,
+        "swing_status": "放量起爆(非涨停)",
+        "defense_note": "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈"
+      },
+      {
+        "code": "SZ.000582",
+        "name": "北部湾港",
+        "sector": "港口概念",
+        "concepts": [
+          "港口概念",
+          "航运概念"
+        ],
+        "legs": [
+          "低位放量突破"
+        ],
+        "score": 75.4,
+        "asof_verified": false,
+        "shadow_only_reason": null,
+        "evidences": [
+          "数据截至 2026-12-25 · 60日低位 44% · 放量 3.0x 破20日高(8.29) · +5.0%(未涨停)",
+          "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈 · 弱市观察控仓 / 电风扇禁追高"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-25",
+        "close_px": 8.42,
+        "defense_px": 7.75,
+        "target_px": null,
+        "upside_pct": null,
+        "swing_status": "放量起爆(非涨停)",
+        "defense_note": "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈"
       }
     ],
     "core_top3": [
@@ -2098,8 +2294,44 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-29T21:20:44+08:00",
+    "global_news_published": "2026-12-29T22:25:46+08:00",
     "global_news": [
+      {
+        "topic": "兰石重装可控核聚变业务澄清",
+        "headline": "兰石重装可控核聚变业务澄清：全球重大资讯监控｜北京时间 2026-12-29 22时 兰石重装（603169）澄清聚变商业化预期",
+        "detail": "科研配套收入不足以支持商业订单放量的判断；09:31市场报道将公司列入聚变热点",
+        "step": "20261229无商业化客户及订单科研配套累计500万",
+        "time": "2026-12-29T21:40:44+08:00",
+        "major": true,
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612291833326346_1.pdf"
+      },
+      {
+        "topic": "中远海特与比亚迪汽车出口物流合作",
+        "headline": "中远海特与比亚迪汽车出口物流合作：原有业务深化，未核最低货量或运价",
+        "detail": "依据1",
+        "step": "长期运输合作签署报道",
+        "time": "2026-12-29T21:20:10+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvhma5583499.d.html"
+      },
+      {
+        "topic": "信达生物利妥昔单抗集采",
+        "headline": "信达生物利妥昔单抗集采：24小时查拟中选名单，7天核分量，30天核院外承接",
+        "detail": "未获资格不等于全渠道停售，份额替代待核；依据1",
+        "step": "未获采购资格回应报道",
+        "time": "2026-12-29T21:24:34+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvhky9739031.d.html"
+      },
+      {
+        "topic": "谷歌模型代码安全事件",
+        "headline": "谷歌模型代码安全事件：待核官方披露，代码副本不等于权重泄露",
+        "detail": "无新增采购依据；依据1 · 依据2",
+        "step": "两款模型代码副本报道",
+        "time": "2026-12-29T22:14:38+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnsw9638903.d.html"
+      },
       {
         "topic": "Rigetti印度量子计算机验收线索",
         "headline": "Rigetti印度量子计算机验收线索：原定交付进展，非新增订单",
@@ -2171,42 +2403,6 @@
         "time": "2026-12-29T17:30:23+08:00",
         "major": true,
         "url": "https://pdf.dfcfw.com/pdf/H2_AN202612291833313147_1.pdf"
-      },
-      {
-        "topic": "贝达药业单抗集采",
-        "headline": "贝达药业单抗集采：贝安汀及独家经销的安瑞泽拟中选，去年合计收入占主营16.29%",
-        "detail": "降价可能抵消放量，尚缺最终价格及实际分量",
-        "step": "20261229贝达药业两款单抗拟中选集采",
-        "time": "2026-12-29T17:41:23+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612293966871339.html"
-      },
-      {
-        "topic": "银企直联安全事件",
-        "headline": "银企直联安全事件：继多家银行提示后，深圳金融管理部门提示银行及支付机构加强排查监测",
-        "detail": "监管提示未明确新增采购预算，不直接映射供应商",
-        "step": "20261229深圳金融管理部门提示排查",
-        "time": "2026-12-29T17:37:15+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvn1892700.d.html"
-      },
-      {
-        "topic": "新东方第二财季业绩排期",
-        "headline": "新东方第二财季业绩排期：来源 页面 2026-12-29 17:00:00+08:00，采集 2026-12-29 17:03:06+08:00",
-        "detail": "公司新闻稿列示2027年1月27日发布第二财季业绩；具体时刻及一致预期待核，关注收入、利润率与下季指引，排期本身无方向性",
-        "step": "20261229新东方第二财季业绩排期",
-        "time": "2026-12-29T17:00:00+08:00",
-        "major": false,
-        "url": "https://www.prnewswire.com/news-releases/new-oriental-to-report-second-quarter-2027-financial-results-on-january-27-2027-302975716.html"
-      },
-      {
-        "topic": "三未信安与腾讯云战略合作",
-        "headline": "三未信安与腾讯云战略合作：来源 页面 2026-12-29 16:52:15+08:00，采集 2026-12-29 16:56:35+08:00",
-        "detail": "媒体报道合作涉及云上密码服务及迁移，未披露付费合同与收入分配，渠道合作能否转成采购待核；天融信另行澄清自身业务收入，相关表述12月26日已有披露，不作为新节点",
-        "step": "20261229三未信安与腾讯云战略合作",
-        "time": "2026-12-29T16:52:15+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612293966827696.html"
       }
     ]
   },
@@ -3311,8 +3507,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-29 22:05",
-      "updated": "2026-12-29T22:05:03+08:00",
+      "asof": "2026-12-29 22:26",
+      "updated": "2026-12-29T22:26:52+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
