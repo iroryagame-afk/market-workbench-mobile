@@ -1,11 +1,11 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T16:56:11+08:00",
+  "generated_at": "2026-12-30T17:00:51+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 16:51:57",
+    "at": "2026-12-30 16:56:57",
     "p0_count": 2,
     "other_count": 20
   },
@@ -198,6 +198,36 @@
         }
       ]
     },
+    "pool_freshness": {
+      "session_mode": "next_day",
+      "target_trade_day": "2026-12-31",
+      "expected_close_day": "2026-12-30",
+      "headline": "次日操作参考 · 适用 2026-12-31（基于 12-30 收盘）",
+      "overall_state": "partial",
+      "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
+      "updated_hm": "17:00",
+      "next_update": "17:55 龙虎榜定版",
+      "strategies": {
+        "scoop": {
+          "label": "策略一 · 主线回踩",
+          "day": "2026-12-30",
+          "state": "ready",
+          "badge": "已更 12-30"
+        },
+        "breakout": {
+          "label": "策略二 · 低位突破",
+          "day": "2026-12-28",
+          "state": "stale",
+          "badge": "旧缓存(12-28)·待补日线"
+        },
+        "core": {
+          "label": "策略三 · 缠论量价",
+          "day": "2026-12-30",
+          "state": "partial",
+          "badge": "已更·2只待补日线"
+        }
+      }
+    },
     "mainline_regime": {
       "checked": true,
       "below_ma20": true,
@@ -317,7 +347,43 @@
         "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-30）"
       }
     ],
-    "core_top3": [],
+    "core_top3": [
+      {
+        "code": "SZ.002065",
+        "name": "东华软件",
+        "sector": "超节点",
+        "concepts": [
+          "超节点",
+          "腾讯云概念",
+          "华为欧拉"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 62.6,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
+          "缠论day 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 6.03,
+        "defense_px": 5.91,
+        "target_px": 6.77,
+        "upside_pct": 12.3,
+        "risk_pct": 2.0,
+        "activity_mult": 0.98,
+        "swing_status": "回踩买区",
+        "defense_note": "守 5.91 结构位",
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "wash",
+        "vol_label": "缩量洗盘·涨放跌缩",
+        "vol_note": "涨时量是跌时 1.6倍 · 回调缩量"
+      }
+    ],
     "reserve_pool": [
       {
         "code": "SZ.300720",
@@ -331,7 +397,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 86.4,
+        "score": 90.4,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -347,13 +413,13 @@
         "target_px": 36.34,
         "upside_pct": 11.3,
         "risk_pct": 1.8,
-        "activity_mult": 0.0,
+        "activity_mult": 2.04,
         "swing_status": "回踩买区",
         "defense_note": "守 32.05 结构位",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-25)",
-        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-30）"
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 1.18倍 · 涨/跌量比 1.29倍"
       },
       {
         "code": "SZ.002436",
@@ -367,7 +433,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 72.3,
+        "score": 76.3,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -383,13 +449,13 @@
         "target_px": 27.31,
         "upside_pct": 3.8,
         "risk_pct": 6.3,
-        "activity_mult": 0.0,
+        "activity_mult": 1.03,
         "swing_status": "临近目标",
         "defense_note": "守 24.65 结构位",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-28)",
-        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-30）"
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.73倍 · 涨/跌量比 1.22倍"
       },
       {
         "code": "SZ.300308",
@@ -403,7 +469,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 57.2,
+        "score": 61.2,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -418,48 +484,13 @@
         "target_px": 427.34,
         "upside_pct": 16.0,
         "risk_pct": 2.5,
-        "activity_mult": 0.0,
+        "activity_mult": 1.29,
         "swing_status": "回踩买区",
         "defense_note": "守 359.00 结构位",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-29)",
-        "vol_note": "本地日线仅截至 2026-12-29（未同步至 2026-12-30）"
-      },
-      {
-        "code": "SZ.002065",
-        "name": "东华软件",
-        "sector": "超节点",
-        "concepts": [
-          "超节点",
-          "腾讯云概念",
-          "华为欧拉"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 56.6,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
-          "缠论day 笔二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 6.03,
-        "defense_px": 5.91,
-        "target_px": 6.77,
-        "upside_pct": 12.3,
-        "risk_pct": 2.0,
-        "activity_mult": 0.0,
-        "swing_status": "回踩买区",
-        "defense_note": "守 5.91 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-23)",
-        "vol_note": "本地日线仅截至 2026-12-23（未同步至 2026-12-30）"
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.68倍 · 涨/跌量比 0.82倍"
       },
       {
         "code": "SZ.002176",
@@ -491,8 +522,8 @@
         "defense_note": "守 6.27 结构位",
         "policy_tag": "电车与消费补贴",
         "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-01)",
-        "vol_note": "本地日线仅截至 2026-12-01（未同步至 2026-12-30）"
+        "vol_label": "量能缓存未对齐(2026-12-22)",
+        "vol_note": "本地日线仅截至 2026-12-22（未同步至 2026-12-30）"
       },
       {
         "code": "SH.688709",
@@ -537,7 +568,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 83.8,
+        "score": 87.8,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -552,43 +583,77 @@
         "target_px": 49.44,
         "upside_pct": 27.4,
         "risk_pct": 3.2,
-        "activity_mult": 0.0,
+        "activity_mult": 1.33,
         "swing_status": "回踩买区",
         "defense_note": "守 37.58 结构位",
         "policy_tag": null,
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-28)",
-        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-30）"
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.71倍 · 涨/跌量比 0.98倍"
       },
       {
-        "code": "SZ.002636",
-        "name": "金安国纪",
-        "sector": "",
-        "concepts": [],
+        "code": "SH.603678",
+        "name": "火炬电子",
+        "sector": "陶瓷基板",
+        "concepts": [
+          "陶瓷基板"
+        ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 54.6,
+        "score": 58.4,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "缠论day 笔一买（已确认）"
+          "缠论day 笔二买（已确认）"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
-        "close_px": 42.35,
-        "defense_px": 41.21,
-        "target_px": 57.67,
-        "upside_pct": 36.2,
-        "risk_pct": 2.7,
-        "activity_mult": 0.0,
+        "close_px": 25.85,
+        "defense_px": 25.3,
+        "target_px": 32.98,
+        "upside_pct": 27.6,
+        "risk_pct": 2.1,
+        "activity_mult": 1.06,
         "swing_status": "回踩买区",
-        "defense_note": "守 41.21 结构位",
+        "defense_note": "守 25.30 结构位",
         "policy_tag": null,
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-29)",
-        "vol_note": "本地日线仅截至 2026-12-29（未同步至 2026-12-30）"
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.68倍 · 涨/跌量比 0.94倍"
+      },
+      {
+        "code": "SZ.002256",
+        "name": "兆新股份",
+        "sector": "盐湖提锂",
+        "concepts": [
+          "盐湖提锂"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 56.9,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔盘背一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 2.06,
+        "defense_px": 1.99,
+        "target_px": 2.56,
+        "upside_pct": 24.3,
+        "risk_pct": 3.4,
+        "activity_mult": 3.14,
+        "swing_status": "回踩买区",
+        "defense_note": "守 1.99 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.88倍 · 涨/跌量比 1.18倍"
       }
     ],
     "shadow_asof_pending": []
@@ -3285,8 +3350,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 16:56",
-      "updated": "2026-12-30T16:56:10+08:00",
+      "asof": "2026-12-30 17:00",
+      "updated": "2026-12-30T17:00:50+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
