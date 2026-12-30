@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T08:43:21+08:00",
-  "ny_time": "2026-12-29 19:43 ET",
+  "generated_at": "2026-12-30T08:49:39+08:00",
+  "ny_time": "2026-12-29 19:49 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -606,7 +606,7 @@
       "above_ma20": null,
       "high20": null,
       "dist_high20_pct": null,
-      "turnover_m": 1235.5,
+      "turnover_m": 1235.8,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -3.86
@@ -686,7 +686,7 @@
       "above_ma20": false,
       "high20": 29.49,
       "dist_high20_pct": -5.83,
-      "turnover_m": 59.2,
+      "turnover_m": 59.4,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -6.28
@@ -746,7 +746,7 @@
       "above_ma20": false,
       "high20": 352.91,
       "dist_high20_pct": -8.12,
-      "turnover_m": 2392.5,
+      "turnover_m": 2392.7,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -7.12
@@ -846,7 +846,7 @@
       "above_ma20": false,
       "high20": 42.55,
       "dist_high20_pct": -12.86,
-      "turnover_m": 596.9,
+      "turnover_m": 597.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -8.4
@@ -886,7 +886,7 @@
       "above_ma20": false,
       "high20": 34.67,
       "dist_high20_pct": -21.81,
-      "turnover_m": 932.2,
+      "turnover_m": 932.6,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -13.19
@@ -920,7 +920,7 @@
       "rs20": 15.11,
       "ma20": 4453.73,
       "above_ma20": true,
-      "turnover_yi": 134.5,
+      "turnover_yi": 134.6,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 8.94
@@ -936,7 +936,7 @@
       "rs20": 8.93,
       "ma20": 154.73,
       "above_ma20": true,
-      "turnover_yi": 339.7,
+      "turnover_yi": 339.8,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 7.49
@@ -968,7 +968,7 @@
       "rs20": 8.93,
       "ma20": 154.73,
       "above_ma20": true,
-      "turnover_yi": 287.7,
+      "turnover_yi": 287.8,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 6.93
@@ -1048,7 +1048,7 @@
       "rs20": 5.2,
       "ma20": 101.12,
       "above_ma20": true,
-      "turnover_yi": 332.6,
+      "turnover_yi": 332.7,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 5.72
@@ -1064,7 +1064,7 @@
       "rs20": 5.2,
       "ma20": 101.12,
       "above_ma20": true,
-      "turnover_yi": 824.5,
+      "turnover_yi": 824.8,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 5.25
@@ -1160,7 +1160,7 @@
       "rs20": 2.13,
       "ma20": 161.94,
       "above_ma20": true,
-      "turnover_yi": 525.0,
+      "turnover_yi": 525.1,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.01
@@ -1224,7 +1224,7 @@
       "rs20": -0.27,
       "ma20": 30.64,
       "above_ma20": true,
-      "turnover_yi": 404.1,
+      "turnover_yi": 404.3,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 3.25
@@ -1240,7 +1240,7 @@
       "rs20": -2.11,
       "ma20": 117.3,
       "above_ma20": true,
-      "turnover_yi": 537.3,
+      "turnover_yi": 537.5,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 2.52
@@ -1256,7 +1256,7 @@
       "rs20": -0.27,
       "ma20": 30.64,
       "above_ma20": true,
-      "turnover_yi": 416.1,
+      "turnover_yi": 416.3,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 2.41
@@ -1288,7 +1288,7 @@
       "rs20": -1.64,
       "ma20": 441.86,
       "above_ma20": true,
-      "turnover_yi": 685.6,
+      "turnover_yi": 685.8,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 1.5
@@ -1320,7 +1320,7 @@
       "rs20": -1.64,
       "ma20": 441.86,
       "above_ma20": true,
-      "turnover_yi": 289.5,
+      "turnover_yi": 289.6,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 1.01
@@ -1336,7 +1336,7 @@
       "rs20": -1.64,
       "ma20": 441.86,
       "above_ma20": true,
-      "turnover_yi": 662.8,
+      "turnover_yi": 663.0,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 0.69
@@ -1352,7 +1352,7 @@
       "rs20": -3.63,
       "ma20": 44.3,
       "above_ma20": true,
-      "turnover_yi": 71.7,
+      "turnover_yi": 71.8,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": -0.15
@@ -1368,7 +1368,7 @@
       "rs20": 1.63,
       "ma20": 127.06,
       "above_ma20": false,
-      "turnover_yi": 221.4,
+      "turnover_yi": 221.5,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -4.06
@@ -1400,7 +1400,7 @@
       "rs20": -4.24,
       "ma20": 158.53,
       "above_ma20": false,
-      "turnover_yi": 375.0,
+      "turnover_yi": 375.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -6.24
@@ -1432,7 +1432,7 @@
       "rs20": -2.18,
       "ma20": 8346.29,
       "above_ma20": false,
-      "turnover_yi": 320.6,
+      "turnover_yi": 320.7,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -9.53
@@ -1443,19 +1443,19 @@
       "code": "US.LIST20882",
       "name": "英伟达持仓概念",
       "change_pct": -0.26,
-      "turnover_yi": 212.2
+      "turnover_yi": 212.3
     },
     {
       "code": "US.LIST20883",
       "name": "佩洛西持仓",
       "change_pct": -0.62,
-      "turnover_yi": 689.1
+      "turnover_yi": 689.2
     },
     {
       "code": "US.LIST2153",
       "name": "ARK持仓",
       "change_pct": -0.6,
-      "turnover_yi": 1096.1
+      "turnover_yi": 1096.3
     },
     {
       "code": "US.LIST2555",
@@ -1511,7 +1511,7 @@
           "name": "思科",
           "price": 134.95,
           "change_pct": 2.08,
-          "turnover_m": 2836.9
+          "turnover_m": 2837.1
         },
         {
           "code": "US.PANW",
@@ -1519,7 +1519,7 @@
           "name": "Palo Alto Networks",
           "price": 507.71,
           "change_pct": 1.52,
-          "turnover_m": 2686.8
+          "turnover_m": 2687.2
         }
       ],
       "followers": [
@@ -1529,7 +1529,7 @@
           "name": "Okta",
           "price": 242.5,
           "change_pct": 4.99,
-          "turnover_m": 651.0
+          "turnover_m": 651.1
         },
         {
           "code": "US.AKAM",
@@ -1545,9 +1545,312 @@
           "name": "Rubrik",
           "price": 149.42,
           "change_pct": 3.96,
-          "turnover_m": 559.8
+          "turnover_m": 559.9
         }
       ]
+    },
+    {
+      "concept": "光通信",
+      "group": "AI算力与硬件",
+      "plate_code": "US.LIST23979",
+      "change_pct": -1.48,
+      "r20": 15.89,
+      "rs20": 15.11,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 134.6,
+      "breadth_up": 2,
+      "breadth_total": 18,
+      "proxy_etf": {
+        "ticker": "XLK",
+        "name": "科技硬件/光通信",
+        "price": 166.3,
+        "change_pct": -0.62,
+        "high20": 169.67,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.LUMN",
+          "ticker": "LUMN",
+          "name": "Lumen Technologies",
+          "price": 5.12,
+          "change_pct": 1.59,
+          "turnover_m": 50.8
+        },
+        {
+          "code": "US.NOK",
+          "ticker": "NOK",
+          "name": "诺基亚",
+          "price": 8.24,
+          "change_pct": 0.12,
+          "turnover_m": 229.3
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.AVGO",
+          "ticker": "AVGO",
+          "name": "博通",
+          "price": 397.98,
+          "change_pct": -1.52,
+          "turnover_m": 5314.0
+        },
+        {
+          "code": "US.MRVL",
+          "ticker": "MRVL",
+          "name": "迈威尔科技",
+          "price": 159.62,
+          "change_pct": -1.41,
+          "turnover_m": 1842.2
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.CIEN",
+          "ticker": "CIEN",
+          "name": "Ciena",
+          "price": 264.99,
+          "change_pct": -0.5,
+          "turnover_m": 467.4
+        },
+        {
+          "code": "US.APH",
+          "ticker": "APH",
+          "name": "安费诺",
+          "price": 78.38,
+          "change_pct": -0.78,
+          "turnover_m": 545.1
+        }
+      ]
+    },
+    {
+      "concept": "云计算服务商",
+      "group": "AI软件与安全",
+      "plate_code": "US.LIST2540",
+      "change_pct": -0.78,
+      "r20": 9.71,
+      "rs20": 8.93,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 339.8,
+      "breadth_up": 4,
+      "breadth_total": 18,
+      "proxy_etf": {
+        "ticker": "SKYY",
+        "name": "云基建",
+        "price": 162.48,
+        "change_pct": 0.36,
+        "high20": 163.83,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.IREN",
+          "ticker": "IREN",
+          "name": "IREN Ltd",
+          "price": 14.12,
+          "change_pct": 1.07,
+          "turnover_m": 959.7
+        },
+        {
+          "code": "US.IBM",
+          "ticker": "IBM",
+          "name": "IBM Corp",
+          "price": 284.51,
+          "change_pct": 0.97,
+          "turnover_m": 714.9
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.GOOGL",
+          "ticker": "GOOGL",
+          "name": "谷歌-A",
+          "price": 285.55,
+          "change_pct": -1.59,
+          "turnover_m": 6584.9
+        },
+        {
+          "code": "US.META",
+          "ticker": "META",
+          "name": "Meta Platforms",
+          "price": 722.07,
+          "change_pct": -0.97,
+          "turnover_m": 5576.2
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.NOW",
+          "ticker": "NOW",
+          "name": "ServiceNow",
+          "price": 80.25,
+          "change_pct": 0.79,
+          "turnover_m": 1002.6
+        },
+        {
+          "code": "US.CRM",
+          "ticker": "CRM",
+          "name": "赛富时",
+          "price": 156.29,
+          "change_pct": 0.17,
+          "turnover_m": 931.4
+        },
+        {
+          "code": "US.AMZN",
+          "ticker": "AMZN",
+          "name": "亚马逊",
+          "price": 273.99,
+          "change_pct": -0.02,
+          "turnover_m": 5137.5
+        }
+      ]
+    },
+    {
+      "concept": "AI应用软件股",
+      "group": "AI软件与安全",
+      "plate_code": "US.LIST23492",
+      "change_pct": 0.48,
+      "r20": 5.98,
+      "rs20": 5.2,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 156.8,
+      "breadth_up": 26,
+      "breadth_total": 42,
+      "proxy_etf": {
+        "ticker": "IGV",
+        "name": "软件/SaaS",
+        "price": 104.66,
+        "change_pct": 0.43,
+        "high20": 106.0,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.RBRK",
+          "ticker": "RBRK",
+          "name": "Rubrik",
+          "price": 149.42,
+          "change_pct": 3.96,
+          "turnover_m": 559.9
+        },
+        {
+          "code": "US.KVYO",
+          "ticker": "KVYO",
+          "name": "Klaviyo",
+          "price": 19.43,
+          "change_pct": 1.36,
+          "turnover_m": 46.4
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.PLTR",
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "price": 208.53,
+          "change_pct": 0.83,
+          "turnover_m": 2376.9
+        },
+        {
+          "code": "US.APP",
+          "ticker": "APP",
+          "name": "Applovin",
+          "price": 493.94,
+          "change_pct": -1.03,
+          "turnover_m": 1415.2
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.TEAM",
+          "ticker": "TEAM",
+          "name": "Atlassian",
+          "price": 129.16,
+          "change_pct": 1.33,
+          "turnover_m": 147.4
+        },
+        {
+          "code": "US.SHOP",
+          "ticker": "SHOP",
+          "name": "Shopify",
+          "price": 177.28,
+          "change_pct": 1.26,
+          "turnover_m": 900.9
+        },
+        {
+          "code": "US.NET",
+          "ticker": "NET",
+          "name": "Cloudflare",
+          "price": 397.54,
+          "change_pct": 0.94,
+          "turnover_m": 799.2
+        }
+      ]
+    },
+    {
+      "concept": "IDC数据中心",
+      "group": "AI算力与硬件",
+      "plate_code": "US.LIST2521",
+      "change_pct": -1.29,
+      "r20": 9.71,
+      "rs20": 8.93,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 287.8,
+      "breadth_up": 0,
+      "breadth_total": 7,
+      "proxy_etf": {
+        "ticker": "SKYY",
+        "name": "云基建",
+        "price": 162.48,
+        "change_pct": 0.36,
+        "high20": 163.83,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.EQIX",
+          "ticker": "EQIX",
+          "name": "易昆尼克斯",
+          "price": 1072.01,
+          "change_pct": -0.52,
+          "turnover_m": 258.8
+        },
+        {
+          "code": "US.MCHP",
+          "ticker": "MCHP",
+          "name": "微芯科技",
+          "price": 67.37,
+          "change_pct": -0.98,
+          "turnover_m": 446.5
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.NVDA",
+          "ticker": "NVDA",
+          "name": "英伟达",
+          "price": 140.11,
+          "change_pct": -1.23,
+          "turnover_m": 19149.5
+        },
+        {
+          "code": "US.AMD",
+          "ticker": "AMD",
+          "name": "美国超微公司",
+          "price": 476.95,
+          "change_pct": -1.48,
+          "turnover_m": 5220.4
+        }
+      ],
+      "followers": []
     }
   ],
   "jinmei": [
@@ -1567,7 +1870,7 @@
       "ma20": 463.09,
       "above_ma20": true,
       "high20": 513.68,
-      "turnover_m": 2686.8,
+      "turnover_m": 2687.2,
       "rank": 1,
       "is_top3": true,
       "note_tpl": "优·网络安全 PANW｜突破513.68买"
@@ -1609,7 +1912,7 @@
       "ma20": 145.22,
       "above_ma20": true,
       "high20": 159.9,
-      "turnover_m": 13257.2,
+      "turnover_m": 13259.5,
       "rank": 3,
       "is_top3": true,
       "note_tpl": "优·商业航天 SPCX｜突破159.9买"
@@ -1672,7 +1975,7 @@
       "ma20": 383.32,
       "above_ma20": true,
       "high20": 430.5,
-      "turnover_m": 6050.7,
+      "turnover_m": 6051.8,
       "rank": 6,
       "is_top3": false,
       "note_tpl": "电车/机器人 TSLA｜突破430.5买"
@@ -1693,7 +1996,7 @@
       "ma20": 136.51,
       "above_ma20": true,
       "high20": 159.72,
-      "turnover_m": 19141.1,
+      "turnover_m": 19149.5,
       "rank": 7,
       "is_top3": false,
       "note_tpl": "AI芯片 NVDA｜突破159.72买"
@@ -1735,7 +2038,7 @@
       "ma20": 9.37,
       "above_ma20": false,
       "high20": 11.19,
-      "turnover_m": 220.0,
+      "turnover_m": 220.1,
       "rank": 9,
       "is_top3": false,
       "note_tpl": "量子计算 QBTS｜突破11.19买"
@@ -1756,7 +2059,7 @@
       "ma20": 96.15,
       "above_ma20": false,
       "high20": 116.93,
-      "turnover_m": 1023.1,
+      "turnover_m": 1023.6,
       "rank": 10,
       "is_top3": false,
       "note_tpl": "AI云基建 NBIS｜突破116.93买"
@@ -1777,7 +2080,7 @@
       "ma20": 56.92,
       "above_ma20": false,
       "high20": 65.17,
-      "turnover_m": 706.3,
+      "turnover_m": 706.4,
       "rank": 11,
       "is_top3": false,
       "note_tpl": "商业航天 RKLB｜突破65.17买"
@@ -1882,7 +2185,7 @@
       "ma20": 97.78,
       "above_ma20": false,
       "high20": 113.62,
-      "turnover_m": 594.9,
+      "turnover_m": 595.0,
       "rank": 16,
       "is_top3": false,
       "note_tpl": "加密货币 COIN｜突破113.62买"
@@ -2144,7 +2447,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T08:42:45.398697+08:00",
+    "health_at": "2026-12-30T08:49:46.811166+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -2186,7 +2489,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T08:43:23+08:00",
+    "updated_at": "2026-12-30T08:49:51+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
