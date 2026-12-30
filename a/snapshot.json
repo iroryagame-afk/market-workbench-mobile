@@ -1,11 +1,11 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T13:59:24+08:00",
+  "generated_at": "2026-12-30T14:02:01+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 13:56:15",
+    "at": "2026-12-30 14:01:16",
     "p0_count": 3,
     "other_count": 20
   },
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 13:55",
+        "asof": "2026-12-30 14:00",
         "note": null
       },
       "a_activity": {
@@ -112,38 +112,38 @@
     "hot_sectors": [
       {
         "name": "电池",
-        "change_pct": 3.28,
+        "change_pct": 3.22,
         "heat": 96.4,
         "driver": "成交活跃"
       },
       {
         "name": "通用设备",
-        "change_pct": -2.8,
+        "change_pct": -2.86,
         "heat": 94.5,
         "driver": "成交活跃"
       },
       {
         "name": "小金属",
-        "change_pct": 3.1,
+        "change_pct": 3.08,
         "heat": 92.9,
         "driver": "上涨活跃"
       },
       {
         "name": "自动化设备",
-        "change_pct": -2.6,
+        "change_pct": -2.66,
         "heat": 91.9,
         "driver": "成交活跃"
       },
       {
         "name": "白酒Ⅱ",
-        "change_pct": 2.27,
-        "heat": 86.4,
+        "change_pct": 2.32,
+        "heat": 86.0,
         "driver": "上涨活跃"
       },
       {
         "name": "乘用车",
-        "change_pct": 3.79,
-        "heat": 86.3,
+        "change_pct": 3.77,
+        "heat": 85.9,
         "driver": "上涨活跃"
       }
     ],
@@ -920,6 +920,33 @@
   },
   "live_signals": [
     {
+      "stamp": "2026-12-30T14:00:42+08:00",
+      "code": "SZ.002882",
+      "name": "金龙羽",
+      "concepts": [
+        "电网设备",
+        "固态电池"
+      ],
+      "side": "卖点",
+      "source": "Pivot 突破",
+      "price": 21.67,
+      "level": 21.72,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T14:00:35.842791+08:00",
+      "code": "SZ.301260",
+      "name": "",
+      "concepts": [],
+      "side": "买点",
+      "source": "缠论信号",
+      "price": 9.31,
+      "level": 9.26,
+      "raw_status": "filtered",
+      "display_state": "已过滤(未发提醒)"
+    },
+    {
       "stamp": "2026-12-30T13:58:54+08:00",
       "code": "SZ.002268",
       "name": "电科网安",
@@ -1148,21 +1175,6 @@
       "level": 47.83,
       "raw_status": "accepted",
       "display_state": "受理(仅服务回执，非手机送达)"
-    },
-    {
-      "stamp": "2026-12-29T13:34:36+08:00",
-      "code": "SZ.000001",
-      "name": "平安银行",
-      "concepts": [
-        "CIPS概念",
-        "银行概念"
-      ],
-      "side": "买点",
-      "source": "Pivot 突破",
-      "price": 12.05,
-      "level": 12.05,
-      "raw_status": "filtered",
-      "display_state": "已过滤(未发提醒)"
     }
   ],
   "mainline_echelons": {
@@ -1727,7 +1739,7 @@
           {
             "code": "SZ.000066",
             "name": "中国长城",
-            "bucket": "主线捞股"
+            "bucket": "主线回踩"
           },
           {
             "code": "SZ.002298",
@@ -1761,7 +1773,7 @@
           {
             "code": "SZ.000066",
             "name": "中国长城",
-            "bucket": "主线捞股"
+            "bucket": "主线回踩"
           },
           {
             "code": "SZ.002298",
@@ -2544,15 +2556,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 13:58:00",
-      "updated": "2026-12-30T13:58:57+08:00",
+      "asof": "2026-12-30 14:00:00",
+      "updated": "2026-12-30T14:00:58+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 95375.21,
+      "sim_nav": 95366.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -4.62,
+      "sim_return_pct": -4.63,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -4624.79,
+      "sim_floating": -4633.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.5,
       "sim_curve": [
@@ -2583,7 +2595,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 95375.21,
+          "sim_nav": 95366.21,
           "sim_exposure_pct": 91.5
         }
       ],
@@ -2600,12 +2612,12 @@
         },
         {
           "source": "Pivot",
-          "signals": 16,
+          "signals": 17,
           "fills": 5,
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -4624.79,
+          "sim_floating": -4633.79,
           "open_count": 5
         },
         {
@@ -2626,10 +2638,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.85,
-          "market_val": 16425.0,
-          "sim_pnl": -1102.51,
-          "sim_ret_pct": -6.29,
+          "mark_px": 32.83,
+          "market_val": 16415.0,
+          "sim_pnl": -1112.51,
+          "sim_ret_pct": -6.35,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2639,10 +2651,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.83,
-          "market_val": 18543.0,
-          "sim_pnl": -1237.76,
-          "sim_ret_pct": -6.26,
+          "mark_px": 8.82,
+          "market_val": 18522.0,
+          "sim_pnl": -1258.76,
+          "sim_ret_pct": -6.36,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2652,10 +2664,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.06,
-          "market_val": 12918.0,
-          "sim_pnl": -2157.06,
-          "sim_ret_pct": -14.31,
+          "mark_px": 43.08,
+          "market_val": 12924.0,
+          "sim_pnl": -2151.06,
+          "sim_ret_pct": -14.27,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2665,10 +2677,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.85,
-          "market_val": 18960.0,
-          "sim_pnl": -547.49,
-          "sim_ret_pct": -2.81,
+          "mark_px": 11.86,
+          "market_val": 18976.0,
+          "sim_pnl": -531.49,
+          "sim_ret_pct": -2.72,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2688,6 +2700,17 @@
       ],
       "sim_pending": [],
       "sim_trade_log": [
+        {
+          "signal_at": "2026-12-30 14:00:44",
+          "code": "SZ.002882",
+          "name": "SZ.002882",
+          "side": "卖点",
+          "source": "Pivot",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
         {
           "signal_at": "2026-12-30 13:42:08",
           "code": "SH.603232",
@@ -3006,17 +3029,6 @@
           "fill_px": null,
           "lot_units": 0,
           "sim_pnl": null
-        },
-        {
-          "signal_at": "2026-12-25 13:42:25",
-          "code": "SZ.300139",
-          "name": "晓程科技",
-          "side": "Pivot结构失效",
-          "source": "Pivot",
-          "result": "无模拟持仓",
-          "fill_px": null,
-          "lot_units": 0,
-          "sim_pnl": null
         }
       ]
     },
@@ -3024,8 +3036,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 13:59",
-      "updated": "2026-12-30T13:59:23+08:00",
+      "asof": "2026-12-30 14:02",
+      "updated": "2026-12-30T14:02:00+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
