@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T17:01:00+08:00",
+  "generated_at": "2026-12-30T17:01:34+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -224,7 +224,7 @@
           "label": "策略三 · 缠论量价",
           "day": "2026-12-30",
           "state": "partial",
-          "badge": "已更·2只待补日线"
+          "badge": "已更·1只待补日线"
         }
       }
     },
@@ -237,6 +237,42 @@
       "label": "沪指 3583.57 < MA20 3610.25 · 弱市观察控仓"
     },
     "mainline_scoops": [
+      {
+        "code": "SZ.002139",
+        "name": "拓邦股份",
+        "sector": "磷酸铁锂",
+        "concepts": [
+          "磷酸铁锂",
+          "钠离子电池",
+          "超节点"
+        ],
+        "legs": [
+          "主线中军回踩"
+        ],
+        "score": 90.1,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
+          "磷酸铁锂中军 · 近20日+24.2% · 贴近MA10(11.85)",
+          "成交13.6亿 · 次日触发守11.23(含T+1跳空风险) · 弱市观察控仓"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-30",
+        "close_px": 11.95,
+        "defense_px": 11.23,
+        "target_px": null,
+        "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": 2.62,
+        "swing_status": "回踩买区",
+        "defense_note": "次日触发守 MA10 下沿 11.23",
+        "policy_tag": "电车与消费补贴",
+        "vol_state": "wash",
+        "vol_label": "缩量洗盘·涨放跌缩",
+        "vol_note": "涨时量是跌时 1.3倍 · 回调缩量"
+      },
       {
         "code": "SH.600444",
         "name": "国机通用",
@@ -502,7 +538,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 56.0,
+        "score": 60.0,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -517,13 +553,13 @@
         "target_px": 7.09,
         "upside_pct": 10.6,
         "risk_pct": 2.2,
-        "activity_mult": 0.0,
+        "activity_mult": 1.16,
         "swing_status": "回踩买区",
         "defense_note": "守 6.27 结构位",
         "policy_tag": "电车与消费补贴",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-22)",
-        "vol_note": "本地日线仅截至 2026-12-22（未同步至 2026-12-30）"
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.84倍 · 涨/跌量比 0.73倍"
       },
       {
         "code": "SH.688709",
@@ -1893,6 +1929,11 @@
         ],
         "matched_stocks": [
           {
+            "code": "SZ.002139",
+            "name": "拓邦股份",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SH.603906",
             "name": "龙蟠科技",
             "bucket": "低位突破"
@@ -1905,11 +1946,6 @@
           {
             "code": "SH.688709",
             "name": "成都华微",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002176",
-            "name": "江特电机",
             "bucket": "备选池"
           }
         ]
@@ -1927,6 +1963,11 @@
         ],
         "matched_stocks": [
           {
+            "code": "SZ.002139",
+            "name": "拓邦股份",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SH.603906",
             "name": "龙蟠科技",
             "bucket": "低位突破"
@@ -1939,11 +1980,6 @@
           {
             "code": "SH.688709",
             "name": "成都华微",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002176",
-            "name": "江特电机",
             "bucket": "备选池"
           }
         ]
@@ -1961,6 +1997,11 @@
         ],
         "matched_stocks": [
           {
+            "code": "SZ.002139",
+            "name": "拓邦股份",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SH.603906",
             "name": "龙蟠科技",
             "bucket": "低位突破"
@@ -1973,11 +2014,6 @@
           {
             "code": "SH.688709",
             "name": "成都华微",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002176",
-            "name": "江特电机",
             "bucket": "备选池"
           }
         ]
@@ -1994,6 +2030,11 @@
           "新能源车链"
         ],
         "matched_stocks": [
+          {
+            "code": "SZ.002139",
+            "name": "拓邦股份",
+            "bucket": "主线回踩"
+          },
           {
             "code": "SH.600444",
             "name": "国机通用",
@@ -3350,8 +3391,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 17:00",
-      "updated": "2026-12-30T17:00:59+08:00",
+      "asof": "2026-12-30 17:01",
+      "updated": "2026-12-30T17:01:33+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
