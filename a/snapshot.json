@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T16:39:12+08:00",
+  "generated_at": "2026-12-30T16:41:49+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -1845,7 +1845,7 @@
     "tail_latest": null
   },
   "policy_catalysts": {
-    "published": "2026-12-30T16:33:17+08:00",
+    "published": "2026-12-30T16:39:30+08:00",
     "count": 9,
     "items": [
       {
@@ -2107,8 +2107,26 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T16:33:17+08:00",
+    "global_news_published": "2026-12-30T16:39:30+08:00",
     "global_news": [
+      {
+        "topic": "杭萧钢构肯尼亚丹格特炼化项目",
+        "headline": "杭萧钢构肯尼亚丹格特炼化项目｜北京时间12月30日公告列表 16:18:46，采集 16:25:23，文件落款12月31日",
+        "detail": "老客户新增项目；2016年尼日利亚项目已回款，9月2日披露的尼日利亚扩建项目已收约4988万美元预付款",
+        "step": "DEP签约145040380美元待双保函及预付",
+        "time": "2026-12-30T16:18:46+08:00",
+        "major": true,
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833384108_1.pdf"
+      },
+      {
+        "topic": "安徽省内天然气管输调价",
+        "headline": "安徽省内天然气管输调价｜北京时间12月30日公告列表 15:32:49，采集 15:35:12，文件落款12月31日",
+        "detail": "政策落地；皖天然气收到省发改委通知，2027年1月1日起按距离分两档，低于70公里每方0.136元，70公里及以上0.17元",
+        "step": "皖发改685号20270101年利润总额预计减少7400万元",
+        "time": "2026-12-30T15:32:49+08:00",
+        "major": true,
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833379649_1.pdf"
+      },
       {
         "topic": "Rigetti印度量子计算机验收线索",
         "headline": "Rigetti印度量子计算机验收线索：本地所见报道 2026-12-29 21:00:00+08:00，采集 2026-12-29 21:10:12+08:00",
@@ -2198,24 +2216,6 @@
         "time": "2026-12-30T13:33:11+08:00",
         "major": false,
         "url": "https://finance.eastmoney.com/a/202612303967865934.html"
-      },
-      {
-        "topic": "韩国Naver Financial与Dunamu换股并购",
-        "headline": "韩国Naver Financial与Dunamu换股并购：快讯 2026-12-30 11:00:28+08:00，采集 2026-12-30 11:05:58+08:00",
-        "detail": "全球重大资讯监控｜北京时间 2026年12月30日13时 韩国否决约110亿美元的Naver Financial与Dunamu换股并购；原计划将Upbit交易平台与Naver支付业务纳入同一集团的路径受阻",
-        "step": "韩国公平交易委员会禁止换股合并",
-        "time": "2026-12-30T11:00:28+08:00",
-        "major": true,
-        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795998&pWiseMinistry=ministryNews&repCode=C00001&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"
-      },
-      {
-        "topic": "三星生物制剂劳资谈判",
-        "headline": "三星生物制剂劳资谈判：快讯 2026-12-30 13:11:00+08:00，采集 2026-12-30 13:11:17+08:00",
-        "detail": "5月罢工后，据报道工会通过临时加薪方案；若交付恢复，国内代工转单预期减弱，未核实具体订单",
-        "step": "工会通过临时薪资方案报道",
-        "time": "2026-12-30T13:11:00+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunq1434293.d.html"
       }
     ]
   },
@@ -3236,8 +3236,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 16:39",
-      "updated": "2026-12-30T16:39:11+08:00",
+      "asof": "2026-12-30 16:41",
+      "updated": "2026-12-30T16:41:48+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
