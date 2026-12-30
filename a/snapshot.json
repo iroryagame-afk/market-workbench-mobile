@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T23:58:14+08:00",
-  "trade_date": "2026-12-30",
+  "generated_at": "2026-12-31T00:02:28+08:00",
+  "trade_date": "2026-12-31",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 23:55:21",
-    "p0_count": 11,
-    "other_count": 62
+    "at": "2026-12-31 00:00:29",
+    "p0_count": 9,
+    "other_count": 46
   },
   "market_temp": {
     "status": "ok",
@@ -199,16 +199,16 @@
       ]
     },
     "pool_freshness": {
-      "session_mode": "next_day",
+      "session_mode": "today",
       "target_trade_day": "2026-12-31",
       "target_day_short": "31日",
       "expected_close_day": "2026-12-30",
       "close_day_short": "30日",
-      "headline": "31日操作参考 · 适用 2026-12-31（基于 12-30 收盘）",
+      "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "23:58",
-      "next_update": "12-31 09:40 早盘刷新",
+      "updated_hm": "00:02",
+      "next_update": "09:40 早盘刷新",
       "strategies": {
         "scoop": {
           "label": "策略一 · 主线回踩",
@@ -254,7 +254,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(锂电与新能源链)：天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计2",
+          "政策/新闻催化(锂电与新能源链)：宁德时代在深圳投资成立科技公司 含AI业务：企查查APP显示，近日，时代骐骥",
           "龙头 中国海诚(日内首封前排) 封板带动 · 未封板 +4.79%",
           "成交 4.6 亿 · 拒绝追高尾巴 · 弱市观察控仓"
         ],
@@ -968,15 +968,15 @@
         "policy_catalysts": [
           {
             "theme": "锂电与新能源链",
-            "headline": "天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计225万吨及另购六氟磷酸锂",
-            "time": "2026-12-28T17:59:04+08:00",
-            "url": "https://pdf.dfcfw.com/pdf/H2_AN202612281833225254_1.pdf"
-          },
-          {
-            "theme": "锂电与新能源链",
             "headline": "宁德时代在深圳投资成立科技公司 含AI业务：企查查APP显示，近日，时代骐骥瑞驰一号（深圳）科技有限公司成立，经营范围包含：电动汽车充电基础设施",
             "time": "2026-12-30T10:17:55+08:00",
             "url": "https://finance.eastmoney.com/a/202612303967784791.html"
+          },
+          {
+            "theme": "锂电与新能源链",
+            "headline": "宁德时代市值重回万亿 成交额A股第一：30日，A股锂电池板块爆发，宁德时代大涨，市值重回万亿元。截至发稿，成交额约86.76亿元，为A股第一。",
+            "time": "2026-12-30T13:08:59+08:00",
+            "url": "https://finance.eastmoney.com/a/202612303967853947.html"
           }
         ]
       },
@@ -1162,15 +1162,15 @@
         "policy_catalysts": [
           {
             "theme": "锂电与新能源链",
-            "headline": "天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计225万吨及另购六氟磷酸锂",
-            "time": "2026-12-28T17:59:04+08:00",
-            "url": "https://pdf.dfcfw.com/pdf/H2_AN202612281833225254_1.pdf"
-          },
-          {
-            "theme": "锂电与新能源链",
             "headline": "宁德时代在深圳投资成立科技公司 含AI业务：企查查APP显示，近日，时代骐骥瑞驰一号（深圳）科技有限公司成立，经营范围包含：电动汽车充电基础设施",
             "time": "2026-12-30T10:17:55+08:00",
             "url": "https://finance.eastmoney.com/a/202612303967784791.html"
+          },
+          {
+            "theme": "锂电与新能源链",
+            "headline": "宁德时代市值重回万亿 成交额A股第一：30日，A股锂电池板块爆发，宁德时代大涨，市值重回万亿元。截至发稿，成交额约86.76亿元，为A股第一。",
+            "time": "2026-12-30T13:08:59+08:00",
+            "url": "https://finance.eastmoney.com/a/202612303967853947.html"
           }
         ]
       },
@@ -1943,35 +1943,6 @@
         ]
       },
       {
-        "theme": "锂电与新能源链",
-        "polarity": "bullish",
-        "headline": "天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计225万吨及另购六氟磷酸锂",
-        "time": "2026-12-28T17:59:04+08:00",
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612281833225254_1.pdf",
-        "sectors": [
-          "固态电池",
-          "磷酸铁锂",
-          "新能源车链"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.002139",
-            "name": "拓邦股份",
-            "bucket": "主线回踩"
-          },
-          {
-            "code": "SH.600444",
-            "name": "国机通用",
-            "bucket": "主线回踩"
-          },
-          {
-            "code": "SH.603906",
-            "name": "龙蟠科技",
-            "bucket": "主线龙头"
-          }
-        ]
-      },
-      {
         "theme": "AI算力与国产芯片",
         "polarity": "bullish",
         "headline": "华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张；华为将集中资源投入AI工厂及算力基础设施",
@@ -2045,6 +2016,40 @@
         "headline": "华为：昇腾950系列产品已开始规模化服务互联网及大模型企业",
         "time": "2026-12-30T10:07:54+08:00",
         "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqek9365804.d.html",
+        "sectors": [
+          "AI算力",
+          "半导体芯片",
+          "通信设备"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SZ.300720",
+            "name": "海川智能",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SZ.002436",
+            "name": "兴森科技",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SZ.300308",
+            "name": "中际旭创",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.688709",
+            "name": "成都华微",
+            "bucket": "备选池"
+          }
+        ]
+      },
+      {
+        "theme": "AI算力与国产芯片",
+        "polarity": "bullish",
+        "headline": "华为预计2026年销售收入将突破1万亿元人民币，创历史新高",
+        "time": "2026-12-30T10:08:06+08:00",
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqeq0839269.d.html",
         "sectors": [
           "AI算力",
           "半导体芯片",
@@ -3320,8 +3325,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 23:58",
-      "updated": "2026-12-30T23:58:14+08:00",
+      "asof": "2026-12-31 00:02",
+      "updated": "2026-12-31T00:02:27+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
@@ -3341,12 +3346,28 @@
           "day": "2026-12-30",
           "sim_nav": 100000.0,
           "sim_exposure_pct": 0.0
+        },
+        {
+          "day": "2026-12-31",
+          "sim_nav": 100000.0,
+          "sim_exposure_pct": 0.0
         }
       ],
       "sim_strategies": [],
       "sim_open_items": [],
       "sim_pending": [],
       "sim_trade_log": [
+        {
+          "signal_at": "2026-12-31 15:00",
+          "code": "SH.000001",
+          "name": "上证指数大盘开关",
+          "side": "风控暂停",
+          "source": "大盘>MA20门控",
+          "result": "暂停开新仓(沪指 3583.57 < MA20 3610.25)",
+          "fill_px": 3583.57,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
         {
           "signal_at": "2026-12-30 15:00",
           "code": "SH.000001",
