@@ -142,21 +142,28 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .temp-cold { background: var(--dn-bg); color: var(--dn); }
 
 .g-disc { grid-template-columns: minmax(0, 1fr) 72px 86px 74px; gap: 10px; }
+.g-day { grid-template-columns: minmax(0, 1fr) 82px 58px 134px; gap: 8px; }
 .g-etf { grid-template-columns: minmax(0, 1fr) 68px 84px 72px 68px; gap: 8px; }
 .g-jm { grid-template-columns: minmax(0, 1fr) 64px 86px 64px; gap: 8px; }
 .g-ev { grid-template-columns: minmax(0, 1fr) 70px 84px; gap: 8px; }
 .g-ech { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
 .g-pick-hdr { grid-template-columns: minmax(0, 1fr) 96px 74px; gap: 12px; }
+.day-tab-bar { padding: 10px 20px 8px; border-bottom: 1px solid var(--border-subtle); background: var(--bg-surface); }
+.day-hint { line-height: 1.45; margin-top: 2px; }
+.day-act-cell { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+.ok-txt { color: var(--ok); } .warn-txt { color: var(--warn); }
 .mob-rs { display: none; }
 @media (max-width: 559px) {
-  .col-rs { display: none; }
+  .col-rs, .col-sp { display: none; }
   .mob-rs { display: inline; }
   .panel-head { padding: 13px 16px; }
   .panel-body { padding: 14px 16px; }
   .panel-body.flush-y { padding-top: 6px; padding-bottom: 6px; }
+  .day-tab-bar { padding: 8px 16px; }
   .tbl-hdr { padding: 7px 16px; }
   .tbl-hdr.in-body { margin: 8px -16px 2px; }
   .g-disc { grid-template-columns: minmax(0, 1fr) 64px 78px; gap: 6px; }
+  .g-day { grid-template-columns: minmax(0, 1fr) 74px 112px; gap: 6px; }
   .g-etf { grid-template-columns: minmax(0, 1fr) 60px 76px 58px; gap: 6px; }
   .g-jm { grid-template-columns: minmax(0, 1fr) 56px 76px 56px; gap: 6px; }
   .g-pick-hdr { grid-template-columns: minmax(0, 1fr) 86px 64px; gap: 8px; }
@@ -331,7 +338,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 17:16</span>
+          <span id="hdrUpdated">北京 17:19</span>
         </div>
       </div>
       
@@ -449,6 +456,13 @@ function filterEtfs(tier, btn) {
     r.style.display = (tier === 'all' || r.getAttribute('data-tier') === tier) ? '' : 'none';
   });
 }
+function setDayTab(bucket, btn) {
+  document.querySelectorAll('#daySeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.day-row').forEach(r => {
+    r.style.display = (r.getAttribute('data-dbucket') === bucket) ? '' : 'none';
+  });
+}
 function setTheme(theme) {
   const t = theme === 'dark' ? 'dark' : 'light';
   document.documentElement.setAttribute('data-theme', t);
@@ -496,6 +510,16 @@ function applyLiveTick(tick) {
     const isLive = !isStale && src !== '昨收';
     el.classList.toggle('src-live', isLive);
     el.classList.toggle('src-close', !isLive);
+  });
+  document.querySelectorAll('[data-live-sp]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-sp')];
+    if (q && q.sp !== null && q.sp !== undefined) {
+      const sp = Number(q.sp);
+      el.textContent = sp.toFixed(2) + '%';
+      el.classList.toggle('ok-txt', sp <= 0.35);
+      el.classList.toggle('warn-txt', sp > 0.35);
+      el.classList.remove('muted');
+    }
   });
   const phaseMap = { overnight: '夜盘/昨收', premarket: '盘前/昨收', regular: '盘中实时', afterhours: '盘后/昨收' };
   const sessTxt = isStale ? '偏旧快照' : (phaseMap[tick.phase] || '昨收');
