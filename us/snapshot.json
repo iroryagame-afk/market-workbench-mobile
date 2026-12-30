@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T09:03:15+08:00",
-  "ny_time": "2026-12-29 20:03 ET",
+  "generated_at": "2026-12-30T09:09:00+08:00",
+  "ny_time": "2026-12-29 20:09 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -766,7 +766,7 @@
       "above_ma20": false,
       "high20": 83.47,
       "dist_high20_pct": -9.85,
-      "turnover_m": 1210.0,
+      "turnover_m": 1209.8,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -7.28
@@ -1096,7 +1096,7 @@
       "rs20": 3.04,
       "ma20": 37.95,
       "above_ma20": true,
-      "turnover_yi": 24.8,
+      "turnover_yi": 24.7,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.76
@@ -1128,7 +1128,7 @@
       "rs20": 2.51,
       "ma20": 40.24,
       "above_ma20": true,
-      "turnover_yi": 178.8,
+      "turnover_yi": 178.7,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.65
@@ -1368,7 +1368,7 @@
       "rs20": 1.63,
       "ma20": 127.06,
       "above_ma20": false,
-      "turnover_yi": 221.7,
+      "turnover_yi": 221.6,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -4.06
@@ -1443,19 +1443,19 @@
       "code": "US.LIST20882",
       "name": "英伟达持仓概念",
       "change_pct": -0.26,
-      "turnover_yi": 212.7
+      "turnover_yi": 212.6
     },
     {
       "code": "US.LIST20883",
       "name": "佩洛西持仓",
       "change_pct": -0.62,
-      "turnover_yi": 689.8
+      "turnover_yi": 689.7
     },
     {
       "code": "US.LIST2153",
       "name": "ARK持仓",
       "change_pct": -0.6,
-      "turnover_yi": 1097.0
+      "turnover_yi": 1096.9
     },
     {
       "code": "US.LIST2555",
@@ -1464,7 +1464,395 @@
       "turnover_yi": 52.9
     }
   ],
-  "echelons": [],
+  "echelons": [
+    {
+      "concept": "网络安全概念",
+      "group": "AI软件与安全",
+      "plate_code": "US.LIST2570",
+      "change_pct": 1.78,
+      "r20": 24.49,
+      "rs20": 23.71,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 139.1,
+      "breadth_up": 27,
+      "breadth_total": 28,
+      "proxy_etf": {
+        "ticker": "CIBR",
+        "name": "网络安全",
+        "price": 120.64,
+        "change_pct": 1.35,
+        "high20": 121.42,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.RPD",
+          "ticker": "RPD",
+          "name": "Rapid7",
+          "price": 22.76,
+          "change_pct": 5.71,
+          "turnover_m": 50.2
+        },
+        {
+          "code": "US.S",
+          "ticker": "S",
+          "name": "SentinelOne",
+          "price": 36.58,
+          "change_pct": 5.02,
+          "turnover_m": 368.1
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.CSCO",
+          "ticker": "CSCO",
+          "name": "思科",
+          "price": 134.95,
+          "change_pct": 2.08,
+          "turnover_m": 2836.3
+        },
+        {
+          "code": "US.PANW",
+          "ticker": "PANW",
+          "name": "Palo Alto Networks",
+          "price": 507.71,
+          "change_pct": 1.52,
+          "turnover_m": 2687.8
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.OKTA",
+          "ticker": "OKTA",
+          "name": "Okta",
+          "price": 242.5,
+          "change_pct": 4.99,
+          "turnover_m": 651.2
+        },
+        {
+          "code": "US.AKAM",
+          "ticker": "AKAM",
+          "name": "阿克迈",
+          "price": 122.0,
+          "change_pct": 4.02,
+          "turnover_m": 464.3
+        },
+        {
+          "code": "US.RBRK",
+          "ticker": "RBRK",
+          "name": "Rubrik",
+          "price": 149.42,
+          "change_pct": 3.96,
+          "turnover_m": 559.5
+        }
+      ]
+    },
+    {
+      "concept": "光通信",
+      "group": "AI算力与硬件",
+      "plate_code": "US.LIST23979",
+      "change_pct": -1.48,
+      "r20": 15.89,
+      "rs20": 15.11,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 134.7,
+      "breadth_up": 2,
+      "breadth_total": 18,
+      "proxy_etf": {
+        "ticker": "XLK",
+        "name": "科技硬件/光通信",
+        "price": 166.3,
+        "change_pct": -0.62,
+        "high20": 169.67,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.LUMN",
+          "ticker": "LUMN",
+          "name": "Lumen Technologies",
+          "price": 5.12,
+          "change_pct": 1.59,
+          "turnover_m": 50.8
+        },
+        {
+          "code": "US.NOK",
+          "ticker": "NOK",
+          "name": "诺基亚",
+          "price": 8.24,
+          "change_pct": 0.12,
+          "turnover_m": 229.3
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.AVGO",
+          "ticker": "AVGO",
+          "name": "博通",
+          "price": 397.98,
+          "change_pct": -1.52,
+          "turnover_m": 5321.1
+        },
+        {
+          "code": "US.MRVL",
+          "ticker": "MRVL",
+          "name": "迈威尔科技",
+          "price": 159.62,
+          "change_pct": -1.41,
+          "turnover_m": 1843.2
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.CIEN",
+          "ticker": "CIEN",
+          "name": "Ciena",
+          "price": 264.99,
+          "change_pct": -0.5,
+          "turnover_m": 468.1
+        },
+        {
+          "code": "US.APH",
+          "ticker": "APH",
+          "name": "安费诺",
+          "price": 78.38,
+          "change_pct": -0.78,
+          "turnover_m": 545.1
+        }
+      ]
+    },
+    {
+      "concept": "云计算服务商",
+      "group": "AI软件与安全",
+      "plate_code": "US.LIST2540",
+      "change_pct": -0.78,
+      "r20": 9.71,
+      "rs20": 8.93,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 340.1,
+      "breadth_up": 4,
+      "breadth_total": 18,
+      "proxy_etf": {
+        "ticker": "SKYY",
+        "name": "云基建",
+        "price": 162.48,
+        "change_pct": 0.36,
+        "high20": 163.83,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.IREN",
+          "ticker": "IREN",
+          "name": "IREN Ltd",
+          "price": 14.12,
+          "change_pct": 1.07,
+          "turnover_m": 962.6
+        },
+        {
+          "code": "US.IBM",
+          "ticker": "IBM",
+          "name": "IBM Corp",
+          "price": 284.51,
+          "change_pct": 0.97,
+          "turnover_m": 715.1
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.GOOGL",
+          "ticker": "GOOGL",
+          "name": "谷歌-A",
+          "price": 285.55,
+          "change_pct": -1.59,
+          "turnover_m": 6589.9
+        },
+        {
+          "code": "US.META",
+          "ticker": "META",
+          "name": "Meta Platforms",
+          "price": 722.07,
+          "change_pct": -0.97,
+          "turnover_m": 5580.0
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.NOW",
+          "ticker": "NOW",
+          "name": "ServiceNow",
+          "price": 80.25,
+          "change_pct": 0.79,
+          "turnover_m": 1003.6
+        },
+        {
+          "code": "US.CRM",
+          "ticker": "CRM",
+          "name": "赛富时",
+          "price": 156.29,
+          "change_pct": 0.17,
+          "turnover_m": 932.0
+        },
+        {
+          "code": "US.AMZN",
+          "ticker": "AMZN",
+          "name": "亚马逊",
+          "price": 273.99,
+          "change_pct": -0.02,
+          "turnover_m": 5138.8
+        }
+      ]
+    },
+    {
+      "concept": "AI应用软件股",
+      "group": "AI软件与安全",
+      "plate_code": "US.LIST23492",
+      "change_pct": 0.48,
+      "r20": 5.98,
+      "rs20": 5.2,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 156.9,
+      "breadth_up": 26,
+      "breadth_total": 42,
+      "proxy_etf": {
+        "ticker": "IGV",
+        "name": "软件/SaaS",
+        "price": 104.66,
+        "change_pct": 0.43,
+        "high20": 106.0,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.RBRK",
+          "ticker": "RBRK",
+          "name": "Rubrik",
+          "price": 149.42,
+          "change_pct": 3.96,
+          "turnover_m": 559.5
+        },
+        {
+          "code": "US.KVYO",
+          "ticker": "KVYO",
+          "name": "Klaviyo",
+          "price": 19.43,
+          "change_pct": 1.36,
+          "turnover_m": 46.6
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.PLTR",
+          "ticker": "PLTR",
+          "name": "Palantir",
+          "price": 208.53,
+          "change_pct": 0.83,
+          "turnover_m": 2378.7
+        },
+        {
+          "code": "US.APP",
+          "ticker": "APP",
+          "name": "Applovin",
+          "price": 493.94,
+          "change_pct": -1.03,
+          "turnover_m": 1415.4
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.TEAM",
+          "ticker": "TEAM",
+          "name": "Atlassian",
+          "price": 129.16,
+          "change_pct": 1.33,
+          "turnover_m": 147.2
+        },
+        {
+          "code": "US.SHOP",
+          "ticker": "SHOP",
+          "name": "Shopify",
+          "price": 177.28,
+          "change_pct": 1.26,
+          "turnover_m": 900.9
+        },
+        {
+          "code": "US.NET",
+          "ticker": "NET",
+          "name": "Cloudflare",
+          "price": 397.54,
+          "change_pct": 0.94,
+          "turnover_m": 798.9
+        }
+      ]
+    },
+    {
+      "concept": "IDC数据中心",
+      "group": "AI算力与硬件",
+      "plate_code": "US.LIST2521",
+      "change_pct": -1.29,
+      "r20": 9.71,
+      "rs20": 8.93,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 288.1,
+      "breadth_up": 0,
+      "breadth_total": 7,
+      "proxy_etf": {
+        "ticker": "SKYY",
+        "name": "云基建",
+        "price": 162.48,
+        "change_pct": 0.36,
+        "high20": 163.83,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.EQIX",
+          "ticker": "EQIX",
+          "name": "易昆尼克斯",
+          "price": 1072.01,
+          "change_pct": -0.52,
+          "turnover_m": 258.8
+        },
+        {
+          "code": "US.MCHP",
+          "ticker": "MCHP",
+          "name": "微芯科技",
+          "price": 67.37,
+          "change_pct": -0.98,
+          "turnover_m": 446.5
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.NVDA",
+          "ticker": "NVDA",
+          "name": "英伟达",
+          "price": 140.11,
+          "change_pct": -1.23,
+          "turnover_m": 19174.1
+        },
+        {
+          "code": "US.AMD",
+          "ticker": "AMD",
+          "name": "美国超微公司",
+          "price": 476.95,
+          "change_pct": -1.48,
+          "turnover_m": 5225.6
+        }
+      ],
+      "followers": []
+    }
+  ],
   "jinmei": [
     {
       "code": "US.PANW",
@@ -1482,7 +1870,7 @@
       "ma20": 463.09,
       "above_ma20": true,
       "high20": 513.68,
-      "turnover_m": 2688.0,
+      "turnover_m": 2687.8,
       "rank": 1,
       "is_top3": true,
       "note_tpl": "优·网络安全 PANW｜突破513.68买"
@@ -1524,7 +1912,7 @@
       "ma20": 145.22,
       "above_ma20": true,
       "high20": 159.9,
-      "turnover_m": 13291.5,
+      "turnover_m": 13279.3,
       "rank": 3,
       "is_top3": true,
       "note_tpl": "优·商业航天 SPCX｜突破159.9买"
@@ -1587,7 +1975,7 @@
       "ma20": 383.32,
       "above_ma20": true,
       "high20": 430.5,
-      "turnover_m": 6057.1,
+      "turnover_m": 6055.9,
       "rank": 6,
       "is_top3": false,
       "note_tpl": "电车/机器人 TSLA｜突破430.5买"
@@ -1629,7 +2017,7 @@
       "ma20": 87.86,
       "above_ma20": true,
       "high20": 93.03,
-      "turnover_m": 292.6,
+      "turnover_m": 292.5,
       "rank": 8,
       "is_top3": false,
       "note_tpl": "中概互联 PDD｜突破93.03买"
@@ -1650,7 +2038,7 @@
       "ma20": 9.37,
       "above_ma20": false,
       "high20": 11.19,
-      "turnover_m": 220.4,
+      "turnover_m": 220.2,
       "rank": 9,
       "is_top3": false,
       "note_tpl": "量子计算 QBTS｜突破11.19买"
@@ -1692,7 +2080,7 @@
       "ma20": 56.92,
       "above_ma20": false,
       "high20": 65.17,
-      "turnover_m": 708.1,
+      "turnover_m": 707.6,
       "rank": 11,
       "is_top3": false,
       "note_tpl": "商业航天 RKLB｜突破65.17买"
@@ -1839,21 +2227,21 @@
       "ma20": null,
       "above_ma20": null,
       "high20": null,
-      "turnover_m": 229.4,
+      "turnover_m": 229.3,
       "rank": 18,
       "is_top3": false,
       "note_tpl": "航空 UAL"
     }
   ],
   "active_discovery": {
-    "scanned_total": 185,
-    "matched_total": 29,
+    "scanned_total": 215,
+    "matched_total": 46,
     "counts": {
-      "ma21_pullback": 5,
-      "vcp_tight": 21,
-      "pead_drift": 4,
-      "mainline_breakout": 9,
-      "resonance": 9
+      "ma21_pullback": 6,
+      "vcp_tight": 25,
+      "pead_drift": 8,
+      "mainline_breakout": 25,
+      "resonance": 16
     },
     "backtest_ref": {
       "ma21_pullback": "3.2年回测: 胜率44.2% · PF 1.68 · 5槽+121.6% · MaxDD 12.1%",
@@ -1863,11 +2251,51 @@
     },
     "picks": [
       {
-        "ticker": "NET",
-        "name": "NET",
+        "ticker": "TENB",
+        "name": "Tenable Holdings",
         "is_etf": false,
         "in_jinmei": false,
-        "sector_name": "网络安全",
+        "sector_name": "网络安全概念",
+        "sector_etf": "CIBR",
+        "sector_tier": "strong",
+        "price": 59.51,
+        "change_pct": 2.67,
+        "ma21": 53.66,
+        "ma50": 48.06,
+        "rs20": 25.27,
+        "high20": 58.72,
+        "turnover_m": 195.1,
+        "primary_strategy": "VCP缩量突破",
+        "primary_key": "vcp_tight",
+        "strategies": [
+          "VCP缩量突破",
+          "PEAD财报/催化漂移",
+          "主线双强突破"
+        ],
+        "strategy_keys": [
+          "vcp_tight",
+          "pead_drift",
+          "mainline_breakout"
+        ],
+        "resonance": true,
+        "status_tag": "已站上平台",
+        "entry_px": 58.72,
+        "stop_px": 53.2,
+        "reason": "趋势多头，近5日振幅收窄至7.9%(前段15.1%)且缩量锁筹，平台高点58.72",
+        "all_reasons": [
+          "[VCP缩量突破] 趋势多头，近5日振幅收窄至7.9%(前段15.1%)且缩量锁筹，平台高点58.72",
+          "[PEAD财报/催化漂移] 12-18放2.8倍量大涨+7.8%，此后死守缺口低点54.71，上破58.72延续主升",
+          "[主线双强突破] 主线强板块(网络安全概念) + 自身跑赢SPY +25.3%，距20日高58.72仅+1.3%"
+        ],
+        "note_tpl": "优·网络安全概念 TENB｜破58.72买",
+        "score": 171.6
+      },
+      {
+        "ticker": "NET",
+        "name": "Cloudflare",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "网络安全概念",
         "sector_etf": "CIBR",
         "sector_tier": "strong",
         "price": 397.54,
@@ -1897,47 +2325,84 @@
         "all_reasons": [
           "[VCP缩量突破] 趋势多头，近5日振幅收窄至6.4%(前段22.7%)且缩量锁筹，平台高点400.31",
           "[PEAD财报/催化漂移] 12-15放2.2倍量大涨+10.3%，此后死守缺口低点313.37，上破403.26延续主升",
-          "[主线双强突破] 主线强板块(网络安全) + 自身跑赢SPY +19.1%，距20日高403.26仅-1.4%"
+          "[主线双强突破] 主线强板块(网络安全概念) + 自身跑赢SPY +19.1%，距20日高403.26仅-1.4%"
         ],
-        "note_tpl": "优·网络安全 NET｜破400.31买",
+        "note_tpl": "优·网络安全概念 NET｜破400.31买",
         "score": 165.5
       },
       {
-        "ticker": "PANW",
-        "name": "PANW",
+        "ticker": "S",
+        "name": "SentinelOne",
         "is_etf": false,
-        "in_jinmei": true,
-        "sector_name": "网络安全",
+        "in_jinmei": false,
+        "sector_name": "网络安全概念",
         "sector_etf": "CIBR",
         "sector_tier": "strong",
-        "price": 507.71,
-        "change_pct": 1.52,
-        "ma21": 460.27,
-        "ma50": 395.67,
-        "rs20": 24.9,
-        "high20": 513.68,
-        "turnover_m": 3595.3,
-        "primary_strategy": "VCP缩量突破",
-        "primary_key": "vcp_tight",
+        "price": 36.58,
+        "change_pct": 5.02,
+        "ma21": 31.15,
+        "ma50": 26.61,
+        "rs20": 43.86,
+        "high20": 35.07,
+        "turnover_m": 436.9,
+        "primary_strategy": "PEAD财报/催化漂移",
+        "primary_key": "pead_drift",
         "strategies": [
-          "VCP缩量突破",
+          "PEAD财报/催化漂移",
           "主线双强突破"
         ],
         "strategy_keys": [
-          "vcp_tight",
+          "pead_drift",
           "mainline_breakout"
         ],
         "resonance": true,
-        "status_tag": "已站上平台",
-        "entry_px": 506.91,
-        "stop_px": 472.1,
-        "reason": "趋势多头，近5日振幅收窄至6.8%(前段17.0%)且缩量锁筹，平台高点506.91",
+        "status_tag": "突破延续",
+        "entry_px": 35.07,
+        "stop_px": 28.36,
+        "reason": "12-04放3.7倍量大涨+20.0%，此后死守缺口低点28.65，上破35.07延续主升",
         "all_reasons": [
-          "[VCP缩量突破] 趋势多头，近5日振幅收窄至6.8%(前段17.0%)且缩量锁筹，平台高点506.91",
-          "[主线双强突破] 主线强板块(网络安全) + 自身跑赢SPY +24.9%，距20日高513.68仅-1.2%"
+          "[PEAD财报/催化漂移] 12-04放3.7倍量大涨+20.0%，此后死守缺口低点28.65，上破35.07延续主升",
+          "[主线双强突破] 主线强板块(网络安全概念) + 自身跑赢SPY +43.9%，距20日高35.07仅+4.3%"
         ],
-        "note_tpl": "优·网络安全 PANW｜破506.91买",
-        "score": 146.4
+        "note_tpl": "优·网络安全概念 S｜破35.07买",
+        "score": 153.0
+      },
+      {
+        "ticker": "RPD",
+        "name": "Rapid7",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "网络安全概念",
+        "sector_etf": "CIBR",
+        "sector_tier": "strong",
+        "price": 22.76,
+        "change_pct": 5.71,
+        "ma21": 18.67,
+        "ma50": 16.59,
+        "rs20": 32.55,
+        "high20": 21.95,
+        "turnover_m": 50.2,
+        "primary_strategy": "PEAD财报/催化漂移",
+        "primary_key": "pead_drift",
+        "strategies": [
+          "PEAD财报/催化漂移",
+          "主线双强突破"
+        ],
+        "strategy_keys": [
+          "pead_drift",
+          "mainline_breakout"
+        ],
+        "resonance": true,
+        "status_tag": "突破延续",
+        "entry_px": 21.95,
+        "stop_px": 19.05,
+        "reason": "12-18放5.7倍量大涨+7.4%，此后死守缺口低点19.24，上破21.95延续主升",
+        "all_reasons": [
+          "[PEAD财报/催化漂移] 12-18放5.7倍量大涨+7.4%，此后死守缺口低点19.24，上破21.95延续主升",
+          "[主线双强突破] 主线强板块(网络安全概念) + 自身跑赢SPY +32.5%，距20日高21.95仅+3.7%"
+        ],
+        "note_tpl": "优·网络安全概念 RPD｜破21.95买",
+        "score": 149.3
       },
       {
         "ticker": "CIBR",
@@ -2199,106 +2664,38 @@
         "score": 131.7
       },
       {
-        "ticker": "FTNT",
-        "name": "FTNT",
+        "ticker": "LDOS",
+        "name": "Leidos",
         "is_etf": false,
         "in_jinmei": false,
-        "sector_name": "网络安全",
+        "sector_name": "网络安全概念",
         "sector_etf": "CIBR",
         "sector_tier": "strong",
-        "price": 208.01,
-        "change_pct": 2.57,
-        "ma21": 178.16,
-        "ma50": 157.16,
-        "rs20": 43.25,
-        "high20": 209.69,
-        "turnover_m": 1150.7,
-        "primary_strategy": "主线双强突破",
-        "primary_key": "mainline_breakout",
+        "price": 139.73,
+        "change_pct": 0.89,
+        "ma21": 137.71,
+        "ma50": 134.77,
+        "rs20": 5.25,
+        "high20": 145.99,
+        "turnover_m": 180.2,
+        "primary_strategy": "回踩21日线低吸",
+        "primary_key": "ma21_pullback",
         "strategies": [
-          "主线双强突破"
+          "回踩21日线低吸"
         ],
         "strategy_keys": [
-          "mainline_breakout"
+          "ma21_pullback"
         ],
         "resonance": false,
-        "status_tag": "临近20日突破",
-        "entry_px": 209.69,
-        "stop_px": 193.45,
-        "reason": "主线强板块(网络安全) + 自身跑赢SPY +43.2%，距20日高209.69仅-0.8%",
+        "status_tag": "已到买区",
+        "entry_px": 139.73,
+        "stop_px": 129.45,
+        "reason": "多头排列(MA21>MA50>MA200)且跑赢SPY +5.2%，缩量(0.4x)回踩MA21(137.71，偏离+1.5%)",
         "all_reasons": [
-          "[主线双强突破] 主线强板块(网络安全) + 自身跑赢SPY +43.2%，距20日高209.69仅-0.8%"
+          "[回踩21日线低吸] 多头排列(MA21>MA50>MA200)且跑赢SPY +5.2%，缩量(0.4x)回踩MA21(137.71，偏离+1.5%)"
         ],
-        "note_tpl": "优·网络安全 FTNT｜破209.69买",
-        "score": 116.0
-      },
-      {
-        "ticker": "CRWD",
-        "name": "CRWD",
-        "is_etf": false,
-        "in_jinmei": true,
-        "sector_name": "网络安全",
-        "sector_etf": "CIBR",
-        "sector_tier": "strong",
-        "price": 263.13,
-        "change_pct": 1.48,
-        "ma21": 247.65,
-        "ma50": 239.99,
-        "rs20": 11.08,
-        "high20": 278.37,
-        "turnover_m": 2610.5,
-        "primary_strategy": "VCP缩量突破",
-        "primary_key": "vcp_tight",
-        "strategies": [
-          "VCP缩量突破"
-        ],
-        "strategy_keys": [
-          "vcp_tight"
-        ],
-        "resonance": false,
-        "status_tag": "已站上平台",
-        "entry_px": 262.8,
-        "stop_px": 245.91,
-        "reason": "趋势多头，近5日振幅收窄至6.6%(前段18.2%)且缩量锁筹，平台高点262.80",
-        "all_reasons": [
-          "[VCP缩量突破] 趋势多头，近5日振幅收窄至6.6%(前段18.2%)且缩量锁筹，平台高点262.80"
-        ],
-        "note_tpl": "优·网络安全 CRWD｜破262.8买",
-        "score": 114.5
-      },
-      {
-        "ticker": "ZS",
-        "name": "ZS",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "网络安全",
-        "sector_etf": "CIBR",
-        "sector_tier": "strong",
-        "price": 293.71,
-        "change_pct": 1.33,
-        "ma21": 276.02,
-        "ma50": 243.27,
-        "rs20": 11.99,
-        "high20": 309.58,
-        "turnover_m": 606.5,
-        "primary_strategy": "VCP缩量突破",
-        "primary_key": "vcp_tight",
-        "strategies": [
-          "VCP缩量突破"
-        ],
-        "strategy_keys": [
-          "vcp_tight"
-        ],
-        "resonance": false,
-        "status_tag": "缩量蓄势待破",
-        "entry_px": 293.87,
-        "stop_px": 275.18,
-        "reason": "趋势多头，近5日振幅收窄至6.4%(前段18.0%)且缩量锁筹，平台高点293.87",
-        "all_reasons": [
-          "[VCP缩量突破] 趋势多头，近5日振幅收窄至6.4%(前段18.0%)且缩量锁筹，平台高点293.87"
-        ],
-        "note_tpl": "优·网络安全 ZS｜破293.87买",
-        "score": 112.0
+        "note_tpl": "优·网络安全概念 LDOS｜破139.73买",
+        "score": 120.6
       },
       {
         "ticker": "APP",
@@ -2367,6 +2764,40 @@
         ],
         "note_tpl": "美股核心池 ZETA｜破36.76买",
         "score": 109.1
+      },
+      {
+        "ticker": "AVGO",
+        "name": "博通",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "光通信",
+        "sector_etf": "XLK",
+        "sector_tier": "strong",
+        "price": 397.98,
+        "change_pct": -1.52,
+        "ma21": 357.06,
+        "ma50": 340.15,
+        "rs20": 22.17,
+        "high20": 405.65,
+        "turnover_m": 11666.4,
+        "primary_strategy": "主线双强突破",
+        "primary_key": "mainline_breakout",
+        "strategies": [
+          "主线双强突破"
+        ],
+        "strategy_keys": [
+          "mainline_breakout"
+        ],
+        "resonance": false,
+        "status_tag": "临近20日突破",
+        "entry_px": 405.65,
+        "stop_px": 370.12,
+        "reason": "主线强板块(光通信) + 自身跑赢SPY +22.2%，距20日高405.65仅-1.9%",
+        "all_reasons": [
+          "[主线双强突破] 主线强板块(光通信) + 自身跑赢SPY +22.2%，距20日高405.65仅-1.9%"
+        ],
+        "note_tpl": "优·光通信 AVGO｜破405.65买",
+        "score": 107.1
       },
       {
         "ticker": "XLC",
@@ -2596,7 +3027,7 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": 0.61,
+        "avg_change_pct": -0.11,
         "signal": "中性观察",
         "drivers": [
           {
@@ -2608,8 +3039,8 @@
           {
             "code": "HK.09988",
             "name": "阿里巴巴-W",
-            "price": 82.9,
-            "change_pct": 2.47
+            "price": 81.3,
+            "change_pct": 0.49
           },
           {
             "code": "HK.09888",
@@ -2620,8 +3051,8 @@
           {
             "code": "HK.00981",
             "name": "中芯国际",
-            "price": 42.4,
-            "change_pct": 0.66
+            "price": 42.02,
+            "change_pct": -0.24
           }
         ],
         "us_targets": [
@@ -2686,7 +3117,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T09:02:49.408776+08:00",
+    "health_at": "2026-12-30T09:08:50.592715+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -2728,7 +3159,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T09:03:18+08:00",
+    "updated_at": "2026-12-30T09:09:03+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
