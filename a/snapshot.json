@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T14:16:25+08:00",
+  "generated_at": "2026-12-30T14:20:39+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 14:11",
+        "asof": "2026-12-30 14:16",
         "note": null
       },
       "a_activity": {
@@ -112,38 +112,38 @@
     "hot_sectors": [
       {
         "name": "电池",
-        "change_pct": 3.42,
+        "change_pct": 3.29,
         "heat": 96.8,
         "driver": "成交活跃"
       },
       {
         "name": "通用设备",
-        "change_pct": -2.98,
+        "change_pct": -3.05,
         "heat": 95.3,
         "driver": "成交活跃"
       },
       {
         "name": "自动化设备",
-        "change_pct": -2.89,
-        "heat": 93.2,
+        "change_pct": -2.93,
+        "heat": 92.3,
         "driver": "回落活跃"
       },
       {
         "name": "小金属",
-        "change_pct": 2.87,
+        "change_pct": 2.75,
         "heat": 91.2,
         "driver": "上涨活跃"
       },
       {
         "name": "白酒Ⅱ",
-        "change_pct": 2.5,
+        "change_pct": 2.47,
         "heat": 86.8,
         "driver": "上涨活跃"
       },
       {
         "name": "元件",
-        "change_pct": -1.74,
-        "heat": 86.2,
+        "change_pct": -1.79,
+        "heat": 85.7,
         "driver": "成交活跃"
       }
     ],
@@ -207,6 +207,42 @@
       "label": "沪指 3562.50 < MA20 3614.46 · 弱市观察控仓"
     },
     "mainline_scoops": [
+      {
+        "code": "SZ.002368",
+        "name": "太极股份",
+        "sector": "中特估",
+        "concepts": [
+          "中特估",
+          "军工信息化",
+          "华为算力"
+        ],
+        "legs": [
+          "主线中军回踩"
+        ],
+        "score": 98.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
+          "中特估中军 · 近20日+40.9% · 贴近MA10(16.21)",
+          "成交21.7亿 · 守15.88/峰值-8%止盈 · 弱市观察控仓"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-30",
+        "close_px": 17.34,
+        "defense_px": 15.88,
+        "target_px": null,
+        "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": 4.31,
+        "swing_status": "守线持有",
+        "defense_note": "守 MA10 下沿 15.88",
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 4.31倍 · 涨/跌量比 0.56倍"
+      },
       {
         "code": "SZ.000066",
         "name": "中国长城",
@@ -966,6 +1002,18 @@
   },
   "live_signals": [
     {
+      "stamp": "2026-12-30T14:20:14+08:00",
+      "code": "SH.603219",
+      "name": "",
+      "concepts": [],
+      "side": "买点",
+      "source": "Pivot 突破",
+      "price": 11.3,
+      "level": 11.3,
+      "raw_status": "filtered",
+      "display_state": "已过滤(未发提醒)"
+    },
+    {
       "stamp": "2026-12-30T14:00:42+08:00",
       "code": "SZ.002882",
       "name": "金龙羽",
@@ -1206,21 +1254,6 @@
       "level": 7.04,
       "raw_status": "unknown",
       "display_state": "未知"
-    },
-    {
-      "stamp": "2026-12-29T14:12:08.058283+08:00",
-      "code": "SZ.003043",
-      "name": "华亚智能",
-      "concepts": [
-        "半导体设备",
-        "精密金属结构件"
-      ],
-      "side": "卖点",
-      "source": "分时回踩",
-      "price": 47.76,
-      "level": 47.83,
-      "raw_status": "accepted",
-      "display_state": "受理(仅服务回执，非手机送达)"
     }
   ],
   "mainline_echelons": {
@@ -1271,10 +1304,10 @@
             "live_quote": false
           },
           {
-            "code": "SH.600176",
-            "name": "中国巨石",
+            "code": "SZ.000831",
+            "name": "中国稀土",
             "pct": null,
-            "amount_yi": 73.6,
+            "amount_yi": 23.8,
             "boards": null,
             "seal_time": "",
             "role_tag": "容量中军(近期峰值)",
@@ -1282,16 +1315,6 @@
           }
         ],
         "followers": [
-          {
-            "code": "SZ.000831",
-            "name": "中国稀土",
-            "pct": null,
-            "amount_yi": 23.8,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
           {
             "code": "SH.600536",
             "name": "中国软件",
@@ -1360,8 +1383,7 @@
       {
         "sector": "IPv6",
         "aliases": [
-          "VPN",
-          "昨日资金前十"
+          "VPN"
         ],
         "pct_chg": 0.11,
         "limit_up_count": 1,
@@ -1380,16 +1402,6 @@
         ],
         "cores": [
           {
-            "code": "SZ.002384",
-            "name": "东山精密",
-            "pct": null,
-            "amount_yi": 153.8,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          },
-          {
             "code": "SZ.002212",
             "name": "天融信",
             "pct": 7.32,
@@ -1398,9 +1410,7 @@
             "seal_time": "",
             "role_tag": "容量中军·炸板8次",
             "live_quote": true
-          }
-        ],
-        "followers": [
+          },
           {
             "code": "SZ.002268",
             "name": "电科网安",
@@ -1408,9 +1418,11 @@
             "amount_yi": 65.9,
             "boards": null,
             "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
+            "role_tag": "容量中军(近期峰值)",
             "live_quote": false
-          },
+          }
+        ],
+        "followers": [
           {
             "code": "SZ.000938",
             "name": "紫光股份",
@@ -1436,6 +1448,16 @@
             "name": "烽火通信",
             "pct": null,
             "amount_yi": 27.7,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.002396",
+            "name": "星网锐捷",
+            "pct": null,
+            "amount_yi": 26.7,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
@@ -1478,16 +1500,6 @@
         ],
         "cores": [
           {
-            "code": "SZ.002916",
-            "name": "深南电路",
-            "pct": null,
-            "amount_yi": 52.2,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          },
-          {
             "code": "SH.600498",
             "name": "烽火通信",
             "pct": null,
@@ -1496,9 +1508,7 @@
             "seal_time": "",
             "role_tag": "容量中军(近期峰值)",
             "live_quote": false
-          }
-        ],
-        "followers": [
+          },
           {
             "code": "SZ.002368",
             "name": "太极股份",
@@ -1506,9 +1516,11 @@
             "amount_yi": 21.7,
             "boards": null,
             "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
+            "role_tag": "容量中军(近期峰值)",
             "live_quote": false
-          },
+          }
+        ],
+        "followers": [
           {
             "code": "SZ.000032",
             "name": "深桑达Ａ",
@@ -1788,6 +1800,11 @@
             "bucket": "主线回踩"
           },
           {
+            "code": "SZ.002368",
+            "name": "太极股份",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SZ.300720",
             "name": "海川智能",
             "bucket": "备选池"
@@ -1795,11 +1812,6 @@
           {
             "code": "SZ.002436",
             "name": "兴森科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002298",
-            "name": "中电鑫龙",
             "bucket": "备选池"
           }
         ]
@@ -1822,6 +1834,11 @@
             "bucket": "主线回踩"
           },
           {
+            "code": "SZ.002368",
+            "name": "太极股份",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SZ.300720",
             "name": "海川智能",
             "bucket": "备选池"
@@ -1829,11 +1846,6 @@
           {
             "code": "SZ.002436",
             "name": "兴森科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002298",
-            "name": "中电鑫龙",
             "bucket": "备选池"
           }
         ]
@@ -2602,15 +2614,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 14:15:00",
-      "updated": "2026-12-30T14:15:08+08:00",
+      "asof": "2026-12-30 14:19:00",
+      "updated": "2026-12-30T14:19:11+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 95125.21,
+      "sim_nav": 95274.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -4.87,
+      "sim_return_pct": -4.73,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -4874.79,
+      "sim_floating": -4725.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.5,
       "sim_curve": [
@@ -2641,7 +2653,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 95125.21,
+          "sim_nav": 95274.21,
           "sim_exposure_pct": 91.5
         }
       ],
@@ -2663,7 +2675,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -4874.79,
+          "sim_floating": -4725.79,
           "open_count": 5
         },
         {
@@ -2684,10 +2696,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.78,
-          "market_val": 16390.0,
-          "sim_pnl": -1137.51,
-          "sim_ret_pct": -6.49,
+          "mark_px": 32.9,
+          "market_val": 16450.0,
+          "sim_pnl": -1077.51,
+          "sim_ret_pct": -6.15,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2697,10 +2709,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.81,
-          "market_val": 18501.0,
-          "sim_pnl": -1279.76,
-          "sim_ret_pct": -6.47,
+          "mark_px": 8.82,
+          "market_val": 18522.0,
+          "sim_pnl": -1258.76,
+          "sim_ret_pct": -6.36,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2710,10 +2722,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 42.88,
-          "market_val": 12864.0,
-          "sim_pnl": -2211.06,
-          "sim_ret_pct": -14.67,
+          "mark_px": 43.0,
+          "market_val": 12900.0,
+          "sim_pnl": -2175.06,
+          "sim_ret_pct": -14.43,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2723,10 +2735,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.81,
-          "market_val": 18896.0,
-          "sim_pnl": -611.49,
-          "sim_ret_pct": -3.13,
+          "mark_px": 11.83,
+          "market_val": 18928.0,
+          "sim_pnl": -579.49,
+          "sim_ret_pct": -2.97,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3082,8 +3094,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 14:16",
-      "updated": "2026-12-30T14:16:24+08:00",
+      "asof": "2026-12-30 14:20",
+      "updated": "2026-12-30T14:20:38+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
