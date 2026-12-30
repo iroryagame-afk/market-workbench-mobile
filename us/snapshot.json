@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T11:14:04+08:00",
-  "ny_time": "2026-12-29 22:14 ET",
+  "generated_at": "2026-12-30T11:19:50+08:00",
+  "ny_time": "2026-12-29 22:19 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -43,8 +43,8 @@
   ],
   "summary": {
     "etf_total": 42,
-    "etf_strong": 17,
-    "etf_weak": 16,
+    "etf_strong": 18,
+    "etf_weak": 14,
     "concept_total": 34,
     "concept_strong": 17,
     "jinmei_total": 18,
@@ -292,6 +292,26 @@
       "rank_score": 4.67
     },
     {
+      "code": "US.EWG",
+      "ticker": "EWG",
+      "name": "德国市场",
+      "category": "跨境映射",
+      "price": 40.76,
+      "change_pct": -0.39,
+      "r5": 2.0,
+      "r20": 1.34,
+      "rs20": 0.56,
+      "rs5": 1.35,
+      "ma20": 40.15,
+      "above_ma20": true,
+      "high20": 41.28,
+      "dist_high20_pct": -1.26,
+      "turnover_m": 23.3,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "rank_score": 4.6
+    },
+    {
       "code": "US.NLR",
       "ticker": "NLR",
       "name": "核电能源",
@@ -410,6 +430,26 @@
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 3.97
+    },
+    {
+      "code": "US.EWJ",
+      "ticker": "EWJ",
+      "name": "日本市场",
+      "category": "跨境映射",
+      "price": 89.66,
+      "change_pct": 0.18,
+      "r5": 0.25,
+      "r20": 0.1,
+      "rs20": -0.68,
+      "rs5": -0.4,
+      "ma20": 88.85,
+      "above_ma20": true,
+      "high20": 91.54,
+      "dist_high20_pct": -2.05,
+      "turnover_m": 218.5,
+      "tier": "watch",
+      "tier_label": "轮动观察",
+      "rank_score": 3.82
     },
     {
       "code": "US.XLP",
@@ -570,46 +610,6 @@
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 0.79
-    },
-    {
-      "code": "US.EWJ",
-      "ticker": "EWJ",
-      "name": "日本市场",
-      "category": "跨境映射",
-      "price": 89.66,
-      "change_pct": 0.18,
-      "r5": null,
-      "r20": null,
-      "rs20": null,
-      "rs5": null,
-      "ma20": null,
-      "above_ma20": null,
-      "high20": null,
-      "dist_high20_pct": null,
-      "turnover_m": 218.5,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -3.71
-    },
-    {
-      "code": "US.EWG",
-      "ticker": "EWG",
-      "name": "德国市场",
-      "category": "跨境映射",
-      "price": 40.76,
-      "change_pct": -0.39,
-      "r5": null,
-      "r20": null,
-      "rs20": null,
-      "rs5": null,
-      "ma20": null,
-      "above_ma20": null,
-      "high20": null,
-      "dist_high20_pct": null,
-      "turnover_m": 23.3,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -4.05
     },
     {
       "code": "US.VGK",
@@ -2234,7 +2234,7 @@
     }
   ],
   "active_discovery": {
-    "scanned_total": 215,
+    "scanned_total": 217,
     "matched_total": 26,
     "counts": {
       "ma21_pullback": 3,
@@ -2812,13 +2812,13 @@
       },
       {
         "label": "恒生科技",
-        "price": 3551.88,
-        "change_pct": 1.12
+        "price": 3548.0,
+        "change_pct": 1.01
       },
       {
         "label": "上证指数",
-        "price": 3567.2,
-        "change_pct": 0.13
+        "price": 3566.18,
+        "change_pct": 0.1
       },
       {
         "label": "德国DAX(EWG)",
@@ -2846,26 +2846,26 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -2.53,
+        "avg_change_pct": -3.03,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 369.31,
-            "change_pct": -3.4
+            "price": 368.0,
+            "change_pct": -3.75
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 155.97,
-            "change_pct": -3.12
+            "price": 155.25,
+            "change_pct": -3.57
           },
           {
             "code": "SZ.300394",
             "name": "天孚通信",
-            "price": 129.68,
-            "change_pct": -1.08
+            "price": 128.78,
+            "change_pct": -1.77
           }
         ],
         "us_targets": [
@@ -2917,14 +2917,14 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": 0.91,
+        "avg_change_pct": 0.89,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3551.88,
-            "change_pct": 1.12
+            "price": 3548.0,
+            "change_pct": 1.01
           },
           {
             "code": "HK.09988",
@@ -2935,14 +2935,14 @@
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 59.05,
-            "change_pct": 0.25
+            "price": 59.0,
+            "change_pct": 0.17
           },
           {
             "code": "HK.00981",
             "name": "中芯国际",
-            "price": 42.48,
-            "change_pct": 0.85
+            "price": 42.52,
+            "change_pct": 0.95
           }
         ],
         "us_targets": [
@@ -3007,7 +3007,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T11:13:14.228850+08:00",
+    "health_at": "2026-12-30T11:19:15.413519+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -3049,7 +3049,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T11:14:07+08:00",
+    "updated_at": "2026-12-30T11:19:54+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {

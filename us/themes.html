@@ -273,7 +273,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 11:14</span>
+          <span id="hdrUpdated">北京 11:19</span>
         </div>
       </div>
       
@@ -701,9 +701,9 @@ th.num, td.num { text-align: right; }
         <div class="panel-title"><span>40+ 1x 美股 ETF 完整强度榜</span><span class="small muted">一等可交易标的（不含 2x/3x 杠杆损耗 ETF）</span></div>
         <div class="seg-group" id="etfSeg">
           <button type="button" class="seg-btn active" onclick="filterEtfs('all',this)">全部 (42)</button>
-          <button type="button" class="seg-btn" onclick="filterEtfs('strong',this)">主线强 (17)</button>
-          <button type="button" class="seg-btn" onclick="filterEtfs('watch',this)">轮动观察 (9)</button>
-          <button type="button" class="seg-btn" onclick="filterEtfs('weak',this)">弱势回避 (16)</button>
+          <button type="button" class="seg-btn" onclick="filterEtfs('strong',this)">主线强 (18)</button>
+          <button type="button" class="seg-btn" onclick="filterEtfs('watch',this)">轮动观察 (10)</button>
+          <button type="button" class="seg-btn" onclick="filterEtfs('weak',this)">弱势回避 (14)</button>
         </div>
       </div>
       <div class="panel-body table-wrap">
@@ -878,6 +878,20 @@ th.num, td.num { text-align: right; }
           <td class="num tnum">172.47</td>
           <td class="num tnum muted">632.8M</td>
         </tr>
+        <tr class="etf-row" data-tier="strong" data-esearch="ewg 德国市场 跨境映射 主线强板块">
+          <td><button type="button" class="code-btn" data-copy="EWG">EWG</button></td>
+          <td class="fw-600">德国市场</td>
+          <td><span class="chip chip-muted">跨境映射</span></td>
+          <td><span class="chip chip-ok">主线强板块</span></td>
+          <td class="num tnum" data-live-px="EWG">40.76</td>
+          <td class="num tnum dn fw-600" data-live-chg="EWG">-0.39%</td>
+          <td class="num tnum up">+2.00%</td>
+          <td class="num tnum up">+1.34%</td>
+          <td class="num tnum up fw-600">+0.56%</td>
+          <td><span class="chip chip-ok">站上</span></td>
+          <td class="num tnum">41.28</td>
+          <td class="num tnum muted">23.3M</td>
+        </tr>
         <tr class="etf-row" data-tier="strong" data-esearch="nlr 核电能源 细分主线 主线强板块">
           <td><button type="button" class="code-btn" data-copy="NLR">NLR</button></td>
           <td class="fw-600">核电能源</td>
@@ -961,6 +975,20 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">185.79</td>
           <td class="num tnum muted">975.7M</td>
+        </tr>
+        <tr class="etf-row" data-tier="watch" data-esearch="ewj 日本市场 跨境映射 轮动观察">
+          <td><button type="button" class="code-btn" data-copy="EWJ">EWJ</button></td>
+          <td class="fw-600">日本市场</td>
+          <td><span class="chip chip-muted">跨境映射</span></td>
+          <td><span class="chip chip-blue">轮动观察</span></td>
+          <td class="num tnum" data-live-px="EWJ">89.66</td>
+          <td class="num tnum up fw-600" data-live-chg="EWJ">+0.18%</td>
+          <td class="num tnum up">+0.25%</td>
+          <td class="num tnum up">+0.10%</td>
+          <td class="num tnum dn fw-600">-0.68%</td>
+          <td><span class="chip chip-ok">站上</span></td>
+          <td class="num tnum">91.54</td>
+          <td class="num tnum muted">218.5M</td>
         </tr>
         <tr class="etf-row" data-tier="watch" data-esearch="xlp 必需消费 一级行业 轮动观察">
           <td><button type="button" class="code-btn" data-copy="XLP">XLP</button></td>
@@ -1073,34 +1101,6 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">48.21</td>
           <td class="num tnum muted">8.2M</td>
-        </tr>
-        <tr class="etf-row" data-tier="weak" data-esearch="ewj 日本市场 跨境映射 弱势回避">
-          <td><button type="button" class="code-btn" data-copy="EWJ">EWJ</button></td>
-          <td class="fw-600">日本市场</td>
-          <td><span class="chip chip-muted">跨境映射</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="EWJ">89.66</td>
-          <td class="num tnum up fw-600" data-live-chg="EWJ">+0.18%</td>
-          <td class="num tnum neu">—</td>
-          <td class="num tnum neu">—</td>
-          <td class="num tnum neu fw-600">—</td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum">—</td>
-          <td class="num tnum muted">218.5M</td>
-        </tr>
-        <tr class="etf-row" data-tier="weak" data-esearch="ewg 德国市场 跨境映射 弱势回避">
-          <td><button type="button" class="code-btn" data-copy="EWG">EWG</button></td>
-          <td class="fw-600">德国市场</td>
-          <td><span class="chip chip-muted">跨境映射</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="EWG">40.76</td>
-          <td class="num tnum dn fw-600" data-live-chg="EWG">-0.39%</td>
-          <td class="num tnum neu">—</td>
-          <td class="num tnum neu">—</td>
-          <td class="num tnum neu fw-600">—</td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum">—</td>
-          <td class="num tnum muted">23.3M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="vgk 欧洲市场 跨境映射 弱势回避">
           <td><button type="button" class="code-btn" data-copy="VGK">VGK</button></td>
