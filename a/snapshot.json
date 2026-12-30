@@ -1,11 +1,11 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T17:20:02+08:00",
+  "generated_at": "2026-12-30T17:22:11+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 17:17:00",
+    "at": "2026-12-30 17:22:00",
     "p0_count": 2,
     "other_count": 20
   },
@@ -205,7 +205,7 @@
       "headline": "次日操作参考 · 适用 2026-12-31（基于 12-30 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 缠论量价待补日线",
-      "updated_hm": "17:20",
+      "updated_hm": "17:22",
       "next_update": "17:55 龙虎榜定版",
       "strategies": {
         "scoop": {
@@ -3293,8 +3293,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 17:20",
-      "updated": "2026-12-30T17:20:01+08:00",
+      "asof": "2026-12-30 17:22",
+      "updated": "2026-12-30T17:22:10+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
