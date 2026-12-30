@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T13:55:12+08:00",
+  "generated_at": "2026-12-30T13:56:00+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 13:50",
+        "asof": "2026-12-30 13:55",
         "note": null
       },
       "a_activity": {
@@ -112,39 +112,39 @@
     "hot_sectors": [
       {
         "name": "电池",
-        "change_pct": 3.19,
+        "change_pct": 3.28,
         "heat": 96.4,
         "driver": "成交活跃"
       },
       {
         "name": "通用设备",
-        "change_pct": -2.96,
-        "heat": 95.3,
+        "change_pct": -2.8,
+        "heat": 94.5,
         "driver": "成交活跃"
       },
       {
         "name": "小金属",
-        "change_pct": 2.81,
-        "heat": 92.5,
+        "change_pct": 3.1,
+        "heat": 92.9,
         "driver": "上涨活跃"
       },
       {
         "name": "自动化设备",
-        "change_pct": -2.75,
-        "heat": 92.3,
-        "driver": "回落活跃"
-      },
-      {
-        "name": "通信设备",
-        "change_pct": -1.67,
-        "heat": 87.4,
+        "change_pct": -2.6,
+        "heat": 91.9,
         "driver": "成交活跃"
       },
       {
-        "name": "光学光电子",
-        "change_pct": -2.05,
-        "heat": 86.7,
-        "driver": "成交活跃"
+        "name": "白酒Ⅱ",
+        "change_pct": 2.27,
+        "heat": 86.4,
+        "driver": "上涨活跃"
+      },
+      {
+        "name": "乘用车",
+        "change_pct": 3.79,
+        "heat": 86.3,
+        "driver": "上涨活跃"
       }
     ],
     "strong_retention": {
@@ -3010,7 +3010,7 @@
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
       "asof": "2026-12-30 13:55",
-      "updated": "2026-12-30T13:55:10+08:00",
+      "updated": "2026-12-30T13:55:59+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
