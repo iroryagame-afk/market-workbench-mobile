@@ -122,6 +122,40 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .chip-subrow { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 4px; }
 .disc-mini-row .chip-subrow { margin-top: 0; }
 .chip-subrow .chip, .chip-subrow .tag-accent { font-size: 11px; padding: 1px 6px; line-height: 1.45; }
+
+.tbl-hdr { display: grid; align-items: center; padding: 7px 20px; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); font-size: 11px; font-weight: 600; color: var(--text-muted); letter-spacing: 0.02em; white-space: nowrap; }
+.tbl-hdr.in-body { margin: 8px -20px 2px; border-top: 1px solid var(--border-subtle); }
+.tbl-hdr .num, .grid-row .num { text-align: right; }
+.grid-row { display: grid; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border-subtle); font-size: var(--text-sm); }
+.grid-row:last-child { border-bottom: none; }
+.cell-main { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.cell-top { display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+.chg-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; line-height: 1.2; }
+.chg-inline { display: inline-flex; align-items: center; gap: 4px; }
+.src-pill { display: inline-flex; align-items: center; font-size: 10px; font-weight: 600; padding: 1px 5px; border-radius: 4px; line-height: 1.25; white-space: nowrap; }
+.src-close { background: var(--bg-elevated); color: var(--text-muted); border: 1px solid var(--border-subtle); }
+.src-live { background: var(--blue-bg); color: var(--blue); border: 1px solid color-mix(in srgb, var(--blue) 22%, transparent); }
+
+.g-disc { grid-template-columns: minmax(0, 1fr) 72px 86px 74px; gap: 10px; }
+.g-etf { grid-template-columns: minmax(0, 1fr) 68px 84px 72px 68px; gap: 8px; }
+.g-jm { grid-template-columns: minmax(0, 1fr) 64px 86px 64px; gap: 8px; }
+.g-ev { grid-template-columns: minmax(0, 1fr) 70px 84px; gap: 8px; }
+.g-ech { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.g-pick-hdr { grid-template-columns: minmax(0, 1fr) 104px 74px; gap: 12px; }
+.mob-rs { display: none; }
+@media (max-width: 559px) {
+  .col-rs { display: none; }
+  .mob-rs { display: inline; }
+  .g-disc { grid-template-columns: minmax(0, 1fr) 64px 78px; gap: 6px; }
+  .g-etf { grid-template-columns: minmax(0, 1fr) 60px 76px 58px; gap: 6px; }
+  .g-jm { grid-template-columns: minmax(0, 1fr) 56px 76px 56px; gap: 6px; }
+  .g-pick-hdr { grid-template-columns: minmax(0, 1fr) 92px 64px; gap: 8px; }
+  .tbl-hdr { padding: 7px 16px; }
+}
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
 .dual-split { display: grid; grid-template-columns: 1fr; }
 .dual-cell { padding: 16px 20px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid var(--border-subtle); }
 .dual-cell:last-child { border-bottom: none; }
@@ -165,7 +199,8 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .t-name { font-size: var(--text-base); font-weight: 600; }
 .row-sub { font-size: var(--text-xs); margin-top: 3px; }
 .swing-plan { font-size: var(--text-xs); color: var(--text-secondary); margin-top: 5px; }
-.ticker-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.ticker-right { display: grid; grid-template-columns: 104px 74px; gap: 12px; align-items: center; flex-shrink: 0; }
+@media (max-width: 559px) { .ticker-right { grid-template-columns: 92px 64px; gap: 8px; } }
 .row-metric { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
 .score-num { font-size: var(--text-base); font-weight: 600; }
 .pool-section-lbl { font-size: var(--text-xs); font-weight: 600; color: var(--text-muted); margin: 14px 0 4px; display: flex; justify-content: space-between; align-items: center; }
@@ -287,7 +322,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 17:07</span>
+          <span id="hdrUpdated">北京 17:12</span>
         </div>
       </div>
       
@@ -301,8 +336,8 @@ th.num, td.num { text-align: right; }
           <div class="panel-body">
             <div class="ev-clock-box"><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>24小时：北京时间22:30常规开盘，重点核对SK海力士采购原件。31日03:00美联储会议纪要若强化紧缩预期，高估值科技股承压。</span></div><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>7天：追踪设备交付期及电池交易条款。1月6日Cal-Maine及Conagra财报分别关注蛋价与食品销量。</span></div></div>
             <div class="ev-empty-formal"><span class="chip chip-muted">正式候选：暂无</span><span class="small muted">未获原件确认或净收益未量化，宁缺毋滥，不推买点</span></div>
-            <div class="ev-sec-lbl">观察线索（仅跟踪，未升正式买点）</div><div class="ev-lead-row"><div class="ev-lead-top"><div class="flat-left"><span class="fw-600">ASML</span><span class="small muted">阿斯麦</span><span class="chip chip-blue">待核验观察</span></div><div class="flat-right tnum"><span data-live-px="ASML">1375.28</span><span class="dn fw-600" data-live-chg="ASML">-1.91%</span></div></div><div class="small muted ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-lead-top"><div class="flat-left"><span class="fw-600">AVGO</span><span class="small muted">博通</span><span class="chip chip-blue">待核验观察</span></div><div class="flat-right tnum"><span data-live-px="AVGO">397.98</span><span class="dn fw-600" data-live-chg="AVGO">-1.52%</span></div></div><div class="small muted ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-lead-top"><div class="flat-left"><span class="fw-600">STLA</span><span class="small muted">Stellantis NV</span><span class="chip chip-blue">待核验观察</span></div><div class="flat-right tnum"><span data-live-px="STLA">3.10</span><span class="neu fw-600" data-live-chg="STLA">0.00%</span></div></div><div class="small muted ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-lead-top"><div class="flat-left"><span class="fw-600">RGTI</span><span class="small muted">Rigetti Computing</span><span class="chip chip-blue">待核验观察</span></div><div class="flat-right tnum"><span data-live-px="RGTI">10.56</span><span class="up fw-600" data-live-chg="RGTI">+3.23%</span></div></div><div class="small muted ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div><div class="ev-lead-row"><div class="ev-lead-top"><div class="flat-left"><span class="fw-600">MRNA</span><span class="small muted">Moderna</span><span class="chip chip-blue">待核验观察</span></div><div class="flat-right tnum"><span data-live-px="MRNA">251.00</span><span class="up fw-600" data-live-chg="MRNA">+6.89%</span></div></div><div class="small muted ev-lead-desc">莫德纳专利案降低额外付款风险，MRNA常规盘已涨6.89%，盘后基本持平。权利方称仍未终局</div></div><div class="ev-lead-row"><div class="ev-lead-top"><div class="flat-left"><span class="fw-600">TAYD</span><span class="small muted">Taylor Devices</span><span class="chip chip-blue">待核验观察</span></div><div class="flat-right tnum"><span data-live-px="TAYD">60.44</span><span class="up fw-600" data-live-chg="TAYD">+2.96%</span></div></div><div class="small muted ev-lead-desc">TAYD日历与另一来源分别预估EPS 0.88和0.92美元，后者估营收1400万美元。时点、口径和公司指引未确认，重点看上季5520万美元在手订单能否转化</div></div>
-            <div class="ev-sec-lbl">负面风险避雷（自动移出选股池与推送雷达）</div><div class="ev-risk-row"><div class="ev-lead-top"><div class="flat-left"><span class="fw-600">LU</span><span class="chip chip-warn">利空一票否决·已拦截</span></div><div class="flat-right tnum"><span data-live-px="LU">7.23</span><span class="up fw-600" data-live-chg="LU">+0.14%</span></div></div><div class="small muted ev-lead-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-lead-top"><div class="flat-left"><span class="fw-600">AVXL</span><span class="chip chip-warn">利空一票否决·已拦截</span></div><div class="flat-right tnum"><span data-live-px="AVXL">0.71</span><span class="dn fw-600" data-live-chg="AVXL">-3.75%</span></div></div><div class="small muted ev-lead-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>观察线索（仅跟踪，未升正式买点）</span><span class="num">现价</span><span class="num" data-live-session-hdr>涨跌(昨收)</span></div><div class="ev-lead-row"><div class="g-ev"><div class="flat-left"><span class="fw-600">ASML</span><span class="small muted">阿斯麦</span><span class="chip chip-blue">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1375.28</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-1.91%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="small muted ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="g-ev"><div class="flat-left"><span class="fw-600">AVGO</span><span class="small muted">博通</span><span class="chip chip-blue">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">397.98</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-1.52%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="small muted ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="g-ev"><div class="flat-left"><span class="fw-600">STLA</span><span class="small muted">Stellantis NV</span><span class="chip chip-blue">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">3.10</div><div class="chg-stack tnum"><span class="neu fw-600" data-live-chg="STLA">0.00%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="small muted ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="g-ev"><div class="flat-left"><span class="fw-600">RGTI</span><span class="small muted">Rigetti Computing</span><span class="chip chip-blue">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">10.56</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="RGTI">+3.23%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="small muted ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div><div class="ev-lead-row"><div class="g-ev"><div class="flat-left"><span class="fw-600">MRNA</span><span class="small muted">Moderna</span><span class="chip chip-blue">待核验</span></div><div class="num tnum fw-600" data-live-px="MRNA">251.00</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="MRNA">+6.89%</span><span class="src-pill src-close" data-live-src="MRNA">昨收</span></div></div><div class="small muted ev-lead-desc">莫德纳专利案降低额外付款风险，MRNA常规盘已涨6.89%，盘后基本持平。权利方称仍未终局</div></div><div class="ev-lead-row"><div class="g-ev"><div class="flat-left"><span class="fw-600">TAYD</span><span class="small muted">Taylor Devices</span><span class="chip chip-blue">待核验</span></div><div class="num tnum fw-600" data-live-px="TAYD">60.44</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="TAYD">+2.96%</span><span class="src-pill src-close" data-live-src="TAYD">昨收</span></div></div><div class="small muted ev-lead-desc">TAYD日历与另一来源分别预估EPS 0.88和0.92美元，后者估营收1400万美元。时点、口径和公司指引未确认，重点看上季5520万美元在手订单能否转化</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>负面风险避雷（自动移出选股池与推送）</span><span class="num">现价</span><span class="num" data-live-session-hdr>涨跌(昨收)</span></div><div class="ev-risk-row"><div class="g-ev"><div class="flat-left"><span class="fw-600">LU</span><span class="chip chip-warn">利空否决·已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.23</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+0.14%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="small muted ev-lead-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="g-ev"><div class="flat-left"><span class="fw-600">AVXL</span><span class="chip chip-warn">利空否决·已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.71</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVXL">-3.75%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="small muted ev-lead-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
           </div>
         </section>
     <section class="panel" style="margin-bottom:22px">
@@ -326,6 +361,7 @@ th.num, td.num { text-align: right; }
           </div>
           <span class="small muted">高胜率组合(54%–63%+)：量能U/D≥1.1x + 防追高(≤MA21+7%) + 剔除缠论顶背驰 + 浮盈+6%卖一半移保本</span>
         </div>
+        <div class="tbl-hdr in-body g-pick-hdr"><span># · 标的 / 策略标签与交易计划</span><span class="num" data-live-session-hdr>现价 / 涨跌(昨收)</span><span class="num">触发 / 止损</span></div>
         <div class="ticker-list">
         <div class="ticker-row disc-row" data-skeys="ma21_pullback,chan_2buy,vcp_tight" data-res="1" data-dsearch="uup uup 美股核心池 回踩21日线低吸 缠论多头二买 vcp缩量突破 缠论顶背驰预警 ">
           <div class="ticker-main">
@@ -353,11 +389,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="UUP">29.92</span>
-              <span class="small up fw-600" data-live-chg="UUP">+0.47%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="UUP">+0.47%</span><span class="src-pill src-close" data-live-src="UUP">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">29.92</span>
+              <span class="small muted">止 27.74</span>
             </div>
           </div>
         </div>
@@ -387,11 +423,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="CAE">29.60</span>
-              <span class="small up fw-600" data-live-chg="CAE">+0.48%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="CAE">+0.48%</span><span class="src-pill src-close" data-live-src="CAE">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">29.60</span>
+              <span class="small muted">止 27.42</span>
             </div>
           </div>
         </div>
@@ -421,11 +457,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="BRK.B">590.88</span>
-              <span class="small up fw-600" data-live-chg="BRK.B">+0.29%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="BRK.B">+0.29%</span><span class="src-pill src-close" data-live-src="BRK.B">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">591.53</span>
+              <span class="small muted">止 566.18</span>
             </div>
           </div>
         </div>
@@ -455,11 +491,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="ZS">293.71</span>
-              <span class="small up fw-600" data-live-chg="ZS">+1.33%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="ZS">+1.33%</span><span class="src-pill src-close" data-live-src="ZS">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">293.87</span>
+              <span class="small muted">止 275.18</span>
             </div>
           </div>
         </div>
@@ -489,11 +525,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="CRWD">263.13</span>
-              <span class="small up fw-600" data-live-chg="CRWD">+1.48%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="CRWD">+1.48%</span><span class="src-pill src-close" data-live-src="CRWD">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">262.80</span>
+              <span class="small muted">止 245.91</span>
             </div>
           </div>
         </div>
@@ -523,11 +559,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="APP">493.94</span>
-              <span class="small dn fw-600" data-live-chg="APP">-1.03%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="APP">-1.03%</span><span class="src-pill src-close" data-live-src="APP">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">509.68</span>
+              <span class="small muted">止 442.69</span>
             </div>
           </div>
         </div>
@@ -557,11 +593,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="XLC">116.02</span>
-              <span class="small dn fw-600" data-live-chg="XLC">-0.84%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XLC">-0.84%</span><span class="src-pill src-close" data-live-src="XLC">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">118.09</span>
+              <span class="small muted">止 107.90</span>
             </div>
           </div>
         </div>
@@ -591,11 +627,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="CRTO">26.54</span>
-              <span class="small up fw-600" data-live-chg="CRTO">+0.04%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="CRTO">+0.04%</span><span class="src-pill src-close" data-live-src="CRTO">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">26.73</span>
+              <span class="small muted">止 22.05</span>
             </div>
           </div>
         </div>
@@ -625,11 +661,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="XLE">63.11</span>
-              <span class="small up fw-600" data-live-chg="XLE">+1.30%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="XLE">+1.30%</span><span class="src-pill src-close" data-live-src="XLE">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">63.11</span>
+              <span class="small muted">止 59.98</span>
             </div>
           </div>
         </div>
@@ -659,11 +695,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="SHOP">177.28</span>
-              <span class="small up fw-600" data-live-chg="SHOP">+1.26%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="SHOP">+1.26%</span><span class="src-pill src-close" data-live-src="SHOP">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">184.50</span>
+              <span class="small muted">止 145.08</span>
             </div>
           </div>
         </div>
@@ -693,11 +729,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="AMZN">273.99</span>
-              <span class="small dn fw-600" data-live-chg="AMZN">-0.02%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="AMZN">-0.02%</span><span class="src-pill src-close" data-live-src="AMZN">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">触发参考</span>
               <span class="fw-600">275.60</span>
+              <span class="small muted">止 263.02</span>
             </div>
           </div>
         </div></div>
@@ -706,8 +742,9 @@ th.num, td.num { text-align: right; }
     <div class="bento-grid">
       <section class="panel span-6">
         <div class="panel-head">
-          <div class="panel-title"><span>「今美」自选池 · 板块先行重排</span><span class="small muted">点击备注可一键复制</span></div>
+          <div class="panel-title"><span>「今美」自选池 · 板块先行重排</span><span class="small muted">单股标注行情口径 · 点备注复制</span></div>
         </div>
+        <div class="tbl-hdr g-pick-hdr"><span># · 标的 / 板块与备注</span><span class="num" data-live-session-hdr>现价 / 涨跌(昨收)</span><span class="num">20日突破</span></div>
         <div class="panel-body">
           <div class="pool-section-lbl"><span>第一档 · 双强优选（板块强 + 个股站上21日线且跑赢SPY，3 只）</span><span class="chip chip-ok">优先抢槽</span></div>
           <div class="ticker-list">
@@ -732,11 +769,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="PANW">507.71</span>
-              <span class="small up fw-600" data-live-chg="PANW">+1.52%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="PANW">+1.52%</span><span class="src-pill src-close" data-live-src="PANW">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">513.68</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -761,11 +798,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="CRWD">263.13</span>
-              <span class="small up fw-600" data-live-chg="CRWD">+1.48%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="CRWD">+1.48%</span><span class="src-pill src-close" data-live-src="CRWD">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">278.37</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -790,11 +827,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="SPCX">154.50</span>
-              <span class="small up fw-600" data-live-chg="SPCX">+0.02%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="SPCX">+0.02%</span><span class="src-pill src-close" data-live-src="SPCX">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">159.90</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div></div>
@@ -822,11 +859,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="SEDG">20.88</span>
-              <span class="small up fw-600" data-live-chg="SEDG">+0.29%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="SEDG">+0.29%</span><span class="src-pill src-close" data-live-src="SEDG">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">22.58</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -851,11 +888,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="MELI">1493.68</span>
-              <span class="small dn fw-600" data-live-chg="MELI">-1.45%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="MELI">-1.45%</span><span class="src-pill src-close" data-live-src="MELI">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">1559.86</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -880,11 +917,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="NVDA">140.11</span>
-              <span class="small dn fw-600" data-live-chg="NVDA">-1.23%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="NVDA">-1.23%</span><span class="src-pill src-close" data-live-src="NVDA">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">159.72</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div></div>
@@ -912,11 +949,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="PDD">88.15</span>
-              <span class="small dn fw-600" data-live-chg="PDD">-1.33%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="PDD">-1.33%</span><span class="src-pill src-close" data-live-src="PDD">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">93.03</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -941,11 +978,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="UAL">107.88</span>
-              <span class="small dn fw-600" data-live-chg="UAL">-0.20%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="UAL">-0.20%</span><span class="src-pill src-close" data-live-src="UAL">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">114.00</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -970,11 +1007,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="QBTS">8.99</span>
-              <span class="small up fw-600" data-live-chg="QBTS">+3.10%</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="QBTS">+3.10%</span><span class="src-pill src-close" data-live-src="QBTS">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">11.19</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -999,11 +1036,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="NBIS">91.11</span>
-              <span class="small dn fw-600" data-live-chg="NBIS">-2.93%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="NBIS">-2.93%</span><span class="src-pill src-close" data-live-src="NBIS">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">116.93</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -1028,11 +1065,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="RKLB">53.67</span>
-              <span class="small dn fw-600" data-live-chg="RKLB">-0.99%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="RKLB">-0.99%</span><span class="src-pill src-close" data-live-src="RKLB">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">65.17</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -1057,11 +1094,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="VRTX">522.24</span>
-              <span class="small dn fw-600" data-live-chg="VRTX">-0.05%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="VRTX">-0.05%</span><span class="src-pill src-close" data-live-src="VRTX">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">548.42</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -1086,11 +1123,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="Q">108.53</span>
-              <span class="small dn fw-600" data-live-chg="Q">-1.07%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="Q">-1.07%</span><span class="src-pill src-close" data-live-src="Q">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">122.69</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -1115,11 +1152,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="AEM">166.67</span>
-              <span class="small dn fw-600" data-live-chg="AEM">-1.90%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="AEM">-1.90%</span><span class="src-pill src-close" data-live-src="AEM">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">185.53</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -1144,11 +1181,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="FUTU">88.05</span>
-              <span class="small dn fw-600" data-live-chg="FUTU">-0.82%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="FUTU">-0.82%</span><span class="src-pill src-close" data-live-src="FUTU">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">94.95</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -1173,11 +1210,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="TSLA">384.24</span>
-              <span class="small dn fw-600" data-live-chg="TSLA">-0.41%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="TSLA">-0.41%</span><span class="src-pill src-close" data-live-src="TSLA">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">430.50</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -1202,11 +1239,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="COIN">96.40</span>
-              <span class="small dn fw-600" data-live-chg="COIN">-1.71%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="COIN">-1.71%</span><span class="src-pill src-close" data-live-src="COIN">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">113.62</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div>
@@ -1231,11 +1268,11 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="CORZ">11.38</span>
-              <span class="small dn fw-600" data-live-chg="CORZ">-2.90%</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="CORZ">-2.90%</span><span class="src-pill src-close" data-live-src="CORZ">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">20日突破</span>
               <span class="fw-600">13.43</span>
+              <span class="small muted">20日高</span>
             </div>
           </div>
         </div></div>
@@ -1246,6 +1283,7 @@ th.num, td.num { text-align: right; }
         <div class="panel-head">
           <div class="panel-title"><span>主线 1x 美股 ETF 精选（18 只达标）</span><span class="small muted">直接吃主线红利 · 零单股财报雷</span></div>
         </div>
+        <div class="tbl-hdr g-pick-hdr"><span>ETF 标的 / 趋势与备注</span><span class="num" data-live-session-hdr>现价 / 涨跌(昨收)</span><span class="num">突破买点</span></div>
         <div class="panel-body">
           <div class="ticker-list">
         <div class="ticker-row">
@@ -1267,12 +1305,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">120.64</span>
-              <span class="small up fw-600">+1.35%</span>
+              <span class="score-num" data-live-px="CIBR">120.64</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="CIBR">+1.35%</span><span class="src-pill src-close" data-live-src="CIBR">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">121.42</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1295,12 +1333,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">162.48</span>
-              <span class="small up fw-600">+0.36%</span>
+              <span class="score-num" data-live-px="SKYY">162.48</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="SKYY">+0.36%</span><span class="src-pill src-close" data-live-src="SKYY">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">163.83</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1323,12 +1361,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">104.66</span>
-              <span class="small up fw-600">+0.43%</span>
+              <span class="score-num" data-live-px="IGV">104.66</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="IGV">+0.43%</span><span class="src-pill src-close" data-live-src="IGV">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">106.00</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1351,12 +1389,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">116.02</span>
-              <span class="small dn fw-600">-0.84%</span>
+              <span class="score-num" data-live-px="XLC">116.02</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XLC">-0.84%</span><span class="src-pill src-close" data-live-src="XLC">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">118.09</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1379,12 +1417,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">43.35</span>
-              <span class="small up fw-600">+0.98%</span>
+              <span class="score-num" data-live-px="WCLD">43.35</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="WCLD">+0.98%</span><span class="src-pill src-close" data-live-src="WCLD">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">44.36</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1407,12 +1445,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">63.11</span>
-              <span class="small up fw-600">+1.30%</span>
+              <span class="score-num" data-live-px="XLE">63.11</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="XLE">+1.30%</span><span class="src-pill src-close" data-live-src="XLE">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">63.81</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1435,12 +1473,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">75.04</span>
-              <span class="small dn fw-600">-0.64%</span>
+              <span class="score-num" data-live-px="ITA">75.04</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="ITA">-0.64%</span><span class="src-pill src-close" data-live-src="ITA">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">76.12</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1463,12 +1501,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">38.64</span>
-              <span class="small up fw-600">+0.49%</span>
+              <span class="score-num" data-live-px="TAN">38.64</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="TAN">+0.49%</span><span class="src-pill src-close" data-live-src="TAN">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">39.79</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1491,12 +1529,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">44.87</span>
-              <span class="small dn fw-600">-0.69%</span>
+              <span class="score-num" data-live-px="XLRE">44.87</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XLRE">-0.69%</span><span class="src-pill src-close" data-live-src="XLRE">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">45.29</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1519,12 +1557,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">90.10</span>
-              <span class="small dn fw-600">-0.17%</span>
+              <span class="score-num" data-live-px="XME">90.10</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XME">-0.17%</span><span class="src-pill src-close" data-live-src="XME">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">91.94</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1547,12 +1585,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">28.85</span>
-              <span class="small dn fw-600">-0.93%</span>
+              <span class="score-num" data-live-px="ARKX">28.85</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="ARKX">-0.93%</span><span class="src-pill src-close" data-live-src="ARKX">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">30.10</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div>
@@ -1575,12 +1613,12 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num">169.13</span>
-              <span class="small dn fw-600">-0.31%</span>
+              <span class="score-num" data-live-px="XLI">169.13</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XLI">-0.31%</span><span class="src-pill src-close" data-live-src="XLI">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="small muted">突破买点</span>
               <span class="fw-600">172.47</span>
+              <span class="small muted">突破买</span>
             </div>
           </div>
         </div></div>
@@ -1676,6 +1714,21 @@ function applyLiveTick(tick) {
       el.classList.remove('up', 'dn', 'neu');
       el.classList.add(f.cls);
     }
+  });
+  document.querySelectorAll('[data-live-src]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-src')];
+    if (q && q.src) {
+      el.textContent = q.src;
+      const isLive = q.src !== '昨收';
+      el.classList.toggle('src-live', isLive);
+      el.classList.toggle('src-close', !isLive);
+    }
+  });
+  const phaseMap = { overnight: '夜盘/昨收', premarket: '盘前/昨收', regular: '盘中实时', afterhours: '盘后/昨收' };
+  const sessTxt = phaseMap[tick.phase] || '昨收';
+  document.querySelectorAll('[data-live-session-hdr]').forEach(el => {
+    const cur = el.textContent || '';
+    el.textContent = cur.includes('现价 /') ? ('现价 / 涨跌(' + sessTxt + ')') : ('涨跌(' + sessTxt + ')');
   });
   if (tick.global) {
     document.querySelectorAll('[data-live-gpx]').forEach(el => {

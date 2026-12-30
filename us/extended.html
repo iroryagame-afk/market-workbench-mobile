@@ -122,6 +122,40 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .chip-subrow { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 4px; }
 .disc-mini-row .chip-subrow { margin-top: 0; }
 .chip-subrow .chip, .chip-subrow .tag-accent { font-size: 11px; padding: 1px 6px; line-height: 1.45; }
+
+.tbl-hdr { display: grid; align-items: center; padding: 7px 20px; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); font-size: 11px; font-weight: 600; color: var(--text-muted); letter-spacing: 0.02em; white-space: nowrap; }
+.tbl-hdr.in-body { margin: 8px -20px 2px; border-top: 1px solid var(--border-subtle); }
+.tbl-hdr .num, .grid-row .num { text-align: right; }
+.grid-row { display: grid; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border-subtle); font-size: var(--text-sm); }
+.grid-row:last-child { border-bottom: none; }
+.cell-main { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.cell-top { display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+.chg-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; line-height: 1.2; }
+.chg-inline { display: inline-flex; align-items: center; gap: 4px; }
+.src-pill { display: inline-flex; align-items: center; font-size: 10px; font-weight: 600; padding: 1px 5px; border-radius: 4px; line-height: 1.25; white-space: nowrap; }
+.src-close { background: var(--bg-elevated); color: var(--text-muted); border: 1px solid var(--border-subtle); }
+.src-live { background: var(--blue-bg); color: var(--blue); border: 1px solid color-mix(in srgb, var(--blue) 22%, transparent); }
+
+.g-disc { grid-template-columns: minmax(0, 1fr) 72px 86px 74px; gap: 10px; }
+.g-etf { grid-template-columns: minmax(0, 1fr) 68px 84px 72px 68px; gap: 8px; }
+.g-jm { grid-template-columns: minmax(0, 1fr) 64px 86px 64px; gap: 8px; }
+.g-ev { grid-template-columns: minmax(0, 1fr) 70px 84px; gap: 8px; }
+.g-ech { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.g-pick-hdr { grid-template-columns: minmax(0, 1fr) 104px 74px; gap: 12px; }
+.mob-rs { display: none; }
+@media (max-width: 559px) {
+  .col-rs { display: none; }
+  .mob-rs { display: inline; }
+  .g-disc { grid-template-columns: minmax(0, 1fr) 64px 78px; gap: 6px; }
+  .g-etf { grid-template-columns: minmax(0, 1fr) 60px 76px 58px; gap: 6px; }
+  .g-jm { grid-template-columns: minmax(0, 1fr) 56px 76px 56px; gap: 6px; }
+  .g-pick-hdr { grid-template-columns: minmax(0, 1fr) 92px 64px; gap: 8px; }
+  .tbl-hdr { padding: 7px 16px; }
+}
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
 .dual-split { display: grid; grid-template-columns: 1fr; }
 .dual-cell { padding: 16px 20px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid var(--border-subtle); }
 .dual-cell:last-child { border-bottom: none; }
@@ -165,7 +199,8 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .t-name { font-size: var(--text-base); font-weight: 600; }
 .row-sub { font-size: var(--text-xs); margin-top: 3px; }
 .swing-plan { font-size: var(--text-xs); color: var(--text-secondary); margin-top: 5px; }
-.ticker-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.ticker-right { display: grid; grid-template-columns: 104px 74px; gap: 12px; align-items: center; flex-shrink: 0; }
+@media (max-width: 559px) { .ticker-right { grid-template-columns: 92px 64px; gap: 8px; } }
 .row-metric { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
 .score-num { font-size: var(--text-base); font-weight: 600; }
 .pool-section-lbl { font-size: var(--text-xs); font-weight: 600; color: var(--text-muted); margin: 14px 0 4px; display: flex; justify-content: space-between; align-items: center; }
@@ -287,7 +322,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 17:07</span>
+          <span id="hdrUpdated">北京 17:12</span>
         </div>
       </div>
       
@@ -450,6 +485,21 @@ function applyLiveTick(tick) {
       el.classList.remove('up', 'dn', 'neu');
       el.classList.add(f.cls);
     }
+  });
+  document.querySelectorAll('[data-live-src]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-src')];
+    if (q && q.src) {
+      el.textContent = q.src;
+      const isLive = q.src !== '昨收';
+      el.classList.toggle('src-live', isLive);
+      el.classList.toggle('src-close', !isLive);
+    }
+  });
+  const phaseMap = { overnight: '夜盘/昨收', premarket: '盘前/昨收', regular: '盘中实时', afterhours: '盘后/昨收' };
+  const sessTxt = phaseMap[tick.phase] || '昨收';
+  document.querySelectorAll('[data-live-session-hdr]').forEach(el => {
+    const cur = el.textContent || '';
+    el.textContent = cur.includes('现价 /') ? ('现价 / 涨跌(' + sessTxt + ')') : ('涨跌(' + sessTxt + ')');
   });
   if (tick.global) {
     document.querySelectorAll('[data-live-gpx]').forEach(el => {

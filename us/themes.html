@@ -122,6 +122,40 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .chip-subrow { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 4px; }
 .disc-mini-row .chip-subrow { margin-top: 0; }
 .chip-subrow .chip, .chip-subrow .tag-accent { font-size: 11px; padding: 1px 6px; line-height: 1.45; }
+
+.tbl-hdr { display: grid; align-items: center; padding: 7px 20px; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); font-size: 11px; font-weight: 600; color: var(--text-muted); letter-spacing: 0.02em; white-space: nowrap; }
+.tbl-hdr.in-body { margin: 8px -20px 2px; border-top: 1px solid var(--border-subtle); }
+.tbl-hdr .num, .grid-row .num { text-align: right; }
+.grid-row { display: grid; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border-subtle); font-size: var(--text-sm); }
+.grid-row:last-child { border-bottom: none; }
+.cell-main { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.cell-top { display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+.chg-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; line-height: 1.2; }
+.chg-inline { display: inline-flex; align-items: center; gap: 4px; }
+.src-pill { display: inline-flex; align-items: center; font-size: 10px; font-weight: 600; padding: 1px 5px; border-radius: 4px; line-height: 1.25; white-space: nowrap; }
+.src-close { background: var(--bg-elevated); color: var(--text-muted); border: 1px solid var(--border-subtle); }
+.src-live { background: var(--blue-bg); color: var(--blue); border: 1px solid color-mix(in srgb, var(--blue) 22%, transparent); }
+
+.g-disc { grid-template-columns: minmax(0, 1fr) 72px 86px 74px; gap: 10px; }
+.g-etf { grid-template-columns: minmax(0, 1fr) 68px 84px 72px 68px; gap: 8px; }
+.g-jm { grid-template-columns: minmax(0, 1fr) 64px 86px 64px; gap: 8px; }
+.g-ev { grid-template-columns: minmax(0, 1fr) 70px 84px; gap: 8px; }
+.g-ech { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.g-pick-hdr { grid-template-columns: minmax(0, 1fr) 104px 74px; gap: 12px; }
+.mob-rs { display: none; }
+@media (max-width: 559px) {
+  .col-rs { display: none; }
+  .mob-rs { display: inline; }
+  .g-disc { grid-template-columns: minmax(0, 1fr) 64px 78px; gap: 6px; }
+  .g-etf { grid-template-columns: minmax(0, 1fr) 60px 76px 58px; gap: 6px; }
+  .g-jm { grid-template-columns: minmax(0, 1fr) 56px 76px 56px; gap: 6px; }
+  .g-pick-hdr { grid-template-columns: minmax(0, 1fr) 92px 64px; gap: 8px; }
+  .tbl-hdr { padding: 7px 16px; }
+}
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
 .dual-split { display: grid; grid-template-columns: 1fr; }
 .dual-cell { padding: 16px 20px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid var(--border-subtle); }
 .dual-cell:last-child { border-bottom: none; }
@@ -165,7 +199,8 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .t-name { font-size: var(--text-base); font-weight: 600; }
 .row-sub { font-size: var(--text-xs); margin-top: 3px; }
 .swing-plan { font-size: var(--text-xs); color: var(--text-secondary); margin-top: 5px; }
-.ticker-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.ticker-right { display: grid; grid-template-columns: 104px 74px; gap: 12px; align-items: center; flex-shrink: 0; }
+@media (max-width: 559px) { .ticker-right { grid-template-columns: 92px 64px; gap: 8px; } }
 .row-metric { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
 .score-num { font-size: var(--text-base); font-weight: 600; }
 .pool-section-lbl { font-size: var(--text-xs); font-weight: 600; color: var(--text-muted); margin: 14px 0 4px; display: flex; justify-content: space-between; align-items: center; }
@@ -287,7 +322,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 17:07</span>
+          <span id="hdrUpdated">北京 17:12</span>
         </div>
       </div>
       
@@ -312,7 +347,7 @@ th.num, td.num { text-align: right; }
       </div>
       <div class="panel-body table-wrap">
         <table>
-          <thead><tr><th>代码</th><th>板块 / 主题</th><th>分类</th><th>分级</th><th class="num">现价</th><th class="num">今日</th><th class="num">5日</th><th class="num">20日</th><th class="num">相对SPY(20日)</th><th>MA20</th><th class="num">20日突破位</th><th class="num">成交额</th></tr></thead>
+          <thead><tr><th>代码</th><th>板块 / 主题</th><th>分类</th><th>分级</th><th class="num">现价</th><th class="num" data-live-session-hdr>涨跌(昨收)</th><th class="num">5日</th><th class="num">20日</th><th class="num">相对SPY(20日)</th><th>MA20</th><th class="num">20日突破位</th><th class="num">成交额</th></tr></thead>
           <tbody>
         <tr class="etf-row" data-tier="strong" data-esearch="cibr 网络安全 细分主线 主线强板块">
           <td><button type="button" class="code-btn" data-copy="CIBR">CIBR</button></td>
@@ -320,7 +355,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="CIBR">120.64</td>
-          <td class="num tnum up fw-600" data-live-chg="CIBR">+1.35%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="CIBR">+1.35%</span> <span class="src-pill src-close" data-live-src="CIBR">昨收</span></td>
           <td class="num tnum up">+2.24%</td>
           <td class="num tnum up">+19.28%</td>
           <td class="num tnum up fw-600">+18.50%</td>
@@ -334,7 +369,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="SKYY">162.48</td>
-          <td class="num tnum up fw-600" data-live-chg="SKYY">+0.36%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="SKYY">+0.36%</span> <span class="src-pill src-close" data-live-src="SKYY">昨收</span></td>
           <td class="num tnum up">+0.61%</td>
           <td class="num tnum up">+9.71%</td>
           <td class="num tnum up fw-600">+8.93%</td>
@@ -348,7 +383,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="IGV">104.66</td>
-          <td class="num tnum up fw-600" data-live-chg="IGV">+0.43%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="IGV">+0.43%</span> <span class="src-pill src-close" data-live-src="IGV">昨收</span></td>
           <td class="num tnum up">+0.05%</td>
           <td class="num tnum up">+5.98%</td>
           <td class="num tnum up fw-600">+5.20%</td>
@@ -362,7 +397,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="XLC">116.02</td>
-          <td class="num tnum dn fw-600" data-live-chg="XLC">-0.84%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLC">-0.84%</span> <span class="src-pill src-close" data-live-src="XLC">昨收</span></td>
           <td class="num tnum up">+0.69%</td>
           <td class="num tnum up">+6.53%</td>
           <td class="num tnum up fw-600">+5.75%</td>
@@ -376,7 +411,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="WCLD">43.35</td>
-          <td class="num tnum up fw-600" data-live-chg="WCLD">+0.98%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="WCLD">+0.98%</span> <span class="src-pill src-close" data-live-src="WCLD">昨收</span></td>
           <td class="num tnum up">+1.45%</td>
           <td class="num tnum up">+3.91%</td>
           <td class="num tnum up fw-600">+3.13%</td>
@@ -390,7 +425,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="XLE">63.11</td>
-          <td class="num tnum up fw-600" data-live-chg="XLE">+1.30%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="XLE">+1.30%</span> <span class="src-pill src-close" data-live-src="XLE">昨收</span></td>
           <td class="num tnum up">+4.23%</td>
           <td class="num tnum up">+2.11%</td>
           <td class="num tnum up fw-600">+1.33%</td>
@@ -404,7 +439,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="ITA">75.04</td>
-          <td class="num tnum dn fw-600" data-live-chg="ITA">-0.64%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="ITA">-0.64%</span> <span class="src-pill src-close" data-live-src="ITA">昨收</span></td>
           <td class="num tnum up">+0.50%</td>
           <td class="num tnum up">+5.55%</td>
           <td class="num tnum up fw-600">+4.77%</td>
@@ -418,7 +453,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="TAN">38.64</td>
-          <td class="num tnum up fw-600" data-live-chg="TAN">+0.49%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="TAN">+0.49%</span> <span class="src-pill src-close" data-live-src="TAN">昨收</span></td>
           <td class="num tnum dn">-0.13%</td>
           <td class="num tnum up">+3.82%</td>
           <td class="num tnum up fw-600">+3.04%</td>
@@ -432,7 +467,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="XLRE">44.87</td>
-          <td class="num tnum dn fw-600" data-live-chg="XLRE">-0.69%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLRE">-0.69%</span> <span class="src-pill src-close" data-live-src="XLRE">昨收</span></td>
           <td class="num tnum up">+2.12%</td>
           <td class="num tnum up">+3.70%</td>
           <td class="num tnum up fw-600">+2.92%</td>
@@ -446,7 +481,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="XME">90.10</td>
-          <td class="num tnum dn fw-600" data-live-chg="XME">-0.17%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XME">-0.17%</span> <span class="src-pill src-close" data-live-src="XME">昨收</span></td>
           <td class="num tnum up">+3.42%</td>
           <td class="num tnum up">+1.42%</td>
           <td class="num tnum up fw-600">+0.64%</td>
@@ -460,7 +495,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="ARKX">28.85</td>
-          <td class="num tnum dn fw-600" data-live-chg="ARKX">-0.93%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="ARKX">-0.93%</span> <span class="src-pill src-close" data-live-src="ARKX">昨收</span></td>
           <td class="num tnum dn">-3.01%</td>
           <td class="num tnum up">+4.45%</td>
           <td class="num tnum up fw-600">+3.67%</td>
@@ -474,7 +509,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="XLI">169.13</td>
-          <td class="num tnum dn fw-600" data-live-chg="XLI">-0.31%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLI">-0.31%</span> <span class="src-pill src-close" data-live-src="XLI">昨收</span></td>
           <td class="num tnum up">+1.43%</td>
           <td class="num tnum up">+1.64%</td>
           <td class="num tnum up fw-600">+0.86%</td>
@@ -488,7 +523,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="EWG">40.76</td>
-          <td class="num tnum dn fw-600" data-live-chg="EWG">-0.39%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="EWG">-0.39%</span> <span class="src-pill src-close" data-live-src="EWG">昨收</span></td>
           <td class="num tnum up">+2.00%</td>
           <td class="num tnum up">+1.34%</td>
           <td class="num tnum up fw-600">+0.56%</td>
@@ -502,7 +537,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="NLR">84.10</td>
-          <td class="num tnum dn fw-600" data-live-chg="NLR">-1.05%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="NLR">-1.05%</span> <span class="src-pill src-close" data-live-src="NLR">昨收</span></td>
           <td class="num tnum up">+0.39%</td>
           <td class="num tnum up">+2.60%</td>
           <td class="num tnum up fw-600">+1.82%</td>
@@ -516,7 +551,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="XLK">166.30</td>
-          <td class="num tnum dn fw-600" data-live-chg="XLK">-0.62%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLK">-0.62%</span> <span class="src-pill src-close" data-live-src="XLK">昨收</span></td>
           <td class="num tnum dn">-1.36%</td>
           <td class="num tnum up">+2.91%</td>
           <td class="num tnum up fw-600">+2.13%</td>
@@ -530,7 +565,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="XLU">43.59</td>
-          <td class="num tnum dn fw-600" data-live-chg="XLU">-0.09%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLU">-0.09%</span> <span class="src-pill src-close" data-live-src="XLU">昨收</span></td>
           <td class="num tnum up">+1.75%</td>
           <td class="num tnum up">+0.89%</td>
           <td class="num tnum up fw-600">+0.11%</td>
@@ -544,7 +579,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="UFO">40.83</td>
-          <td class="num tnum dn fw-600" data-live-chg="UFO">-0.39%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="UFO">-0.39%</span> <span class="src-pill src-close" data-live-src="UFO">昨收</span></td>
           <td class="num tnum dn">-3.13%</td>
           <td class="num tnum up">+3.29%</td>
           <td class="num tnum up fw-600">+2.51%</td>
@@ -558,7 +593,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="XOP">167.00</td>
-          <td class="num tnum up fw-600" data-live-chg="XOP">+1.59%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="XOP">+1.59%</span> <span class="src-pill src-close" data-live-src="XOP">昨收</span></td>
           <td class="num tnum up">+4.06%</td>
           <td class="num tnum dn">-2.32%</td>
           <td class="num tnum dn fw-600">-3.10%</td>
@@ -572,7 +607,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="XLV">181.71</td>
-          <td class="num tnum up fw-600" data-live-chg="XLV">+0.20%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="XLV">+0.20%</span> <span class="src-pill src-close" data-live-src="XLV">昨收</span></td>
           <td class="num tnum up">+2.05%</td>
           <td class="num tnum dn">-0.47%</td>
           <td class="num tnum dn fw-600">-1.25%</td>
@@ -586,7 +621,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="EWJ">89.66</td>
-          <td class="num tnum up fw-600" data-live-chg="EWJ">+0.18%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="EWJ">+0.18%</span> <span class="src-pill src-close" data-live-src="EWJ">昨收</span></td>
           <td class="num tnum up">+0.25%</td>
           <td class="num tnum up">+0.10%</td>
           <td class="num tnum dn fw-600">-0.68%</td>
@@ -600,7 +635,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="VGK">84.73</td>
-          <td class="num tnum dn fw-600" data-live-chg="VGK">-0.57%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="VGK">-0.57%</span> <span class="src-pill src-close" data-live-src="VGK">昨收</span></td>
           <td class="num tnum up">+1.42%</td>
           <td class="num tnum up">+0.28%</td>
           <td class="num tnum dn fw-600">-0.50%</td>
@@ -614,7 +649,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td class="num tnum" data-live-px="URA">30.13</td>
-          <td class="num tnum dn fw-600" data-live-chg="URA">-0.95%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="URA">-0.95%</span> <span class="src-pill src-close" data-live-src="URA">昨收</span></td>
           <td class="num tnum dn">-0.08%</td>
           <td class="num tnum up">+1.33%</td>
           <td class="num tnum up fw-600">+0.55%</td>
@@ -628,7 +663,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="XLP">89.24</td>
-          <td class="num tnum dn fw-600" data-live-chg="XLP">-0.06%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLP">-0.06%</span> <span class="src-pill src-close" data-live-src="XLP">昨收</span></td>
           <td class="num tnum up">+2.27%</td>
           <td class="num tnum dn">-1.17%</td>
           <td class="num tnum dn fw-600">-1.95%</td>
@@ -642,7 +677,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="BOTZ">31.36</td>
-          <td class="num tnum dn fw-600" data-live-chg="BOTZ">-0.35%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="BOTZ">-0.35%</span> <span class="src-pill src-close" data-live-src="BOTZ">昨收</span></td>
           <td class="num tnum dn">-0.82%</td>
           <td class="num tnum up">+0.51%</td>
           <td class="num tnum dn fw-600">-0.27%</td>
@@ -656,7 +691,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="XLF">55.97</td>
-          <td class="num tnum dn fw-600" data-live-chg="XLF">-0.02%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLF">-0.02%</span> <span class="src-pill src-close" data-live-src="XLF">昨收</span></td>
           <td class="num tnum up">+1.86%</td>
           <td class="num tnum dn">-1.20%</td>
           <td class="num tnum dn fw-600">-1.98%</td>
@@ -670,7 +705,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="XLY">118.42</td>
-          <td class="num tnum dn fw-600" data-live-chg="XLY">-0.08%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLY">-0.08%</span> <span class="src-pill src-close" data-live-src="XLY">昨收</span></td>
           <td class="num tnum up">+0.75%</td>
           <td class="num tnum dn">-1.33%</td>
           <td class="num tnum dn fw-600">-2.11%</td>
@@ -684,7 +719,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="XLB">49.98</td>
-          <td class="num tnum up fw-600" data-live-chg="XLB">+0.22%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="XLB">+0.22%</span> <span class="src-pill src-close" data-live-src="XLB">昨收</span></td>
           <td class="num tnum up">+2.31%</td>
           <td class="num tnum dn">-2.79%</td>
           <td class="num tnum dn fw-600">-3.57%</td>
@@ -698,7 +733,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="SMH">444.03</td>
-          <td class="num tnum dn fw-600" data-live-chg="SMH">-1.70%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="SMH">-1.70%</span> <span class="src-pill src-close" data-live-src="SMH">昨收</span></td>
           <td class="num tnum dn">-4.66%</td>
           <td class="num tnum dn">-0.86%</td>
           <td class="num tnum dn fw-600">-1.64%</td>
@@ -712,7 +747,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td class="num tnum" data-live-px="BLOK">44.37</td>
-          <td class="num tnum dn fw-600" data-live-chg="BLOK">-1.90%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="BLOK">-1.90%</span> <span class="src-pill src-close" data-live-src="BLOK">昨收</span></td>
           <td class="num tnum dn">-0.36%</td>
           <td class="num tnum dn">-2.82%</td>
           <td class="num tnum dn fw-600">-3.60%</td>
@@ -726,7 +761,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="QTUM">126.54</td>
-          <td class="num tnum dn fw-600" data-live-chg="QTUM">-0.70%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="QTUM">-0.70%</span> <span class="src-pill src-close" data-live-src="QTUM">昨收</span></td>
           <td class="num tnum dn">-4.62%</td>
           <td class="num tnum up">+2.41%</td>
           <td class="num tnum up fw-600">+1.63%</td>
@@ -740,7 +775,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="JETS">27.77</td>
-          <td class="num tnum dn fw-600" data-live-chg="JETS">-0.72%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="JETS">-0.72%</span> <span class="src-pill src-close" data-live-src="JETS">昨收</span></td>
           <td class="num tnum dn">-0.42%</td>
           <td class="num tnum dn">-2.44%</td>
           <td class="num tnum dn fw-600">-3.22%</td>
@@ -754,7 +789,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="KWEB">21.68</td>
-          <td class="num tnum dn fw-600" data-live-chg="KWEB">-1.63%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="KWEB">-1.63%</span> <span class="src-pill src-close" data-live-src="KWEB">昨收</span></td>
           <td class="num tnum dn">-2.25%</td>
           <td class="num tnum dn">-0.64%</td>
           <td class="num tnum dn fw-600">-1.42%</td>
@@ -768,7 +803,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="EWY">124.86</td>
-          <td class="num tnum dn fw-600" data-live-chg="EWY">-0.08%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="EWY">-0.08%</span> <span class="src-pill src-close" data-live-src="EWY">昨收</span></td>
           <td class="num tnum dn">-2.00%</td>
           <td class="num tnum dn">-2.50%</td>
           <td class="num tnum dn fw-600">-3.28%</td>
@@ -782,7 +817,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="XBI">154.72</td>
-          <td class="num tnum dn fw-600" data-live-chg="XBI">-0.37%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XBI">-0.37%</span> <span class="src-pill src-close" data-live-src="XBI">昨收</span></td>
           <td class="num tnum dn">-2.15%</td>
           <td class="num tnum dn">-3.46%</td>
           <td class="num tnum dn fw-600">-4.24%</td>
@@ -796,7 +831,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="GLD">324.24</td>
-          <td class="num tnum dn fw-600" data-live-chg="GLD">-1.45%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="GLD">-1.45%</span> <span class="src-pill src-close" data-live-src="GLD">昨收</span></td>
           <td class="num tnum dn">-2.13%</td>
           <td class="num tnum dn">-2.38%</td>
           <td class="num tnum dn fw-600">-3.16%</td>
@@ -810,7 +845,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="GDX">75.25</td>
-          <td class="num tnum dn fw-600" data-live-chg="GDX">-1.84%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="GDX">-1.84%</span> <span class="src-pill src-close" data-live-src="GDX">昨收</span></td>
           <td class="num tnum dn">-1.60%</td>
           <td class="num tnum dn">-2.49%</td>
           <td class="num tnum dn fw-600">-3.27%</td>
@@ -824,7 +859,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="SIL">67.99</td>
-          <td class="num tnum dn fw-600" data-live-chg="SIL">-2.37%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="SIL">-2.37%</span> <span class="src-pill src-close" data-live-src="SIL">昨收</span></td>
           <td class="num tnum dn">-2.34%</td>
           <td class="num tnum dn">-2.46%</td>
           <td class="num tnum dn fw-600">-3.24%</td>
@@ -838,7 +873,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="COPX">59.80</td>
-          <td class="num tnum dn fw-600" data-live-chg="COPX">-1.47%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="COPX">-1.47%</span> <span class="src-pill src-close" data-live-src="COPX">昨收</span></td>
           <td class="num tnum dn">-1.77%</td>
           <td class="num tnum dn">-4.21%</td>
           <td class="num tnum dn fw-600">-4.99%</td>
@@ -852,7 +887,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="USO">133.13</td>
-          <td class="num tnum dn fw-600" data-live-chg="USO">-1.75%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="USO">-1.75%</span> <span class="src-pill src-close" data-live-src="USO">昨收</span></td>
           <td class="num tnum dn">-3.49%</td>
           <td class="num tnum dn">-3.16%</td>
           <td class="num tnum dn fw-600">-3.94%</td>
@@ -866,7 +901,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="SLV">37.08</td>
-          <td class="num tnum dn fw-600" data-live-chg="SLV">-1.70%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="SLV">-1.70%</span> <span class="src-pill src-close" data-live-src="SLV">昨收</span></td>
           <td class="num tnum dn">-2.16%</td>
           <td class="num tnum dn">-4.43%</td>
           <td class="num tnum dn fw-600">-5.21%</td>
@@ -880,7 +915,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="EWT">76.59</td>
-          <td class="num tnum up fw-600" data-live-chg="EWT">+0.94%</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="EWT">+0.94%</span> <span class="src-pill src-close" data-live-src="EWT">昨收</span></td>
           <td class="num tnum dn">-3.22%</td>
           <td class="num tnum dn">-7.17%</td>
           <td class="num tnum dn fw-600">-7.95%</td>
@@ -894,7 +929,7 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td class="num tnum" data-live-px="IBIT">27.11</td>
-          <td class="num tnum dn fw-600" data-live-chg="IBIT">-1.49%</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="IBIT">-1.49%</span> <span class="src-pill src-close" data-live-src="IBIT">昨收</span></td>
           <td class="num tnum up">+7.28%</td>
           <td class="num tnum dn">-17.65%</td>
           <td class="num tnum dn fw-600">-18.43%</td>
@@ -1385,6 +1420,21 @@ function applyLiveTick(tick) {
       el.classList.remove('up', 'dn', 'neu');
       el.classList.add(f.cls);
     }
+  });
+  document.querySelectorAll('[data-live-src]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-src')];
+    if (q && q.src) {
+      el.textContent = q.src;
+      const isLive = q.src !== '昨收';
+      el.classList.toggle('src-live', isLive);
+      el.classList.toggle('src-close', !isLive);
+    }
+  });
+  const phaseMap = { overnight: '夜盘/昨收', premarket: '盘前/昨收', regular: '盘中实时', afterhours: '盘后/昨收' };
+  const sessTxt = phaseMap[tick.phase] || '昨收';
+  document.querySelectorAll('[data-live-session-hdr]').forEach(el => {
+    const cur = el.textContent || '';
+    el.textContent = cur.includes('现价 /') ? ('现价 / 涨跌(' + sessTxt + ')') : ('涨跌(' + sessTxt + ')');
   });
   if (tick.global) {
     document.querySelectorAll('[data-live-gpx]').forEach(el => {
