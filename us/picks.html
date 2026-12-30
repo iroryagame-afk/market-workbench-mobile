@@ -273,7 +273,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 09:02</span>
+          <span id="hdrUpdated">北京 09:03</span>
         </div>
       </div>
       
@@ -282,69 +282,39 @@ th.num, td.num { text-align: right; }
       <div class="panel-head">
         <div class="panel-title">
           <span>系统主动捞股 · 4 大策略精选池</span>
-          <span class="small muted">主动扫描 Top 主线概念 + 1x ETF + 流动性池共 215 只 · 命中 46 只</span>
+          <span class="small muted">主动扫描 Top 主线概念 + 1x ETF + 流动性池共 185 只 · 命中 29 只</span>
         </div>
         <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="discSearch" type="search" placeholder="搜代码、板块或策略…" oninput="filterDisc()"></div>
       </div>
       <div class="panel-body">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
           <div class="seg-group" id="discSeg">
-            <button type="button" class="seg-btn active" onclick="setDiscFilter('all',this)">全部 (18)</button>
-            <button type="button" class="seg-btn" onclick="setDiscFilter('resonance',this)">多策略共振 (16)</button>
-            <button type="button" class="seg-btn" onclick="setDiscFilter('ma21_pullback',this)">回踩21日线低吸 (6)</button>
-            <button type="button" class="seg-btn" onclick="setDiscFilter('vcp_tight',this)">VCP缩量突破 (25)</button>
-            <button type="button" class="seg-btn" onclick="setDiscFilter('pead_drift',this)">PEAD财报漂移 (8)</button>
-            <button type="button" class="seg-btn" onclick="setDiscFilter('mainline_breakout',this)">主线双强突破 (25)</button>
+            <button type="button" class="seg-btn active" onclick="setDiscFilter('all',this)">全部 (17)</button>
+            <button type="button" class="seg-btn" onclick="setDiscFilter('resonance',this)">多策略共振 (9)</button>
+            <button type="button" class="seg-btn" onclick="setDiscFilter('ma21_pullback',this)">回踩21日线低吸 (5)</button>
+            <button type="button" class="seg-btn" onclick="setDiscFilter('vcp_tight',this)">VCP缩量突破 (21)</button>
+            <button type="button" class="seg-btn" onclick="setDiscFilter('pead_drift',this)">PEAD财报漂移 (4)</button>
+            <button type="button" class="seg-btn" onclick="setDiscFilter('mainline_breakout',this)">主线双强突破 (9)</button>
           </div>
           <span class="small muted">回测依据：回踩21日线(PF 1.68 / 回撤12.1%) · VCP(PF 1.64) · PEAD(PF 1.40) · 主线双强(5槽+290.9%)</span>
         </div>
         <div class="ticker-list">
-        <div class="ticker-row disc-row" data-skeys="vcp_tight,pead_drift,mainline_breakout" data-res="1" data-dsearch="tenb tenable holdings 网络安全概念 vcp缩量突破 pead财报/催化漂移 主线双强突破">
+        <div class="ticker-row disc-row" data-skeys="vcp_tight,pead_drift,mainline_breakout" data-res="1" data-dsearch="net net 网络安全 vcp缩量突破 pead财报/催化漂移 主线双强突破">
           <div class="ticker-main">
             <span class="ticker-rank tnum">#1</span>
             <div class="ticker-id">
               <div class="ticker-title">
-                <span class="t-name">TENB</span>
-                <span class="small muted">Tenable Holdings</span>
-                <span class="chip chip-ok">多策略共振</span>
-                <span class="chip chip-blue">VCP缩量突破</span><span class="chip chip-warn">PEAD财报/催化漂移</span><span class="chip chip-muted">主线双强突破</span>
-                <span class="tag-accent">新发现</span>
-                <span class="chip chip-muted">网络安全概念 · 已站上平台</span>
-              </div>
-              <div class="row-sub muted">趋势多头，近5日振幅收窄至7.9%(前段15.1%)且缩量锁筹，平台高点58.72</div>
-              <div class="swing-plan tnum">
-                MA21 53.66 · RS20 <span class="up">+25.27%</span> · 成交 195.1M · 紧止损参考 53.20 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 TENB｜破58.72买">复制备注</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="TENB">59.51</span>
-              <span class="small up fw-600" data-live-chg="TENB">+2.67%</span>
-            </div>
-            <div class="row-metric">
-              <span class="small muted">触发参考</span>
-              <span class="fw-600">58.72</span>
-            </div>
-          </div>
-        </div>
-        <div class="ticker-row disc-row" data-skeys="vcp_tight,pead_drift,mainline_breakout" data-res="1" data-dsearch="net cloudflare 网络安全概念 vcp缩量突破 pead财报/催化漂移 主线双强突破">
-          <div class="ticker-main">
-            <span class="ticker-rank tnum">#2</span>
-            <div class="ticker-id">
-              <div class="ticker-title">
                 <span class="t-name">NET</span>
-                <span class="small muted">Cloudflare</span>
+                <span class="small muted">NET</span>
                 <span class="chip chip-ok">多策略共振</span>
                 <span class="chip chip-blue">VCP缩量突破</span><span class="chip chip-warn">PEAD财报/催化漂移</span><span class="chip chip-muted">主线双强突破</span>
                 <span class="tag-accent">新发现</span>
-                <span class="chip chip-muted">网络安全概念 · 缩量蓄势待破</span>
+                <span class="chip chip-muted">网络安全 · 缩量蓄势待破</span>
               </div>
               <div class="row-sub muted">趋势多头，近5日振幅收窄至6.4%(前段22.7%)且缩量锁筹，平台高点400.31</div>
               <div class="swing-plan tnum">
                 MA21 361.66 · RS20 <span class="up">+19.05%</span> · 成交 2053.0M · 紧止损参考 372.18 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 NET｜破400.31买">复制备注</button>
+                <button type="button" class="code-btn" data-copy="优·网络安全 NET｜破400.31买">复制备注</button>
               </div>
             </div>
           </div>
@@ -359,69 +329,39 @@ th.num, td.num { text-align: right; }
             </div>
           </div>
         </div>
-        <div class="ticker-row disc-row" data-skeys="pead_drift,mainline_breakout" data-res="1" data-dsearch="s sentinelone 网络安全概念 pead财报/催化漂移 主线双强突破">
+        <div class="ticker-row disc-row" data-skeys="vcp_tight,mainline_breakout" data-res="1" data-dsearch="panw panw 网络安全 vcp缩量突破 主线双强突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#3</span>
+            <span class="ticker-rank tnum">#2</span>
             <div class="ticker-id">
               <div class="ticker-title">
-                <span class="t-name">S</span>
-                <span class="small muted">SentinelOne</span>
+                <span class="t-name">PANW</span>
+                <span class="small muted">PANW</span>
                 <span class="chip chip-ok">多策略共振</span>
-                <span class="chip chip-warn">PEAD财报/催化漂移</span><span class="chip chip-muted">主线双强突破</span>
-                <span class="tag-accent">新发现</span>
-                <span class="chip chip-muted">网络安全概念 · 突破延续</span>
+                <span class="chip chip-blue">VCP缩量突破</span><span class="chip chip-muted">主线双强突破</span>
+                <span class="chip chip-muted">已在今美</span>
+                <span class="chip chip-muted">网络安全 · 已站上平台</span>
               </div>
-              <div class="row-sub muted">12-04放3.7倍量大涨+20.0%，此后死守缺口低点28.65，上破35.07延续主升</div>
+              <div class="row-sub muted">趋势多头，近5日振幅收窄至6.8%(前段17.0%)且缩量锁筹，平台高点506.91</div>
               <div class="swing-plan tnum">
-                MA21 31.15 · RS20 <span class="up">+43.86%</span> · 成交 436.9M · 紧止损参考 28.36 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 S｜破35.07买">复制备注</button>
+                MA21 460.27 · RS20 <span class="up">+24.90%</span> · 成交 3595.3M · 紧止损参考 472.10 ·
+                <button type="button" class="code-btn" data-copy="优·网络安全 PANW｜破506.91买">复制备注</button>
               </div>
             </div>
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="S">36.58</span>
-              <span class="small up fw-600" data-live-chg="S">+5.02%</span>
+              <span class="score-num" data-live-px="PANW">507.71</span>
+              <span class="small up fw-600" data-live-chg="PANW">+1.52%</span>
             </div>
             <div class="row-metric">
               <span class="small muted">触发参考</span>
-              <span class="fw-600">35.07</span>
-            </div>
-          </div>
-        </div>
-        <div class="ticker-row disc-row" data-skeys="pead_drift,mainline_breakout" data-res="1" data-dsearch="rpd rapid7 网络安全概念 pead财报/催化漂移 主线双强突破">
-          <div class="ticker-main">
-            <span class="ticker-rank tnum">#4</span>
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">RPD</span>
-                <span class="small muted">Rapid7</span>
-                <span class="chip chip-ok">多策略共振</span>
-                <span class="chip chip-warn">PEAD财报/催化漂移</span><span class="chip chip-muted">主线双强突破</span>
-                <span class="tag-accent">新发现</span>
-                <span class="chip chip-muted">网络安全概念 · 突破延续</span>
-              </div>
-              <div class="row-sub muted">12-18放5.7倍量大涨+7.4%，此后死守缺口低点19.24，上破21.95延续主升</div>
-              <div class="swing-plan tnum">
-                MA21 18.67 · RS20 <span class="up">+32.55%</span> · 成交 50.2M · 紧止损参考 19.05 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 RPD｜破21.95买">复制备注</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="RPD">22.76</span>
-              <span class="small up fw-600" data-live-chg="RPD">+5.71%</span>
-            </div>
-            <div class="row-metric">
-              <span class="small muted">触发参考</span>
-              <span class="fw-600">21.95</span>
+              <span class="fw-600">506.91</span>
             </div>
           </div>
         </div>
         <div class="ticker-row disc-row" data-skeys="vcp_tight,mainline_breakout" data-res="1" data-dsearch="cibr 网络安全 网络安全 vcp缩量突破 主线双强突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#5</span>
+            <span class="ticker-rank tnum">#3</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">CIBR</span>
@@ -451,7 +391,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="vcp_tight,mainline_breakout" data-res="1" data-dsearch="anet anet ai网络 vcp缩量突破 主线双强突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#6</span>
+            <span class="ticker-rank tnum">#4</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">ANET</span>
@@ -481,7 +421,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="vcp_tight,mainline_breakout" data-res="1" data-dsearch="pltr pltr ai应用 vcp缩量突破 主线双强突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#7</span>
+            <span class="ticker-rank tnum">#5</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">PLTR</span>
@@ -511,7 +451,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="vcp_tight,pead_drift" data-res="1" data-dsearch="crto crto 美股核心池 vcp缩量突破 pead财报/催化漂移">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#8</span>
+            <span class="ticker-rank tnum">#6</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">CRTO</span>
@@ -541,7 +481,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="ma21_pullback,vcp_tight" data-res="1" data-dsearch="cae cae 美股核心池 回踩21日线低吸 vcp缩量突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#9</span>
+            <span class="ticker-rank tnum">#7</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">CAE</span>
@@ -571,7 +511,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="ma21_pullback,vcp_tight" data-res="1" data-dsearch="uup uup 美股核心池 回踩21日线低吸 vcp缩量突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#10</span>
+            <span class="ticker-rank tnum">#8</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">UUP</span>
@@ -601,7 +541,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="ma21_pullback,vcp_tight" data-res="1" data-dsearch="a a 美股核心池 回踩21日线低吸 vcp缩量突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#11</span>
+            <span class="ticker-rank tnum">#9</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">A</span>
@@ -629,33 +569,93 @@ th.num, td.num { text-align: right; }
             </div>
           </div>
         </div>
-        <div class="ticker-row disc-row" data-skeys="ma21_pullback" data-res="0" data-dsearch="ldos leidos 网络安全概念 回踩21日线低吸">
+        <div class="ticker-row disc-row" data-skeys="mainline_breakout" data-res="0" data-dsearch="ftnt ftnt 网络安全 主线双强突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#12</span>
+            <span class="ticker-rank tnum">#10</span>
             <div class="ticker-id">
               <div class="ticker-title">
-                <span class="t-name">LDOS</span>
-                <span class="small muted">Leidos</span>
+                <span class="t-name">FTNT</span>
+                <span class="small muted">FTNT</span>
                 
-                <span class="chip chip-ok">回踩21日线低吸</span>
+                <span class="chip chip-muted">主线双强突破</span>
                 <span class="tag-accent">新发现</span>
-                <span class="chip chip-muted">网络安全概念 · 已到买区</span>
+                <span class="chip chip-muted">网络安全 · 临近20日突破</span>
               </div>
-              <div class="row-sub muted">多头排列(MA21&gt;MA50&gt;MA200)且跑赢SPY +5.2%，缩量(0.4x)回踩MA21(137.71，偏离+1.5%)</div>
+              <div class="row-sub muted">主线强板块(网络安全) + 自身跑赢SPY +43.2%，距20日高209.69仅-0.8%</div>
               <div class="swing-plan tnum">
-                MA21 137.71 · RS20 <span class="up">+5.25%</span> · 成交 180.2M · 紧止损参考 129.45 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 LDOS｜破139.73买">复制备注</button>
+                MA21 178.16 · RS20 <span class="up">+43.25%</span> · 成交 1150.7M · 紧止损参考 193.45 ·
+                <button type="button" class="code-btn" data-copy="优·网络安全 FTNT｜破209.69买">复制备注</button>
               </div>
             </div>
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="LDOS">139.73</span>
-              <span class="small up fw-600" data-live-chg="LDOS">+0.89%</span>
+              <span class="score-num" data-live-px="FTNT">208.01</span>
+              <span class="small up fw-600" data-live-chg="FTNT">+2.57%</span>
             </div>
             <div class="row-metric">
               <span class="small muted">触发参考</span>
-              <span class="fw-600">139.73</span>
+              <span class="fw-600">209.69</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="crwd crwd 网络安全 vcp缩量突破">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#11</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">CRWD</span>
+                <span class="small muted">CRWD</span>
+                
+                <span class="chip chip-blue">VCP缩量突破</span>
+                <span class="chip chip-muted">已在今美</span>
+                <span class="chip chip-muted">网络安全 · 已站上平台</span>
+              </div>
+              <div class="row-sub muted">趋势多头，近5日振幅收窄至6.6%(前段18.2%)且缩量锁筹，平台高点262.80</div>
+              <div class="swing-plan tnum">
+                MA21 247.65 · RS20 <span class="up">+11.08%</span> · 成交 2610.5M · 紧止损参考 245.91 ·
+                <button type="button" class="code-btn" data-copy="优·网络安全 CRWD｜破262.8买">复制备注</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num" data-live-px="CRWD">263.13</span>
+              <span class="small up fw-600" data-live-chg="CRWD">+1.48%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">触发参考</span>
+              <span class="fw-600">262.80</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="zs zs 网络安全 vcp缩量突破">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#12</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">ZS</span>
+                <span class="small muted">ZS</span>
+                
+                <span class="chip chip-blue">VCP缩量突破</span>
+                <span class="tag-accent">新发现</span>
+                <span class="chip chip-muted">网络安全 · 缩量蓄势待破</span>
+              </div>
+              <div class="row-sub muted">趋势多头，近5日振幅收窄至6.4%(前段18.0%)且缩量锁筹，平台高点293.87</div>
+              <div class="swing-plan tnum">
+                MA21 276.02 · RS20 <span class="up">+11.99%</span> · 成交 606.5M · 紧止损参考 275.18 ·
+                <button type="button" class="code-btn" data-copy="优·网络安全 ZS｜破293.87买">复制备注</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num" data-live-px="ZS">293.71</span>
+              <span class="small up fw-600" data-live-chg="ZS">+1.33%</span>
+            </div>
+            <div class="row-metric">
+              <span class="small muted">触发参考</span>
+              <span class="fw-600">293.87</span>
             </div>
           </div>
         </div>
@@ -719,39 +719,9 @@ th.num, td.num { text-align: right; }
             </div>
           </div>
         </div>
-        <div class="ticker-row disc-row" data-skeys="mainline_breakout" data-res="0" data-dsearch="avgo 博通 光通信 主线双强突破">
-          <div class="ticker-main">
-            <span class="ticker-rank tnum">#15</span>
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">AVGO</span>
-                <span class="small muted">博通</span>
-                
-                <span class="chip chip-muted">主线双强突破</span>
-                <span class="tag-accent">新发现</span>
-                <span class="chip chip-muted">光通信 · 临近20日突破</span>
-              </div>
-              <div class="row-sub muted">主线强板块(光通信) + 自身跑赢SPY +22.2%，距20日高405.65仅-1.9%</div>
-              <div class="swing-plan tnum">
-                MA21 357.06 · RS20 <span class="up">+22.17%</span> · 成交 11666.4M · 紧止损参考 370.12 ·
-                <button type="button" class="code-btn" data-copy="优·光通信 AVGO｜破405.65买">复制备注</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="AVGO">397.98</span>
-              <span class="small dn fw-600" data-live-chg="AVGO">-1.52%</span>
-            </div>
-            <div class="row-metric">
-              <span class="small muted">触发参考</span>
-              <span class="fw-600">405.65</span>
-            </div>
-          </div>
-        </div>
         <div class="ticker-row disc-row" data-skeys="mainline_breakout" data-res="0" data-dsearch="xlc 通信与互联网 通信与互联网 主线双强突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#16</span>
+            <span class="ticker-rank tnum">#15</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">XLC</span>
@@ -781,7 +751,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="mainline_breakout" data-res="0" data-dsearch="ita 国防军工 国防军工 主线双强突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#17</span>
+            <span class="ticker-rank tnum">#16</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">ITA</span>
@@ -811,7 +781,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="amzn amzn 电商云 vcp缩量突破">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#18</span>
+            <span class="ticker-rank tnum">#17</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">AMZN</span>
