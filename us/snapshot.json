@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T13:27:05+08:00",
-  "ny_time": "2026-12-30 00:27 ET",
+  "generated_at": "2026-12-30T13:33:09+08:00",
+  "ny_time": "2026-12-30 00:33 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2936,49 +2936,59 @@
   "cross_market": {
     "global_strip": [
       {
-        "label": "日经225(EWJ)",
-        "price": 89.66,
-        "change_pct": 0.18
+        "label": "日经225",
+        "price": 61043.49,
+        "change_pct": 0.47
       },
       {
-        "label": "韩国KOSPI(EWY)",
-        "price": 124.86,
-        "change_pct": -0.08
+        "label": "韩国KOSPI",
+        "price": 5174.42,
+        "change_pct": -1.22
       },
       {
-        "label": "台湾加权(EWT)",
-        "price": 76.59,
-        "change_pct": 0.94
+        "label": "台湾加权",
+        "price": 39082.23,
+        "change_pct": 0.79
       },
       {
         "label": "恒生科技",
-        "price": 3556.11,
-        "change_pct": 1.24
+        "price": 3551.27,
+        "change_pct": 1.1
       },
       {
         "label": "上证指数",
-        "price": 3586.07,
-        "change_pct": 0.66
+        "price": 3588.47,
+        "change_pct": 0.73
       },
       {
-        "label": "德国DAX(EWG)",
-        "price": 40.76,
-        "change_pct": -0.39
+        "label": "德国DAX",
+        "price": 26493.64,
+        "change_pct": 0.15
       },
       {
-        "label": "欧洲50(VGK)",
-        "price": 84.73,
-        "change_pct": -0.57
+        "label": "欧洲50",
+        "price": 6296.88,
+        "change_pct": 0.1
       },
       {
-        "label": "美原油(USO)",
-        "price": 133.13,
-        "change_pct": -1.75
+        "label": "纳指期货",
+        "price": 28164.95,
+        "change_pct": 0.51
       },
       {
-        "label": "COMEX黄金(GLD)",
-        "price": 324.24,
-        "change_pct": -1.45
+        "label": "标普期货",
+        "price": 7469.02,
+        "change_pct": 0.19
+      },
+      {
+        "label": "美原油",
+        "price": 78.39,
+        "change_pct": -0.68
+      },
+      {
+        "label": "COMEX黄金",
+        "price": 3573.8,
+        "change_pct": 0.27
       }
     ],
     "links": [
@@ -2986,26 +2996,26 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -2.17,
+        "avg_change_pct": -2.18,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 371.15,
-            "change_pct": -2.92
+            "price": 370.92,
+            "change_pct": -2.98
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 157.45,
-            "change_pct": -2.2
+            "price": 157.17,
+            "change_pct": -2.38
           },
           {
             "code": "SZ.300394",
             "name": "天孚通信",
-            "price": 129.28,
-            "change_pct": -1.39
+            "price": 129.54,
+            "change_pct": -1.19
           }
         ],
         "us_targets": [
@@ -3021,26 +3031,26 @@
         "id": "memory_semi",
         "title": "韩国 / 台湾半导体与存储链",
         "region": "亚洲 · 韩/台/日",
-        "avg_change_pct": null,
+        "avg_change_pct": 0.01,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "KS11",
             "name": "韩国KOSPI",
-            "price": null,
-            "change_pct": null
+            "price": 5174.42,
+            "change_pct": -1.22
           },
           {
             "code": "TWII",
             "name": "台湾加权",
-            "price": null,
-            "change_pct": null
+            "price": 39082.23,
+            "change_pct": 0.79
           },
           {
             "code": "N225",
             "name": "日经225",
-            "price": null,
-            "change_pct": null
+            "price": 61043.49,
+            "change_pct": 0.47
           }
         ],
         "us_targets": [
@@ -3057,32 +3067,32 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": 1.23,
-        "signal": "强势领先·夜盘重点",
+        "avg_change_pct": 1.09,
+        "signal": "中性观察",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3556.11,
-            "change_pct": 1.24
+            "price": 3551.27,
+            "change_pct": 1.1
           },
           {
             "code": "HK.09988",
             "name": "阿里巴巴-W",
-            "price": 82.3,
-            "change_pct": 1.73
+            "price": 82.2,
+            "change_pct": 1.61
           },
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 59.05,
-            "change_pct": 0.25
+            "price": 59.0,
+            "change_pct": 0.17
           },
           {
             "code": "HK.00981",
             "name": "中芯国际",
-            "price": 42.84,
-            "change_pct": 1.71
+            "price": 42.74,
+            "change_pct": 1.47
           }
         ],
         "us_targets": [
@@ -3099,32 +3109,32 @@
         "id": "eu_energy_tech",
         "title": "欧洲股市 + 原油 / 黄金期货先导",
         "region": "欧洲 · 期货",
-        "avg_change_pct": null,
+        "avg_change_pct": -0.04,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "GDAXI",
             "name": "德国DAX30",
-            "price": null,
-            "change_pct": null
+            "price": 26493.64,
+            "change_pct": 0.15
           },
           {
             "code": "SX5E",
             "name": "欧斯托克50",
-            "price": null,
-            "change_pct": null
+            "price": 6296.88,
+            "change_pct": 0.1
           },
           {
             "code": "CL00Y",
             "name": "美原油连续",
-            "price": null,
-            "change_pct": null
+            "price": 78.39,
+            "change_pct": -0.68
           },
           {
             "code": "GC00Y",
             "name": "COMEX黄金",
-            "price": null,
-            "change_pct": null
+            "price": 3573.8,
+            "change_pct": 0.27
           }
         ],
         "us_targets": [
@@ -3147,7 +3157,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T13:26:00.897250+08:00",
+    "health_at": "2026-12-30T13:32:42.833110+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -3189,7 +3199,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T13:27:09+08:00",
+    "updated_at": "2026-12-30T13:33:14+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
