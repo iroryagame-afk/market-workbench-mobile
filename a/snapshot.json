@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T03:43:06+08:00",
+  "generated_at": "2026-12-31T03:44:46+08:00",
   "trade_date": "2026-12-31",
   "system_health": {
     "status": "ok",
@@ -207,7 +207,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "03:43",
+      "updated_hm": "03:44",
       "next_update": "09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1852,7 +1852,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T02:39:51+08:00",
+    "published": "2026-12-31T03:43:34+08:00",
     "count": 9,
     "items": [
       {
@@ -1890,35 +1890,6 @@
         "headline": "大摩：汽车补贴政策利好比亚迪、吉利及小鹏 但反弹或难持续：12月30日，摩根士丹利称，中国2027年汽车补贴政策将加速新能源车替代燃油车，但随着春节淡季临近，政策驱动的股价反弹或难持续，维持新",
         "time": "2026-12-30T09:46:28+08:00",
         "url": "https://finance.eastmoney.com/a/202612303967765998.html",
-        "sectors": [
-          "新能源汽车",
-          "固态电池",
-          "家电消费"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.002139",
-            "name": "拓邦股份",
-            "bucket": "主线回踩"
-          },
-          {
-            "code": "SH.688709",
-            "name": "成都华微",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002176",
-            "name": "江特电机",
-            "bucket": "备选池"
-          }
-        ]
-      },
-      {
-        "theme": "电车与消费补贴",
-        "polarity": "bullish",
-        "headline": "两新首批资金与设备项目清单：2027年首批设备约490亿消费400亿报道",
-        "time": "2026-12-30T10:38:26+08:00",
-        "url": "https://finance.eastmoney.com/a/202612303967799359.html",
         "sectors": [
           "新能源汽车",
           "固态电池",
@@ -2079,6 +2050,40 @@
         ]
       },
       {
+        "theme": "AI算力与国产芯片",
+        "polarity": "bullish",
+        "headline": "华为警告全球人工智能资源竞争加剧",
+        "time": "2026-12-30T10:08:16+08:00",
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqeq0839459.d.html",
+        "sectors": [
+          "AI算力",
+          "半导体芯片",
+          "通信设备"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SZ.300720",
+            "name": "海川智能",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SZ.002436",
+            "name": "兴森科技",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SZ.300308",
+            "name": "中际旭创",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.688709",
+            "name": "成都华微",
+            "bucket": "备选池"
+          }
+        ]
+      },
+      {
         "theme": "公告风险避雷",
         "polarity": "risk",
         "headline": "陆金所控股盈利预警与业务调整：20261229董事会批准收缩零售信贷及第四季度预亏148至175亿元",
@@ -2104,8 +2109,17 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-31T02:39:51+08:00",
+    "global_news_published": "2026-12-31T03:43:34+08:00",
     "global_news": [
+      {
+        "topic": "美联储十二月纪要与加息幅度分歧",
+        "headline": "美联储十二月纪要与加息幅度分歧：美联储12月纪要显示，几乎所有与会者在基准情景下认为可能还需加息",
+        "detail": "少数人考虑过加息50个基点，最终全体支持25个基点；今天公布的是讨论细节，利率没有再次上调",
+        "step": "20261209会议纪要几乎全体预计继续加息少数讨论50基点",
+        "time": "2026-12-31T03:00:00+08:00",
+        "major": true,
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+      },
       {
         "topic": "特斯拉和SpaceX访问Claude受限传闻",
         "headline": "特斯拉和SpaceX访问Claude受限传闻：北京时间2026-12-31 新浪02:17:43转述，采集02:19:52",
@@ -2204,15 +2218,6 @@
         "time": "2026-12-30T17:27:59+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfah0796281.d.html"
-      },
-      {
-        "topic": "中国中铁东加里曼丹铁路中标",
-        "headline": "中国中铁东加里曼丹铁路中标：中国中铁（601390）进入候选",
-        "detail": "东加里曼丹铁路中标609.7亿元，包含30年运维安排；值得跟踪的是海外铁路从建设延伸至运营，运维收入尚不能单独估算",
-        "step": "东加里曼丹铁路609.7亿元中标运维30年",
-        "time": "2026-12-30T16:35:51+08:00",
-        "major": true,
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833384927_1.pdf"
       }
     ]
   },
@@ -3325,8 +3330,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 03:43",
-      "updated": "2026-12-31T03:43:05+08:00",
+      "asof": "2026-12-31 03:44",
+      "updated": "2026-12-31T03:44:45+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
