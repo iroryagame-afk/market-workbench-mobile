@@ -1,27 +1,27 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T17:31:25+08:00",
+  "generated_at": "2026-12-30T17:36:00+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 17:27:01",
-    "p0_count": 3,
-    "other_count": 20
+    "at": "2026-12-30 17:32:01",
+    "p0_count": 2,
+    "other_count": 19
   },
   "market_temp": {
-    "status": "stale_date",
-    "day": "2026-12-29",
-    "up": 3472,
-    "down": 1954,
-    "flat": 150,
-    "up_ratio_pct": 62.3,
-    "limit_up": 69,
-    "limit_down": 30,
-    "turnover_trillion": 1.17,
-    "turnover_scope": "沪深京三市收盘约数",
-    "posture": "均衡",
-    "position_cap_research": "40–50%",
+    "status": "ok",
+    "day": "2026-12-30",
+    "up": 1365,
+    "down": 4131,
+    "flat": 81,
+    "up_ratio_pct": 24.5,
+    "limit_up": 49,
+    "limit_down": 67,
+    "turnover_trillion": 1.2576,
+    "turnover_scope": "沪深京A股收盘",
+    "posture": "防守",
+    "position_cap_research": "0–20%",
     "strong_retention": {
       "checked": true,
       "day": "2026-12-30",
@@ -205,7 +205,7 @@
       "headline": "次日操作参考 · 适用 2026-12-31（基于 12-30 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 缠论量价待补日线",
-      "updated_hm": "17:31",
+      "updated_hm": "17:36",
       "next_update": "17:55 龙虎榜定版",
       "strategies": {
         "scoop": {
@@ -2045,7 +2045,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-30T16:39:30+08:00",
+    "published": "2026-12-30T17:35:37+08:00",
     "count": 9,
     "items": [
       {
@@ -2277,8 +2277,17 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T16:39:30+08:00",
+    "global_news_published": "2026-12-30T17:35:37+08:00",
     "global_news": [
+      {
+        "topic": "中国中铁东加里曼丹铁路中标",
+        "headline": "中国中铁东加里曼丹铁路中标：中国中铁（601390）进入候选",
+        "detail": "东加里曼丹铁路中标609.7亿元，包含30年运维安排；值得跟踪的是海外铁路从建设延伸至运营，运维收入尚不能单独估算",
+        "step": "东加里曼丹铁路609.7亿元中标运维30年",
+        "time": "2026-12-30T16:35:51+08:00",
+        "major": true,
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833384927_1.pdf"
+      },
       {
         "topic": "杭萧钢构肯尼亚丹格特炼化项目",
         "headline": "杭萧钢构肯尼亚丹格特炼化项目｜北京时间12月30日公告列表 16:18:46，采集 16:25:23，文件落款12月31日",
@@ -2377,15 +2386,6 @@
         "time": "2026-12-30T13:57:14+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunk5254419.d.html"
-      },
-      {
-        "topic": "国际氧化钼供应与价格",
-        "headline": "国际氧化钼供应与价格：报道 2026-12-30 13:33:11+08:00，采集 2026-12-30 13:40:19+08:00，首发时分待核",
-        "detail": "此前12月28日钢联报价38.05至38.9美元，最新市场报道上沿触及旧高，未证实突破；自有矿山可能先于外购矿冶炼厂受益，合金钢成本承压",
-        "step": "每磅39.7至40美元报价待核",
-        "time": "2026-12-30T13:33:11+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612303967865934.html"
       }
     ]
   },
@@ -3498,8 +3498,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 17:31",
-      "updated": "2026-12-30T17:31:25+08:00",
+      "asof": "2026-12-30 17:35",
+      "updated": "2026-12-30T17:35:59+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
