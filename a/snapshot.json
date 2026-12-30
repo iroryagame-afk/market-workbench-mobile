@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T14:58:35+08:00",
+  "generated_at": "2026-12-30T14:59:37+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 14:53",
+        "asof": "2026-12-30 14:59",
         "note": null
       },
       "a_activity": {
@@ -112,38 +112,38 @@
     "hot_sectors": [
       {
         "name": "电池",
-        "change_pct": 2.95,
+        "change_pct": 2.96,
         "heat": 95.6,
         "driver": "成交活跃"
       },
       {
         "name": "通用设备",
-        "change_pct": -3.27,
+        "change_pct": -3.2,
         "heat": 95.3,
         "driver": "成交活跃"
       },
       {
         "name": "自动化设备",
-        "change_pct": -2.92,
+        "change_pct": -2.9,
         "heat": 92.7,
         "driver": "回落活跃"
       },
       {
         "name": "小金属",
-        "change_pct": 2.4,
-        "heat": 89.1,
-        "driver": "成交活跃"
-      },
-      {
-        "name": "光学光电子",
-        "change_pct": -2.32,
-        "heat": 87.3,
+        "change_pct": 2.47,
+        "heat": 89.5,
         "driver": "成交活跃"
       },
       {
         "name": "通信设备",
-        "change_pct": -1.86,
+        "change_pct": -1.83,
         "heat": 86.5,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "光学光电子",
+        "change_pct": -2.31,
+        "heat": 86.0,
         "driver": "成交活跃"
       }
     ],
@@ -3483,8 +3483,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 14:58",
-      "updated": "2026-12-30T14:58:34+08:00",
+      "asof": "2026-12-30 14:59",
+      "updated": "2026-12-30T14:59:36+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
