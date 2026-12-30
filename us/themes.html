@@ -142,8 +142,8 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .temp-cold { background: var(--dn-bg); color: var(--dn); }
 
 .g-disc { grid-template-columns: minmax(0, 1fr) 72px 86px 74px; gap: 10px; }
-.g-focus { grid-template-columns: minmax(0, 1fr) 74px 76px 74px 58px 140px; gap: 10px; }
-.g-day { grid-template-columns: minmax(0, 1fr) 86px 56px 138px; gap: 8px; }
+.g-focus { grid-template-columns: minmax(0, 1fr) 72px 76px 74px 64px 140px; gap: 10px; }
+.g-day { grid-template-columns: minmax(0, 1fr) 86px 64px 138px; gap: 8px; }
 .focus-panel { border-color: var(--border-strong); }
 .focus-rk { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 20px; padding: 0 6px; border-radius: 5px; font-size: 11px; font-weight: 700; background: var(--bg-elevated); color: var(--text-secondary); flex-shrink: 0; white-space: nowrap; }
 .focus-rk.top1 { background: var(--up); color: #FFFFFF; }
@@ -154,6 +154,7 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .g-ech { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
 .g-pick-hdr { grid-template-columns: minmax(0, 1fr) 98px 76px; gap: 12px; }
 .day-tab-bar { padding: 10px 20px 8px; border-bottom: 1px solid var(--border-subtle); background: var(--bg-surface); }
+.ext-rule-bar { padding: 9px 20px; background: var(--blue-bg); border-bottom: 1px solid var(--border-subtle); font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.5; }
 .day-hint { line-height: 1.45; margin-top: 2px; }
 .day-act-cell { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
 .ok-txt { color: var(--ok); } .warn-txt { color: var(--warn); }
@@ -321,7 +322,7 @@ th.num, td.num { text-align: right; }
         <a class="mkt-btn" href="../a/index.html">A 股</a>
         <a class="mkt-btn active" href="index.html">美 股</a>
       </div>
-      <nav class="side-nav"><a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">今日总览</span></a><a class="nav-link active" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">板块梯队</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">策略全池</span></a><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">白天夜盘</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟复盘</span></a></nav>
+      <nav class="side-nav"><a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">今日总览</span></a><a class="nav-link active" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">板块梯队</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">策略全池</span></a><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">夜盘盘前</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟复盘</span></a></nav>
     </div>
     <div class="side-foot">
       <div class="foot-row"><span>SPY 安全阀 · 进攻</span><span class="tnum">2026-12-29</span></div>
@@ -350,9 +351,9 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span>美股日 2026-12-29</span>
+          <span>交易日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 18:08</span>
+          <span id="hdrUpdated">北京时间 18:11</span>
         </div>
       </div>
       
@@ -634,7 +635,7 @@ th.num, td.num { text-align: right; }
                 </div></div>
           </div>
         </section>
-        <section class="panel theme-card" data-tsearch="idc数据中心 ai算力与硬件 skyy eqix mchp nvda amd">
+        <section class="panel theme-card" data-tsearch="idc数据中心 ai算力与硬件 skyy eqix mchp nvda amd irm intc dlr">
           <div class="panel-head">
             <div class="panel-title">
               <span class="theme-name">IDC数据中心</span>
@@ -691,7 +692,37 @@ th.num, td.num { text-align: right; }
                   </div>
                   <div class="small muted tnum">现价 476.95 · 成交额 5225.6M</div>
                 </div></div>
-            <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-dn"></span>同板块后排</div><div class="small muted">暂无满足流动性门槛标的</div></div>
+            <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-dn"></span>同板块后排</div>
+                <div class="ech-stock">
+                  <div class="ech-s-top">
+                    <div class="flat-left">
+                      <button type="button" class="code-btn" data-copy="IRM">IRM</button>
+                      <span class="fw-600 truncate">铁山</span>
+                    </div>
+                    <span class="ech-val dn tnum">-1.23%</span>
+                  </div>
+                  <div class="small muted tnum">现价 114.44 · 成交额 75.3M</div>
+                </div>
+                <div class="ech-stock">
+                  <div class="ech-s-top">
+                    <div class="flat-left">
+                      <button type="button" class="code-btn" data-copy="INTC">INTC</button>
+                      <span class="fw-600 truncate">英特尔</span>
+                    </div>
+                    <span class="ech-val dn tnum">-1.61%</span>
+                  </div>
+                  <div class="small muted tnum">现价 57.50 · 成交额 3408.4M</div>
+                </div>
+                <div class="ech-stock">
+                  <div class="ech-s-top">
+                    <div class="flat-left">
+                      <button type="button" class="code-btn" data-copy="DLR">DLR</button>
+                      <span class="fw-600 truncate">数字房地产信托公司</span>
+                    </div>
+                    <span class="ech-val dn tnum">-2.32%</span>
+                  </div>
+                  <div class="small muted tnum">现价 171.59 · 成交额 199.1M</div>
+                </div></div>
           </div>
         </section>
         <section class="panel theme-card" data-tsearch="美国国防航空 硬科技与航天 ita hii lmt ba rtx hei cw hwm">
@@ -1785,7 +1816,7 @@ th.num, td.num { text-align: right; }
   </div>
 </div>
 
-<nav class="mobile-dock"><a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>今日总览</span></a><a class="active" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>板块梯队</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>策略全池</span></a><a class="" href="extended.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg><span>白天夜盘</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>模拟复盘</span></a></nav>
+<nav class="mobile-dock"><a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>今日总览</span></a><a class="active" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>板块梯队</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>策略全池</span></a><a class="" href="extended.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg><span>夜盘盘前</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>模拟复盘</span></a></nav>
 <div id="toast" class="toast"></div>
 
 <script>
