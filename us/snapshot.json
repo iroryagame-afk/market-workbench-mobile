@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T08:30:31+08:00",
-  "ny_time": "2026-12-29 19:30 ET",
+  "generated_at": "2026-12-30T08:40:23+08:00",
+  "ny_time": "2026-12-29 19:40 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -166,7 +166,7 @@
       "above_ma20": true,
       "high20": 63.81,
       "dist_high20_pct": -1.1,
-      "turnover_m": 1904.6,
+      "turnover_m": 1904.7,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 6.59
@@ -326,7 +326,7 @@
       "above_ma20": true,
       "high20": 169.67,
       "dist_high20_pct": -1.99,
-      "turnover_m": 1073.6,
+      "turnover_m": 1074.2,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.48
@@ -546,7 +546,7 @@
       "above_ma20": true,
       "high20": 472.5,
       "dist_high20_pct": -6.03,
-      "turnover_m": 1931.5,
+      "turnover_m": 1931.6,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 0.94
@@ -606,7 +606,7 @@
       "above_ma20": null,
       "high20": null,
       "dist_high20_pct": null,
-      "turnover_m": 1231.7,
+      "turnover_m": 1233.5,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -3.86
@@ -746,7 +746,7 @@
       "above_ma20": false,
       "high20": 352.91,
       "dist_high20_pct": -8.12,
-      "turnover_m": 2392.1,
+      "turnover_m": 2392.3,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -7.12
@@ -786,7 +786,7 @@
       "above_ma20": false,
       "high20": 76.1,
       "dist_high20_pct": -10.66,
-      "turnover_m": 64.1,
+      "turnover_m": 64.2,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -7.93
@@ -826,7 +826,7 @@
       "above_ma20": false,
       "high20": 146.56,
       "dist_high20_pct": -9.17,
-      "turnover_m": 274.0,
+      "turnover_m": 274.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -8.07
@@ -846,7 +846,7 @@
       "above_ma20": false,
       "high20": 42.55,
       "dist_high20_pct": -12.86,
-      "turnover_m": 596.5,
+      "turnover_m": 596.9,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -8.4
@@ -886,7 +886,7 @@
       "above_ma20": false,
       "high20": 34.67,
       "dist_high20_pct": -21.81,
-      "turnover_m": 931.2,
+      "turnover_m": 931.8,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -13.19
@@ -936,7 +936,7 @@
       "rs20": 8.93,
       "ma20": 154.73,
       "above_ma20": true,
-      "turnover_yi": 339.6,
+      "turnover_yi": 339.7,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 7.49
@@ -968,7 +968,7 @@
       "rs20": 8.93,
       "ma20": 154.73,
       "above_ma20": true,
-      "turnover_yi": 287.5,
+      "turnover_yi": 287.6,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 6.93
@@ -1048,7 +1048,7 @@
       "rs20": 5.2,
       "ma20": 101.12,
       "above_ma20": true,
-      "turnover_yi": 332.5,
+      "turnover_yi": 332.6,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 5.72
@@ -1064,7 +1064,7 @@
       "rs20": 5.2,
       "ma20": 101.12,
       "above_ma20": true,
-      "turnover_yi": 824.1,
+      "turnover_yi": 824.4,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 5.25
@@ -1096,7 +1096,7 @@
       "rs20": 3.04,
       "ma20": 37.95,
       "above_ma20": true,
-      "turnover_yi": 24.7,
+      "turnover_yi": 24.8,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.76
@@ -1128,7 +1128,7 @@
       "rs20": 2.51,
       "ma20": 40.24,
       "above_ma20": true,
-      "turnover_yi": 178.4,
+      "turnover_yi": 178.5,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.65
@@ -1160,7 +1160,7 @@
       "rs20": 2.13,
       "ma20": 161.94,
       "above_ma20": true,
-      "turnover_yi": 524.7,
+      "turnover_yi": 524.9,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.01
@@ -1224,7 +1224,7 @@
       "rs20": -0.27,
       "ma20": 30.64,
       "above_ma20": true,
-      "turnover_yi": 404.0,
+      "turnover_yi": 404.1,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 3.25
@@ -1240,7 +1240,7 @@
       "rs20": -2.11,
       "ma20": 117.3,
       "above_ma20": true,
-      "turnover_yi": 537.1,
+      "turnover_yi": 537.3,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 2.52
@@ -1256,7 +1256,7 @@
       "rs20": -0.27,
       "ma20": 30.64,
       "above_ma20": true,
-      "turnover_yi": 415.9,
+      "turnover_yi": 416.1,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 2.41
@@ -1288,7 +1288,7 @@
       "rs20": -1.64,
       "ma20": 441.86,
       "above_ma20": true,
-      "turnover_yi": 685.3,
+      "turnover_yi": 685.5,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 1.5
@@ -1320,7 +1320,7 @@
       "rs20": -1.64,
       "ma20": 441.86,
       "above_ma20": true,
-      "turnover_yi": 289.4,
+      "turnover_yi": 289.5,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 1.01
@@ -1336,7 +1336,7 @@
       "rs20": -1.64,
       "ma20": 441.86,
       "above_ma20": true,
-      "turnover_yi": 662.4,
+      "turnover_yi": 662.7,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 0.69
@@ -1368,7 +1368,7 @@
       "rs20": 1.63,
       "ma20": 127.06,
       "above_ma20": false,
-      "turnover_yi": 221.3,
+      "turnover_yi": 221.4,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -4.06
@@ -1400,7 +1400,7 @@
       "rs20": -4.24,
       "ma20": 158.53,
       "above_ma20": false,
-      "turnover_yi": 374.8,
+      "turnover_yi": 375.0,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -6.24
@@ -1432,7 +1432,7 @@
       "rs20": -2.18,
       "ma20": 8346.29,
       "above_ma20": false,
-      "turnover_yi": 320.4,
+      "turnover_yi": 320.6,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -9.53
@@ -1449,13 +1449,13 @@
       "code": "US.LIST20883",
       "name": "佩洛西持仓",
       "change_pct": -0.62,
-      "turnover_yi": 688.8
+      "turnover_yi": 689.0
     },
     {
       "code": "US.LIST2153",
       "name": "ARK持仓",
       "change_pct": -0.6,
-      "turnover_yi": 1095.8
+      "turnover_yi": 1096.0
     },
     {
       "code": "US.LIST2555",
@@ -1511,7 +1511,7 @@
           "name": "思科",
           "price": 134.95,
           "change_pct": 2.08,
-          "turnover_m": 2835.7
+          "turnover_m": 2836.0
         },
         {
           "code": "US.PANW",
@@ -1519,7 +1519,7 @@
           "name": "Palo Alto Networks",
           "price": 507.71,
           "change_pct": 1.52,
-          "turnover_m": 2684.5
+          "turnover_m": 2686.5
         }
       ],
       "followers": [
@@ -1529,7 +1529,7 @@
           "name": "Okta",
           "price": 242.5,
           "change_pct": 4.99,
-          "turnover_m": 650.3
+          "turnover_m": 650.5
         },
         {
           "code": "US.AKAM",
@@ -1545,7 +1545,7 @@
           "name": "Rubrik",
           "price": 149.42,
           "change_pct": 3.96,
-          "turnover_m": 559.7
+          "turnover_m": 559.8
         }
       ]
     }
@@ -1567,7 +1567,7 @@
       "ma20": 463.09,
       "above_ma20": true,
       "high20": 513.68,
-      "turnover_m": 2684.5,
+      "turnover_m": 2686.5,
       "rank": 1,
       "is_top3": true,
       "note_tpl": "优·网络安全 PANW｜突破513.68买"
@@ -1588,7 +1588,7 @@
       "ma20": 248.27,
       "above_ma20": true,
       "high20": 278.37,
-      "turnover_m": 1659.3,
+      "turnover_m": 1659.6,
       "rank": 2,
       "is_top3": true,
       "note_tpl": "优·网络安全 CRWD｜突破278.37买"
@@ -1609,7 +1609,7 @@
       "ma20": 96.15,
       "above_ma20": false,
       "high20": 116.93,
-      "turnover_m": 1022.4,
+      "turnover_m": 1022.8,
       "rank": 3,
       "is_top3": true,
       "note_tpl": "优·AI云基建 NBIS｜突破116.93买"
@@ -1651,7 +1651,7 @@
       "ma20": 145.22,
       "above_ma20": true,
       "high20": 159.9,
-      "turnover_m": 13252.5,
+      "turnover_m": 13254.7,
       "rank": 5,
       "is_top3": false,
       "note_tpl": "商业航天 SPCX｜突破159.9买"
@@ -1672,7 +1672,7 @@
       "ma20": 56.92,
       "above_ma20": false,
       "high20": 65.17,
-      "turnover_m": 705.9,
+      "turnover_m": 706.2,
       "rank": 6,
       "is_top3": false,
       "note_tpl": "商业航天 RKLB｜突破65.17买"
@@ -1693,7 +1693,7 @@
       "ma20": 136.51,
       "above_ma20": true,
       "high20": 159.72,
-      "turnover_m": 19129.7,
+      "turnover_m": 19138.3,
       "rank": 7,
       "is_top3": false,
       "note_tpl": "AI芯片 NVDA｜突破159.72买"
@@ -1735,7 +1735,7 @@
       "ma20": 383.32,
       "above_ma20": true,
       "high20": 430.5,
-      "turnover_m": 6047.3,
+      "turnover_m": 6049.1,
       "rank": 9,
       "is_top3": false,
       "note_tpl": "电车/机器人 TSLA｜突破430.5买"
@@ -1756,7 +1756,7 @@
       "ma20": 97.78,
       "above_ma20": false,
       "high20": 113.62,
-      "turnover_m": 594.7,
+      "turnover_m": 594.9,
       "rank": 10,
       "is_top3": false,
       "note_tpl": "加密货币 COIN｜突破113.62买"
@@ -1798,7 +1798,7 @@
       "ma20": 9.37,
       "above_ma20": false,
       "high20": 11.19,
-      "turnover_m": 219.9,
+      "turnover_m": 220.0,
       "rank": 12,
       "is_top3": false,
       "note_tpl": "量子计算 QBTS｜突破11.19买"
@@ -2144,7 +2144,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T08:29:41.902782+08:00",
+    "health_at": "2026-12-30T08:39:44.793837+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -2186,7 +2186,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T08:30:33+08:00",
+    "updated_at": "2026-12-30T08:40:26+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
