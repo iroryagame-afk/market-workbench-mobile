@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T15:19:29+08:00",
-  "ny_time": "2026-12-30 02:19 ET",
+  "generated_at": "2026-12-30T15:25:23+08:00",
+  "ny_time": "2026-12-30 02:25 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2952,7 +2952,7 @@
       },
       {
         "label": "恒生科技",
-        "price": 3530.63,
+        "price": 3530.61,
         "change_pct": 0.51
       },
       {
@@ -3057,13 +3057,13 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": 0.52,
+        "avg_change_pct": 0.48,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3530.63,
+            "price": 3530.61,
             "change_pct": 0.51
           },
           {
@@ -3075,14 +3075,14 @@
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 58.65,
-            "change_pct": -0.42
+            "price": 58.55,
+            "change_pct": -0.59
           },
           {
             "code": "HK.00981",
             "name": "中芯国际",
-            "price": 42.46,
-            "change_pct": 0.81
+            "price": 42.48,
+            "change_pct": 0.85
           }
         ],
         "us_targets": [
@@ -3147,7 +3147,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T15:18:23.811945+08:00",
+    "health_at": "2026-12-30T15:25:05.785315+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -3189,7 +3189,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T15:19:34+08:00",
+    "updated_at": "2026-12-30T15:25:26+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
