@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T22:57:31+08:00",
+  "generated_at": "2026-12-30T23:02:06+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 22:55:12",
+    "at": "2026-12-30 22:58:46",
     "p0_count": 11,
-    "other_count": 59
+    "other_count": 60
   },
   "market_temp": {
     "status": "ok",
@@ -207,7 +207,7 @@
       "headline": "31日操作参考 · 适用 2026-12-31（基于 12-30 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "22:57",
+      "updated_hm": "23:02",
       "next_update": "12-31 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -3320,8 +3320,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 22:57",
-      "updated": "2026-12-30T22:57:30+08:00",
+      "asof": "2026-12-30 23:02",
+      "updated": "2026-12-30T23:02:04+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
