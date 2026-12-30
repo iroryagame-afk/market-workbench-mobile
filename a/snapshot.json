@@ -1,12 +1,12 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T14:20:39+08:00",
+  "generated_at": "2026-12-30T14:23:17+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 14:16:18",
-    "p0_count": 3,
+    "at": "2026-12-30 14:21:19",
+    "p0_count": 4,
     "other_count": 20
   },
   "market_temp": {
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 14:16",
+        "asof": "2026-12-30 14:22",
         "note": null
       },
       "a_activity": {
@@ -112,39 +112,39 @@
     "hot_sectors": [
       {
         "name": "电池",
-        "change_pct": 3.29,
-        "heat": 96.8,
+        "change_pct": 3.21,
+        "heat": 96.4,
         "driver": "成交活跃"
       },
       {
         "name": "通用设备",
-        "change_pct": -3.05,
-        "heat": 95.3,
+        "change_pct": -2.84,
+        "heat": 94.9,
         "driver": "成交活跃"
-      },
-      {
-        "name": "自动化设备",
-        "change_pct": -2.93,
-        "heat": 92.3,
-        "driver": "回落活跃"
       },
       {
         "name": "小金属",
-        "change_pct": 2.75,
-        "heat": 91.2,
+        "change_pct": 2.83,
+        "heat": 92.0,
         "driver": "上涨活跃"
+      },
+      {
+        "name": "自动化设备",
+        "change_pct": -2.69,
+        "heat": 91.9,
+        "driver": "成交活跃"
       },
       {
         "name": "白酒Ⅱ",
-        "change_pct": 2.47,
-        "heat": 86.8,
+        "change_pct": 2.32,
+        "heat": 86.0,
         "driver": "上涨活跃"
       },
       {
-        "name": "元件",
-        "change_pct": -1.79,
-        "heat": 85.7,
-        "driver": "成交活跃"
+        "name": "乘用车",
+        "change_pct": 3.75,
+        "heat": 85.6,
+        "driver": "上涨活跃"
       }
     ],
     "strong_retention": {
@@ -1755,6 +1755,11 @@
             "code": "SZ.002882",
             "name": "金龙羽",
             "bucket": "低位突破"
+          },
+          {
+            "code": "SZ.300779",
+            "name": "惠城环保",
+            "bucket": "热点前排"
           }
         ]
       },
@@ -1776,8 +1781,8 @@
             "bucket": "低位突破"
           },
           {
-            "code": "SZ.002829",
-            "name": "星网宇达",
+            "code": "SH.603169",
+            "name": "兰石重装",
             "bucket": "热点前排"
           }
         ]
@@ -2059,553 +2064,469 @@
   },
   "dragon_workbench": {
     "status": "ok",
-    "trade_date": "2026-12-29",
+    "trade_date": "2026-12-30",
     "regime": {
-      "trade_date": "2026-12-29",
-      "state_code": "MAIN_RISE",
-      "state_label": "主升期",
-      "prev_zt_premium_pct": 9.53,
-      "break_rate_pct": 20.0,
-      "max_board_height": 4,
+      "trade_date": "2026-12-30",
+      "state_code": "ROTATION_WARN",
+      "state_label": "轮动预警",
+      "prev_zt_premium_pct": 10.75,
+      "break_rate_pct": 30.8,
+      "max_board_height": 3,
       "max_board_broken": false,
-      "top_sector_premium_pct": 9.38,
-      "promotion_rate_pct": 100.0,
-      "max_exposure_pct": 75.0,
-      "notes": "赚钱效应较好，可按常规分仓"
+      "top_sector_premium_pct": 9.12,
+      "promotion_rate_pct": 66.7,
+      "max_exposure_pct": 35.0,
+      "notes": "全市场炸板率偏高，谨慎接力"
     },
     "top_picks": [
       {
-        "code": "SZ.002212",
-        "name": "天融信",
+        "code": "SH.603169",
+        "name": "兰石重装",
         "grade": "S",
         "channel": "STAR",
-        "score": 100.0,
-        "sector": "财税改革",
-        "theme": "量子科技",
+        "score": 97.3,
+        "sector": "可控核聚变",
+        "theme": "商业航天",
         "concepts": [
-          "财税改革",
-          "华为昇腾",
-          "量子计算"
+          "可控核聚变",
+          "机器人"
         ],
-        "close_px": 10.25,
-        "pct_chg": 9.98,
-        "amount_yi": 22.77,
-        "turnover_pct": 19.8,
-        "dim_sector": 35.0,
+        "close_px": 7.6,
+        "pct_chg": 9.99,
+        "amount_yi": 2.3,
+        "turnover_pct": 2.3,
+        "dim_sector": 33.0,
         "dim_volume": 25.5,
-        "dim_hot": 6.0,
-        "dim_lhb": 13.0,
+        "dim_hot": 10.5,
+        "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
-          "单维卓越 sector=100 触发保底",
-          "交叉加成 flow|structure+2.6,leader|sector+4.7"
+          "单维卓越 entry=95 触发保底",
+          "交叉加成 flow|structure+2.6,leader|sector+4.38"
         ],
         "conflicts": []
       },
       {
-        "code": "SZ.002439",
-        "name": "启明星辰",
+        "code": "SZ.003029",
+        "name": "吉大正元",
         "grade": "S",
         "channel": "STAR",
-        "score": 91.6,
+        "score": 96.0,
         "sector": "军工信息化",
-        "theme": "机器人概念",
+        "theme": "低空经济",
         "concepts": [
           "军工信息化",
-          "华为欧拉",
-          "华为昇腾"
+          "量子计算",
+          "数字水印"
         ],
-        "close_px": 19.36,
-        "pct_chg": 10.0,
-        "amount_yi": 16.21,
-        "turnover_pct": 11.9,
+        "close_px": 28.56,
+        "pct_chg": 10.02,
+        "amount_yi": 2.89,
+        "turnover_pct": 5.8,
         "dim_sector": 33.5,
         "dim_volume": 30.0,
-        "dim_hot": 6.0,
-        "dim_lhb": 8.5,
+        "dim_hot": 10.5,
+        "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
           "单维卓越 flow=100 触发保底",
-          "交叉加成 flow|structure+2.23,leader|sector+3.12"
+          "交叉加成 flow|structure+2.43,leader|sector+3.75"
         ],
         "conflicts": []
       },
       {
-        "code": "SZ.002583",
-        "name": "海能达",
+        "code": "SZ.000590",
+        "name": "古汉医药",
         "grade": "S",
         "channel": "STAR",
-        "score": 87.0,
-        "sector": "俄乌冲突概念",
-        "theme": "",
+        "score": 94.8,
+        "sector": "中药",
+        "theme": "AI医疗概念",
         "concepts": [
-          "俄乌冲突概念"
+          "中药"
         ],
-        "close_px": 9.94,
-        "pct_chg": 9.96,
-        "amount_yi": 4.69,
-        "turnover_pct": 3.7,
-        "dim_sector": 31.5,
+        "close_px": 8.07,
+        "pct_chg": 9.95,
+        "amount_yi": 1.2,
+        "turnover_pct": 6.2,
+        "dim_sector": 30.5,
         "dim_volume": 26.5,
-        "dim_hot": 8.0,
-        "dim_lhb": 5.5,
+        "dim_hot": 6.0,
+        "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
-          "单维卓越 entry=90 触发保底",
-          "交叉加成 flow|structure+2.23,leader|sector+3.02"
+          "单维卓越 entry=100 触发保底",
+          "交叉加成 flow|structure+2.64,leader|sector+3.75"
         ],
         "conflicts": []
       },
       {
         "code": "SZ.002912",
         "name": "中新赛克",
-        "grade": "A",
+        "grade": "S",
         "channel": "STAR",
-        "score": 82.4,
+        "score": 92.3,
         "sector": "国产操作系统",
-        "theme": "",
+        "theme": "时空大数据",
         "concepts": [
           "国产操作系统"
         ],
-        "close_px": 25.85,
-        "pct_chg": 10.0,
-        "amount_yi": 1.02,
-        "turnover_pct": 2.4,
-        "dim_sector": 27.0,
-        "dim_volume": 19.0,
+        "close_px": 28.44,
+        "pct_chg": 10.02,
+        "amount_yi": 0.41,
+        "turnover_pct": 0.9,
+        "dim_sector": 33.5,
+        "dim_volume": 21.0,
+        "dim_hot": 8.0,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 entry=96 触发保底",
+          "交叉加成 flow|structure+2.21,leader|sector+3.75"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.600665",
+        "name": "天地源",
+        "grade": "S",
+        "channel": "STAR",
+        "score": 90.6,
+        "sector": "地产剥离",
+        "theme": "水利建设",
+        "concepts": [
+          "地产剥离",
+          "重大资产重组",
+          "物业"
+        ],
+        "close_px": 3.07,
+        "pct_chg": 10.04,
+        "amount_yi": 0.17,
+        "turnover_pct": 0.6,
+        "dim_sector": 33.0,
+        "dim_volume": 21.0,
         "dim_hot": 13.0,
-        "dim_lhb": 6.5,
+        "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
-          "单维卓越 entry=97 触发保底",
-          "交叉加成 flow|structure+2.03,leader|sector+3.04"
+          "单维卓越 structure=94 触发保底",
+          "交叉加成 flow|structure+2.03,leader|sector+3.88"
         ],
         "conflicts": []
       },
       {
-        "code": "SZ.002491",
-        "name": "通鼎互联",
-        "grade": "A",
+        "code": "SZ.300779",
+        "name": "惠城环保",
+        "grade": "S",
         "channel": "STAR",
-        "score": 82.2,
-        "sector": "数字水印",
-        "theme": "信息安全",
-        "concepts": [
-          "数字水印",
-          "光纤概念",
-          "光通信"
-        ],
-        "close_px": 13.54,
-        "pct_chg": 9.99,
-        "amount_yi": 18.2,
-        "turnover_pct": 11.9,
-        "dim_sector": 29.5,
-        "dim_volume": 28.5,
+        "score": 89.9,
+        "sector": "题材股",
+        "theme": "钒电池",
+        "concepts": [],
+        "close_px": 32.39,
+        "pct_chg": 20.01,
+        "amount_yi": 3.37,
+        "turnover_pct": 4.3,
+        "dim_sector": 33.5,
+        "dim_volume": 25.0,
         "dim_hot": 10.5,
-        "dim_lhb": 13.0,
+        "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
-          "单维卓越 flow=96 触发保底",
-          "交叉加成 flow|structure+1.94,leader|sector+3.11"
+          "单维卓越 sector=96 触发保底",
+          "交叉加成 flow|structure+2.25,leader|sector+3.55"
         ],
         "conflicts": []
       },
       {
-        "code": "SZ.300996",
-        "name": "普联软件",
-        "grade": "A",
-        "channel": "FUSION",
-        "score": 79.2,
-        "sector": "财税改革",
-        "theme": "信息安全",
-        "concepts": [
-          "财税改革",
-          "信息安全"
-        ],
-        "close_px": 11.58,
-        "pct_chg": 20.0,
-        "amount_yi": 3.64,
-        "turnover_pct": 9.8,
-        "dim_sector": 27.5,
-        "dim_volume": 26.5,
-        "dim_hot": 8.5,
-        "dim_lhb": 5.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+2.23,leader|sector+2.62"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002819",
-        "name": "东方中科",
-        "grade": "A",
+        "code": "SZ.002439",
+        "name": "启明星辰",
+        "grade": "S",
         "channel": "STAR",
-        "score": 75.7,
-        "sector": "数字水印",
-        "theme": "",
+        "score": 87.5,
+        "sector": "军工信息化",
+        "theme": "商业航天",
         "concepts": [
-          "中科院系",
-          "数字水印",
-          "电子身份证"
+          "军工信息化",
+          "华为欧拉",
+          "华为昇腾"
         ],
-        "close_px": 21.78,
-        "pct_chg": 10.0,
-        "amount_yi": 0.92,
-        "turnover_pct": 1.8,
+        "close_px": 21.3,
+        "pct_chg": 10.02,
+        "amount_yi": 28.97,
+        "turnover_pct": 19.2,
         "dim_sector": 31.5,
-        "dim_volume": 22.0,
-        "dim_hot": 6.0,
-        "dim_lhb": 5.5,
+        "dim_volume": 25.5,
+        "dim_hot": 8.0,
+        "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
           "单维卓越 sector=90 触发保底",
-          "交叉加成 flow|structure+2.06,leader|sector+2.33"
+          "交叉加成 flow|structure+2.19,leader|sector+3.45"
         ],
         "conflicts": []
       },
       {
-        "code": "SZ.002829",
-        "name": "星网宇达",
-        "grade": "B",
-        "channel": "FUSION",
-        "score": 74.3,
+        "code": "SZ.002474",
+        "name": "榕基软件",
+        "grade": "S",
+        "channel": "STAR",
+        "score": 85.4,
         "sector": "军工信息化",
-        "theme": "人形机器人",
+        "theme": "国防军工",
         "concepts": [
           "军工信息化",
-          "光纤概念",
-          "人形机器人"
+          "华为算力",
+          "远程办公"
         ],
-        "close_px": 13.35,
-        "pct_chg": 9.97,
-        "amount_yi": 0.56,
-        "turnover_pct": 2.8,
-        "dim_sector": 29.0,
-        "dim_volume": 23.5,
-        "dim_hot": 2.0,
-        "dim_lhb": 5.5,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+2.07,leader|sector+2.12"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002935",
-        "name": "天奥电子",
-        "grade": "B",
-        "channel": "FUSION",
-        "score": 74.1,
-        "sector": "军工信息化",
-        "theme": "",
-        "concepts": [
-          "军工信息化"
-        ],
-        "close_px": 15.59,
-        "pct_chg": 10.02,
-        "amount_yi": 2.6,
-        "turnover_pct": 4.1,
-        "dim_sector": 29.0,
-        "dim_volume": 25.0,
-        "dim_hot": 6.0,
-        "dim_lhb": 5.5,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+2.06,leader|sector+2.02"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.003016",
-        "name": "欣贺股份",
-        "grade": "B",
-        "channel": "STAR",
-        "score": 73.0,
-        "sector": "政府补助",
-        "theme": "政府补助",
-        "concepts": [
-          "政府补助",
-          "高端女装",
-          "业绩增长"
-        ],
-        "close_px": 6.92,
-        "pct_chg": 10.02,
-        "amount_yi": 1.61,
-        "turnover_pct": 5.7,
-        "dim_sector": 6.0,
-        "dim_volume": 24.5,
-        "dim_hot": 6.0,
-        "dim_lhb": 10.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 entry=100 触发保底",
-          "交叉加成 flow|structure+2.52,leader|sector+0.85"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002657",
-        "name": "中科金财",
-        "grade": "B",
-        "channel": "STAR",
-        "score": 71.8,
-        "sector": "财税改革",
-        "theme": "",
-        "concepts": [
-          "AMD概念",
-          "财税改革",
-          "征信"
-        ],
-        "close_px": 15.73,
-        "pct_chg": 10.0,
-        "amount_yi": 5.02,
-        "turnover_pct": 9.8,
-        "dim_sector": 26.0,
-        "dim_volume": 30.0,
-        "dim_hot": 8.5,
-        "dim_lhb": 5.5,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 flow=94 触发保底",
-          "交叉加成 flow|structure+1.84,leader|sector+1.89"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.000032",
-        "name": "深桑达Ａ",
-        "grade": "B",
-        "channel": "FUSION",
-        "score": 70.7,
-        "sector": "国产操作系统",
-        "theme": "",
-        "concepts": [
-          "算力一体机",
-          "国产操作系统"
-        ],
-        "close_px": 11.81,
-        "pct_chg": 9.96,
-        "amount_yi": 10.52,
-        "turnover_pct": 7.5,
-        "dim_sector": 27.0,
-        "dim_volume": 26.5,
-        "dim_hot": 8.5,
-        "dim_lhb": 5.5,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+1.7,leader|sector+2.29"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SH.603496",
-        "name": "恒为科技",
-        "grade": "B",
-        "channel": "FUSION",
-        "score": 70.4,
-        "sector": "国产操作系统",
-        "theme": "",
-        "concepts": [
-          "国产操作系统",
-          "超节点",
-          "算力一体机"
-        ],
-        "close_px": 21.29,
-        "pct_chg": 10.03,
-        "amount_yi": 3.61,
-        "turnover_pct": 5.4,
-        "dim_sector": 27.5,
-        "dim_volume": 28.5,
-        "dim_hot": 6.0,
-        "dim_lhb": 5.5,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+1.81,leader|sector+1.71"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002396",
-        "name": "星网锐捷",
-        "grade": "B",
-        "channel": "STAR",
-        "score": 70.0,
-        "sector": "华为算力",
-        "theme": "",
-        "concepts": [
-          "超节点",
-          "交换机",
-          "华为算力"
-        ],
-        "close_px": 26.29,
-        "pct_chg": 10.0,
-        "amount_yi": 19.77,
-        "turnover_pct": 10.1,
-        "dim_sector": 22.0,
-        "dim_volume": 28.5,
-        "dim_hot": 13.0,
-        "dim_lhb": 5.5,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 flow=96 触发保底",
-          "交叉加成 flow|structure+1.58,leader|sector+2.34"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.000066",
-        "name": "中国长城",
-        "grade": "B",
-        "channel": "STAR",
-        "score": 69.3,
-        "sector": "军工信息化",
-        "theme": "",
-        "concepts": [
-          "CPU概念",
-          "算力一体机",
-          "军工信息化"
-        ],
-        "close_px": 13.32,
+        "close_px": 7.6,
         "pct_chg": 9.99,
-        "amount_yi": 26.52,
-        "turnover_pct": 6.4,
-        "dim_sector": 28.0,
+        "amount_yi": 7.21,
+        "turnover_pct": 17.8,
+        "dim_sector": 31.5,
         "dim_volume": 28.5,
         "dim_hot": 10.5,
-        "dim_lhb": 13.0,
+        "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
           "单维卓越 flow=96 触发保底",
-          "交叉加成 flow|structure+1.25,leader|sector+2.08"
+          "交叉加成 flow|structure+2.06,leader|sector+2.92"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.000402",
+        "name": "金融街",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 84.8,
+        "sector": "昨日首板",
+        "theme": "装配式建筑",
+        "concepts": [],
+        "close_px": 1.85,
+        "pct_chg": 10.12,
+        "amount_yi": 2.34,
+        "turnover_pct": 4.2,
+        "dim_sector": 30.5,
+        "dim_volume": 21.0,
+        "dim_hot": 13.0,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.03,leader|sector+3.25"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.000839",
+        "name": "国安股份",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 81.3,
+        "sector": "中字头",
+        "theme": "多模态AI",
+        "concepts": [
+          "中字头"
+        ],
+        "close_px": 2.6,
+        "pct_chg": 10.17,
+        "amount_yi": 3.39,
+        "turnover_pct": 3.4,
+        "dim_sector": 27.5,
+        "dim_volume": 26.5,
+        "dim_hot": 2.0,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.0,leader|sector+2.83"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.601106",
+        "name": "中国一重",
+        "grade": "A",
+        "channel": "STAR",
+        "score": 81.2,
+        "sector": "中字头",
+        "theme": "可控核聚变",
+        "concepts": [
+          "中字头",
+          "航母概念",
+          "中特估"
+        ],
+        "close_px": 2.87,
+        "pct_chg": 9.96,
+        "amount_yi": 1.71,
+        "turnover_pct": 0.9,
+        "dim_sector": 29.0,
+        "dim_volume": 21.0,
+        "dim_hot": 2.0,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 entry=91 触发保底",
+          "交叉加成 flow|structure+2.21,leader|sector+2.76"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.300374",
+        "name": "中铁装配",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 81.2,
+        "sector": "中字头",
+        "theme": "工业互联",
+        "concepts": [
+          "中字头"
+        ],
+        "close_px": 9.08,
+        "pct_chg": 19.95,
+        "amount_yi": 1.03,
+        "turnover_pct": 4.8,
+        "dim_sector": 29.0,
+        "dim_volume": 26.5,
+        "dim_hot": 3.5,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.23,leader|sector+2.46"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.002116",
+        "name": "中国海诚",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 81.0,
+        "sector": "中字头",
+        "theme": "人工智能",
+        "concepts": [
+          "中字头",
+          "啤酒概念"
+        ],
+        "close_px": 6.68,
+        "pct_chg": 10.05,
+        "amount_yi": 0.39,
+        "turnover_pct": 1.1,
+        "dim_sector": 29.0,
+        "dim_volume": 21.0,
+        "dim_hot": 2.0,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.21,leader|sector+2.9"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.601068",
+        "name": "中铝国际",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 80.9,
+        "sector": "中字头",
+        "theme": "高端装备",
+        "concepts": [
+          "中字头"
+        ],
+        "close_px": 3.93,
+        "pct_chg": 10.08,
+        "amount_yi": 0.37,
+        "turnover_pct": 0.4,
+        "dim_sector": 29.0,
+        "dim_volume": 21.0,
+        "dim_hot": 2.0,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.21,leader|sector+2.9"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.000721",
+        "name": "西安饮食",
+        "grade": "A",
+        "channel": "STAR",
+        "score": 77.2,
+        "sector": "中华老字号",
+        "theme": "新零售",
+        "concepts": [
+          "中华老字号",
+          "中餐申遗"
+        ],
+        "close_px": 9.54,
+        "pct_chg": 10.03,
+        "amount_yi": 10.8,
+        "turnover_pct": 22.6,
+        "dim_sector": 33.5,
+        "dim_volume": 24.0,
+        "dim_hot": 6.0,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 sector=96 触发保底",
+          "交叉加成 flow|structure+1.83,leader|sector+2.57"
         ],
         "conflicts": []
       }
     ],
     "sectors": [
       {
-        "name": "数字水印",
-        "pct_chg": 5.72,
-        "count": 31
+        "name": "中字头",
+        "pct_chg": 1.69,
+        "count": 100
       },
       {
-        "name": "电子身份证",
-        "pct_chg": 4.88,
-        "count": 44
+        "name": "中特估",
+        "pct_chg": 1.13,
+        "count": 81
       },
       {
-        "name": "财税改革",
-        "pct_chg": 4.75,
-        "count": 26
+        "name": "证金持股",
+        "pct_chg": 0.96,
+        "count": 35
       },
       {
-        "name": "VPN",
-        "pct_chg": 4.74,
-        "count": 20
+        "name": "大盘价值",
+        "pct_chg": 0.86,
+        "count": 65
       },
       {
-        "name": "华为欧拉",
-        "pct_chg": 3.93,
-        "count": 46
+        "name": "价值股",
+        "pct_chg": 0.62,
+        "count": 100
       },
       {
-        "name": "交换机",
-        "pct_chg": 3.91,
-        "count": 34
+        "name": "科创板做市商",
+        "pct_chg": 0.57,
+        "count": 14
       },
       {
-        "name": "无人银行",
-        "pct_chg": 3.7,
-        "count": 16
+        "name": "GDR",
+        "pct_chg": 0.46,
+        "count": 11
       },
       {
-        "name": "CPU概念",
-        "pct_chg": 3.7,
-        "count": 10
+        "name": "红利股",
+        "pct_chg": 0.32,
+        "count": 100
       },
       {
-        "name": "腾讯云概念",
-        "pct_chg": 3.43,
-        "count": 28
+        "name": "昨日首板",
+        "pct_chg": 0.3,
+        "count": 52
       },
       {
-        "name": "中科院系",
-        "pct_chg": 3.36,
-        "count": 22
+        "name": "茅指数",
+        "pct_chg": 0.22,
+        "count": 42
       }
     ],
-    "lhb": [
-      {
-        "code": "SZ.000837",
-        "name": "秦川机床",
-        "seats": 14,
-        "net_wan": 75971.1,
-        "reason": "日涨幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "SZ.002212",
-        "name": "天融信",
-        "seats": 18,
-        "net_wan": 67426.1,
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "SZ.002491",
-        "name": "通鼎互联",
-        "seats": 8,
-        "net_wan": 45825.8,
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "SZ.000066",
-        "name": "中国长城",
-        "seats": 10,
-        "net_wan": 45706.6,
-        "reason": "日涨幅偏离值达到7%的前5只证券"
-      },
-      {
-        "code": "SZ.000888",
-        "name": "峨眉山Ａ",
-        "seats": 20,
-        "net_wan": 25598.6,
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "SZ.300779",
-        "name": "惠城环保",
-        "seats": 9,
-        "net_wan": 18322.3,
-        "reason": "日涨幅达到15%的前5只证券"
-      },
-      {
-        "code": "SZ.002520",
-        "name": "日发精机",
-        "seats": 9,
-        "net_wan": 16634.0,
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "SZ.002439",
-        "name": "启明星辰",
-        "seats": 7,
-        "net_wan": 16447.3,
-        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
-      },
-      {
-        "code": "SH.688651",
-        "name": "盛邦安全",
-        "seats": 20,
-        "net_wan": 11447.1,
-        "reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
-      },
-      {
-        "code": "SZ.300996",
-        "name": "普联软件",
-        "seats": 8,
-        "net_wan": 11371.4,
-        "reason": "日涨幅达到15%的前5只证券"
-      }
-    ]
+    "lhb": []
   },
   "paper_sim": {
     "virtual_only": true,
@@ -2614,15 +2535,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 14:19:00",
-      "updated": "2026-12-30T14:19:11+08:00",
+      "asof": "2026-12-30 14:23:00",
+      "updated": "2026-12-30T14:23:14+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 95274.21,
+      "sim_nav": 95251.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -4.73,
+      "sim_return_pct": -4.75,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -4725.79,
+      "sim_floating": -4748.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.5,
       "sim_curve": [
@@ -2653,7 +2574,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 95274.21,
+          "sim_nav": 95251.21,
           "sim_exposure_pct": 91.5
         }
       ],
@@ -2675,7 +2596,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -4725.79,
+          "sim_floating": -4748.79,
           "open_count": 5
         },
         {
@@ -2696,10 +2617,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.9,
-          "market_val": 16450.0,
-          "sim_pnl": -1077.51,
-          "sim_ret_pct": -6.15,
+          "mark_px": 32.83,
+          "market_val": 16415.0,
+          "sim_pnl": -1112.51,
+          "sim_ret_pct": -6.35,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2722,10 +2643,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.0,
-          "market_val": 12900.0,
-          "sim_pnl": -2175.06,
-          "sim_ret_pct": -14.43,
+          "mark_px": 42.91,
+          "market_val": 12873.0,
+          "sim_pnl": -2202.06,
+          "sim_ret_pct": -14.61,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2735,10 +2656,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.83,
-          "market_val": 18928.0,
-          "sim_pnl": -579.49,
-          "sim_ret_pct": -2.97,
+          "mark_px": 11.82,
+          "market_val": 18912.0,
+          "sim_pnl": -595.49,
+          "sim_ret_pct": -3.05,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2748,10 +2669,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 5500,
           "entry_px": 3.63,
-          "mark_px": 3.7,
-          "market_val": 20350.0,
-          "sim_pnl": 365.03,
-          "sim_ret_pct": 1.83,
+          "mark_px": 3.71,
+          "market_val": 20405.0,
+          "sim_pnl": 420.03,
+          "sim_ret_pct": 2.1,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         }
@@ -3094,8 +3015,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 14:20",
-      "updated": "2026-12-30T14:20:38+08:00",
+      "asof": "2026-12-30 14:23",
+      "updated": "2026-12-30T14:23:16+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
