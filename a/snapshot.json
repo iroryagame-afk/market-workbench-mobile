@@ -1,11 +1,11 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T16:43:27+08:00",
+  "generated_at": "2026-12-30T16:47:14+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 16:41:56",
+    "at": "2026-12-30 16:46:57",
     "p0_count": 2,
     "other_count": 20
   },
@@ -24,18 +24,25 @@
     "position_cap_research": "40–50%",
     "strong_retention": {
       "checked": true,
-      "day": "2026-12-29",
-      "latest_pct": 15.9,
-      "avg5_pct": 18.6,
-      "promoted_n": 7,
-      "prev_zt_n": 44,
-      "break_rate_pct": 20.0,
-      "avg5_break_rate_pct": 29.7,
+      "day": "2026-12-30",
+      "latest_pct": 13.3,
+      "avg5_pct": 18.1,
+      "promoted_n": 8,
+      "prev_zt_n": 60,
+      "break_rate_pct": 30.5,
+      "avg5_break_rate_pct": 28.6,
       "state": "weak",
       "ban_chase": true,
       "short_label": "电风扇轮动 · 禁追高打板",
-      "label": "涨停次日留存 15.9% (5日均 18.6%) · 电风扇轮动 · 禁追高打板",
+      "label": "涨停次日留存 13.3% (5日均 18.1%) · 电风扇轮动 · 禁追高打板",
       "history": [
+        {
+          "day": "2026-12-30",
+          "stay_pct": 13.3,
+          "promoted_n": 8,
+          "prev_zt_n": 60,
+          "break_rate_pct": 30.5
+        },
         {
           "day": "2026-12-29",
           "stay_pct": 15.9,
@@ -63,13 +70,6 @@
           "promoted_n": 8,
           "prev_zt_n": 32,
           "break_rate_pct": 27.1
-        },
-        {
-          "day": "2026-12-23",
-          "stay_pct": 15.6,
-          "promoted_n": 5,
-          "prev_zt_n": 32,
-          "break_rate_pct": 36.0
         }
       ]
     }
@@ -149,18 +149,25 @@
     ],
     "strong_retention": {
       "checked": true,
-      "day": "2026-12-29",
-      "latest_pct": 15.9,
-      "avg5_pct": 18.6,
-      "promoted_n": 7,
-      "prev_zt_n": 44,
-      "break_rate_pct": 20.0,
-      "avg5_break_rate_pct": 29.7,
+      "day": "2026-12-30",
+      "latest_pct": 13.3,
+      "avg5_pct": 18.1,
+      "promoted_n": 8,
+      "prev_zt_n": 60,
+      "break_rate_pct": 30.5,
+      "avg5_break_rate_pct": 28.6,
       "state": "weak",
       "ban_chase": true,
       "short_label": "电风扇轮动 · 禁追高打板",
-      "label": "涨停次日留存 15.9% (5日均 18.6%) · 电风扇轮动 · 禁追高打板",
+      "label": "涨停次日留存 13.3% (5日均 18.1%) · 电风扇轮动 · 禁追高打板",
       "history": [
+        {
+          "day": "2026-12-30",
+          "stay_pct": 13.3,
+          "promoted_n": 8,
+          "prev_zt_n": 60,
+          "break_rate_pct": 30.5
+        },
         {
           "day": "2026-12-29",
           "stay_pct": 15.9,
@@ -188,13 +195,6 @@
           "promoted_n": 8,
           "prev_zt_n": 32,
           "break_rate_pct": 27.1
-        },
-        {
-          "day": "2026-12-23",
-          "stay_pct": 15.6,
-          "promoted_n": 5,
-          "prev_zt_n": 32,
-          "break_rate_pct": 36.0
         }
       ]
     },
@@ -248,7 +248,8 @@
         "name": "国机通用",
         "sector": "动力电池回收",
         "concepts": [
-          "动力电池回收"
+          "动力电池回收",
+          "盐湖提锂"
         ],
         "legs": [
           "龙头带后排"
@@ -282,11 +283,11 @@
       {
         "code": "SH.603906",
         "name": "龙蟠科技",
-        "sector": "固态电池",
+        "sector": "磷酸铁锂",
         "concepts": [
-          "固态电池",
           "磷酸铁锂",
-          "液冷"
+          "动力电池回收",
+          "钠离子电池"
         ],
         "legs": [
           "低位放量突破"
@@ -499,8 +500,10 @@
       {
         "code": "SZ.002176",
         "name": "江特电机",
-        "sector": "",
-        "concepts": [],
+        "sector": "反内卷",
+        "concepts": [
+          "反内卷"
+        ],
         "legs": [
           "腿2·缠论/低位"
         ],
@@ -635,8 +638,8 @@
         "code": "SH.603906",
         "name": "龙蟠科技",
         "concepts": [
-          "固态电池",
-          "磷酸铁锂"
+          "磷酸铁锂",
+          "动力电池回收"
         ],
         "lane": "低位放量突破·政策催化"
       },
@@ -644,8 +647,8 @@
         "code": "SZ.000066",
         "name": "中国长城",
         "concepts": [
-          "CPU概念",
-          "算力一体机"
+          "钠离子电池",
+          "CPU概念"
         ],
         "lane": "主线中军回踩·政策催化"
       },
@@ -2005,11 +2008,6 @@
             "code": "SZ.002176",
             "name": "江特电机",
             "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002439",
-            "name": "启明星辰",
-            "bucket": "热点前排"
           }
         ]
       },
@@ -2295,22 +2293,103 @@
       "trade_date": "2026-12-30",
       "state_code": "ROTATION_WARN",
       "state_label": "轮动预警",
-      "prev_zt_premium_pct": 8.51,
-      "break_rate_pct": 31.0,
+      "prev_zt_premium_pct": 8.09,
+      "break_rate_pct": 30.5,
       "max_board_height": 3,
       "max_board_broken": false,
-      "top_sector_premium_pct": 7.39,
+      "top_sector_premium_pct": 7.26,
       "promotion_rate_pct": 33.3,
       "max_exposure_pct": 35.0,
       "notes": "全市场炸板率偏高，谨慎接力"
     },
     "top_picks": [
       {
+        "code": "SZ.000590",
+        "name": "古汉医药",
+        "grade": "A",
+        "channel": "STAR",
+        "score": 77.8,
+        "sector": "中药",
+        "theme": "中药",
+        "concepts": [
+          "中药"
+        ],
+        "close_px": 8.07,
+        "pct_chg": 9.95,
+        "amount_yi": 1.33,
+        "turnover_pct": 6.9,
+        "dim_sector": 6.0,
+        "dim_volume": 26.5,
+        "dim_hot": 2.0,
+        "dim_lhb": 2.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 entry=100 触发保底",
+          "交叉加成 flow|structure+2.64,leader|sector+0.85"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.603876",
+        "name": "鼎胜新材",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 73.4,
+        "sector": "钠离子电池",
+        "theme": "固态电池",
+        "concepts": [
+          "钠离子电池",
+          "固态电池",
+          "电池铝箔"
+        ],
+        "close_px": 12.27,
+        "pct_chg": 10.04,
+        "amount_yi": 5.53,
+        "turnover_pct": 4.9,
+        "dim_sector": 29.0,
+        "dim_volume": 25.0,
+        "dim_hot": 6.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+1.96,leader|sector+2.1"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.002912",
+        "name": "中新赛克",
+        "grade": "B",
+        "channel": "STAR",
+        "score": 72.2,
+        "sector": "国产操作系统",
+        "theme": "AI安全",
+        "concepts": [
+          "国产操作系统",
+          "AI安全",
+          "数据安全"
+        ],
+        "close_px": 28.44,
+        "pct_chg": 10.02,
+        "amount_yi": 0.59,
+        "turnover_pct": 1.3,
+        "dim_sector": 6.0,
+        "dim_volume": 19.0,
+        "dim_hot": 10.5,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 entry=96 触发保底",
+          "交叉加成 flow|structure+2.03,leader|sector+0.85"
+        ],
+        "conflicts": []
+      },
+      {
         "code": "SZ.003029",
         "name": "吉大正元",
-        "grade": "S",
+        "grade": "B",
         "channel": "STAR",
-        "score": 96.0,
+        "score": 71.1,
         "sector": "军工信息化",
         "theme": "量子科技",
         "concepts": [
@@ -2320,77 +2399,135 @@
         ],
         "close_px": 28.56,
         "pct_chg": 10.02,
-        "amount_yi": 4.11,
-        "turnover_pct": 8.2,
+        "amount_yi": 4.2,
+        "turnover_pct": 8.4,
         "dim_sector": 6.0,
         "dim_volume": 30.0,
         "dim_hot": 10.5,
-        "dim_lhb": 0.0,
+        "dim_lhb": 9.5,
         "dim_safety": 2.0,
         "highlights": [
-          "单维卓越 flow=100 触发保底",
-          "交叉加成 flow|structure+2.43,leader|sector+3.75"
+          "单维卓越 flow=94 触发保底",
+          "交叉加成 flow|structure+2.43,leader|sector+0.85"
         ],
         "conflicts": []
       },
       {
-        "code": "SZ.000590",
-        "name": "古汉医药",
-        "grade": "S",
+        "code": "SZ.300779",
+        "name": "惠城环保",
+        "grade": "B",
         "channel": "STAR",
-        "score": 94.8,
-        "sector": "中药",
-        "theme": "中药",
+        "score": 71.0,
+        "sector": "环境治理",
+        "theme": "环境治理",
         "concepts": [
-          "中药"
+          "环境治理",
+          "稀土概念",
+          "废塑料化学循环"
         ],
-        "close_px": 8.07,
-        "pct_chg": 9.95,
-        "amount_yi": 1.32,
-        "turnover_pct": 6.8,
+        "close_px": 32.39,
+        "pct_chg": 20.01,
+        "amount_yi": 3.54,
+        "turnover_pct": 4.5,
+        "dim_sector": 6.0,
+        "dim_volume": 25.0,
+        "dim_hot": 8.5,
+        "dim_lhb": 10.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 entry=90 触发保底",
+          "交叉加成 flow|structure+2.25,leader|sector+0.85"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.603906",
+        "name": "龙蟠科技",
+        "grade": "B",
+        "channel": "STAR",
+        "score": 70.8,
+        "sector": "钠离子电池",
+        "theme": "锂电池概念",
+        "concepts": [
+          "磷酸铁锂",
+          "动力电池回收",
+          "钠离子电池"
+        ],
+        "close_px": 17.05,
+        "pct_chg": 10.0,
+        "amount_yi": 18.9,
+        "turnover_pct": 18.0,
+        "dim_sector": 28.0,
+        "dim_volume": 28.5,
+        "dim_hot": 8.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 flow=96 触发保底",
+          "交叉加成 flow|structure+1.46,leader|sector+2.17"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SZ.002116",
+        "name": "中国海诚",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 67.5,
+        "sector": "动力电池回收",
+        "theme": "中字头",
+        "concepts": [
+          "动力电池回收",
+          "啤酒概念",
+          "中字头"
+        ],
+        "close_px": 6.68,
+        "pct_chg": 10.05,
+        "amount_yi": 0.51,
+        "turnover_pct": 1.4,
+        "dim_sector": 19.5,
+        "dim_volume": 19.0,
+        "dim_hot": 6.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+1.67,leader|sector+2.5"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.600850",
+        "name": "电科数字",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 67.1,
+        "sector": "华为昇腾",
+        "theme": "量子科技",
+        "concepts": [
+          "华为昇腾",
+          "远程办公",
+          "WIFI6"
+        ],
+        "close_px": 16.95,
+        "pct_chg": 9.99,
+        "amount_yi": 4.54,
+        "turnover_pct": 3.3,
         "dim_sector": 6.0,
         "dim_volume": 26.5,
-        "dim_hot": 2.0,
-        "dim_lhb": 0.0,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
         "dim_safety": 2.0,
         "highlights": [
-          "单维卓越 entry=100 触发保底",
-          "交叉加成 flow|structure+2.64,leader|sector+3.75"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002912",
-        "name": "中新赛克",
-        "grade": "S",
-        "channel": "STAR",
-        "score": 92.3,
-        "sector": "国产操作系统",
-        "theme": "AI安全",
-        "concepts": [
-          "国产操作系统"
-        ],
-        "close_px": 28.44,
-        "pct_chg": 10.02,
-        "amount_yi": 0.57,
-        "turnover_pct": 1.2,
-        "dim_sector": 6.0,
-        "dim_volume": 19.0,
-        "dim_hot": 10.5,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 entry=96 触发保底",
-          "交叉加成 flow|structure+2.21,leader|sector+3.75"
+          "交叉加成 flow|structure+2.23,leader|sector+0.85"
         ],
         "conflicts": []
       },
       {
         "code": "SH.600665",
         "name": "天地源",
-        "grade": "S",
+        "grade": "B",
         "channel": "STAR",
-        "score": 90.6,
+        "score": 66.6,
         "sector": "陕西国企改革",
         "theme": "地产剥离",
         "concepts": [
@@ -2401,296 +2538,178 @@
         "close_px": 3.07,
         "pct_chg": 10.04,
         "amount_yi": 0.2,
-        "turnover_pct": 0.7,
+        "turnover_pct": 0.8,
         "dim_sector": 4.0,
         "dim_volume": 19.0,
         "dim_hot": 6.0,
-        "dim_lhb": 0.0,
+        "dim_lhb": 5.5,
         "dim_safety": 2.0,
         "highlights": [
           "单维卓越 structure=94 触发保底",
-          "交叉加成 flow|structure+2.03,leader|sector+3.88"
+          "交叉加成 flow|structure+1.67,leader|sector+0.57"
         ],
         "conflicts": []
       },
       {
-        "code": "SZ.300779",
-        "name": "惠城环保",
-        "grade": "S",
+        "code": "SZ.001257",
+        "name": "盛龙股份",
+        "grade": "B",
         "channel": "STAR",
-        "score": 89.9,
-        "sector": "",
-        "theme": "环境治理",
-        "concepts": [],
-        "close_px": 32.39,
-        "pct_chg": 20.01,
-        "amount_yi": 3.5,
-        "turnover_pct": 4.5,
-        "dim_sector": 6.0,
-        "dim_volume": 25.0,
-        "dim_hot": 8.5,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 sector=96 触发保底",
-          "交叉加成 flow|structure+2.25,leader|sector+3.55"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002439",
-        "name": "启明星辰",
-        "grade": "S",
-        "channel": "STAR",
-        "score": 87.5,
-        "sector": "军工信息化",
-        "theme": "机器人概念",
+        "score": 65.0,
+        "sector": "钼概念",
+        "theme": "稀有金属",
         "concepts": [
-          "军工信息化",
-          "华为欧拉",
-          "华为昇腾"
+          "钼概念",
+          "稀有金属",
+          "钼精矿"
         ],
-        "close_px": 21.3,
-        "pct_chg": 10.02,
-        "amount_yi": 57.07,
-        "turnover_pct": 37.4,
-        "dim_sector": 6.0,
-        "dim_volume": 5.0,
-        "dim_hot": 8.0,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 sector=90 触发保底",
-          "交叉加成 flow|structure+2.19,leader|sector+3.45"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002474",
-        "name": "榕基软件",
-        "grade": "S",
-        "channel": "STAR",
-        "score": 85.4,
-        "sector": "军工信息化",
-        "theme": "信息安全",
-        "concepts": [
-          "军工信息化",
-          "华为算力",
-          "远程办公"
-        ],
-        "close_px": 7.6,
+        "close_px": 18.93,
         "pct_chg": 9.99,
-        "amount_yi": 10.17,
-        "turnover_pct": 25.0,
-        "dim_sector": 6.0,
-        "dim_volume": 19.5,
-        "dim_hot": 10.5,
-        "dim_lhb": 0.0,
+        "amount_yi": 4.5,
+        "turnover_pct": 16.3,
+        "dim_sector": 18.5,
+        "dim_volume": 30.0,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
         "dim_safety": 2.0,
         "highlights": [
-          "单维卓越 flow=96 触发保底",
-          "交叉加成 flow|structure+2.06,leader|sector+2.92"
+          "单维卓越 flow=94 触发保底",
+          "交叉加成 flow|structure+1.7,leader|sector+1.99"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.603026",
+        "name": "石大胜华",
+        "grade": "B",
+        "channel": "STAR",
+        "score": 65.0,
+        "sector": "磷酸铁锂",
+        "theme": "固态电池",
+        "concepts": [
+          "环氧丙烷概念",
+          "磷酸铁锂",
+          "固态电池"
+        ],
+        "close_px": 48.35,
+        "pct_chg": 10.01,
+        "amount_yi": 10.1,
+        "turnover_pct": 9.4,
+        "dim_sector": 21.0,
+        "dim_volume": 30.0,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 flow=94 触发保底",
+          "交叉加成 flow|structure+1.49,leader|sector+2.0"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.605366",
+        "name": "宏柏新材",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 64.1,
+        "sector": "高纯四氯化硅",
+        "theme": "高纯四氯化硅",
+        "concepts": [
+          "高纯四氯化硅",
+          "功能性硅烷",
+          "电子化学品"
+        ],
+        "close_px": 7.99,
+        "pct_chg": 10.06,
+        "amount_yi": 1.05,
+        "turnover_pct": 1.7,
+        "dim_sector": 6.0,
+        "dim_volume": 25.5,
+        "dim_hot": 2.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.23,leader|sector+0.85"
         ],
         "conflicts": []
       },
       {
         "code": "SZ.000402",
         "name": "金融街",
-        "grade": "A",
+        "grade": "B",
         "channel": "FUSION",
-        "score": 84.8,
-        "sector": "",
+        "score": 64.1,
+        "sector": "房地产开发",
         "theme": "房地产开发",
-        "concepts": [],
+        "concepts": [
+          "房地产开发",
+          "北京国资"
+        ],
         "close_px": 1.85,
         "pct_chg": 10.12,
-        "amount_yi": 2.68,
-        "turnover_pct": 4.8,
+        "amount_yi": 2.69,
+        "turnover_pct": 4.9,
         "dim_sector": 6.0,
         "dim_volume": 21.0,
         "dim_hot": 6.0,
-        "dim_lhb": 0.0,
+        "dim_lhb": 4.5,
         "dim_safety": 2.0,
         "highlights": [
-          "交叉加成 flow|structure+2.03,leader|sector+3.25"
+          "交叉加成 flow|structure+1.85,leader|sector+0.85"
         ],
         "conflicts": []
       },
       {
-        "code": "SZ.000839",
-        "name": "国安股份",
-        "grade": "A",
-        "channel": "FUSION",
-        "score": 81.3,
-        "sector": "",
-        "theme": "信息安全",
-        "concepts": [],
-        "close_px": 2.6,
-        "pct_chg": 10.17,
-        "amount_yi": 5.84,
-        "turnover_pct": 5.8,
-        "dim_sector": 6.0,
-        "dim_volume": 28.5,
-        "dim_hot": 3.5,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+2.0,leader|sector+2.83"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SH.601106",
-        "name": "中国一重",
-        "grade": "A",
-        "channel": "STAR",
-        "score": 81.2,
-        "sector": "航母概念",
-        "theme": "工业母机",
-        "concepts": [
-          "航母概念",
-          "中特估"
-        ],
-        "close_px": 2.87,
-        "pct_chg": 9.96,
-        "amount_yi": 5.2,
-        "turnover_pct": 2.7,
-        "dim_sector": 6.0,
-        "dim_volume": 19.5,
-        "dim_hot": 6.0,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 entry=91 触发保底",
-          "交叉加成 flow|structure+2.21,leader|sector+2.76"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.300374",
-        "name": "中铁装配",
-        "grade": "A",
-        "channel": "FUSION",
-        "score": 81.2,
-        "sector": "",
-        "theme": "中字头",
-        "concepts": [],
-        "close_px": 9.08,
-        "pct_chg": 19.95,
-        "amount_yi": 2.31,
-        "turnover_pct": 10.6,
-        "dim_sector": 6.0,
-        "dim_volume": 26.5,
-        "dim_hot": 13.0,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+2.23,leader|sector+2.46"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002116",
-        "name": "中国海诚",
-        "grade": "A",
-        "channel": "FUSION",
-        "score": 81.0,
-        "sector": "动力电池回收",
-        "theme": "固态电池",
-        "concepts": [
-          "动力电池回收",
-          "啤酒概念"
-        ],
-        "close_px": 6.68,
-        "pct_chg": 10.05,
-        "amount_yi": 0.48,
-        "turnover_pct": 1.3,
-        "dim_sector": 19.5,
-        "dim_volume": 19.0,
-        "dim_hot": 6.0,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+2.21,leader|sector+2.9"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SH.601068",
-        "name": "中铝国际",
-        "grade": "A",
-        "channel": "FUSION",
-        "score": 80.9,
-        "sector": "盐湖提锂",
-        "theme": "锂电池概念",
-        "concepts": [
-          "盐湖提锂"
-        ],
-        "close_px": 3.93,
-        "pct_chg": 10.08,
-        "amount_yi": 0.43,
-        "turnover_pct": 0.4,
-        "dim_sector": 4.0,
-        "dim_volume": 19.0,
-        "dim_hot": 6.0,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "交叉加成 flow|structure+2.21,leader|sector+2.9"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SH.603906",
-        "name": "龙蟠科技",
-        "grade": "A",
-        "channel": "STAR",
-        "score": 77.4,
-        "sector": "钠离子电池",
-        "theme": "锂电池概念",
-        "concepts": [
-          "钠离子电池",
-          "固态电池",
-          "磷酸铁锂"
-        ],
-        "close_px": 17.05,
-        "pct_chg": 10.0,
-        "amount_yi": 18.83,
-        "turnover_pct": 17.9,
-        "dim_sector": 28.0,
-        "dim_volume": 30.0,
-        "dim_hot": 8.0,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 flow=100 触发保底",
-          "交叉加成 flow|structure+1.7,leader|sector+2.48"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.002812",
-        "name": "恩捷股份",
+        "code": "SZ.002805",
+        "name": "丰元股份",
         "grade": "B",
         "channel": "FUSION",
-        "score": 74.4,
+        "score": 63.2,
         "sector": "钠离子电池",
-        "theme": "锂电池概念",
+        "theme": "固态电池",
         "concepts": [
+          "磷酸铁锂",
           "钠离子电池",
-          "顺周期"
+          "固态电池"
         ],
-        "close_px": 43.29,
-        "pct_chg": 10.01,
-        "amount_yi": 14.96,
-        "turnover_pct": 4.3,
-        "dim_sector": 26.0,
-        "dim_volume": 26.5,
-        "dim_hot": 13.0,
-        "dim_lhb": 0.0,
+        "close_px": 13.45,
+        "pct_chg": 9.98,
+        "amount_yi": 3.32,
+        "turnover_pct": 9.5,
+        "dim_sector": 28.0,
+        "dim_volume": 25.0,
+        "dim_hot": 6.0,
+        "dim_lhb": 5.5,
         "dim_safety": 2.0,
         "highlights": [
-          "交叉加成 flow|structure+1.7,leader|sector+2.48"
+          "交叉加成 flow|structure+1.48,leader|sector+1.81"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.600241",
+        "name": "时代万恒",
+        "grade": "B",
+        "channel": "FUSION",
+        "score": 62.9,
+        "sector": "BBU备用电源",
+        "theme": "BBU备用电源",
+        "concepts": [
+          "BBU备用电源",
+          "锂电池",
+          "镍氢电池"
+        ],
+        "close_px": 7.63,
+        "pct_chg": 9.94,
+        "amount_yi": 2.79,
+        "turnover_pct": 12.8,
+        "dim_sector": 6.0,
+        "dim_volume": 28.5,
+        "dim_hot": 13.0,
+        "dim_lhb": 5.5,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+2.06,leader|sector+0.85"
         ],
         "conflicts": []
       }
@@ -2698,22 +2717,22 @@
     "sectors": [
       {
         "name": "刀片电池",
-        "pct_chg": 4.53,
+        "pct_chg": 4.55,
         "count": 12
       },
       {
         "name": "固液电池",
-        "pct_chg": 4.14,
+        "pct_chg": 4.1,
         "count": 14
       },
       {
         "name": "麒麟电池",
-        "pct_chg": 4.0,
+        "pct_chg": 3.94,
         "count": 12
       },
       {
         "name": "汽车拆解",
-        "pct_chg": 3.61,
+        "pct_chg": 3.59,
         "count": 22
       },
       {
@@ -2722,32 +2741,103 @@
         "count": 68
       },
       {
-        "name": "反内卷",
-        "pct_chg": 3.14,
-        "count": 62
-      },
-      {
         "name": "动力电池回收",
-        "pct_chg": 3.09,
+        "pct_chg": 3.08,
         "count": 90
       },
       {
+        "name": "反内卷",
+        "pct_chg": 3.07,
+        "count": 62
+      },
+      {
         "name": "共享经济",
-        "pct_chg": 3.06,
+        "pct_chg": 3.05,
         "count": 41
       },
       {
         "name": "PTA",
-        "pct_chg": 2.99,
+        "pct_chg": 3.01,
         "count": 10
       },
       {
-        "name": "钼概念",
-        "pct_chg": 2.97,
-        "count": 26
+        "name": "钠离子电池",
+        "pct_chg": 2.94,
+        "count": 135
       }
     ],
-    "lhb": []
+    "lhb": [
+      {
+        "code": "SZ.002439",
+        "name": "启明星辰",
+        "seats": 18,
+        "net_wan": 104599.7,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.301292",
+        "name": "海科新源",
+        "seats": 14,
+        "net_wan": 31111.5,
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "SZ.300779",
+        "name": "惠城环保",
+        "seats": 19,
+        "net_wan": 25711.0,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券"
+      },
+      {
+        "code": "SZ.002474",
+        "name": "榕基软件",
+        "seats": 9,
+        "net_wan": 17046.7,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.002378",
+        "name": "章源钨业",
+        "seats": 9,
+        "net_wan": 15617.1,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.003029",
+        "name": "吉大正元",
+        "seats": 9,
+        "net_wan": 15595.3,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "SZ.002812",
+        "name": "恩捷股份",
+        "seats": 7,
+        "net_wan": 13624.6,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.000688",
+        "name": "国城矿业",
+        "seats": 6,
+        "net_wan": 12539.4,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.000402",
+        "name": "金 融 街",
+        "seats": 9,
+        "net_wan": 10831.6,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "SZ.300374",
+        "name": "中铁装配",
+        "seats": 8,
+        "net_wan": 5736.4,
+        "reason": "日涨幅达到15%的前5只证券"
+      }
+    ]
   },
   "paper_sim": {
     "virtual_only": true,
@@ -3236,8 +3326,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 16:43",
-      "updated": "2026-12-30T16:43:27+08:00",
+      "asof": "2026-12-30 16:47",
+      "updated": "2026-12-30T16:47:13+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
