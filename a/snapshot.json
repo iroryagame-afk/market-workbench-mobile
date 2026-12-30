@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T07:49:50+08:00",
+  "generated_at": "2026-12-31T07:51:45+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -273,7 +273,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "07:49",
+      "updated_hm": "07:51",
       "next_update": "09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1962,7 +1962,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T06:46:09+08:00",
+    "published": "2026-12-31T07:50:59+08:00",
     "count": 9,
     "items": [
       {
@@ -2219,8 +2219,17 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-31T06:46:09+08:00",
+    "global_news_published": "2026-12-31T07:50:59+08:00",
     "global_news": [
+      {
+        "topic": "OppFi收购BNCCORP",
+        "headline": "OppFi收购BNCCORP：北京时间12月31日07:01:00新闻稿，07:06:19采集",
+        "detail": "双方签署日期为美国当地12月29日，从撤回监管申请进展至协议终止并购；新闻稿索引 · 此前撤回申请 · 文件转录 此前已撤回OCC、美联储和FDIC申请，交易失败风险已公开",
+        "step": "双方签署终止协议及146.25万美元付款条件",
+        "time": "2026-12-31T07:01:00+08:00",
+        "major": false,
+        "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html"
+      },
       {
         "topic": "加州青少年社交媒体法司法审查",
         "headline": "加州青少年社交媒体法司法审查：北京时间12月31日06:41:31报道，06:43:17采集",
@@ -2319,15 +2328,6 @@
         "time": "2026-12-31T02:18:17+08:00",
         "major": false,
         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/"
-      },
-      {
-        "topic": "Snap美国青少年保护多州和解",
-        "headline": "Snap美国青少年保护多州和解：Snap（US.SNAP）美国青少年保护诉讼和解金额初步明确",
-        "detail": "按当前参与范围，预计支付约3.5亿美元，分八年支付；5亿美元是协议基础上限，不能按当期一次性支出估算",
-        "step": "签署八年分期预计3.5亿美元及十年产品约束",
-        "time": "2026-12-30T22:17:40+08:00",
-        "major": true,
-        "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
       }
     ]
   },
@@ -3440,8 +3440,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 07:49",
-      "updated": "2026-12-31T07:49:49+08:00",
+      "asof": "2026-12-31 07:51",
+      "updated": "2026-12-31T07:51:44+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
