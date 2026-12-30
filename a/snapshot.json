@@ -1,11 +1,11 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T22:36:37+08:00",
+  "generated_at": "2026-12-30T22:41:05+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 22:33:36",
+    "at": "2026-12-30 22:38:37",
     "p0_count": 4,
     "other_count": 17
   },
@@ -207,7 +207,7 @@
       "headline": "31日操作参考 · 适用 2026-12-31（基于 12-30 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "22:36",
+      "updated_hm": "22:41",
       "next_update": "12-31 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1852,7 +1852,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-30T21:40:33+08:00",
+    "published": "2026-12-30T22:37:45+08:00",
     "count": 9,
     "items": [
       {
@@ -1972,25 +1972,6 @@
         ]
       },
       {
-        "theme": "机器人与具身智能",
-        "polarity": "bullish",
-        "headline": "首程旗下基金投资蚂蚁灵波：基金投资具身智能基础模型企业",
-        "time": "2026-12-30T07:24:03+08:00",
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833337117_1.pdf",
-        "sectors": [
-          "人形机器人",
-          "具身智能",
-          "机器人零部件"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.002176",
-            "name": "江特电机",
-            "bucket": "备选池"
-          }
-        ]
-      },
-      {
         "theme": "AI算力与国产芯片",
         "polarity": "bullish",
         "headline": "华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张；华为将集中资源投入AI工厂及算力基础设施",
@@ -2059,6 +2040,40 @@
         ]
       },
       {
+        "theme": "AI算力与国产芯片",
+        "polarity": "bullish",
+        "headline": "华为：昇腾950系列产品已开始规模化服务互联网及大模型企业",
+        "time": "2026-12-30T10:07:54+08:00",
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqek9365804.d.html",
+        "sectors": [
+          "AI算力",
+          "半导体芯片",
+          "通信设备"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SZ.300720",
+            "name": "海川智能",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SZ.002436",
+            "name": "兴森科技",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SZ.300308",
+            "name": "中际旭创",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.688709",
+            "name": "成都华微",
+            "bucket": "备选池"
+          }
+        ]
+      },
+      {
         "theme": "公告风险避雷",
         "polarity": "risk",
         "headline": "Tower与格芯半导体专利争议：337-TA-1535正式立案",
@@ -2084,16 +2099,16 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T21:40:33+08:00",
+    "global_news_published": "2026-12-30T22:37:45+08:00",
     "global_news": [
       {
         "topic": "NRG得州数据中心天然气发电项目",
-        "headline": "NRG得州数据中心天然气发电项目：9月8日公司公告已披露项目有条件进入电网研究流程",
-        "detail": "容量非新增，未核到本次正式购电期限、资本承担及开工条件；若长期锁量有利NRG降低风险，燃机及管输需求或受益，供应商待核",
-        "step": "1.2GW购电协议报道待核正式条款",
+        "headline": "NRG得州数据中心天然气发电项目：NRG Energy（US.NRG）由观察转为正式候选",
+        "detail": "得州首个数据中心配套发电项目已签长期购电协议，投运后15年的预期收益有了合同支持；北京时间12月30日项目快讯20:32:08，采集20:32:48",
+        "step": "正式PPA覆盖投运后15年预期收益及增量现金流口径确认",
         "time": "2026-12-30T20:32:08+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmiy9324647.d.html"
+        "major": true,
+        "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm"
       },
       {
         "topic": "存储器一季度合约价分化预测",
@@ -3305,8 +3320,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 22:36",
-      "updated": "2026-12-30T22:36:35+08:00",
+      "asof": "2026-12-30 22:41",
+      "updated": "2026-12-30T22:41:04+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
