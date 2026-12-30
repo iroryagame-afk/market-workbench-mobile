@@ -116,6 +116,12 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .flat-row:last-child { border-bottom: none; }
 .flat-left { display: flex; align-items: baseline; gap: 7px; min-width: 0; flex: 1; flex-wrap: wrap; }
 .flat-right { display: flex; align-items: baseline; gap: 8px; flex-shrink: 0; font-size: var(--text-sm); }
+.disc-mini-row { display: flex; flex-direction: column; gap: 6px; padding: 11px 0; border-bottom: 1px solid var(--border-subtle); }
+.disc-mini-row:last-child { border-bottom: none; }
+.disc-mini-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.chip-subrow { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 4px; }
+.disc-mini-row .chip-subrow { margin-top: 0; }
+.chip-subrow .chip, .chip-subrow .tag-accent { font-size: 11px; padding: 1px 6px; line-height: 1.45; }
 .dual-split { display: grid; grid-template-columns: 1fr; }
 .dual-cell { padding: 16px 20px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid var(--border-subtle); }
 .dual-cell:last-child { border-bottom: none; }
@@ -281,7 +287,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 17:06</span>
+          <span id="hdrUpdated">北京 17:07</span>
         </div>
       </div>
       
