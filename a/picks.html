@@ -662,7 +662,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
     <div class="side-foot">
       <div class="foot-row">
         <span>数据源 4/5 · 风控 防守</span>
-        <a class="up" href="open.html#audit">巡检 11</a>
+        <a class="up" href="open.html#audit">巡检 12</a>
       </div>
       <div class="theme-seg" aria-label="明暗主题切换">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')"><svg class="th-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>浅色</span></button>
@@ -698,7 +698,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-30</span>
           <span>·</span>
-          <span>更新 23:07</span>
+          <span>更新 23:10</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -717,7 +717,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <input id="poolSearch" type="search" placeholder="筛选代码/名称/板块 (/)" oninput="filterPool()">
           </div>
         </div>
-        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-warn">部分已更至 12-30 · 低位突破/缠论量价待补日线</span><span class="muted micro tnum">核验 23:07 · 下次 12-31 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-30</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-warn">待补 12-30 日线</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-warn">缠论已更·1只量能待补</span></span></div></div>
+        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-warn">部分已更至 12-30 · 低位突破/缠论量价待补日线</span><span class="muted micro tnum">核验 23:10 · 下次 12-31 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-30</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-warn">待补 12-30 日线</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-warn">缠论已更·1只量能待补</span></span></div></div>
         <div class="panel-body">
           <div class="pool-controls">
             <div class="seg-group" id="poolSeg">
@@ -1274,13 +1274,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T23:07:59+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T23:10:12+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-30T23:07:59+08:00');
+    const ts = Date.parse('2026-12-30T23:10:12+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T23:07:59+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T23:10:12+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
