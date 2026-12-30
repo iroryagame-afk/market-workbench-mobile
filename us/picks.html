@@ -135,6 +135,11 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .src-pill { display: inline-flex; align-items: center; font-size: 10px; font-weight: 600; padding: 1px 5px; border-radius: 4px; line-height: 1.25; white-space: nowrap; }
 .src-close { background: var(--bg-elevated); color: var(--text-muted); border: 1px solid var(--border-subtle); }
 .src-live { background: var(--blue-bg); color: var(--blue); border: 1px solid color-mix(in srgb, var(--blue) 22%, transparent); }
+.temp-hot { background: var(--warn-bg); color: var(--warn); }
+.temp-strong { background: var(--ok-bg); color: var(--ok); }
+.temp-mild { background: var(--blue-bg); color: var(--blue); }
+.temp-cool { background: var(--bg-elevated); color: var(--text-secondary); border: 1px solid var(--border-subtle); }
+.temp-cold { background: color-mix(in srgb, var(--dn) 12%, transparent); color: var(--dn); }
 
 .g-disc { grid-template-columns: minmax(0, 1fr) 72px 86px 74px; gap: 10px; }
 .g-etf { grid-template-columns: minmax(0, 1fr) 68px 84px 72px 68px; gap: 8px; }
@@ -322,7 +327,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 17:12</span>
+          <span id="hdrUpdated">北京 17:13</span>
         </div>
       </div>
       
@@ -759,7 +764,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">网络安全 (CIBR)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="up">+18.50%</span> · 个股 RS20 <span class="up">+24.90%</span> · MA21 460.27 (站上) · 成交 2687.8M
+                板块 RS20 <span class="up">+18.50%</span> <span class="src-pill temp-hot" title="20日跑赢SPY超15%，短期偏热防追高">过热</span> · 个股 RS20 <span class="up">+24.90%</span> <span class="src-pill temp-hot" title="20日跑赢SPY超15%，短期偏热防追高">过热</span> · MA21 460.27 (站上) · 成交 2687.8M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="优·网络安全 PANW｜突破513.68买">优·网络安全 PANW｜突破513.68买</button>
@@ -788,7 +793,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">网络安全 (CIBR)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="up">+18.50%</span> · 个股 RS20 <span class="up">+11.08%</span> · MA21 247.65 (站上) · 成交 1660.8M
+                板块 RS20 <span class="up">+18.50%</span> <span class="src-pill temp-hot" title="20日跑赢SPY超15%，短期偏热防追高">过热</span> · 个股 RS20 <span class="up">+11.08%</span> <span class="src-pill temp-strong" title="20日跑赢SPY 5%~15%，主线走强舒适区">走强</span> · MA21 247.65 (站上) · 成交 1660.8M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="优·网络安全 CRWD｜突破278.37买">优·网络安全 CRWD｜突破278.37买</button>
@@ -817,7 +822,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">商业航天 (UFO)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="up">+2.51%</span> · 个股 RS20 <span class="up">+11.24%</span> · MA21 144.87 (站上) · 成交 13279.3M
+                板块 RS20 <span class="up">+2.51%</span> <span class="src-pill temp-mild" title="20日小幅跑赢SPY 0%~5%，温和占优">温和</span> · 个股 RS20 <span class="up">+11.24%</span> <span class="src-pill temp-strong" title="20日跑赢SPY 5%~15%，主线走强舒适区">走强</span> · MA21 144.87 (站上) · 成交 13279.3M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="优·商业航天 SPCX｜突破159.9买">优·商业航天 SPCX｜突破159.9买</button>
@@ -849,7 +854,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">光伏太阳能 (TAN)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="up">+3.04%</span> · 个股 RS20 <span class="dn">-1.54%</span> · MA21 20.47 (站上) · 成交 30.9M
+                板块 RS20 <span class="up">+3.04%</span> <span class="src-pill temp-mild" title="20日小幅跑赢SPY 0%~5%，温和占优">温和</span> · 个股 RS20 <span class="dn">-1.54%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · MA21 20.47 (站上) · 成交 30.9M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="光伏太阳能 SEDG｜突破22.58买">光伏太阳能 SEDG｜突破22.58买</button>
@@ -878,7 +883,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">拉美电商 (XLY)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-2.11%</span> · 个股 RS20 <span class="dn">-3.91%</span> · MA21 1479.57 (站上) · 成交 429.8M
+                板块 RS20 <span class="dn">-2.11%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="dn">-3.91%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · MA21 1479.57 (站上) · 成交 429.8M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="拉美电商 MELI｜突破1559.86买">拉美电商 MELI｜突破1559.86买</button>
@@ -907,7 +912,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">AI芯片 (SMH)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-1.64%</span> · 个股 RS20 <span class="dn">-8.79%</span> · MA21 137.26 (站上) · 成交 19174.1M
+                板块 RS20 <span class="dn">-1.64%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="dn">-8.79%</span> <span class="src-pill temp-cold" title="20日跑输SPY超5%，明显转冷回避">转冷</span> · MA21 137.26 (站上) · 成交 19174.1M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="AI芯片 NVDA｜突破159.72买">AI芯片 NVDA｜突破159.72买</button>
@@ -939,7 +944,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">中概互联 (KWEB)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-1.42%</span> · 个股 RS20 <span class="dn">-0.79%</span> · MA21 87.87 (站上) · 成交 292.5M
+                板块 RS20 <span class="dn">-1.42%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="dn">-0.79%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · MA21 87.87 (站上) · 成交 292.5M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="中概互联 PDD｜突破93.03买">中概互联 PDD｜突破93.03买</button>
@@ -968,7 +973,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">航空 (JETS)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-3.22%</span> · 个股 RS20 <span class="up">+0.24%</span> · MA21 106.59 (站上) · 成交 229.3M
+                板块 RS20 <span class="dn">-3.22%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="up">+0.24%</span> <span class="src-pill temp-mild" title="20日小幅跑赢SPY 0%~5%，温和占优">温和</span> · MA21 106.59 (站上) · 成交 229.3M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="航空 UAL｜突破114.0买">航空 UAL｜突破114.0买</button>
@@ -997,7 +1002,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">量子计算 (QTUM)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="up">+1.63%</span> · 个股 RS20 <span class="up">+9.93%</span> · MA21 9.31 (跌破) · 成交 220.2M
+                板块 RS20 <span class="up">+1.63%</span> <span class="src-pill temp-mild" title="20日小幅跑赢SPY 0%~5%，温和占优">温和</span> · 个股 RS20 <span class="up">+9.93%</span> <span class="src-pill temp-strong" title="20日跑赢SPY 5%~15%，主线走强舒适区">走强</span> · MA21 9.31 (跌破) · 成交 220.2M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="量子计算 QBTS｜突破11.19买">量子计算 QBTS｜突破11.19买</button>
@@ -1026,7 +1031,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">AI云基建 (SKYY)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="up">+8.93%</span> · 个股 RS20 <span class="dn">-5.21%</span> · MA21 96.11 (跌破) · 成交 1025.7M
+                板块 RS20 <span class="up">+8.93%</span> <span class="src-pill temp-strong" title="20日跑赢SPY 5%~15%，主线走强舒适区">走强</span> · 个股 RS20 <span class="dn">-5.21%</span> <span class="src-pill temp-cold" title="20日跑输SPY超5%，明显转冷回避">转冷</span> · MA21 96.11 (跌破) · 成交 1025.7M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="AI云基建 NBIS｜突破116.93买">AI云基建 NBIS｜突破116.93买</button>
@@ -1055,7 +1060,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">商业航天 (UFO)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="up">+2.51%</span> · 个股 RS20 <span class="dn">-1.89%</span> · MA21 56.80 (跌破) · 成交 707.6M
+                板块 RS20 <span class="up">+2.51%</span> <span class="src-pill temp-mild" title="20日小幅跑赢SPY 0%~5%，温和占优">温和</span> · 个股 RS20 <span class="dn">-1.89%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · MA21 56.80 (跌破) · 成交 707.6M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="商业航天 RKLB｜突破65.17买">商业航天 RKLB｜突破65.17买</button>
@@ -1084,7 +1089,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">生物科技 (XBI)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-4.24%</span> · 个股 RS20 <span class="up">+0.09%</span> · MA21 527.82 (跌破) · 成交 357.5M
+                板块 RS20 <span class="dn">-4.24%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="up">+0.09%</span> <span class="src-pill temp-mild" title="20日小幅跑赢SPY 0%~5%，温和占优">温和</span> · MA21 527.82 (跌破) · 成交 357.5M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="生物科技 VRTX｜突破548.42买">生物科技 VRTX｜突破548.42买</button>
@@ -1113,7 +1118,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">量子计算 (QTUM)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="up">+1.63%</span> · 个股 RS20 <span class="dn">-6.08%</span> · MA21 111.24 (跌破) · 成交 99.2M
+                板块 RS20 <span class="up">+1.63%</span> <span class="src-pill temp-mild" title="20日小幅跑赢SPY 0%~5%，温和占优">温和</span> · 个股 RS20 <span class="dn">-6.08%</span> <span class="src-pill temp-cold" title="20日跑输SPY超5%，明显转冷回避">转冷</span> · MA21 111.24 (跌破) · 成交 99.2M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="量子计算 Q｜突破122.69买">量子计算 Q｜突破122.69买</button>
@@ -1142,7 +1147,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">金矿 (GDX)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-3.27%</span> · 个股 RS20 <span class="dn">-2.45%</span> · MA21 172.06 (跌破) · 成交 319.8M
+                板块 RS20 <span class="dn">-3.27%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="dn">-2.45%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · MA21 172.06 (跌破) · 成交 319.8M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="金矿 AEM｜突破185.53买">金矿 AEM｜突破185.53买</button>
@@ -1171,7 +1176,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">中概券商 (KWEB)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-1.42%</span> · 个股 RS20 <span class="dn">-4.36%</span> · MA21 90.28 (跌破) · 成交 60.0M
+                板块 RS20 <span class="dn">-1.42%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="dn">-4.36%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · MA21 90.28 (跌破) · 成交 60.0M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="中概券商 FUTU｜突破94.95买">中概券商 FUTU｜突破94.95买</button>
@@ -1200,7 +1205,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">电车/机器人 (XLY)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-2.11%</span> · 个股 RS20 <span class="dn">-7.91%</span> · MA21 384.76 (跌破) · 成交 6055.9M
+                板块 RS20 <span class="dn">-2.11%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="dn">-7.91%</span> <span class="src-pill temp-cold" title="20日跑输SPY超5%，明显转冷回避">转冷</span> · MA21 384.76 (跌破) · 成交 6055.9M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="电车/机器人 TSLA｜突破430.5买">电车/机器人 TSLA｜突破430.5买</button>
@@ -1229,7 +1234,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">加密货币 (BLOK)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-3.60%</span> · 个股 RS20 <span class="dn">-8.01%</span> · MA21 98.07 (跌破) · 成交 595.3M
+                板块 RS20 <span class="dn">-3.60%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="dn">-8.01%</span> <span class="src-pill temp-cold" title="20日跑输SPY超5%，明显转冷回避">转冷</span> · MA21 98.07 (跌破) · 成交 595.3M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="加密货币 COIN｜突破113.62买">加密货币 COIN｜突破113.62买</button>
@@ -1258,7 +1263,7 @@ th.num, td.num { text-align: right; }
                 <span class="tag-accent">AI算力/矿企 (BLOK)</span>
               </div>
               <div class="row-sub muted tnum">
-                板块 RS20 <span class="dn">-3.60%</span> · 个股 RS20 <span class="dn">-8.33%</span> · MA21 11.47 (跌破) · 成交 89.7M
+                板块 RS20 <span class="dn">-3.60%</span> <span class="src-pill temp-cool" title="20日小幅跑输SPY 0%~-5%，偏凉观望">偏凉</span> · 个股 RS20 <span class="dn">-8.33%</span> <span class="src-pill temp-cold" title="20日跑输SPY超5%，明显转冷回避">转冷</span> · MA21 11.47 (跌破) · 成交 89.7M
               </div>
               <div class="swing-plan">
                 备注参考：<button type="button" class="code-btn" data-copy="AI算力/矿企 CORZ｜突破13.43买">AI算力/矿企 CORZ｜突破13.43买</button>

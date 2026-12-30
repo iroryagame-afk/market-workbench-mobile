@@ -135,6 +135,11 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .src-pill { display: inline-flex; align-items: center; font-size: 10px; font-weight: 600; padding: 1px 5px; border-radius: 4px; line-height: 1.25; white-space: nowrap; }
 .src-close { background: var(--bg-elevated); color: var(--text-muted); border: 1px solid var(--border-subtle); }
 .src-live { background: var(--blue-bg); color: var(--blue); border: 1px solid color-mix(in srgb, var(--blue) 22%, transparent); }
+.temp-hot { background: var(--warn-bg); color: var(--warn); }
+.temp-strong { background: var(--ok-bg); color: var(--ok); }
+.temp-mild { background: var(--blue-bg); color: var(--blue); }
+.temp-cool { background: var(--bg-elevated); color: var(--text-secondary); border: 1px solid var(--border-subtle); }
+.temp-cold { background: color-mix(in srgb, var(--dn) 12%, transparent); color: var(--dn); }
 
 .g-disc { grid-template-columns: minmax(0, 1fr) 72px 86px 74px; gap: 10px; }
 .g-etf { grid-template-columns: minmax(0, 1fr) 68px 84px 72px 68px; gap: 8px; }
@@ -322,7 +327,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 17:12</span>
+          <span id="hdrUpdated">北京 17:13</span>
         </div>
       </div>
       
