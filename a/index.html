@@ -575,7 +575,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
     <div class="side-foot">
       <div class="foot-row">
         <span>数据源 3/5 · 风控 均衡</span>
-        <a class="up" href="open.html#audit">巡检 3</a>
+        <a class="up" href="open.html#audit">巡检 4</a>
       </div>
       <div class="theme-seg" aria-label="明暗主题切换">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')"><svg class="th-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>浅色</span></button>
@@ -611,7 +611,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-30</span>
           <span>·</span>
-          <span>更新 11:35</span>
+          <span>更新 11:37</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -645,9 +645,9 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="m-sub tnum">2026-12-29：前日涨停 44 → 连板 7 · 电风扇轮动 · 禁追高打板</div>
       </div>
       <div class="metric-cell">
-        <div class="m-top"><span>重点关注 & 巡检</span><a class="m-link up" href="open.html#audit">待处理 3</a></div>
+        <div class="m-top"><span>重点关注 & 巡检</span><a class="m-link up" href="open.html#audit">待处理 4</a></div>
         <div class="m-val tnum">1<span class="unit"> / 3 只</span></div>
-        <div class="m-sub">巡检 11:30 · 提示 17 条</div>
+        <div class="m-sub">巡检 11:35 · 提示 18 条</div>
       </div>
     </section>
 
@@ -672,13 +672,13 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <button type="button" class="code-btn" data-copy="000635" title="点击复制代码">000635</button>
                 <span class="chip chip-ok">波段 · 数天–数周</span><span class="chip chip-ok" title="近10日试盘 1.9x · 阳量/阴量 2.1x">有资金试盘·红肥绿瘦</span> <span class="tag-accent">双策略重合</span>
               </div>
-              <div class="row-sub muted">电力改革 · PVC · 近10日试盘 1.9x · 阳量/阴量 2.1x · 日线二次回踩支撑(类二买)（已确认）</div>
+              <div class="row-sub muted">电力改革 · PVC · 近10日试盘 1.9x · 阳量/阴量 2.1x · 缠论日线 · 笔类二买（已确认）</div>
               <div class="swing-plan tnum">首次触发 2026-12-25 · 现价 6.42 · 防守位 6.30 · 目标 8.81 (+37.2%) · 回踩买区</div>
             </div>
           </div>
           <div class="ticker-right">
             
-            <div class="row-metric"><span class="chip chip-blue">日线波段买点</span><span class="muted micro tnum">二次回踩不破支撑 · 66.0分</span></div>
+            <div class="row-metric"><span class="chip chip-blue">缠论日线 · 类二买</span><span class="muted micro tnum">二次回踩不破支撑 · 66.0分</span></div>
           </div>
         </article></div>
           </div>
@@ -969,13 +969,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T11:35:10+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T11:37:18+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-30T11:35:10+08:00');
+    const ts = Date.parse('2026-12-30T11:37:18+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T11:35:10+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T11:37:18+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
