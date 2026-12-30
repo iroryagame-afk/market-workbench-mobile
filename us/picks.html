@@ -360,19 +360,19 @@ th.num, td.num { text-align: right; }
       <div class="panel-head">
         <div class="panel-title">
           <span>系统主动捞股 · 5 大策略精选池</span>
-          <span class="small muted">主动扫描 Top 主线概念 + 1x ETF + 流动性池共 213 只 · 命中 21 只（自动拦截利空避雷股）</span>
+          <span class="small muted">主动扫描 Top 主线概念 + 1x ETF + 流动性池共 188 只 · 命中 16 只（自动拦截利空避雷股）</span>
         </div>
         <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="discSearch" type="search" placeholder="搜代码、板块或策略…" oninput="filterDisc()"></div>
       </div>
       <div class="panel-body">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
           <div class="seg-group" id="discSeg">
-            <button type="button" class="seg-btn active" onclick="setDiscFilter('all',this)">全部 (15)</button>
+            <button type="button" class="seg-btn active" onclick="setDiscFilter('all',this)">全部 (11)</button>
             <button type="button" class="seg-btn" onclick="setDiscFilter('resonance',this)">多策略共振 (3)</button>
-            <button type="button" class="seg-btn" onclick="setDiscFilter('ma21_pullback',this)">回踩21日线低吸 (3)</button>
+            <button type="button" class="seg-btn" onclick="setDiscFilter('ma21_pullback',this)">回踩21日线低吸 (2)</button>
             <button type="button" class="seg-btn" onclick="setDiscFilter('vcp_tight',this)">VCP缩量突破 (11)</button>
             <button type="button" class="seg-btn" onclick="setDiscFilter('chan_2buy',this)">缠论多头二买 (3)</button>
-            <button type="button" class="seg-btn" onclick="setDiscFilter('pead_drift',this)">PEAD财报漂移 (7)</button>
+            <button type="button" class="seg-btn" onclick="setDiscFilter('pead_drift',this)">PEAD财报漂移 (3)</button>
             <button type="button" class="seg-btn" onclick="setDiscFilter('mainline_breakout',this)">主线不追高突破 (1)</button>
           </div>
           <span class="small muted">高胜率组合(54%–63%+)：量能U/D≥1.1x + 防追高(≤MA21+7%) + 剔除缠论顶背驰 + 浮盈+6%卖一半移保本</span>
@@ -481,179 +481,77 @@ th.num, td.num { text-align: right; }
             </div>
           </div>
         </div>
-        <div class="ticker-row disc-row" data-skeys="pead_drift" data-res="0" data-dsearch="s sentinelone 网络安全概念 pead财报/催化漂移 无顶背驰 ">
+        <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="zs zs 网络安全 vcp缩量突破 无顶背驰 ">
           <div class="ticker-main">
             <span class="ticker-rank tnum">#4</span>
             <div class="ticker-id">
               <div class="ticker-title">
-                <span class="t-name">S</span>
-                <span class="small muted">SentinelOne</span>
-                <span class="small muted">· 网络安全概念 · 守天量缺口蓄势</span>
+                <span class="t-name">ZS</span>
+                <span class="small muted">ZS</span>
+                <span class="small muted">· 网络安全 · 地量蓄势·等1.5x放量</span>
               </div>
               <div class="chip-subrow">
                 
-                <span class="chip chip-warn">PEAD财报/催化漂移</span>
+                <span class="chip chip-blue">VCP缩量突破</span>
                 <span class="chip chip-ok">无顶背驰</span>
                 
                 
               </div>
-              <div class="row-sub muted">12-04放3.7倍天量大涨+20.0%(U/D 3.52x)，死守缺口低点28.65，上破35.07延续</div>
+              <div class="row-sub muted">地量锁筹(近5日0.39x · U/D 1.51x · 乖离+6.4% · 无顶背驰)，振幅收窄6.4%，破293.87触发</div>
               <div class="swing-plan tnum">
-                量能 U/D <strong>3.52x</strong> · 量比 0.54x · +6%半仓止盈 <strong>37.17</strong>(余仓保本 35.18) · 紧止损 28.36 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 S｜破35.07买">复制备注</button>
+                量能 U/D <strong>1.51x</strong> · 量比 0.40x · +6%半仓止盈 <strong>311.50</strong>(余仓保本 294.75) · 紧止损 275.18 ·
+                <button type="button" class="code-btn" data-copy="优·网络安全 ZS｜破293.87买">复制备注</button>
               </div>
             </div>
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="S">36.58</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="S">+5.02%</span><span class="src-pill src-close" data-live-src="S">昨收</span></span>
+              <span class="score-num" data-live-px="ZS">293.71</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="ZS">+1.33%</span><span class="src-pill src-close" data-live-src="ZS">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="fw-600">35.07</span>
-              <span class="small muted">止 28.36</span>
+              <span class="fw-600">293.87</span>
+              <span class="small muted">止 275.18</span>
             </div>
           </div>
         </div>
-        <div class="ticker-row disc-row" data-skeys="pead_drift" data-res="0" data-dsearch="rpd rapid7 网络安全概念 pead财报/催化漂移 无顶背驰 ">
+        <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="crwd crwd 网络安全 vcp缩量突破 无顶背驰 ">
           <div class="ticker-main">
             <span class="ticker-rank tnum">#5</span>
             <div class="ticker-id">
               <div class="ticker-title">
-                <span class="t-name">RPD</span>
-                <span class="small muted">Rapid7</span>
-                <span class="small muted">· 网络安全概念 · 守天量缺口蓄势</span>
+                <span class="t-name">CRWD</span>
+                <span class="small muted">CRWD</span>
+                <span class="small muted">· 网络安全 · 地量蓄势·等1.5x放量</span>
               </div>
               <div class="chip-subrow">
                 
-                <span class="chip chip-warn">PEAD财报/催化漂移</span>
+                <span class="chip chip-blue">VCP缩量突破</span>
                 <span class="chip chip-ok">无顶背驰</span>
                 
-                
+                <span class="tag-accent">已在今美</span>
               </div>
-              <div class="row-sub muted">12-18放5.7倍天量大涨+7.4%(U/D 2.23x)，死守缺口低点19.24，上破21.95延续</div>
+              <div class="row-sub muted">地量锁筹(近5日0.56x · U/D 1.49x · 乖离+6.3% · 无顶背驰)，振幅收窄6.6%，破262.80触发</div>
               <div class="swing-plan tnum">
-                量能 U/D <strong>2.23x</strong> · 量比 0.84x · +6%半仓止盈 <strong>23.27</strong>(余仓保本 22.02) · 紧止损 19.05 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 RPD｜破21.95买">复制备注</button>
+                量能 U/D <strong>1.49x</strong> · 量比 0.56x · +6%半仓止盈 <strong>278.57</strong>(余仓保本 263.59) · 紧止损 245.91 ·
+                <button type="button" class="code-btn" data-copy="优·网络安全 CRWD｜破262.8买">复制备注</button>
               </div>
             </div>
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="RPD">22.76</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="RPD">+5.71%</span><span class="src-pill src-close" data-live-src="RPD">昨收</span></span>
+              <span class="score-num" data-live-px="CRWD">263.13</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="CRWD">+1.48%</span><span class="src-pill src-close" data-live-src="CRWD">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="fw-600">21.95</span>
-              <span class="small muted">止 19.05</span>
-            </div>
-          </div>
-        </div>
-        <div class="ticker-row disc-row" data-skeys="pead_drift" data-res="0" data-dsearch="aten a10 networks 网络安全概念 pead财报/催化漂移 无顶背驰 ">
-          <div class="ticker-main">
-            <span class="ticker-rank tnum">#6</span>
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">ATEN</span>
-                <span class="small muted">A10 Networks</span>
-                <span class="small muted">· 网络安全概念 · 守天量缺口蓄势</span>
-              </div>
-              <div class="chip-subrow">
-                
-                <span class="chip chip-warn">PEAD财报/催化漂移</span>
-                <span class="chip chip-ok">无顶背驰</span>
-                
-                
-              </div>
-              <div class="row-sub muted">12-18放4.0倍天量大涨+9.1%(U/D 4.43x)，死守缺口低点40.86，上破47.62延续</div>
-              <div class="swing-plan tnum">
-                量能 U/D <strong>4.43x</strong> · 量比 0.66x · +6%半仓止盈 <strong>50.48</strong>(余仓保本 47.76) · 紧止损 40.45 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 ATEN｜破47.62买">复制备注</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="ATEN">47.29</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="ATEN">+2.14%</span><span class="src-pill src-close" data-live-src="ATEN">昨收</span></span>
-            </div>
-            <div class="row-metric">
-              <span class="fw-600">47.62</span>
-              <span class="small muted">止 40.45</span>
-            </div>
-          </div>
-        </div>
-        <div class="ticker-row disc-row" data-skeys="ma21_pullback" data-res="0" data-dsearch="ldos leidos 网络安全概念 回踩21日线低吸 无顶背驰 ">
-          <div class="ticker-main">
-            <span class="ticker-rank tnum">#7</span>
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">LDOS</span>
-                <span class="small muted">Leidos</span>
-                <span class="small muted">· 网络安全概念 · 缩量到买区</span>
-              </div>
-              <div class="chip-subrow">
-                
-                <span class="chip chip-ok">回踩21日线低吸</span>
-                <span class="chip chip-ok">无顶背驰</span>
-                
-                
-              </div>
-              <div class="row-sub muted">量能极健康(U/D 1.33x · 近3日缩量至0.4x)，多头排列回踩MA21(137.71，偏离+1.5%)</div>
-              <div class="swing-plan tnum">
-                量能 U/D <strong>1.33x</strong> · 量比 0.36x · +6%半仓止盈 <strong>148.11</strong>(余仓保本 140.15) · 紧止损 129.45 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 LDOS｜破139.73买">复制备注</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="LDOS">139.73</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="LDOS">+0.89%</span><span class="src-pill src-close" data-live-src="LDOS">昨收</span></span>
-            </div>
-            <div class="row-metric">
-              <span class="fw-600">139.73</span>
-              <span class="small muted">止 129.45</span>
-            </div>
-          </div>
-        </div>
-        <div class="ticker-row disc-row" data-skeys="pead_drift" data-res="0" data-dsearch="tenb tenable holdings 网络安全概念 pead财报/催化漂移 无顶背驰 ">
-          <div class="ticker-main">
-            <span class="ticker-rank tnum">#8</span>
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">TENB</span>
-                <span class="small muted">Tenable Holdings</span>
-                <span class="small muted">· 网络安全概念 · 守天量缺口蓄势</span>
-              </div>
-              <div class="chip-subrow">
-                
-                <span class="chip chip-warn">PEAD财报/催化漂移</span>
-                <span class="chip chip-ok">无顶背驰</span>
-                
-                
-              </div>
-              <div class="row-sub muted">12-18放2.8倍天量大涨+7.8%(U/D 1.42x)，死守缺口低点54.71，上破58.72延续</div>
-              <div class="swing-plan tnum">
-                量能 U/D <strong>1.42x</strong> · 量比 0.62x · +6%半仓止盈 <strong>62.24</strong>(余仓保本 58.90) · 紧止损 54.16 ·
-                <button type="button" class="code-btn" data-copy="优·网络安全概念 TENB｜破58.72买">复制备注</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="TENB">59.51</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="TENB">+2.67%</span><span class="src-pill src-close" data-live-src="TENB">昨收</span></span>
-            </div>
-            <div class="row-metric">
-              <span class="fw-600">58.72</span>
-              <span class="small muted">止 54.16</span>
+              <span class="fw-600">262.80</span>
+              <span class="small muted">止 245.91</span>
             </div>
           </div>
         </div>
         <div class="ticker-row disc-row" data-skeys="pead_drift" data-res="0" data-dsearch="app app ai应用 pead财报/催化漂移 无顶背驰 ">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#9</span>
+            <span class="ticker-rank tnum">#6</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">APP</span>
@@ -685,43 +583,9 @@ th.num, td.num { text-align: right; }
             </div>
           </div>
         </div>
-        <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="ibm ibm corp 云计算服务商 vcp缩量突破 无顶背驰 ">
-          <div class="ticker-main">
-            <span class="ticker-rank tnum">#10</span>
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">IBM</span>
-                <span class="small muted">IBM Corp</span>
-                <span class="small muted">· 云计算服务商 · 地量蓄势·等1.5x放量</span>
-              </div>
-              <div class="chip-subrow">
-                
-                <span class="chip chip-blue">VCP缩量突破</span>
-                <span class="chip chip-ok">无顶背驰</span>
-                
-                
-              </div>
-              <div class="row-sub muted">地量锁筹(近5日0.49x · U/D 1.23x · 乖离+4.3% · 无顶背驰)，振幅收窄2.5%，破285.78触发</div>
-              <div class="swing-plan tnum">
-                量能 U/D <strong>1.23x</strong> · 量比 0.34x · +6%半仓止盈 <strong>302.93</strong>(余仓保本 286.64) · 紧止损 274.35 ·
-                <button type="button" class="code-btn" data-copy="优·云计算服务商 IBM｜破285.78买">复制备注</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="IBM">284.51</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="IBM">+0.97%</span><span class="src-pill src-close" data-live-src="IBM">昨收</span></span>
-            </div>
-            <div class="row-metric">
-              <span class="fw-600">285.78</span>
-              <span class="small muted">止 274.35</span>
-            </div>
-          </div>
-        </div>
         <div class="ticker-row disc-row" data-skeys="mainline_breakout" data-res="0" data-dsearch="xlc 通信与互联网 通信与互联网 主线不追高突破 无顶背驰 ">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#11</span>
+            <span class="ticker-rank tnum">#7</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">XLC</span>
@@ -755,7 +619,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="ticker-row disc-row" data-skeys="pead_drift" data-res="0" data-dsearch="crto crto 美股核心池 pead财报/催化漂移 无顶背驰 ">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#12</span>
+            <span class="ticker-rank tnum">#8</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">CRTO</span>
@@ -787,43 +651,9 @@ th.num, td.num { text-align: right; }
             </div>
           </div>
         </div>
-        <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="amzn 亚马逊 云计算服务商 vcp缩量突破 无顶背驰 ">
-          <div class="ticker-main">
-            <span class="ticker-rank tnum">#13</span>
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">AMZN</span>
-                <span class="small muted">亚马逊</span>
-                <span class="small muted">· 云计算服务商 · 地量蓄势·等1.5x放量</span>
-              </div>
-              <div class="chip-subrow">
-                
-                <span class="chip chip-blue">VCP缩量突破</span>
-                <span class="chip chip-ok">无顶背驰</span>
-                
-                
-              </div>
-              <div class="row-sub muted">地量锁筹(近5日0.7x · U/D 1.4x · 乖离+4.8% · 无顶背驰)，振幅收窄3.1%，破275.60触发</div>
-              <div class="swing-plan tnum">
-                量能 U/D <strong>1.40x</strong> · 量比 0.46x · +6%半仓止盈 <strong>292.14</strong>(余仓保本 276.43) · 紧止损 263.02 ·
-                <button type="button" class="code-btn" data-copy="优·云计算服务商 AMZN｜破275.6买">复制备注</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="AMZN">273.99</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="AMZN">-0.02%</span><span class="src-pill src-close" data-live-src="AMZN">昨收</span></span>
-            </div>
-            <div class="row-metric">
-              <span class="fw-600">275.60</span>
-              <span class="small muted">止 263.02</span>
-            </div>
-          </div>
-        </div>
         <div class="ticker-row disc-row" data-skeys="chan_2buy" data-res="0" data-dsearch="xle 传统能源 传统能源 缠论多头二买 缠论二买确认 ">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#14</span>
+            <span class="ticker-rank tnum">#9</span>
             <div class="ticker-id">
               <div class="ticker-title">
                 <span class="t-name">XLE</span>
@@ -855,14 +685,48 @@ th.num, td.num { text-align: right; }
             </div>
           </div>
         </div>
-        <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="dhr dhr 美股核心池 vcp缩量突破 无顶背驰 ">
+        <div class="ticker-row disc-row" data-skeys="pead_drift" data-res="0" data-dsearch="shop shop 美股核心池 pead财报/催化漂移 无顶背驰 ">
           <div class="ticker-main">
-            <span class="ticker-rank tnum">#15</span>
+            <span class="ticker-rank tnum">#10</span>
             <div class="ticker-id">
               <div class="ticker-title">
-                <span class="t-name">DHR</span>
-                <span class="small muted">DHR</span>
-                <span class="small muted">· 美股核心池 · 地量蓄势·等1.5x放量</span>
+                <span class="t-name">SHOP</span>
+                <span class="small muted">SHOP</span>
+                <span class="small muted">· 美股核心池 · 守天量缺口蓄势</span>
+              </div>
+              <div class="chip-subrow">
+                
+                <span class="chip chip-warn">PEAD财报/催化漂移</span>
+                <span class="chip chip-ok">无顶背驰</span>
+                
+                
+              </div>
+              <div class="row-sub muted">12-11放11.4倍天量大涨+10.3%(U/D 2.24x)，死守缺口低点146.55，上破184.50延续</div>
+              <div class="swing-plan tnum">
+                量能 U/D <strong>2.24x</strong> · 量比 0.29x · +6%半仓止盈 <strong>195.57</strong>(余仓保本 185.05) · 紧止损 145.08 ·
+                <button type="button" class="code-btn" data-copy="美股核心池 SHOP｜破184.5买">复制备注</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num" data-live-px="SHOP">177.28</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="SHOP">+1.26%</span><span class="src-pill src-close" data-live-src="SHOP">昨收</span></span>
+            </div>
+            <div class="row-metric">
+              <span class="fw-600">184.50</span>
+              <span class="small muted">止 145.08</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row disc-row" data-skeys="vcp_tight" data-res="0" data-dsearch="amzn amzn 电商云 vcp缩量突破 无顶背驰 ">
+          <div class="ticker-main">
+            <span class="ticker-rank tnum">#11</span>
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">AMZN</span>
+                <span class="small muted">AMZN</span>
+                <span class="small muted">· 电商云 · 地量蓄势·等1.5x放量</span>
               </div>
               <div class="chip-subrow">
                 
@@ -871,21 +735,21 @@ th.num, td.num { text-align: right; }
                 
                 
               </div>
-              <div class="row-sub muted">地量锁筹(近5日0.73x · U/D 1.17x · 乖离+3.7% · 无顶背驰)，振幅收窄2.6%，破240.12触发</div>
+              <div class="row-sub muted">地量锁筹(近5日0.7x · U/D 1.4x · 乖离+4.8% · 无顶背驰)，振幅收窄3.1%，破275.60触发</div>
               <div class="swing-plan tnum">
-                量能 U/D <strong>1.17x</strong> · 量比 0.50x · +6%半仓止盈 <strong>254.53</strong>(余仓保本 240.84) · 紧止损 230.40 ·
-                <button type="button" class="code-btn" data-copy="美股核心池 DHR｜破240.12买">复制备注</button>
+                量能 U/D <strong>1.40x</strong> · 量比 0.46x · +6%半仓止盈 <strong>292.14</strong>(余仓保本 276.43) · 紧止损 263.02 ·
+                <button type="button" class="code-btn" data-copy="电商云 AMZN｜破275.6买">复制备注</button>
               </div>
             </div>
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="DHR">239.68</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="DHR">+0.24%</span><span class="src-pill src-close" data-live-src="DHR">昨收</span></span>
+              <span class="score-num" data-live-px="AMZN">273.99</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="AMZN">-0.02%</span><span class="src-pill src-close" data-live-src="AMZN">昨收</span></span>
             </div>
             <div class="row-metric">
-              <span class="fw-600">240.12</span>
-              <span class="small muted">止 230.40</span>
+              <span class="fw-600">275.60</span>
+              <span class="small muted">止 263.02</span>
             </div>
           </div>
         </div></div>
