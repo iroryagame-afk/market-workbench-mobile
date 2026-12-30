@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T16:30:36+08:00",
+  "generated_at": "2026-12-30T16:34:37+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 16:26:54",
+    "at": "2026-12-30 16:31:55",
     "p0_count": 2,
-    "other_count": 22
+    "other_count": 21
   },
   "market_temp": {
     "status": "stale_date",
@@ -2036,7 +2036,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-30T15:33:31+08:00",
+    "published": "2026-12-30T16:33:17+08:00",
     "count": 9,
     "items": [
       {
@@ -2298,8 +2298,35 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T15:33:31+08:00",
+    "global_news_published": "2026-12-30T16:33:17+08:00",
     "global_news": [
+      {
+        "topic": "Rigetti印度量子计算机验收线索",
+        "headline": "Rigetti印度量子计算机验收线索：本地所见报道 2026-12-29 21:00:00+08:00，采集 2026-12-29 21:10:12+08:00",
+        "detail": "回读29日21时公司原文，印度108量子比特系统已验收，预计四季度确认相关收入，全年约2000万美元指引不变；24小时查追加采购，7天核其他交付，30天看回款",
+        "step": "补核C-DAC验收及全年指引不变",
+        "time": "2026-12-29T21:00:00+08:00",
+        "major": false,
+        "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
+      },
+      {
+        "topic": "Stellantis退出StarPlus合资公司",
+        "headline": "Stellantis退出StarPlus合资公司：本地所见报道 2026-12-30 15:42:39+08:00，采集 2026-12-30 15:49:06+08:00",
+        "detail": "2022年合资，双方现已签约，拟由三星SDI全资持有美国电池工厂；24小时查条款，7天查审批，30天核现金及剩余采购义务",
+        "step": "出售49%股份协议",
+        "time": "2026-12-30T15:42:39+08:00",
+        "major": false,
+        "url": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+      },
+      {
+        "topic": "SK海力士与阿斯麦DUV采购",
+        "headline": "SK海力士与阿斯麦DUV采购：本地所见报道 2026-12-30 16:01:27+08:00，采集 2026-12-30 16:11:51+08:00",
+        "detail": "16:01快讯称计划两年内向阿斯麦采购DUV，16:05报道约9.31万亿韩元；与3月EUV不同，未取得本次交易所原件",
+        "step": "两年约9.31万亿韩元DUV采购报道",
+        "time": "2026-12-30T16:01:27+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyun1434056.d.html"
+      },
       {
         "topic": "超强厄尔尼诺峰值期",
         "headline": "超强厄尔尼诺峰值期：报道 2026-12-30 15:29:44+08:00，采集 2026-12-30 15:32:00+08:00",
@@ -2380,33 +2407,6 @@
         "time": "2026-12-30T13:11:00+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunq1434293.d.html"
-      },
-      {
-        "topic": "吉赞炼油厂附近油轮安全事件",
-        "headline": "吉赞炼油厂附近油轮安全事件：本地所见报道 2026-12-30 11:31:47+08:00，采集 2026-12-30 11:35:06+08:00，首发时分待核",
-        "detail": "紧随吉赞油轮通报的快讯称船员安全、未见环境影响，船号及是否同一事件待核；24小时查航警原文，7天核港口作业，30天复核成品油出口",
-        "step": "船员安全未发现环境影响快讯",
-        "time": "2026-12-30T11:31:47+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqeq0912134.d.html"
-      },
-      {
-        "topic": "甲骨文采购OpenAI定制芯片融资",
-        "headline": "甲骨文采购OpenAI定制芯片融资：本地所见报道 2026-12-30 11:37:55+08:00，采集 2026-12-30 11:43:21+08:00，首发时分待核",
-        "detail": "早前约160亿美元报道进一步指向博通，或由甲骨文持有并出租芯片给OpenAI；仍为匿名消息，非追加融资",
-        "step": "博通被报道为至多157亿美元融资提供方",
-        "time": "2026-12-30T11:37:55+08:00",
-        "major": false,
-        "url": "https://www.ithome.com/1/049/591.htm"
-      },
-      {
-        "topic": "澜起科技客户端内存电源管理芯片",
-        "headline": "澜起科技客户端内存电源管理芯片：本地所见报道 2026-12-30 12:03:24+08:00，采集 2026-12-30 12:14:26+08:00，首发时分待核",
-        "detail": "报道指PMIC从服务器拓展至客户端，覆盖LPCAMM2和传统DDR5模组，半年报可核业务背景；接口与供电芯片配套可能提高单模组价值",
-        "step": "M88P5200及M88P5120量产报道",
-        "time": "2026-12-30T12:03:24+08:00",
-        "major": false,
-        "url": "https://www.ithome.com/1/049/652.htm"
       }
     ]
   },
@@ -3427,8 +3427,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 16:30",
-      "updated": "2026-12-30T16:30:35+08:00",
+      "asof": "2026-12-30 16:34",
+      "updated": "2026-12-30T16:34:36+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
