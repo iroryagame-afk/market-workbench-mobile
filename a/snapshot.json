@@ -1,12 +1,12 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T10:24:55+08:00",
+  "generated_at": "2026-12-30T10:26:52+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 10:20:45",
-    "p0_count": 3,
+    "at": "2026-12-30 10:25:46",
+    "p0_count": 4,
     "other_count": 15
   },
   "market_temp": {
@@ -920,6 +920,21 @@
   },
   "live_signals": [
     {
+      "stamp": "2026-12-30T10:25:07.151926+08:00",
+      "code": "SH.603296",
+      "name": "华勤技术",
+      "concepts": [
+        "超节点",
+        "腾讯云概念"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 64.57,
+      "level": 64.6,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
       "stamp": "2026-12-30T10:04:08.200750+08:00",
       "code": "SH.603657",
       "name": "春光科技",
@@ -1091,21 +1106,6 @@
       "level": 45.45,
       "raw_status": "filtered",
       "display_state": "已过滤(未发提醒)"
-    },
-    {
-      "stamp": "2026-12-28T14:03:08+08:00",
-      "code": "SH.603906",
-      "name": "龙蟠科技",
-      "concepts": [
-        "固态电池",
-        "磷酸铁锂"
-      ],
-      "side": "卖点",
-      "source": "Pivot 突破",
-      "price": 16.01,
-      "level": 16.01,
-      "raw_status": "accepted",
-      "display_state": "受理(仅服务回执，非手机送达)"
     }
   ],
   "mainline_echelons": {
@@ -1337,9 +1337,9 @@
           },
           {
             "theme": "AI算力与国产芯片",
-            "headline": "光模块成本传导与国产DSP验证：部分厂商确认涨价但分销未见DSP涨价函",
-            "time": "2026-12-29T22:59:00+08:00",
-            "url": "https://egs.stcn.com/news/detail/2378875.html"
+            "headline": "华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张；华为将集中资源投入AI工厂及算力基础设施",
+            "time": "2026-12-30T10:07:33+08:00",
+            "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5212588.d.html"
           }
         ]
       },
@@ -1435,9 +1435,9 @@
           },
           {
             "theme": "AI算力与国产芯片",
-            "headline": "光模块成本传导与国产DSP验证：部分厂商确认涨价但分销未见DSP涨价函",
-            "time": "2026-12-29T22:59:00+08:00",
-            "url": "https://egs.stcn.com/news/detail/2378875.html"
+            "headline": "华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张；华为将集中资源投入AI工厂及算力基础设施",
+            "time": "2026-12-30T10:07:33+08:00",
+            "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5212588.d.html"
           }
         ]
       }
@@ -1545,6 +1545,30 @@
         ]
       },
       {
+        "theme": "电车与消费补贴",
+        "polarity": "bullish",
+        "headline": "大摩：汽车补贴政策利好比亚迪、吉利及小鹏 但反弹或难持续：12月30日，摩根士丹利称，中国2027年汽车补贴政策将加速新能源车替代燃油车，但随着春节淡季临近，政策驱动的股价反弹或难持续，维持新",
+        "time": "2026-12-30T09:46:28+08:00",
+        "url": "https://finance.eastmoney.com/a/202612303967765998.html",
+        "sectors": [
+          "新能源汽车",
+          "固态电池",
+          "家电消费"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SH.603906",
+            "name": "龙蟠科技",
+            "bucket": "低位突破"
+          },
+          {
+            "code": "SZ.002882",
+            "name": "金龙羽",
+            "bucket": "低位突破"
+          }
+        ]
+      },
+      {
         "theme": "锂电与新能源链",
         "polarity": "bullish",
         "headline": "天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计225万吨及另购六氟磷酸锂",
@@ -1607,54 +1631,30 @@
         ]
       },
       {
-        "theme": "电网电力与能源",
+        "theme": "AI算力与国产芯片",
         "polarity": "bullish",
-        "headline": "炬华科技南网计量设备：20261229正式中标10包40453.46641万元",
-        "time": "2026-12-29T18:38:09+08:00",
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612291833317443_1.pdf",
+        "headline": "华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张；华为将集中资源投入AI工厂及算力基础设施",
+        "time": "2026-12-30T10:07:33+08:00",
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5212588.d.html",
         "sectors": [
-          "电网设备",
-          "电力",
-          "特高压"
+          "AI算力",
+          "半导体芯片",
+          "通信设备"
         ],
         "matched_stocks": [
           {
-            "code": "SZ.002882",
-            "name": "金龙羽",
-            "bucket": "低位突破"
-          },
-          {
-            "code": "SZ.000635",
-            "name": "英力特",
-            "bucket": "重点关注"
-          }
-        ]
-      },
-      {
-        "theme": "汽车出海与航运港口",
-        "polarity": "bullish",
-        "headline": "中远海特与比亚迪汽车出口物流合作：长期运输合作签署报道",
-        "time": "2026-12-29T21:20:10+08:00",
-        "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvhma5583499.d.html",
-        "sectors": [
-          "汽车出海",
-          "航运概念",
-          "港口概念"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.000582",
-            "name": "北部湾港",
-            "bucket": "低位突破"
+            "code": "SZ.000066",
+            "name": "中国长城",
+            "bucket": "主线捞股"
           }
         ]
       },
       {
         "theme": "AI算力与国产芯片",
         "polarity": "bullish",
-        "headline": "光模块成本传导与国产DSP验证：部分厂商确认涨价但分销未见DSP涨价函",
-        "time": "2026-12-29T22:59:00+08:00",
-        "url": "https://egs.stcn.com/news/detail/2378875.html",
+        "headline": "华为轮值董事长徐直军在新年致辞中表示，华为将集中资源投入AI工厂及算力基础设施",
+        "time": "2026-12-30T10:07:46+08:00",
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqeq0838922.d.html",
         "sectors": [
           "AI算力",
           "半导体芯片",
@@ -2432,15 +2432,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 10:22:00",
-      "updated": "2026-12-30T10:22:58+08:00",
+      "asof": "2026-12-30 10:24:00",
+      "updated": "2026-12-30T10:24:59+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 94534.21,
+      "sim_nav": 94548.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -5.47,
-      "sim_max_dd_pct": -5.47,
+      "sim_return_pct": -5.45,
+      "sim_max_dd_pct": -5.45,
       "sim_realized": 0.0,
-      "sim_floating": -5465.79,
+      "sim_floating": -5451.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.4,
       "sim_curve": [
@@ -2471,7 +2471,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 94534.21,
+          "sim_nav": 94548.21,
           "sim_exposure_pct": 91.4
         }
       ],
@@ -2493,7 +2493,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -5465.79,
+          "sim_floating": -5451.79,
           "open_count": 5
         },
         {
@@ -2514,10 +2514,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.71,
-          "market_val": 16355.0,
-          "sim_pnl": -1172.51,
-          "sim_ret_pct": -6.69,
+          "mark_px": 32.75,
+          "market_val": 16375.0,
+          "sim_pnl": -1152.51,
+          "sim_ret_pct": -6.58,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2527,10 +2527,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.74,
-          "market_val": 18354.0,
-          "sim_pnl": -1426.76,
-          "sim_ret_pct": -7.21,
+          "mark_px": 8.76,
+          "market_val": 18396.0,
+          "sim_pnl": -1384.76,
+          "sim_ret_pct": -7.0,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2540,10 +2540,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.27,
-          "market_val": 12981.0,
-          "sim_pnl": -2094.06,
-          "sim_ret_pct": -13.89,
+          "mark_px": 43.08,
+          "market_val": 12924.0,
+          "sim_pnl": -2151.06,
+          "sim_ret_pct": -14.27,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2553,10 +2553,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.55,
-          "market_val": 18480.0,
-          "sim_pnl": -1027.49,
-          "sim_ret_pct": -5.27,
+          "mark_px": 11.59,
+          "market_val": 18544.0,
+          "sim_pnl": -963.49,
+          "sim_ret_pct": -4.94,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2566,10 +2566,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 5500,
           "entry_px": 3.63,
-          "mark_px": 3.68,
-          "market_val": 20240.0,
-          "sim_pnl": 255.03,
-          "sim_ret_pct": 1.28,
+          "mark_px": 3.67,
+          "market_val": 20185.0,
+          "sim_pnl": 200.03,
+          "sim_ret_pct": 1.0,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         }
@@ -2912,8 +2912,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 10:24",
-      "updated": "2026-12-30T10:24:55+08:00",
+      "asof": "2026-12-30 10:26",
+      "updated": "2026-12-30T10:26:51+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
