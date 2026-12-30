@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T10:26:52+08:00",
+  "generated_at": "2026-12-30T10:29:02+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -919,6 +919,21 @@
     }
   },
   "live_signals": [
+    {
+      "stamp": "2026-12-30T10:28:07.752719+08:00",
+      "code": "SZ.000635",
+      "name": "英力特",
+      "concepts": [
+        "电力改革",
+        "PVC"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 6.39,
+      "level": 6.4,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
     {
       "stamp": "2026-12-30T10:25:07.151926+08:00",
       "code": "SH.603296",
@@ -2432,15 +2447,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 10:24:00",
-      "updated": "2026-12-30T10:24:59+08:00",
+      "asof": "2026-12-30 10:26:00",
+      "updated": "2026-12-30T10:27:00+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 94548.21,
+      "sim_nav": 94589.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -5.45,
-      "sim_max_dd_pct": -5.45,
+      "sim_return_pct": -5.41,
+      "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -5451.79,
+      "sim_floating": -5410.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.4,
       "sim_curve": [
@@ -2471,7 +2486,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 94548.21,
+          "sim_nav": 94589.21,
           "sim_exposure_pct": 91.4
         }
       ],
@@ -2493,12 +2508,12 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -5451.79,
+          "sim_floating": -5410.79,
           "open_count": 5
         },
         {
           "source": "分时",
-          "signals": 14,
+          "signals": 15,
           "fills": 0,
           "closed": 0,
           "won": 0,
@@ -2514,10 +2529,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.75,
-          "market_val": 16375.0,
-          "sim_pnl": -1152.51,
-          "sim_ret_pct": -6.58,
+          "mark_px": 32.74,
+          "market_val": 16370.0,
+          "sim_pnl": -1157.51,
+          "sim_ret_pct": -6.6,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2527,10 +2542,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.76,
-          "market_val": 18396.0,
-          "sim_pnl": -1384.76,
-          "sim_ret_pct": -7.0,
+          "mark_px": 8.74,
+          "market_val": 18354.0,
+          "sim_pnl": -1426.76,
+          "sim_ret_pct": -7.21,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2540,10 +2555,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.08,
-          "market_val": 12924.0,
-          "sim_pnl": -2151.06,
-          "sim_ret_pct": -14.27,
+          "mark_px": 43.19,
+          "market_val": 12957.0,
+          "sim_pnl": -2118.06,
+          "sim_ret_pct": -14.05,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2566,16 +2581,27 @@
           "entry_day": "2026-12-24",
           "lot_units": 5500,
           "entry_px": 3.63,
-          "mark_px": 3.67,
-          "market_val": 20185.0,
-          "sim_pnl": 200.03,
-          "sim_ret_pct": 1.0,
+          "mark_px": 3.68,
+          "market_val": 20240.0,
+          "sim_pnl": 255.03,
+          "sim_ret_pct": 1.28,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         }
       ],
       "sim_pending": [],
       "sim_trade_log": [
+        {
+          "signal_at": "2026-12-30 10:25:07",
+          "code": "SH.603296",
+          "name": "SH.603296",
+          "side": "卖点",
+          "source": "分时",
+          "result": "无模拟持仓",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
         {
           "signal_at": "2026-12-30 10:04:08",
           "code": "SH.603657",
@@ -2894,17 +2920,6 @@
           "fill_px": null,
           "lot_units": 0,
           "sim_pnl": null
-        },
-        {
-          "signal_at": "2026-12-25 11:00:07",
-          "code": "SZ.300363",
-          "name": "博腾股份",
-          "side": "卖点",
-          "source": "分时",
-          "result": "无模拟持仓",
-          "fill_px": null,
-          "lot_units": 0,
-          "sim_pnl": null
         }
       ]
     },
@@ -2912,8 +2927,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 10:26",
-      "updated": "2026-12-30T10:26:51+08:00",
+      "asof": "2026-12-30 10:29",
+      "updated": "2026-12-30T10:29:01+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
