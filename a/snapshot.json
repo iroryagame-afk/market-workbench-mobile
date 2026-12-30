@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T14:34:51+08:00",
+  "generated_at": "2026-12-30T14:38:08+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 14:31:20",
+    "at": "2026-12-30 14:36:21",
     "p0_count": 3,
-    "other_count": 20
+    "other_count": 22
   },
   "market_temp": {
     "status": "ok",
@@ -220,28 +220,64 @@
           "主线中军回踩"
         ],
         "score": 91.7,
-        "asof_verified": true,
-        "shadow_only_reason": null,
+        "asof_verified": false,
+        "shadow_only_reason": "日线截至 2026-12-21（未对齐最新交易日 2026-12-29）",
         "evidences": [
           "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
           "中字头中军 · 近20日+27.4% · 贴近MA10(13.55)",
-          "成交85.5亿 · 守12.94/峰值-8%止盈 · 弱市观察控仓"
+          "成交85.5亿 · 次日触发守12.94(含T+1跳空风险) · 弱市观察控仓"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-30",
+        "signal_time": "2026-12-21",
         "close_px": 13.77,
         "defense_px": 12.94,
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": 1.9,
+        "activity_mult": 0.0,
         "swing_status": "回踩买区",
-        "defense_note": "守 MA10 下沿 12.94",
+        "defense_note": "次日触发守 MA10 下沿 12.94",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": "wash",
-        "vol_label": "缩量洗盘·涨放跌缩",
-        "vol_note": "涨时量是跌时 1.3倍 · 回调缩量"
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-21)",
+        "vol_note": "本地日线仅截至 2026-12-21（未同步至 2026-12-29）"
+      },
+      {
+        "code": "SH.600850",
+        "name": "电科数字",
+        "sector": "中特估",
+        "concepts": [
+          "中特估",
+          "华为昇腾",
+          "远程办公"
+        ],
+        "legs": [
+          "主线中军回踩"
+        ],
+        "score": 85.1,
+        "asof_verified": false,
+        "shadow_only_reason": "日线截至 2026-12-28（未对齐最新交易日 2026-12-29）",
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
+          "中特估前排 · 近20日+14.2% · 贴近MA10(14.92)",
+          "成交3.6亿 · 次日触发守13.83(含T+1跳空风险) · 弱市观察控仓"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 14.71,
+        "defense_px": 13.83,
+        "target_px": null,
+        "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": 0.0,
+        "swing_status": "回踩买区",
+        "defense_note": "次日触发守 MA10 下沿 13.83",
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-28)",
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
       }
     ],
     "low_breakouts": [
@@ -273,13 +309,13 @@
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": 4.64,
+        "activity_mult": 0.0,
         "swing_status": "近2日缓存(2026-12-28)",
         "defense_note": "硬止损 14.66(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "电车与消费补贴",
-        "vol_state": "probe",
-        "vol_label": "上涨放量·下跌缩量",
-        "vol_note": "近10日单日放量 4.6倍 · 涨时量是跌时 2.0倍"
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-28)",
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
       },
       {
         "code": "SZ.002882",
@@ -309,13 +345,13 @@
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": 3.57,
+        "activity_mult": 0.0,
         "swing_status": "近2日缓存(2026-12-28)",
         "defense_note": "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "电车与消费补贴",
-        "vol_state": "ambush",
-        "vol_label": "持续放量·涨放跌缩",
-        "vol_note": "近5日均量放大 2.0倍 · 涨时放量是跌时 2.4倍"
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-28)",
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
       },
       {
         "code": "SZ.000582",
@@ -328,10 +364,11 @@
         "legs": [
           "低位放量突破"
         ],
-        "score": 75.4,
+        "score": 81.4,
         "asof_verified": false,
         "shadow_only_reason": "日线缓存截至 2026-12-25（未同步至 2026-12-29）",
         "evidences": [
+          "政策/新闻催化(汽车出海与航运港口)：港股汽车股持续走高 比亚迪股份涨近7%",
           "缓存截至 2026-12-25(非最新交易日 2026-12-29) · 60日低位 44% · 放量 3.0x 破20日高(8.29) · +5.0%(未涨停)",
           "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈 · 弱市观察控仓 / 电风扇禁追高"
         ],
@@ -343,13 +380,13 @@
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": 2.7,
+        "activity_mult": 0.0,
         "swing_status": "近2日缓存(2026-12-25)",
         "defense_note": "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈",
-        "policy_tag": null,
-        "vol_state": "probe",
-        "vol_label": "上涨放量·下跌缩量",
-        "vol_note": "近10日单日放量 2.7倍 · 涨时量是跌时 1.9倍"
+        "policy_tag": "汽车出海与航运港口",
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-25)",
+        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-29）"
       }
     ],
     "core_top3": [
@@ -425,6 +462,42 @@
     ],
     "reserve_pool": [
       {
+        "code": "SZ.300720",
+        "name": "海川智能",
+        "sector": "仪器仪表概念",
+        "concepts": [
+          "仪器仪表概念",
+          "芯片概念",
+          "半导体设备概念"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 72.2,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
+          "缠论day 笔一买（已确认）",
+          "缠论30m 笔盘背一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 34.61,
+        "defense_px": 32.05,
+        "target_px": 36.34,
+        "upside_pct": 5.0,
+        "risk_pct": 7.4,
+        "activity_mult": 0.0,
+        "swing_status": "临近目标",
+        "defense_note": "守 32.05 结构位",
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-25)",
+        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-29）"
+      },
+      {
         "code": "SZ.002436",
         "name": "兴森科技",
         "sector": "CPU概念",
@@ -436,7 +509,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 75.7,
+        "score": 71.7,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -452,13 +525,13 @@
         "target_px": 27.31,
         "upside_pct": 2.8,
         "risk_pct": 7.2,
-        "activity_mult": 0.96,
+        "activity_mult": 0.0,
         "swing_status": "临近目标",
         "defense_note": "守 24.65 结构位",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.67倍 · 涨/跌量比 1.20倍"
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-28)",
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
       },
       {
         "code": "SH.600839",
@@ -539,7 +612,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 55.3,
+        "score": 51.3,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -553,13 +626,13 @@
         "target_px": 31.86,
         "upside_pct": 14.3,
         "risk_pct": 1.6,
-        "activity_mult": 0.93,
+        "activity_mult": 0.0,
         "swing_status": "回踩买区",
         "defense_note": "守 27.42 结构位",
         "policy_tag": null,
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.81倍 · 涨/跌量比 0.95倍"
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-25)",
+        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-29）"
       },
       {
         "code": "SH.600378",
@@ -573,7 +646,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 51.5,
+        "score": 47.5,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -587,13 +660,13 @@
         "target_px": 34.25,
         "upside_pct": 19.9,
         "risk_pct": 4.0,
-        "activity_mult": 0.77,
+        "activity_mult": 0.0,
         "swing_status": "守线持有",
         "defense_note": "守 27.41 结构位",
         "policy_tag": null,
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.53倍 · 涨/跌量比 1.19倍"
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-28)",
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
       },
       {
         "code": "SH.688233",
@@ -624,8 +697,8 @@
         "defense_note": "守 46.18 结构位",
         "policy_tag": null,
         "vol_state": "stale",
-        "vol_label": "量能缓存过期(2026-12-01)",
-        "vol_note": "本地日线仅截至 2026-12-01，量能待核"
+        "vol_label": "量能缓存未对齐(2026-12-01)",
+        "vol_note": "本地日线仅截至 2026-12-01（未同步至 2026-12-29）"
       },
       {
         "code": "SH.603960",
@@ -660,42 +733,6 @@
         "vol_state": "dry_drop",
         "vol_label": "缩量阴跌·缺资金",
         "vol_note": "近5日量仅为前期 0.41倍 · 20日-37.6%"
-      },
-      {
-        "code": "SZ.300720",
-        "name": "海川智能",
-        "sector": "仪器仪表概念",
-        "concepts": [
-          "仪器仪表概念",
-          "芯片概念",
-          "半导体设备概念"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 66.2,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
-          "缠论day 笔一买（已确认）",
-          "缠论30m 笔盘背一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 34.61,
-        "defense_px": 32.05,
-        "target_px": 36.34,
-        "upside_pct": 5.0,
-        "risk_pct": 7.4,
-        "activity_mult": 0.88,
-        "swing_status": "临近目标",
-        "defense_note": "守 32.05 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "dry_drop",
-        "vol_label": "缩量阴跌·缺资金",
-        "vol_note": "近5日量仅为前期 0.73倍 · 20日-33.1%"
       }
     ],
     "shadow_asof_pending": [
@@ -1751,6 +1788,11 @@
             "bucket": "主线回踩"
           },
           {
+            "code": "SH.600850",
+            "name": "电科数字",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SZ.300720",
             "name": "海川智能",
             "bucket": "备选池"
@@ -1758,11 +1800,6 @@
           {
             "code": "SZ.002436",
             "name": "兴森科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002298",
-            "name": "中电鑫龙",
             "bucket": "备选池"
           }
         ]
@@ -1785,6 +1822,11 @@
             "bucket": "主线回踩"
           },
           {
+            "code": "SH.600850",
+            "name": "电科数字",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SZ.300720",
             "name": "海川智能",
             "bucket": "备选池"
@@ -1792,11 +1834,6 @@
           {
             "code": "SZ.002436",
             "name": "兴森科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002298",
-            "name": "中电鑫龙",
             "bucket": "备选池"
           }
         ]
@@ -2481,15 +2518,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 14:33:00",
-      "updated": "2026-12-30T14:33:21+08:00",
+      "asof": "2026-12-30 14:37:00",
+      "updated": "2026-12-30T14:37:24+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 94877.21,
+      "sim_nav": 94950.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -5.12,
+      "sim_return_pct": -5.05,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -5122.79,
+      "sim_floating": -5049.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.4,
       "sim_curve": [
@@ -2520,7 +2557,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 94877.21,
+          "sim_nav": 94950.21,
           "sim_exposure_pct": 91.4
         }
       ],
@@ -2542,7 +2579,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -5122.79,
+          "sim_floating": -5049.79,
           "open_count": 5
         },
         {
@@ -2563,10 +2600,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.66,
-          "market_val": 16330.0,
-          "sim_pnl": -1197.51,
-          "sim_ret_pct": -6.83,
+          "mark_px": 32.68,
+          "market_val": 16340.0,
+          "sim_pnl": -1187.51,
+          "sim_ret_pct": -6.78,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2576,10 +2613,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.77,
-          "market_val": 18417.0,
-          "sim_pnl": -1363.76,
-          "sim_ret_pct": -6.89,
+          "mark_px": 8.78,
+          "market_val": 18438.0,
+          "sim_pnl": -1342.76,
+          "sim_ret_pct": -6.79,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2589,10 +2626,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 42.51,
-          "market_val": 12753.0,
-          "sim_pnl": -2322.06,
-          "sim_ret_pct": -15.4,
+          "mark_px": 42.49,
+          "market_val": 12747.0,
+          "sim_pnl": -2328.06,
+          "sim_ret_pct": -15.44,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2602,10 +2639,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.78,
-          "market_val": 18848.0,
-          "sim_pnl": -659.49,
-          "sim_ret_pct": -3.38,
+          "mark_px": 11.81,
+          "market_val": 18896.0,
+          "sim_pnl": -611.49,
+          "sim_ret_pct": -3.13,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2628,7 +2665,7 @@
         {
           "signal_at": "2026-12-30 14:33:12",
           "code": "SZ.002104",
-          "name": "SZ.002104",
+          "name": "恒宝股份",
           "side": "卖点",
           "source": "分时",
           "result": "无模拟持仓",
@@ -2961,8 +2998,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 14:34",
-      "updated": "2026-12-30T14:34:49+08:00",
+      "asof": "2026-12-30 14:38",
+      "updated": "2026-12-30T14:38:07+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
