@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T11:13:06+08:00",
+  "generated_at": "2026-12-30T11:13:28+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -417,36 +417,6 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 0.85x · 阳/阴 1.19x"
-      },
-      {
-        "code": "SZ.002256",
-        "name": "兆新股份",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 51.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔盘背一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 2.11,
-        "defense_px": 1.99,
-        "target_px": 2.56,
-        "upside_pct": 21.3,
-        "risk_pct": 5.7,
-        "activity_mult": null,
-        "swing_status": "守线持有",
-        "defense_note": "守 1.99 结构位",
-        "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null
       }
     ],
     "reserve_pool": [
@@ -621,6 +591,36 @@
         "vol_note": "近5日量 0.53x · 阳/阴 1.19x"
       },
       {
+        "code": "SZ.002256",
+        "name": "兆新股份",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 47.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔盘背一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 2.11,
+        "defense_px": 1.99,
+        "target_px": 2.56,
+        "upside_pct": 21.3,
+        "risk_pct": 5.7,
+        "activity_mult": 0.0,
+        "swing_status": "守线持有",
+        "defense_note": "守 1.99 结构位",
+        "policy_tag": null,
+        "vol_state": "stale",
+        "vol_label": "量能缓存过期(2026-12-18)",
+        "vol_note": "本地日线仅截至 2026-12-18，量能待核"
+      },
+      {
         "code": "SH.688233",
         "name": "神工股份",
         "sector": "HALO",
@@ -630,7 +630,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 46.4,
+        "score": 42.4,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -644,13 +644,13 @@
         "target_px": 68.49,
         "upside_pct": 43.4,
         "risk_pct": 3.3,
-        "activity_mult": null,
+        "activity_mult": 0.0,
         "swing_status": "回踩买区",
         "defense_note": "守 46.18 结构位",
         "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null
+        "vol_state": "stale",
+        "vol_label": "量能缓存过期(2026-12-01)",
+        "vol_note": "本地日线仅截至 2026-12-01，量能待核"
       },
       {
         "code": "SZ.002298",
@@ -686,39 +686,6 @@
         "vol_state": "dry_drop",
         "vol_label": "无量阴跌·缺资金",
         "vol_note": "近5日量 0.22x · 阳/阴 0.75x · 20日-11.6%"
-      },
-      {
-        "code": "SH.603960",
-        "name": "克来机电",
-        "sector": "汽车热管理",
-        "concepts": [
-          "汽车热管理"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 48.4,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
-          "缠论day 笔类二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 14.13,
-        "defense_px": 13.72,
-        "target_px": 14.89,
-        "upside_pct": 5.4,
-        "risk_pct": 2.9,
-        "activity_mult": 0.83,
-        "swing_status": "回踩买区",
-        "defense_note": "守 13.72 结构位",
-        "policy_tag": "电车与消费补贴",
-        "vol_state": "dry_drop",
-        "vol_label": "无量阴跌·缺资金",
-        "vol_note": "近5日量 0.41x · 阳/阴 0.86x · 20日-37.6%"
       }
     ],
     "shadow_asof_pending": [
@@ -3113,7 +3080,7 @@
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
       "asof": "2026-12-30 11:13",
-      "updated": "2026-12-30T11:13:05+08:00",
+      "updated": "2026-12-30T11:13:27+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
