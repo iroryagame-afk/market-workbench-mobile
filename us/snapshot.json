@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T12:11:57+08:00",
-  "ny_time": "2026-12-29 23:11 ET",
+  "generated_at": "2026-12-30T12:17:51+08:00",
+  "ny_time": "2026-12-29 23:17 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -3139,7 +3139,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T12:11:23.949418+08:00",
+    "health_at": "2026-12-30T12:17:25.134534+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -3181,7 +3181,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T12:12:01+08:00",
+    "updated_at": "2026-12-30T12:17:54+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
