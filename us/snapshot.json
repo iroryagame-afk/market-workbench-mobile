@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T11:59:09+08:00",
-  "ny_time": "2026-12-29 22:59 ET",
+  "generated_at": "2026-12-30T12:05:01+08:00",
+  "ny_time": "2026-12-29 23:05 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -44,7 +44,7 @@
   "summary": {
     "etf_total": 42,
     "etf_strong": 18,
-    "etf_weak": 14,
+    "etf_weak": 13,
     "concept_total": 34,
     "concept_strong": 17,
     "jinmei_total": 18,
@@ -452,6 +452,26 @@
       "rank_score": 3.82
     },
     {
+      "code": "US.VGK",
+      "ticker": "VGK",
+      "name": "欧洲市场",
+      "category": "跨境映射",
+      "price": 84.73,
+      "change_pct": -0.57,
+      "r5": 1.42,
+      "r20": 0.28,
+      "rs20": -0.5,
+      "rs5": 0.77,
+      "ma20": 84.17,
+      "above_ma20": true,
+      "high20": 86.14,
+      "dist_high20_pct": -1.64,
+      "turnover_m": 154.9,
+      "tier": "watch",
+      "tier_label": "轮动观察",
+      "rank_score": 3.76
+    },
+    {
       "code": "US.XLP",
       "ticker": "XLP",
       "name": "必需消费",
@@ -610,26 +630,6 @@
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 0.79
-    },
-    {
-      "code": "US.VGK",
-      "ticker": "VGK",
-      "name": "欧洲市场",
-      "category": "跨境映射",
-      "price": 84.73,
-      "change_pct": -0.57,
-      "r5": null,
-      "r20": null,
-      "rs20": null,
-      "rs5": null,
-      "ma20": null,
-      "above_ma20": null,
-      "high20": null,
-      "dist_high20_pct": null,
-      "turnover_m": 154.9,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -4.16
     },
     {
       "code": "US.QTUM",
@@ -2023,6 +2023,27 @@
       "note_tpl": "中概互联 PDD｜突破93.03买"
     },
     {
+      "code": "US.UAL",
+      "ticker": "UAL",
+      "name": "联合大陆航空",
+      "sector_name": "航空",
+      "sector_etf": "JETS",
+      "sector_rs20": -3.22,
+      "tier": "weak",
+      "tier_label": "逆板块·降级",
+      "price": 107.88,
+      "change_pct": -0.2,
+      "r20": 1.02,
+      "rs20": 0.24,
+      "ma20": 106.59,
+      "above_ma20": true,
+      "high20": 114.0,
+      "turnover_m": 229.3,
+      "rank": 9,
+      "is_top3": false,
+      "note_tpl": "航空 UAL｜突破114.0买"
+    },
+    {
       "code": "US.QBTS",
       "ticker": "QBTS",
       "name": "D-Wave Quantum",
@@ -2039,7 +2060,7 @@
       "above_ma20": false,
       "high20": 11.19,
       "turnover_m": 220.2,
-      "rank": 9,
+      "rank": 10,
       "is_top3": false,
       "note_tpl": "量子计算 QBTS｜突破11.19买"
     },
@@ -2060,7 +2081,7 @@
       "above_ma20": false,
       "high20": 116.93,
       "turnover_m": 1025.7,
-      "rank": 10,
+      "rank": 11,
       "is_top3": false,
       "note_tpl": "AI云基建 NBIS｜突破116.93买"
     },
@@ -2081,7 +2102,7 @@
       "above_ma20": false,
       "high20": 65.17,
       "turnover_m": 707.6,
-      "rank": 11,
+      "rank": 12,
       "is_top3": false,
       "note_tpl": "商业航天 RKLB｜突破65.17买"
     },
@@ -2102,7 +2123,7 @@
       "above_ma20": false,
       "high20": 548.42,
       "turnover_m": 357.5,
-      "rank": 12,
+      "rank": 13,
       "is_top3": false,
       "note_tpl": "生物科技 VRTX｜突破548.42买"
     },
@@ -2123,7 +2144,7 @@
       "above_ma20": false,
       "high20": 122.69,
       "turnover_m": 99.2,
-      "rank": 13,
+      "rank": 14,
       "is_top3": false,
       "note_tpl": "量子计算 Q｜突破122.69买"
     },
@@ -2144,7 +2165,7 @@
       "above_ma20": false,
       "high20": 185.53,
       "turnover_m": 319.8,
-      "rank": 14,
+      "rank": 15,
       "is_top3": false,
       "note_tpl": "金矿 AEM｜突破185.53买"
     },
@@ -2165,7 +2186,7 @@
       "above_ma20": false,
       "high20": 94.95,
       "turnover_m": 60.0,
-      "rank": 15,
+      "rank": 16,
       "is_top3": false,
       "note_tpl": "中概券商 FUTU｜突破94.95买"
     },
@@ -2186,7 +2207,7 @@
       "above_ma20": false,
       "high20": 113.62,
       "turnover_m": 595.3,
-      "rank": 16,
+      "rank": 17,
       "is_top3": false,
       "note_tpl": "加密货币 COIN｜突破113.62买"
     },
@@ -2207,34 +2228,13 @@
       "above_ma20": false,
       "high20": 13.43,
       "turnover_m": 89.7,
-      "rank": 17,
-      "is_top3": false,
-      "note_tpl": "AI算力/矿企 CORZ｜突破13.43买"
-    },
-    {
-      "code": "US.UAL",
-      "ticker": "UAL",
-      "name": "联合大陆航空",
-      "sector_name": "航空",
-      "sector_etf": "JETS",
-      "sector_rs20": -3.22,
-      "tier": "weak",
-      "tier_label": "逆板块·降级",
-      "price": 107.88,
-      "change_pct": -0.2,
-      "r20": null,
-      "rs20": null,
-      "ma20": null,
-      "above_ma20": null,
-      "high20": null,
-      "turnover_m": 229.3,
       "rank": 18,
       "is_top3": false,
-      "note_tpl": "航空 UAL"
+      "note_tpl": "AI算力/矿企 CORZ｜突破13.43买"
     }
   ],
   "active_discovery": {
-    "scanned_total": 217,
+    "scanned_total": 218,
     "matched_total": 22,
     "counts": {
       "ma21_pullback": 3,
@@ -2944,7 +2944,7 @@
       },
       {
         "label": "恒生科技",
-        "price": 3520.65,
+        "price": 3520.47,
         "change_pct": 0.23
       },
       {
@@ -3049,26 +3049,26 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": 0.14,
+        "avg_change_pct": 0.18,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3520.65,
+            "price": 3520.47,
             "change_pct": 0.23
           },
           {
             "code": "HK.09988",
             "name": "阿里巴巴-W",
-            "price": 81.65,
-            "change_pct": 0.93
+            "price": 81.7,
+            "change_pct": 0.99
           },
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 58.6,
-            "change_pct": -0.51
+            "price": 58.65,
+            "change_pct": -0.42
           },
           {
             "code": "HK.00981",
@@ -3139,7 +3139,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T11:58:21.387284+08:00",
+    "health_at": "2026-12-30T12:04:22.567647+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -3181,7 +3181,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T11:59:18+08:00",
+    "updated_at": "2026-12-30T12:05:10+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {

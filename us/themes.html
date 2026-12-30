@@ -273,7 +273,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 11:59</span>
+          <span id="hdrUpdated">北京 12:05</span>
         </div>
       </div>
       
@@ -702,8 +702,8 @@ th.num, td.num { text-align: right; }
         <div class="seg-group" id="etfSeg">
           <button type="button" class="seg-btn active" onclick="filterEtfs('all',this)">全部 (42)</button>
           <button type="button" class="seg-btn" onclick="filterEtfs('strong',this)">主线强 (18)</button>
-          <button type="button" class="seg-btn" onclick="filterEtfs('watch',this)">轮动观察 (10)</button>
-          <button type="button" class="seg-btn" onclick="filterEtfs('weak',this)">弱势回避 (14)</button>
+          <button type="button" class="seg-btn" onclick="filterEtfs('watch',this)">轮动观察 (11)</button>
+          <button type="button" class="seg-btn" onclick="filterEtfs('weak',this)">弱势回避 (13)</button>
         </div>
       </div>
       <div class="panel-body table-wrap">
@@ -990,6 +990,20 @@ th.num, td.num { text-align: right; }
           <td class="num tnum">91.54</td>
           <td class="num tnum muted">218.5M</td>
         </tr>
+        <tr class="etf-row" data-tier="watch" data-esearch="vgk 欧洲市场 跨境映射 轮动观察">
+          <td><button type="button" class="code-btn" data-copy="VGK">VGK</button></td>
+          <td class="fw-600">欧洲市场</td>
+          <td><span class="chip chip-muted">跨境映射</span></td>
+          <td><span class="chip chip-blue">轮动观察</span></td>
+          <td class="num tnum" data-live-px="VGK">84.73</td>
+          <td class="num tnum dn fw-600" data-live-chg="VGK">-0.57%</td>
+          <td class="num tnum up">+1.42%</td>
+          <td class="num tnum up">+0.28%</td>
+          <td class="num tnum dn fw-600">-0.50%</td>
+          <td><span class="chip chip-ok">站上</span></td>
+          <td class="num tnum">86.14</td>
+          <td class="num tnum muted">154.9M</td>
+        </tr>
         <tr class="etf-row" data-tier="watch" data-esearch="xlp 必需消费 一级行业 轮动观察">
           <td><button type="button" class="code-btn" data-copy="XLP">XLP</button></td>
           <td class="fw-600">必需消费</td>
@@ -1101,20 +1115,6 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">48.21</td>
           <td class="num tnum muted">8.2M</td>
-        </tr>
-        <tr class="etf-row" data-tier="weak" data-esearch="vgk 欧洲市场 跨境映射 弱势回避">
-          <td><button type="button" class="code-btn" data-copy="VGK">VGK</button></td>
-          <td class="fw-600">欧洲市场</td>
-          <td><span class="chip chip-muted">跨境映射</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="VGK">84.73</td>
-          <td class="num tnum dn fw-600" data-live-chg="VGK">-0.57%</td>
-          <td class="num tnum neu">—</td>
-          <td class="num tnum neu">—</td>
-          <td class="num tnum neu fw-600">—</td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum">—</td>
-          <td class="num tnum muted">154.9M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="qtum 量子计算 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="QTUM">QTUM</button></td>
