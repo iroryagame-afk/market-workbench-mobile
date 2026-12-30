@@ -1,12 +1,12 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T05:45:05+08:00",
+  "generated_at": "2026-12-31T05:50:47+08:00",
   "trade_date": "2026-12-31",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 05:43:42",
-    "p0_count": 10,
+    "at": "2026-12-31 05:48:50",
+    "p0_count": 9,
     "other_count": 45
   },
   "market_temp": {
@@ -207,7 +207,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "05:45",
+      "updated_hm": "05:50",
       "next_update": "09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1852,7 +1852,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T04:41:26+08:00",
+    "published": "2026-12-31T05:46:07+08:00",
     "count": 9,
     "items": [
       {
@@ -2109,8 +2109,44 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-31T04:41:26+08:00",
+    "global_news_published": "2026-12-31T05:46:07+08:00",
     "global_news": [
+      {
+        "topic": "美国许可改革配套修正案遭否决",
+        "headline": "美国许可改革配套修正案遭否决：北京时间白宫04:26:20发布，04:33:24采集快讯，本轮核原文",
+        "detail": "否决咨文确认12月3日原法仍有效，否决涉及少量联邦资助项目历史保护审查的修正案；能源基建或避免新增审批负担，并无新增项目",
+        "step": "S5848否决保留原审批框架",
+        "time": "2026-12-31T04:26:20+08:00",
+        "major": false,
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+      },
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：北京时间04:30:25报道，04:33:24采集",
+        "detail": "伊方称过去24小时东部共六艘起火；与旧统计窗口重叠，不累加",
+        "step": "伊方称24小时东部六艘起火未排重",
+        "time": "2026-12-31T04:30:25+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpw1073947.d.html"
+      },
+      {
+        "topic": "俄乌假日停火与战俘交换",
+        "headline": "俄乌假日停火与战俘交换：北京时间05:03:27报道，05:44:48采集，按原计划进入48小时停火窗口",
+        "detail": "不代表全线履约；未见粮食采购调整，复战则运费下降逻辑失效",
+        "step": "第二次48小时停火进入约定窗口",
+        "time": "2026-12-31T05:03:27+08:00",
+        "major": false,
+        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+      },
+      {
+        "topic": "Taylor Devices财报订单转化",
+        "headline": "Taylor Devices财报订单转化：北京时间2026-12-31T05:46:07+08:00收盘后预研登记，非公告时间",
+        "detail": "Tickzen美东12月30日09:31更新，12月31日盘前无匹配报告；Kiplinger同样未列重要财报",
+        "step": "20261231盘前预研未核重要排期",
+        "time": "2026-12-31T05:46:07+08:00",
+        "major": false,
+        "url": "https://tickzen.app/stock-analysis/earnings-calendar/before-market-open"
+      },
       {
         "topic": "美国预测市场战争死亡类合约限制",
         "headline": "美国预测市场战争死亡类合约限制：北京时间12月31日04:37:22报道，04:39:31采集，非签署时间",
@@ -2166,15 +2202,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
       },
       {
-        "topic": "俄乌假日停火与战俘交换",
-        "headline": "俄乌假日停火与战俘交换：北京时间12月30日23:02:32换俘快讯，首采23:04:39",
-        "detail": "双方各交换350人，原计划各700人尚未全部核实；23:25:05俄方称明年1月拟在阿联酋再谈，采集23:26:25",
-        "step": "20261230各换俘350人及俄方称一月拟再谈",
-        "time": "2026-12-30T23:02:32+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrsa0764105.d.html"
-      },
-      {
         "topic": "美国商业原油周库存",
         "headline": "美国商业原油周库存：东方财富23:30:52同报，EIA原文缓存过期",
         "detail": "汽油去库、馏分油累库，暂不外推需求崩塌；若持续累库则上游承压，炼厂取决于价差",
@@ -2191,33 +2218,6 @@
         "time": "2026-12-30T22:48:22+08:00",
         "major": true,
         "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833410053_1.pdf"
-      },
-      {
-        "topic": "NRG得州数据中心天然气发电项目",
-        "headline": "NRG得州数据中心天然气发电项目：NRG Energy（US.NRG）由观察转为正式候选",
-        "detail": "得州首个数据中心配套发电项目已签长期购电协议，投运后15年的预期收益有了合同支持；北京时间12月30日项目快讯20:32:08，采集20:32:48",
-        "step": "正式PPA覆盖投运后15年预期收益及增量现金流口径确认",
-        "time": "2026-12-30T20:32:08+08:00",
-        "major": true,
-        "url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm"
-      },
-      {
-        "topic": "存储器一季度合约价分化预测",
-        "headline": "存储器一季度合约价分化预测：此前普通DRAM一季度涨3%至8%为行业预测，不能直接对比移动专单",
-        "detail": "若属实三星议价增强，苹果成本承压，可能分单其他厂商，未证实转单；不外推至NAND或国内模组厂",
-        "step": "三星苹果移动DRAM报价约涨三成传闻",
-        "time": "2026-12-30T21:10:28+08:00",
-        "major": false,
-        "url": "https://www.ithome.com/1/050/025.htm"
-      },
-      {
-        "topic": "Sharon AI出口管制后算力转签与融资",
-        "headline": "Sharon AI出口管制后算力转签与融资：Sharon AI（US.SHAZ）新签9.2亿美元GPU算力合同，但合同总额较11月减少7亿美元",
-        "detail": "盘前已上涨约9%，暂不列为正式候选；北京时间12月30日20:00:00 新闻稿发布，20:04:35采集",
-        "step": "转签10.6MW及融资3.3亿美元组合TCV降至89亿美元",
-        "time": "2026-12-30T20:00:00+08:00",
-        "major": true,
-        "url": "https://sharonai.com/press-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years/"
       }
     ]
   },
@@ -3330,8 +3330,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 05:45",
-      "updated": "2026-12-31T05:45:04+08:00",
+      "asof": "2026-12-31 05:50",
+      "updated": "2026-12-31T05:50:45+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
