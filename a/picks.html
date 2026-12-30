@@ -698,7 +698,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-30</span>
           <span>·</span>
-          <span>更新 19:11</span>
+          <span>更新 19:13</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -717,7 +717,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <input id="poolSearch" type="search" placeholder="筛选代码/名称/板块 (/)" oninput="filterPool()">
           </div>
         </div>
-        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-warn">部分已更至 12-30 · 低位突破/缠论量价待补日线</span><span class="muted micro tnum">核验 19:11 · 下次 21:55 晚间公告终核</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-30</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-warn">待补 12-30 日线</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-warn">缠论已更·1只量能待补</span></span></div></div>
+        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-warn">部分已更至 12-30 · 低位突破/缠论量价待补日线</span><span class="muted micro tnum">核验 19:13 · 下次 21:55 晚间公告终核</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-30</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-warn">待补 12-30 日线</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-warn">缠论已更·1只量能待补</span></span></div></div>
         <div class="panel-body">
           <div class="pool-controls">
             <div class="seg-group" id="poolSeg">
@@ -1274,13 +1274,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T19:11:38+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T19:13:02+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-30T19:11:38+08:00');
+    const ts = Date.parse('2026-12-30T19:13:02+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T19:11:38+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T19:13:02+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
