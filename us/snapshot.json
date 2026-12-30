@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T13:10:01+08:00",
-  "ny_time": "2026-12-30 00:10 ET",
+  "generated_at": "2026-12-30T13:15:32+08:00",
+  "ny_time": "2026-12-30 00:15 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2952,13 +2952,13 @@
       },
       {
         "label": "恒生科技",
-        "price": 3539.41,
-        "change_pct": 0.76
+        "price": 3549.36,
+        "change_pct": 1.05
       },
       {
         "label": "上证指数",
-        "price": 3568.16,
-        "change_pct": 0.16
+        "price": 3574.83,
+        "change_pct": 0.35
       },
       {
         "label": "德国DAX(EWG)",
@@ -2986,26 +2986,26 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -3.17,
+        "avg_change_pct": -2.81,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 367.93,
-            "change_pct": -3.76
+            "price": 369.0,
+            "change_pct": -3.48
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 154.8,
-            "change_pct": -3.85
+            "price": 155.51,
+            "change_pct": -3.41
           },
           {
             "code": "SZ.300394",
             "name": "天孚通信",
-            "price": 128.6,
-            "change_pct": -1.91
+            "price": 129.08,
+            "change_pct": -1.54
           }
         ],
         "us_targets": [
@@ -3057,32 +3057,32 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": 0.68,
+        "avg_change_pct": 1.07,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3539.41,
-            "change_pct": 0.76
+            "price": 3549.36,
+            "change_pct": 1.05
           },
           {
             "code": "HK.09988",
             "name": "阿里巴巴-W",
-            "price": 82.05,
-            "change_pct": 1.42
+            "price": 82.3,
+            "change_pct": 1.73
           },
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 58.8,
-            "change_pct": -0.17
+            "price": 59.0,
+            "change_pct": 0.17
           },
           {
             "code": "HK.00981",
             "name": "中芯国际",
-            "price": 42.42,
-            "change_pct": 0.71
+            "price": 42.68,
+            "change_pct": 1.33
           }
         ],
         "us_targets": [
@@ -3147,7 +3147,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T13:09:56.193794+08:00",
+    "health_at": "2026-12-30T13:15:17.756459+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -3189,7 +3189,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T13:10:11+08:00",
+    "updated_at": "2026-12-30T13:15:36+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
