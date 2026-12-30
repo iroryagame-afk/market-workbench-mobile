@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T13:33:49+08:00",
+  "generated_at": "2026-12-30T13:38:14+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 13:31:11",
-    "p0_count": 3,
-    "other_count": 21
+    "at": "2026-12-30 13:36:12",
+    "p0_count": 2,
+    "other_count": 20
   },
   "market_temp": {
     "status": "ok",
@@ -1559,7 +1559,7 @@
     "controls": []
   },
   "policy_catalysts": {
-    "published": "2026-12-30T12:38:40+08:00",
+    "published": "2026-12-30T13:37:50+08:00",
     "count": 9,
     "items": [
       {
@@ -1791,8 +1791,44 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T12:38:40+08:00",
+    "global_news_published": "2026-12-30T13:37:50+08:00",
     "global_news": [
+      {
+        "topic": "韩国Naver Financial与Dunamu换股并购",
+        "headline": "韩国Naver Financial与Dunamu换股并购：快讯 2026-12-30 11:00:28+08:00，采集 2026-12-30 11:05:58+08:00",
+        "detail": "全球重大资讯监控｜北京时间 2026年12月30日13时 韩国否决约110亿美元的Naver Financial与Dunamu换股并购；原计划将Upbit交易平台与Naver支付业务纳入同一集团的路径受阻",
+        "step": "韩国公平交易委员会禁止换股合并",
+        "time": "2026-12-30T11:00:28+08:00",
+        "major": true,
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156795998&pWiseMinistry=ministryNews&repCode=C00001&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"
+      },
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：快讯 2026-12-30 13:33:05+08:00，采集 2026-12-30 13:33:31+08:00",
+        "detail": "此前伊方称东西各一船起火，本次称东部四艘触雷，时间和船号未厘清，不与此前相加；快讯",
+        "step": "伊方称东部四艘触雷未排重",
+        "time": "2026-12-30T13:33:05+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunh9392344.d.html"
+      },
+      {
+        "topic": "三星生物制剂劳资谈判",
+        "headline": "三星生物制剂劳资谈判：快讯 2026-12-30 13:11:00+08:00，采集 2026-12-30 13:11:17+08:00",
+        "detail": "5月罢工后，据报道工会通过临时加薪方案；若交付恢复，国内代工转单预期减弱，未核实具体订单",
+        "step": "工会通过临时薪资方案报道",
+        "time": "2026-12-30T13:11:00+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunq1434293.d.html"
+      },
+      {
+        "topic": "超强厄尔尼诺峰值期",
+        "headline": "超强厄尔尼诺峰值期：快讯 2026-12-30 12:36:45+08:00，采集 2026-12-30 12:42:06+08:00",
+        "detail": "9月已形成超强事件，最新报道预计1月仍处峰值、2月起衰减；区域差异大，不直接认定减产",
+        "step": "峰值预计延续至2027年1月",
+        "time": "2026-12-30T12:36:45+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202612303967833148.html"
+      },
       {
         "topic": "吉赞炼油厂附近油轮安全事件",
         "headline": "吉赞炼油厂附近油轮安全事件：本地所见报道 2026-12-30 11:31:47+08:00，采集 2026-12-30 11:35:06+08:00，首发时分待核",
@@ -1801,15 +1837,6 @@
         "time": "2026-12-30T11:31:47+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqeq0912134.d.html"
-      },
-      {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：本地所见报道 2026-12-30 12:28:30+08:00，采集 2026-12-30 12:31:53+08:00，首发时分待核",
-        "detail": "伊方称东西部各一船起火，东侧与此前穆桑代姆附近通报或重叠，未取得船号，不追加事故数；24小时比对航警，7天查保费与通行量，30天核原油及LNG交付",
-        "step": "伊方称海峡东西各一船起火待排重",
-        "time": "2026-12-30T12:28:30+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunh9354234.d.html"
       },
       {
         "topic": "甲骨文采购OpenAI定制芯片融资",
@@ -1873,33 +1900,6 @@
         "time": "2026-12-30T10:18:14+08:00",
         "major": false,
         "url": "https://www.usitc.gov/press_room/news_release/2026/er1229_69722.htm"
-      },
-      {
-        "topic": "银企直联安全事件",
-        "headline": "银企直联安全事件：快讯 2026-12-30 09:35:07+08:00，采集 2026-12-30 09:38:17+08:00",
-        "detail": "此前多家银行已排查；协会初核为企业财务系统零星受攻击，支付机构未接入银企直连付款通道",
-        "step": "支付清算协会澄清直连通道与企业端风险",
-        "time": "2026-12-30T09:35:07+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612303967760327.html"
-      },
-      {
-        "topic": "美国与古巴紧张局势",
-        "headline": "美国与古巴紧张局势：报道 2026-12-30 08:47:15+08:00，采集 2026-12-30 08:49:10+08:00",
-        "detail": "此前古方否认谈判，美方已有接触报道；新华社转述特朗普称谈判进展顺利，尚未见双方共同确认协议",
-        "step": "特朗普称鲁比奥正在与古巴代表谈判",
-        "time": "2026-12-30T08:47:15+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwu1472049.d.html"
-      },
-      {
-        "topic": "美洲之盾产业合作",
-        "headline": "美洲之盾产业合作：报道 2026-12-30 08:27:43+08:00，采集 2026-12-30 08:36:12+08:00",
-        "detail": "白宫日程列出领导人活动，快讯称美方寻求关键矿产、人工智能和能源合作；未核到项目清单、出资或采购承诺",
-        "step": "关键矿产人工智能能源合作表态",
-        "time": "2026-12-30T08:27:43+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwu1456931.d.html"
       }
     ]
   },
@@ -2529,15 +2529,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 13:32:00",
-      "updated": "2026-12-30T13:32:38+08:00",
+      "asof": "2026-12-30 13:36:00",
+      "updated": "2026-12-30T13:36:41+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 95964.21,
+      "sim_nav": 96027.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -4.04,
+      "sim_return_pct": -3.97,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -4035.79,
+      "sim_floating": -3972.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.5,
       "sim_curve": [
@@ -2568,7 +2568,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 95964.21,
+          "sim_nav": 96027.21,
           "sim_exposure_pct": 91.5
         }
       ],
@@ -2590,7 +2590,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -4035.79,
+          "sim_floating": -3972.79,
           "open_count": 5
         },
         {
@@ -2611,10 +2611,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 33.18,
-          "market_val": 16590.0,
-          "sim_pnl": -937.51,
-          "sim_ret_pct": -5.35,
+          "mark_px": 33.23,
+          "market_val": 16615.0,
+          "sim_pnl": -912.51,
+          "sim_ret_pct": -5.21,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2624,10 +2624,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.92,
-          "market_val": 18732.0,
-          "sim_pnl": -1048.76,
-          "sim_ret_pct": -5.3,
+          "mark_px": 8.95,
+          "market_val": 18795.0,
+          "sim_pnl": -985.76,
+          "sim_ret_pct": -4.98,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2637,10 +2637,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.63,
-          "market_val": 13089.0,
-          "sim_pnl": -1986.06,
-          "sim_ret_pct": -13.17,
+          "mark_px": 43.76,
+          "market_val": 13128.0,
+          "sim_pnl": -1947.06,
+          "sim_ret_pct": -12.92,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2650,10 +2650,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.89,
-          "market_val": 19024.0,
-          "sim_pnl": -483.49,
-          "sim_ret_pct": -2.48,
+          "mark_px": 11.85,
+          "market_val": 18960.0,
+          "sim_pnl": -547.49,
+          "sim_ret_pct": -2.81,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3009,8 +3009,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 13:33",
-      "updated": "2026-12-30T13:33:48+08:00",
+      "asof": "2026-12-30 13:38",
+      "updated": "2026-12-30T13:38:13+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
