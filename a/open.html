@@ -611,7 +611,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-30</span>
           <span>·</span>
-          <span>更新 14:59</span>
+          <span>更新 15:02</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -623,7 +623,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="panel-head">
           <div class="panel-title">
             <span>盘中异动与梯队雷达</span>
-            <span class="muted micro tnum">2026-12-30 · 6 条异动 · 含盘中实时信号</span>
+            <span class="muted micro tnum">2026-12-30 · 6 条异动 · 历史实时记录</span>
           </div>
           <div class="seg-group" id="radarSeg">
             <button type="button" class="seg-btn active" onclick="filterRadar('all',this)">全部 (8)</button>
@@ -641,7 +641,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="ticker-title">
           <span class="chip chip-muted">尾盘个股异动</span>
           <span class="muted micro">钼概念</span>
-          <span class="chip chip-ok">盘中实时</span>
+          <span class="muted micro">历史实时 2026-12-30</span>
         </div>
         <span class="muted micro tnum">行情 14:56</span>
       </div>
@@ -661,7 +661,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="ticker-title">
           <span class="chip chip-muted">尾盘个股异动</span>
           <span class="muted micro">汽车整车概念</span>
-          <span class="chip chip-ok">盘中实时</span>
+          <span class="muted micro">历史实时 2026-12-30</span>
         </div>
         <span class="muted micro tnum">行情 14:56</span>
       </div>
@@ -681,7 +681,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="ticker-title">
           <span class="chip chip-muted">尾盘个股异动</span>
           <span class="muted micro">航运概念</span>
-          <span class="chip chip-ok">盘中实时</span>
+          <span class="muted micro">历史实时 2026-12-30</span>
         </div>
         <span class="muted micro tnum">行情 14:56</span>
       </div>
@@ -761,7 +761,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="ticker-title">
           <span class="chip chip-muted">对照反例</span>
           <span class="muted micro">动力电池回收</span>
-          <span class="chip chip-ok">盘中实时</span>
+          <span class="muted micro">历史实时 2026-12-30</span>
         </div>
         <span class="muted micro tnum">行情 14:56</span>
       </div>
@@ -781,7 +781,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="ticker-title">
           <span class="chip chip-muted">对照反例</span>
           <span class="muted micro">钠离子电池</span>
-          <span class="chip chip-ok">盘中实时</span>
+          <span class="muted micro">历史实时 2026-12-30</span>
         </div>
         <span class="muted micro tnum">行情 14:56</span>
       </div>
@@ -1006,13 +1006,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T14:59:37+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T15:02:47+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-30T14:59:37+08:00');
+    const ts = Date.parse('2026-12-30T15:02:47+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T14:59:37+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T15:02:47+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
