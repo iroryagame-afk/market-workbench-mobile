@@ -270,11 +270,10 @@ th.num, td.num { text-align: right; }
           <p>A股 / 港股 / 日韩台 / 欧洲与期货实时映射 · 夜盘建仓、盘前大涨止盈</p>
         </div>
         <div class="hdr-meta tnum">
+          <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span>北京 07:06</span>
-          <span>·</span>
-          <span>脱敏版</span>
+          <span id="hdrUpdated">北京 08:00</span>
         </div>
       </div>
       
@@ -393,12 +392,89 @@ function setTheme(theme) {
   if (mt) mt.setAttribute('content', t === 'dark' ? '#09090B' : '#F5F5F7');
   try { localStorage.setItem('mw_theme_v2', t); } catch (e) {}
 }
-function refreshApp() {
-  showToast('正在刷新…');
-  const u = new URL(location.href);
-  u.searchParams.set('_t', String(Date.now()));
-  location.replace(u.toString());
+const LIVE_TICK_URL = "https://storage.googleapis.com/ai-workspace-2026-market-mobile/market-workbench/us/live_tick.json";
+function fmtSignedPct(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return { txt: '—', cls: 'neu' };
+  const n = Number(v);
+  return { txt: (n > 0 ? '+' : '') + n.toFixed(2) + '%', cls: n > 0 ? 'up' : (n < 0 ? 'dn' : 'neu') };
 }
+function applyLiveTick(tick) {
+  if (!tick || !tick.quotes) return;
+  const badge = document.getElementById('liveBadge');
+  if (badge) {
+    badge.textContent = (tick.phase_label || '30s 实时') + ' · ' + (tick.bj_hms || '');
+    badge.className = 'chip chip-ok';
+  }
+  const hdrU = document.getElementById('hdrUpdated');
+  if (hdrU && tick.bj_hms) hdrU.textContent = '实时 ' + tick.bj_hms;
+  document.querySelectorAll('[data-live-px]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-px')];
+    if (q && q.px !== undefined) el.textContent = Number(q.px).toFixed(2);
+  });
+  document.querySelectorAll('[data-live-chg]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-chg')];
+    if (q && q.chg !== undefined) {
+      const f = fmtSignedPct(q.chg);
+      el.textContent = f.txt;
+      el.classList.remove('up', 'dn', 'neu');
+      el.classList.add(f.cls);
+    }
+  });
+  if (tick.global) {
+    document.querySelectorAll('[data-live-gpx]').forEach(el => {
+      const g = tick.global[el.getAttribute('data-live-gpx')];
+      if (g && g.px !== null && g.px !== undefined) el.textContent = Number(g.px).toFixed(2);
+    });
+    document.querySelectorAll('[data-live-gchg]').forEach(el => {
+      const g = tick.global[el.getAttribute('data-live-gchg')];
+      if (g && g.chg !== null && g.chg !== undefined) {
+        const f = fmtSignedPct(g.chg);
+        el.textContent = f.txt;
+        el.classList.remove('up', 'dn', 'neu');
+        el.classList.add(f.cls);
+      }
+    });
+  }
+  const rp = document.getElementById('liveRadarPanel');
+  const rl = document.getElementById('liveRadarList');
+  if (rp && rl && Array.isArray(tick.alerts) && tick.alerts.length > 0) {
+    rp.style.display = '';
+    const pc = document.getElementById('livePhaseChip');
+    if (pc) pc.textContent = tick.phase_label || '监听中';
+    const rt = document.getElementById('liveRadarTs');
+    if (rt) rt.textContent = tick.bj_hms || '';
+    rl.innerHTML = tick.alerts.slice(0, 6).map(a => {
+      const hm = String(a.at || '').slice(11, 16) || '刚刚';
+      const div = document.createElement('div');
+      div.className = 'wire-row';
+      div.innerHTML = '<div class="wire-ts tnum"></div><div><div class="wire-title"></div><div class="wire-sub"></div></div>';
+      div.querySelector('.wire-ts').textContent = hm;
+      div.querySelector('.wire-title').textContent = a.title || '';
+      div.querySelector('.wire-sub').textContent = a.body || '';
+      return div.outerHTML;
+    }).join('');
+  }
+}
+async function fetchLiveTick(manual) {
+  try {
+    const res = await fetch(LIVE_TICK_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) return;
+    const tick = await res.json();
+    applyLiveTick(tick);
+    if (manual) showToast('已同步 30 秒实时行情 (' + (tick.bj_hms || '') + ')');
+  } catch (e) {
+    if (manual) {
+      const u = new URL(location.href);
+      u.searchParams.set('_t', String(Date.now()));
+      location.replace(u.toString());
+    }
+  }
+}
+function refreshApp() {
+  fetchLiveTick(true);
+}
+fetchLiveTick(false);
+setInterval(() => { if (!document.hidden) fetchLiveTick(false); }, 30000);
 (function() {
   let saved = 'light';
   try { const s = localStorage.getItem('mw_theme_v2'); if (s === 'dark' || s === 'light') saved = s; } catch (e) {}

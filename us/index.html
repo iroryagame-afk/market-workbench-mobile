@@ -270,28 +270,27 @@ th.num, td.num { text-align: right; }
           <p>大盘安全阀、主线强板块、今美与 1x ETF 速览、跨市场风向</p>
         </div>
         <div class="hdr-meta tnum">
+          <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span>北京 07:06</span>
-          <span>·</span>
-          <span>脱敏版</span>
+          <span id="hdrUpdated">北京 08:00</span>
         </div>
       </div>
       
     <section class="metric-strip metric-4">
         <div class="metric-cell">
           <div class="m-top"><span>标普500 (SPY)</span><span class="chip chip-ok">站上 MA20</span></div>
-          <div class="m-val tnum">736.27 <span class="dn" style="font-size:var(--text-base)">-0.31%</span></div>
+          <div class="m-val tnum"><span data-live-px="SPY">736.27</span> <span data-live-chg="SPY" class="dn" style="font-size:var(--text-base)">-0.31%</span></div>
           <div class="m-sub tnum">MA20 721.61 · 20日 <span class="up">+0.78%</span></div>
         </div>
         <div class="metric-cell">
           <div class="m-top"><span>纳指100 (QQQ)</span><span class="chip chip-ok">站上 MA20</span></div>
-          <div class="m-val tnum">674.72 <span class="dn" style="font-size:var(--text-base)">-0.58%</span></div>
+          <div class="m-val tnum"><span data-live-px="QQQ">674.72</span> <span data-live-chg="QQQ" class="dn" style="font-size:var(--text-base)">-0.58%</span></div>
           <div class="m-sub tnum">MA20 658.45 · 20日 <span class="up">+2.70%</span></div>
         </div>
         <div class="metric-cell">
           <div class="m-top"><span>罗素2000 (IWM)</span><span class="chip chip-warn">跌破 MA20</span></div>
-          <div class="m-val tnum">266.58 <span class="dn" style="font-size:var(--text-base)">-0.24%</span></div>
+          <div class="m-val tnum"><span data-live-px="IWM">266.58</span> <span data-live-chg="IWM" class="dn" style="font-size:var(--text-base)">-0.24%</span></div>
           <div class="m-sub tnum">MA20 267.27 · 20日 <span class="dn">-2.17%</span></div>
         </div>
     <div class="metric-cell">
@@ -407,8 +406,8 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-muted">细分主线</span>
           </div>
           <div class="flat-right tnum">
-            <span>120.64</span>
-            <span class="up fw-600">+1.35%</span>
+            <span data-live-px="CIBR">120.64</span>
+            <span data-live-chg="CIBR" class="up fw-600">+1.35%</span>
             <span class="small up">RS20 +18.50%</span>
             <span class="small muted">破 121.42</span>
           </div>
@@ -420,8 +419,8 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-muted">细分主线</span>
           </div>
           <div class="flat-right tnum">
-            <span>162.48</span>
-            <span class="up fw-600">+0.36%</span>
+            <span data-live-px="SKYY">162.48</span>
+            <span data-live-chg="SKYY" class="up fw-600">+0.36%</span>
             <span class="small up">RS20 +8.93%</span>
             <span class="small muted">破 163.83</span>
           </div>
@@ -433,8 +432,8 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-muted">细分主线</span>
           </div>
           <div class="flat-right tnum">
-            <span>104.66</span>
-            <span class="up fw-600">+0.43%</span>
+            <span data-live-px="IGV">104.66</span>
+            <span data-live-chg="IGV" class="up fw-600">+0.43%</span>
             <span class="small up">RS20 +5.20%</span>
             <span class="small muted">破 106.00</span>
           </div>
@@ -446,8 +445,8 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-muted">一级行业</span>
           </div>
           <div class="flat-right tnum">
-            <span>116.02</span>
-            <span class="dn fw-600">-0.84%</span>
+            <span data-live-px="XLC">116.02</span>
+            <span data-live-chg="XLC" class="dn fw-600">-0.84%</span>
             <span class="small up">RS20 +5.75%</span>
             <span class="small muted">破 118.09</span>
           </div>
@@ -459,8 +458,8 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-muted">细分主线</span>
           </div>
           <div class="flat-right tnum">
-            <span>43.35</span>
-            <span class="up fw-600">+0.98%</span>
+            <span data-live-px="WCLD">43.35</span>
+            <span data-live-chg="WCLD" class="up fw-600">+0.98%</span>
             <span class="small up">RS20 +3.13%</span>
             <span class="small muted">破 44.36</span>
           </div>
@@ -472,8 +471,8 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-muted">一级行业</span>
           </div>
           <div class="flat-right tnum">
-            <span>63.11</span>
-            <span class="up fw-600">+1.30%</span>
+            <span data-live-px="XLE">63.11</span>
+            <span data-live-chg="XLE" class="up fw-600">+1.30%</span>
             <span class="small up">RS20 +1.33%</span>
             <span class="small muted">破 63.81</span>
           </div>
@@ -496,7 +495,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok">优 · 主线</span>
           </div>
           <div class="flat-right tnum">
-            <span class="up fw-600">+1.52%</span>
+            <span data-live-chg="PANW" class="up fw-600">+1.52%</span>
             <span class="small muted">破 513.68</span>
           </div>
         </div>
@@ -508,7 +507,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok">优 · 主线</span>
           </div>
           <div class="flat-right tnum">
-            <span class="up fw-600">+1.48%</span>
+            <span data-live-chg="CRWD" class="up fw-600">+1.48%</span>
             <span class="small muted">破 278.37</span>
           </div>
         </div>
@@ -520,7 +519,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok">优 · 主线</span>
           </div>
           <div class="flat-right tnum">
-            <span class="dn fw-600">-2.93%</span>
+            <span data-live-chg="NBIS" class="dn fw-600">-2.93%</span>
             <span class="small muted">破 116.93</span>
           </div>
         </div>
@@ -532,7 +531,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok">主线优选</span>
           </div>
           <div class="flat-right tnum">
-            <span class="up fw-600">+0.29%</span>
+            <span data-live-chg="SEDG" class="up fw-600">+0.29%</span>
             <span class="small muted">破 22.58</span>
           </div>
         </div>
@@ -544,7 +543,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok">主线优选</span>
           </div>
           <div class="flat-right tnum">
-            <span class="up fw-600">+0.02%</span>
+            <span data-live-chg="SPCX" class="up fw-600">+0.02%</span>
             <span class="small muted">破 159.90</span>
           </div>
         </div>
@@ -556,7 +555,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok">主线优选</span>
           </div>
           <div class="flat-right tnum">
-            <span class="dn fw-600">-0.99%</span>
+            <span data-live-chg="RKLB" class="dn fw-600">-0.99%</span>
             <span class="small muted">破 65.17</span>
           </div>
         </div></div>
@@ -567,7 +566,15 @@ th.num, td.num { text-align: right; }
             <div class="panel-title"><span>亚欧先导与期货风向</span><span class="small muted">夜盘建仓 / 盘前止盈参考</span></div>
             <a class="more-link" href="extended.html">跨市场映射 →</a>
           </div>
-          <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600">日经225(EWJ)</span><span class="up fw-600 tnum">+0.18%</span></div><div class="small muted tnum">89.66</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">韩国KOSPI(EWY)</span><span class="dn fw-600 tnum">-0.08%</span></div><div class="small muted tnum">124.86</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">台湾加权(EWT)</span><span class="up fw-600 tnum">+0.94%</span></div><div class="small muted tnum">76.59</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">恒生科技</span><span class="up fw-600 tnum">+0.48%</span></div><div class="small muted tnum">3512.56</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">上证指数</span><span class="up fw-600 tnum">+0.25%</span></div><div class="small muted tnum">3562.50</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">德国DAX(EWG)</span><span class="dn fw-600 tnum">-0.39%</span></div><div class="small muted tnum">40.76</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">欧洲50(VGK)</span><span class="dn fw-600 tnum">-0.57%</span></div><div class="small muted tnum">84.73</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">美原油(USO)</span><span class="dn fw-600 tnum">-1.75%</span></div><div class="small muted tnum">133.13</div></div></div></div>
+          <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600">日经225(EWJ)</span><span data-live-gchg="日经225(EWJ)" class="up fw-600 tnum">+0.18%</span></div><div data-live-gpx="日经225(EWJ)" class="small muted tnum">89.66</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">韩国KOSPI(EWY)</span><span data-live-gchg="韩国KOSPI(EWY)" class="dn fw-600 tnum">-0.08%</span></div><div data-live-gpx="韩国KOSPI(EWY)" class="small muted tnum">124.86</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">台湾加权(EWT)</span><span data-live-gchg="台湾加权(EWT)" class="up fw-600 tnum">+0.94%</span></div><div data-live-gpx="台湾加权(EWT)" class="small muted tnum">76.59</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">恒生科技</span><span data-live-gchg="恒生科技" class="up fw-600 tnum">+0.48%</span></div><div data-live-gpx="恒生科技" class="small muted tnum">3512.56</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">上证指数</span><span data-live-gchg="上证指数" class="up fw-600 tnum">+0.25%</span></div><div data-live-gpx="上证指数" class="small muted tnum">3562.50</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">德国DAX(EWG)</span><span data-live-gchg="德国DAX(EWG)" class="dn fw-600 tnum">-0.39%</span></div><div data-live-gpx="德国DAX(EWG)" class="small muted tnum">40.76</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">欧洲50(VGK)</span><span data-live-gchg="欧洲50(VGK)" class="dn fw-600 tnum">-0.57%</span></div><div data-live-gpx="欧洲50(VGK)" class="small muted tnum">84.73</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">美原油(USO)</span><span data-live-gchg="美原油(USO)" class="dn fw-600 tnum">-1.75%</span></div><div data-live-gpx="美原油(USO)" class="small muted tnum">133.13</div></div></div></div>
+        </section>
+
+        <section class="panel" id="liveRadarPanel" style="display:none">
+          <div class="panel-head">
+            <div class="panel-title"><span>30 秒实时雷达信号</span><span class="chip chip-ok" id="livePhaseChip">监听中</span></div>
+            <span class="small muted tnum" id="liveRadarTs">—</span>
+          </div>
+          <div class="panel-body"><div class="wire-list" id="liveRadarList"></div></div>
         </section>
 
         <section class="panel">
@@ -635,12 +642,89 @@ function setTheme(theme) {
   if (mt) mt.setAttribute('content', t === 'dark' ? '#09090B' : '#F5F5F7');
   try { localStorage.setItem('mw_theme_v2', t); } catch (e) {}
 }
-function refreshApp() {
-  showToast('正在刷新…');
-  const u = new URL(location.href);
-  u.searchParams.set('_t', String(Date.now()));
-  location.replace(u.toString());
+const LIVE_TICK_URL = "https://storage.googleapis.com/ai-workspace-2026-market-mobile/market-workbench/us/live_tick.json";
+function fmtSignedPct(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return { txt: '—', cls: 'neu' };
+  const n = Number(v);
+  return { txt: (n > 0 ? '+' : '') + n.toFixed(2) + '%', cls: n > 0 ? 'up' : (n < 0 ? 'dn' : 'neu') };
 }
+function applyLiveTick(tick) {
+  if (!tick || !tick.quotes) return;
+  const badge = document.getElementById('liveBadge');
+  if (badge) {
+    badge.textContent = (tick.phase_label || '30s 实时') + ' · ' + (tick.bj_hms || '');
+    badge.className = 'chip chip-ok';
+  }
+  const hdrU = document.getElementById('hdrUpdated');
+  if (hdrU && tick.bj_hms) hdrU.textContent = '实时 ' + tick.bj_hms;
+  document.querySelectorAll('[data-live-px]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-px')];
+    if (q && q.px !== undefined) el.textContent = Number(q.px).toFixed(2);
+  });
+  document.querySelectorAll('[data-live-chg]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-chg')];
+    if (q && q.chg !== undefined) {
+      const f = fmtSignedPct(q.chg);
+      el.textContent = f.txt;
+      el.classList.remove('up', 'dn', 'neu');
+      el.classList.add(f.cls);
+    }
+  });
+  if (tick.global) {
+    document.querySelectorAll('[data-live-gpx]').forEach(el => {
+      const g = tick.global[el.getAttribute('data-live-gpx')];
+      if (g && g.px !== null && g.px !== undefined) el.textContent = Number(g.px).toFixed(2);
+    });
+    document.querySelectorAll('[data-live-gchg]').forEach(el => {
+      const g = tick.global[el.getAttribute('data-live-gchg')];
+      if (g && g.chg !== null && g.chg !== undefined) {
+        const f = fmtSignedPct(g.chg);
+        el.textContent = f.txt;
+        el.classList.remove('up', 'dn', 'neu');
+        el.classList.add(f.cls);
+      }
+    });
+  }
+  const rp = document.getElementById('liveRadarPanel');
+  const rl = document.getElementById('liveRadarList');
+  if (rp && rl && Array.isArray(tick.alerts) && tick.alerts.length > 0) {
+    rp.style.display = '';
+    const pc = document.getElementById('livePhaseChip');
+    if (pc) pc.textContent = tick.phase_label || '监听中';
+    const rt = document.getElementById('liveRadarTs');
+    if (rt) rt.textContent = tick.bj_hms || '';
+    rl.innerHTML = tick.alerts.slice(0, 6).map(a => {
+      const hm = String(a.at || '').slice(11, 16) || '刚刚';
+      const div = document.createElement('div');
+      div.className = 'wire-row';
+      div.innerHTML = '<div class="wire-ts tnum"></div><div><div class="wire-title"></div><div class="wire-sub"></div></div>';
+      div.querySelector('.wire-ts').textContent = hm;
+      div.querySelector('.wire-title').textContent = a.title || '';
+      div.querySelector('.wire-sub').textContent = a.body || '';
+      return div.outerHTML;
+    }).join('');
+  }
+}
+async function fetchLiveTick(manual) {
+  try {
+    const res = await fetch(LIVE_TICK_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) return;
+    const tick = await res.json();
+    applyLiveTick(tick);
+    if (manual) showToast('已同步 30 秒实时行情 (' + (tick.bj_hms || '') + ')');
+  } catch (e) {
+    if (manual) {
+      const u = new URL(location.href);
+      u.searchParams.set('_t', String(Date.now()));
+      location.replace(u.toString());
+    }
+  }
+}
+function refreshApp() {
+  fetchLiveTick(true);
+}
+fetchLiveTick(false);
+setInterval(() => { if (!document.hidden) fetchLiveTick(false); }, 30000);
 (function() {
   let saved = 'light';
   try { const s = localStorage.getItem('mw_theme_v2'); if (s === 'dark' || s === 'light') saved = s; } catch (e) {}
