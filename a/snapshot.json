@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T09:22:10+08:00",
+  "generated_at": "2026-12-30T09:26:01+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 09:20:03",
-    "p0_count": 7,
-    "other_count": 47
+    "at": "2026-12-30 09:25:07",
+    "p0_count": 5,
+    "other_count": 40
   },
   "market_temp": {
     "status": "ok",
@@ -924,25 +924,12 @@
     ]
   },
   "open_discipline": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "slot_25": {
       "status": "data_error",
-      "created_at": "2026-12-29T09:25:14.233473+08:00",
-      "blocked": "指数或昨日梯队或当日竞价缺失",
-      "coverage": 4948,
-      "indices_count": 2,
-      "missing_indices": [
-        "SH.000001"
-      ],
-      "observation_mode": null,
-      "watch_count": 0,
-      "observation_watch_count": 0
-    },
-    "slot_35": {
-      "status": "data_error",
-      "created_at": "2026-12-29T09:35:19.111129+08:00",
-      "blocked": "指数或昨日梯队或当日竞价缺失",
-      "coverage": 4948,
+      "created_at": "2026-12-30T09:25:13.105197+08:00",
+      "blocked": "题材、虚拟匹配或公告证据不足",
+      "coverage": 4367,
       "indices_count": 2,
       "missing_indices": [
         "SH.000001"
@@ -2308,8 +2295,26 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T08:28:16+08:00",
+    "global_news_published": "2026-12-30T09:25:57+08:00",
     "global_news": [
+      {
+        "topic": "美国与古巴紧张局势",
+        "headline": "美国与古巴紧张局势：报道 2026-12-30 08:47:15+08:00，采集 2026-12-30 08:49:10+08:00",
+        "detail": "此前古方否认谈判，美方已有接触报道；新华社转述特朗普称谈判进展顺利，尚未见双方共同确认协议",
+        "step": "特朗普称鲁比奥正在与古巴代表谈判",
+        "time": "2026-12-30T08:47:15+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwu1472049.d.html"
+      },
+      {
+        "topic": "美洲之盾产业合作",
+        "headline": "美洲之盾产业合作：报道 2026-12-30 08:27:43+08:00，采集 2026-12-30 08:36:12+08:00",
+        "detail": "白宫日程列出领导人活动，快讯称美方寻求关键矿产、人工智能和能源合作；未核到项目清单、出资或采购承诺",
+        "step": "关键矿产人工智能能源合作表态",
+        "time": "2026-12-30T08:27:43+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwu1456931.d.html"
+      },
       {
         "topic": "广东年度电力中长期交易",
         "headline": "广东年度电力中长期交易：公告列表或报道 2026-12-29 15:07:07+08:00，采集 2026-12-29 15:18:12+08:00",
@@ -2345,15 +2350,6 @@
         "time": "2026-12-30T07:24:03+08:00",
         "major": false,
         "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833337117_1.pdf"
-      },
-      {
-        "topic": "美国与古巴紧张局势",
-        "headline": "美国与古巴紧张局势：报道或公告列表 2026-12-30 07:23:12+08:00，采集 2026-12-30 07:26:48+08:00",
-        "detail": "报道援引船舶追踪数据称两艘LNG船避开佛罗里达海峡，改走尤卡坦海峡，未核船号和货主；此前航空限制范围调整，航运另看",
-        "step": "两艘LNG船改走尤卡坦海峡报道",
-        "time": "2026-12-30T07:23:12+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612303967312930.html"
       },
       {
         "topic": "谷歌与英伟达芯片供给预期",
@@ -2408,15 +2404,6 @@
         "time": "2026-12-30T04:42:06+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhu5384980.d.html"
-      },
-      {
-        "topic": "莫德纳与Arbutus疫苗专利和解",
-        "headline": "莫德纳与Arbutus疫苗专利和解：报道或预研 2026-12-30 05:15:00+08:00，采集 2026-12-30 05:19:58+08:00",
-        "detail": "Arbutus和Genevant称裁决并非最终解决，最多13亿美元仍取决于最终结果；已付9.5亿美元不退，其他专利诉讼独立",
-        "step": "权利方确认裁决尚非最终解决",
-        "time": "2026-12-30T05:15:00+08:00",
-        "major": false,
-        "url": "https://www.globenewswire.com/news-release/2026/12/29/3428230/34323/en/arbutus-biopharma-and-genevant-sciences-provide-update-on-federal-circuit-decision-in-moderna-litigation.html"
       }
     ]
   },
@@ -3521,8 +3508,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 09:22",
-      "updated": "2026-12-30T09:22:09+08:00",
+      "asof": "2026-12-30 09:26",
+      "updated": "2026-12-30T09:26:00+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
