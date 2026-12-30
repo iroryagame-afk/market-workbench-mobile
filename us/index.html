@@ -273,7 +273,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 08:59</span>
+          <span id="hdrUpdated">北京 09:02</span>
         </div>
       </div>
       
@@ -300,6 +300,92 @@ th.num, td.num { text-align: right; }
     </div></section>
     <div class="ov-grid">
       <div class="col-stack">
+        <section class="panel">
+          <div class="panel-head">
+            <div class="panel-title"><span>系统主动发现 · 4 策略精选</span><span class="small muted">全扫 215 只 · 命中 46 只（每只标明策略）</span></div>
+            <a class="more-link" href="picks.html">全部策略筛选 →</a>
+          </div>
+          <div class="panel-body flush-y">
+        <div class="flat-row">
+          <div class="flat-left">
+            <button type="button" class="code-btn" data-copy="TENB">TENB</button>
+            <span class="fw-600">网络安全概念</span>
+            <span class="chip chip-blue">VCP缩量突破</span><span class="chip chip-warn">PEAD财报/催化漂移</span>
+            <span class="tag-accent">新发现</span>
+          </div>
+          <div class="flat-right tnum">
+            <span data-live-px="TENB">59.51</span>
+            <span data-live-chg="TENB" class="up fw-600">+2.67%</span>
+            <span class="small up">RS20 +25.27%</span>
+          </div>
+        </div>
+        <div class="flat-row">
+          <div class="flat-left">
+            <button type="button" class="code-btn" data-copy="NET">NET</button>
+            <span class="fw-600">网络安全概念</span>
+            <span class="chip chip-blue">VCP缩量突破</span><span class="chip chip-warn">PEAD财报/催化漂移</span>
+            <span class="tag-accent">新发现</span>
+          </div>
+          <div class="flat-right tnum">
+            <span data-live-px="NET">397.54</span>
+            <span data-live-chg="NET" class="up fw-600">+0.94%</span>
+            <span class="small up">RS20 +19.05%</span>
+          </div>
+        </div>
+        <div class="flat-row">
+          <div class="flat-left">
+            <button type="button" class="code-btn" data-copy="S">S</button>
+            <span class="fw-600">网络安全概念</span>
+            <span class="chip chip-warn">PEAD财报/催化漂移</span><span class="chip chip-muted">主线双强突破</span>
+            <span class="tag-accent">新发现</span>
+          </div>
+          <div class="flat-right tnum">
+            <span data-live-px="S">36.58</span>
+            <span data-live-chg="S" class="up fw-600">+5.02%</span>
+            <span class="small up">RS20 +43.86%</span>
+          </div>
+        </div>
+        <div class="flat-row">
+          <div class="flat-left">
+            <button type="button" class="code-btn" data-copy="RPD">RPD</button>
+            <span class="fw-600">网络安全概念</span>
+            <span class="chip chip-warn">PEAD财报/催化漂移</span><span class="chip chip-muted">主线双强突破</span>
+            <span class="tag-accent">新发现</span>
+          </div>
+          <div class="flat-right tnum">
+            <span data-live-px="RPD">22.76</span>
+            <span data-live-chg="RPD" class="up fw-600">+5.71%</span>
+            <span class="small up">RS20 +32.55%</span>
+          </div>
+        </div>
+        <div class="flat-row">
+          <div class="flat-left">
+            <button type="button" class="code-btn" data-copy="CIBR">CIBR</button>
+            <span class="fw-600">网络安全</span>
+            <span class="chip chip-blue">VCP缩量突破</span><span class="chip chip-muted">主线双强突破</span>
+            <span class="chip chip-muted">1x ETF</span>
+          </div>
+          <div class="flat-right tnum">
+            <span data-live-px="CIBR">120.64</span>
+            <span data-live-chg="CIBR" class="up fw-600">+1.35%</span>
+            <span class="small up">RS20 +22.71%</span>
+          </div>
+        </div>
+        <div class="flat-row">
+          <div class="flat-left">
+            <button type="button" class="code-btn" data-copy="ANET">ANET</button>
+            <span class="fw-600">AI网络</span>
+            <span class="chip chip-blue">VCP缩量突破</span><span class="chip chip-muted">主线双强突破</span>
+            <span class="tag-accent">新发现</span>
+          </div>
+          <div class="flat-right tnum">
+            <span data-live-px="ANET">232.72</span>
+            <span data-live-chg="ANET" class="dn fw-600">-0.84%</span>
+            <span class="small up">RS20 +27.00%</span>
+          </div>
+        </div></div>
+        </section>
+
         <section class="panel">
           <div class="panel-head">
             <div class="panel-title"><span>主线板块梯队</span><span class="small muted">富途概念 × 1x ETF · 龙头与中军</span></div>
@@ -625,6 +711,23 @@ function filterThemes() {
   });
   document.querySelectorAll('.etf-row').forEach(r => {
     r.style.display = (!q || (r.getAttribute('data-esearch') || '').includes(q)) ? '' : 'none';
+  });
+}
+let discFilter = 'all';
+function setDiscFilter(key, btn) {
+  discFilter = key;
+  document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  filterDisc();
+}
+function filterDisc() {
+  const q = ((document.getElementById('discSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.disc-row').forEach(r => {
+    const skeys = (r.getAttribute('data-skeys') || '').split(',');
+    const isRes = r.getAttribute('data-res') === '1';
+    const matchTab = discFilter === 'all' || (discFilter === 'resonance' ? isRes : skeys.includes(discFilter));
+    const matchQ = !q || (r.getAttribute('data-dsearch') || '').includes(q);
+    r.style.display = (matchTab && matchQ) ? '' : 'none';
   });
 }
 function filterEtfs(tier, btn) {

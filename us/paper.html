@@ -273,7 +273,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>美股日 2026-12-29</span>
           <span>·</span>
-          <span id="hdrUpdated">北京 08:59</span>
+          <span id="hdrUpdated">北京 09:02</span>
         </div>
       </div>
       
@@ -365,6 +365,23 @@ function filterThemes() {
   });
   document.querySelectorAll('.etf-row').forEach(r => {
     r.style.display = (!q || (r.getAttribute('data-esearch') || '').includes(q)) ? '' : 'none';
+  });
+}
+let discFilter = 'all';
+function setDiscFilter(key, btn) {
+  discFilter = key;
+  document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  filterDisc();
+}
+function filterDisc() {
+  const q = ((document.getElementById('discSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.disc-row').forEach(r => {
+    const skeys = (r.getAttribute('data-skeys') || '').split(',');
+    const isRes = r.getAttribute('data-res') === '1';
+    const matchTab = discFilter === 'all' || (discFilter === 'resonance' ? isRes : skeys.includes(discFilter));
+    const matchQ = !q || (r.getAttribute('data-dsearch') || '').includes(q);
+    r.style.display = (matchTab && matchQ) ? '' : 'none';
   });
 }
 function filterEtfs(tier, btn) {
