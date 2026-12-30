@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T08:24:23+08:00",
+  "generated_at": "2026-12-30T08:30:35+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 08:23:56",
+    "at": "2026-12-30 08:29:05",
     "p0_count": 8,
-    "other_count": 53
+    "other_count": 52
   },
   "market_temp": {
     "status": "ok",
@@ -2308,8 +2308,35 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T08:07:15+08:00",
+    "global_news_published": "2026-12-30T08:28:16+08:00",
     "global_news": [
+      {
+        "topic": "广东年度电力中长期交易",
+        "headline": "广东年度电力中长期交易：公告列表或报道 2026-12-29 15:07:07+08:00，采集 2026-12-29 15:18:12+08:00",
+        "detail": "补核昨日线索，非本小时首发；截至12月24日累计均价464.898元每兆瓦时，同比对照上年全年均价372.14元",
+        "step": "截至1224累计加权均价464点898元每兆瓦时",
+        "time": "2026-12-29T15:07:07+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202612293966732729.html"
+      },
+      {
+        "topic": "分众传媒收购新潮传媒",
+        "headline": "分众传媒收购新潮传媒：公告列表或报道 2026-12-30 08:22:14+08:00，采集 2026-12-30 08:25:29+08:00",
+        "detail": "10月市场监管总局附条件批准，今日披露重组草案修订和问询回复，不等于完成交割；若限制条件压缩点位协同或进度延后，盈利改善受限",
+        "step": "20261230重组草案修订说明",
+        "time": "2026-12-30T08:22:14+08:00",
+        "major": false,
+        "url": "https://data.eastmoney.com/notices/detail/002027/AN202612301833342575.html"
+      },
+      {
+        "topic": "Forge Nano北卡电池扩产",
+        "headline": "Forge Nano北卡电池扩产：公告列表或报道 2026-12-30 08:12:47+08:00，采集 2026-12-30 08:14:05+08:00",
+        "detail": "快讯称获2.5亿美元有条件贷款承诺，目标年产超过3GWh；前期SEC文件仅作业务背景，未核得本轮政府或公司原件",
+        "step": "2点5亿美元有条件贷款承诺报道",
+        "time": "2026-12-30T08:12:47+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwu1446520.d.html"
+      },
       {
         "topic": "首程旗下基金投资蚂蚁灵波",
         "headline": "首程旗下基金投资蚂蚁灵波：报道或公告列表 2026-12-30 07:24:03+08:00，采集 2026-12-30 07:27:59+08:00",
@@ -2390,33 +2417,6 @@
         "time": "2026-12-30T05:15:00+08:00",
         "major": false,
         "url": "https://www.globenewswire.com/news-release/2026/12/29/3428230/34323/en/arbutus-biopharma-and-genevant-sciences-provide-update-on-federal-circuit-decision-in-moderna-litigation.html"
-      },
-      {
-        "topic": "Anavex财年业绩与临床进展",
-        "headline": "Anavex财年业绩与临床进展：报道或预研 2026-12-30 05:00:00+08:00，采集 2026-12-30 05:04:18+08:00",
-        "detail": "公司第四季净亏1830万美元，每股亏0.20美元，上年同期亏0.11美元；AskMelon单源预估亏0.11美元，口径未核，不算一致预期差",
-        "step": "2026财年第四季度每股亏损0.20美元",
-        "time": "2026-12-30T05:00:00+08:00",
-        "major": false,
-        "url": "https://www.globenewswire.com/news-release/2026/12/29/3428218/29248/en/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update.html"
-      },
-      {
-        "topic": "巴西与欧盟禽肉蜂蜜贸易限制",
-        "headline": "巴西与欧盟禽肉蜂蜜贸易限制：快讯 2026-12-30 03:42:52+08:00，采集 2026-12-30 03:44:19+08:00",
-        "detail": "快讯称巴西因欧盟限制禽肉和蜂蜜启动互惠程序，尚未核得新措施原文；程序启动不等于反制清单生效",
-        "step": "巴西启动互惠程序报道",
-        "time": "2026-12-30T03:42:52+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhy1570533.d.html"
-      },
-      {
-        "topic": "巴西大豆出口供给",
-        "headline": "巴西大豆出口供给：报道 2026-12-30 02:40:38+08:00，采集 2026-12-30 02:45:19+08:00，首发未核",
-        "detail": "转述ANEC预计全年出口1.139亿吨，较去年增加约520万吨；协会网页未核得本次预测原件",
-        "step": "2026年ANEC出口预测1.139亿吨报道",
-        "time": "2026-12-30T02:40:38+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612303967270851.html"
       }
     ]
   },
@@ -3521,8 +3521,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 08:24",
-      "updated": "2026-12-30T08:24:22+08:00",
+      "asof": "2026-12-30 08:30",
+      "updated": "2026-12-30T08:30:34+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
