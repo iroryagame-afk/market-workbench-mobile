@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T11:11:47+08:00",
+  "generated_at": "2026-12-30T11:13:06+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 11:07",
+        "asof": "2026-12-30 11:12",
         "note": null
       },
       "a_activity": {
@@ -112,38 +112,38 @@
     "hot_sectors": [
       {
         "name": "通用设备",
-        "change_pct": -3.45,
-        "heat": 96.9,
-        "driver": "回落活跃"
+        "change_pct": -3.14,
+        "heat": 96.1,
+        "driver": "成交活跃"
       },
       {
         "name": "元件",
-        "change_pct": -3.26,
-        "heat": 94.3,
-        "driver": "回落活跃"
-      },
-      {
-        "name": "自动化设备",
-        "change_pct": -3.23,
-        "heat": 93.2,
-        "driver": "回落活跃"
-      },
-      {
-        "name": "光学光电子",
-        "change_pct": -2.92,
-        "heat": 90.0,
+        "change_pct": -3.13,
+        "heat": 94.6,
         "driver": "回落活跃"
       },
       {
         "name": "电池",
-        "change_pct": 2.14,
-        "heat": 88.4,
+        "change_pct": 2.6,
+        "heat": 92.2,
         "driver": "成交活跃"
       },
       {
+        "name": "自动化设备",
+        "change_pct": -2.72,
+        "heat": 90.6,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "光学光电子",
+        "change_pct": -2.78,
+        "heat": 90.0,
+        "driver": "回落活跃"
+      },
+      {
         "name": "通信设备",
-        "change_pct": -2.04,
-        "heat": 86.5,
+        "change_pct": -2.11,
+        "heat": 88.7,
         "driver": "成交活跃"
       }
     ],
@@ -235,10 +235,13 @@
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": null,
+        "activity_mult": 1.9,
         "swing_status": "回踩买区",
         "defense_note": "守 MA10 下沿 12.94",
-        "policy_tag": "AI算力与国产芯片"
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "wash",
+        "vol_label": "缩量回踩·阳强阴弱",
+        "vol_note": "阳量/阴量 1.3x · 缩量洗盘"
       }
     ],
     "low_breakouts": [
@@ -270,10 +273,13 @@
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": null,
+        "activity_mult": 4.64,
         "swing_status": "近2日缓存(2026-12-28)",
         "defense_note": "硬止损 14.66(-8%) · 浮盈≥8%回撤5%移动止盈",
-        "policy_tag": "电车与消费补贴"
+        "policy_tag": "电车与消费补贴",
+        "vol_state": "probe",
+        "vol_label": "有资金试盘·红肥绿瘦",
+        "vol_note": "近10日试盘 4.6x · 阳量/阴量 2.0x"
       },
       {
         "code": "SZ.002882",
@@ -303,10 +309,13 @@
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": null,
+        "activity_mult": 3.57,
         "swing_status": "近2日缓存(2026-12-28)",
         "defense_note": "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈",
-        "policy_tag": "电车与消费补贴"
+        "policy_tag": "电车与消费补贴",
+        "vol_state": "ambush",
+        "vol_label": "资金潜伏·温和堆量",
+        "vol_note": "近5日堆量 2.0x · 阳量/阴量 2.4x"
       },
       {
         "code": "SZ.000582",
@@ -335,45 +344,112 @@
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": null,
+        "activity_mult": 2.7,
         "swing_status": "近2日缓存(2026-12-25)",
         "defense_note": "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈",
-        "policy_tag": "汽车出海与航运港口"
+        "policy_tag": "汽车出海与航运港口",
+        "vol_state": "probe",
+        "vol_label": "有资金试盘·红肥绿瘦",
+        "vol_note": "近10日试盘 2.7x · 阳量/阴量 1.9x"
       }
     ],
     "core_top3": [
       {
-        "code": "SZ.002298",
-        "name": "中电鑫龙",
-        "sector": "军工信息化",
+        "code": "SZ.000635",
+        "name": "英力特",
+        "sector": "电力改革",
         "concepts": [
-          "军工信息化",
-          "华为算力",
-          "光纤概念"
+          "电力改革",
+          "PVC",
+          "消毒液"
         ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 61.7,
+        "score": 66.0,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
-          "缠论day 笔二买（已确认）"
+          "缠论day 笔类二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-25",
+        "close_px": 6.42,
+        "defense_px": 6.3,
+        "target_px": 8.81,
+        "upside_pct": 37.2,
+        "risk_pct": 1.9,
+        "activity_mult": 1.93,
+        "swing_status": "回踩买区",
+        "defense_note": "守 6.30 结构位",
+        "policy_tag": null,
+        "vol_state": "probe",
+        "vol_label": "有资金试盘·红肥绿瘦",
+        "vol_note": "近10日试盘 1.9x · 阳量/阴量 2.1x"
+      },
+      {
+        "code": "SZ.301591",
+        "name": "肯特股份",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 51.5,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-25",
+        "close_px": 29.75,
+        "defense_px": 29.02,
+        "target_px": 30.11,
+        "upside_pct": 1.2,
+        "risk_pct": 2.5,
+        "activity_mult": 1.56,
+        "swing_status": "回踩买区",
+        "defense_note": "守 29.02 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.85x · 阳/阴 1.19x"
+      },
+      {
+        "code": "SZ.002256",
+        "name": "兆新股份",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 51.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔盘背一买（已确认）"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
-        "close_px": 7.27,
-        "defense_px": 7.03,
-        "target_px": 8.69,
-        "upside_pct": 19.5,
-        "risk_pct": 3.3,
+        "close_px": 2.11,
+        "defense_px": 1.99,
+        "target_px": 2.56,
+        "upside_pct": 21.3,
+        "risk_pct": 5.7,
         "activity_mult": null,
-        "swing_status": "回踩买区",
-        "defense_note": "守 7.03 结构位",
-        "policy_tag": "AI算力与国产芯片"
-      },
+        "swing_status": "守线持有",
+        "defense_note": "守 1.99 结构位",
+        "policy_tag": null,
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
+      }
+    ],
+    "reserve_pool": [
       {
         "code": "SH.600839",
         "name": "四川长虹",
@@ -401,43 +477,14 @@
         "target_px": 6.45,
         "upside_pct": 11.8,
         "risk_pct": 2.1,
-        "activity_mult": null,
+        "activity_mult": 0.93,
         "swing_status": "回踩买区",
         "defense_note": "守 5.65 结构位",
-        "policy_tag": "AI算力与国产芯片"
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.31x · 阳/阴 1.22x"
       },
-      {
-        "code": "SH.603960",
-        "name": "克来机电",
-        "sector": "汽车热管理",
-        "concepts": [
-          "汽车热管理"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 58.4,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
-          "缠论day 笔类二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 14.13,
-        "defense_px": 13.72,
-        "target_px": 14.89,
-        "upside_pct": 5.4,
-        "risk_pct": 2.9,
-        "activity_mult": null,
-        "swing_status": "回踩买区",
-        "defense_note": "守 13.72 结构位",
-        "policy_tag": "电车与消费补贴"
-      }
-    ],
-    "reserve_pool": [
       {
         "code": "SH.688313",
         "name": "仕佳光子",
@@ -450,7 +497,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 43.8,
+        "score": 45.8,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -465,41 +512,13 @@
         "target_px": 92.28,
         "upside_pct": 16.6,
         "risk_pct": 5.7,
-        "activity_mult": null,
+        "activity_mult": 1.59,
         "swing_status": "守线持有",
         "defense_note": "守 74.61 结构位",
-        "policy_tag": "AI算力与国产芯片"
-      },
-      {
-        "code": "SZ.000635",
-        "name": "英力特",
-        "sector": "电力改革",
-        "concepts": [
-          "电力改革",
-          "PVC",
-          "消毒液"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 59.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔类二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-25",
-        "close_px": 6.42,
-        "defense_px": 6.3,
-        "target_px": 8.81,
-        "upside_pct": 37.2,
-        "risk_pct": 1.9,
-        "activity_mult": null,
-        "swing_status": "回踩买区",
-        "defense_note": "守 6.30 结构位",
-        "policy_tag": null
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "wash",
+        "vol_label": "缩量回踩·阳强阴弱",
+        "vol_note": "阳量/阴量 1.3x · 缩量洗盘"
       },
       {
         "code": "SZ.300223",
@@ -526,10 +545,13 @@
         "target_px": 94.45,
         "upside_pct": 20.3,
         "risk_pct": 2.6,
-        "activity_mult": null,
+        "activity_mult": 0.91,
         "swing_status": "回踩买区",
         "defense_note": "守 76.46 结构位",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.63x · 阳/阴 0.93x"
       },
       {
         "code": "SZ.300679",
@@ -556,10 +578,13 @@
         "target_px": 31.86,
         "upside_pct": 14.3,
         "risk_pct": 1.6,
-        "activity_mult": null,
+        "activity_mult": 0.93,
         "swing_status": "回踩买区",
         "defense_note": "守 27.42 结构位",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.81x · 阳/阴 0.95x"
       },
       {
         "code": "SH.600378",
@@ -587,64 +612,13 @@
         "target_px": 34.25,
         "upside_pct": 19.9,
         "risk_pct": 4.0,
-        "activity_mult": null,
+        "activity_mult": 0.77,
         "swing_status": "守线持有",
         "defense_note": "守 27.41 结构位",
-        "policy_tag": null
-      },
-      {
-        "code": "SZ.301591",
-        "name": "肯特股份",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 51.5,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-25",
-        "close_px": 29.75,
-        "defense_px": 29.02,
-        "target_px": 30.11,
-        "upside_pct": 1.2,
-        "risk_pct": 2.5,
-        "activity_mult": null,
-        "swing_status": "回踩买区",
-        "defense_note": "守 29.02 结构位",
-        "policy_tag": null
-      },
-      {
-        "code": "SZ.002256",
-        "name": "兆新股份",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 51.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔盘背一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 2.11,
-        "defense_px": 1.99,
-        "target_px": 2.56,
-        "upside_pct": 21.3,
-        "risk_pct": 5.7,
-        "activity_mult": null,
-        "swing_status": "守线持有",
-        "defense_note": "守 1.99 结构位",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.53x · 阳/阴 1.19x"
       },
       {
         "code": "SH.688233",
@@ -673,7 +647,78 @@
         "activity_mult": null,
         "swing_status": "回踩买区",
         "defense_note": "守 46.18 结构位",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
+      },
+      {
+        "code": "SZ.002298",
+        "name": "中电鑫龙",
+        "sector": "军工信息化",
+        "concepts": [
+          "军工信息化",
+          "华为算力",
+          "光纤概念"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 51.7,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
+          "缠论day 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 7.27,
+        "defense_px": 7.03,
+        "target_px": 8.69,
+        "upside_pct": 19.5,
+        "risk_pct": 3.3,
+        "activity_mult": 0.88,
+        "swing_status": "回踩买区",
+        "defense_note": "守 7.03 结构位",
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "dry_drop",
+        "vol_label": "无量阴跌·缺资金",
+        "vol_note": "近5日量 0.22x · 阳/阴 0.75x · 20日-11.6%"
+      },
+      {
+        "code": "SH.603960",
+        "name": "克来机电",
+        "sector": "汽车热管理",
+        "concepts": [
+          "汽车热管理"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 48.4,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
+          "缠论day 笔类二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 14.13,
+        "defense_px": 13.72,
+        "target_px": 14.89,
+        "upside_pct": 5.4,
+        "risk_pct": 2.9,
+        "activity_mult": 0.83,
+        "swing_status": "回踩买区",
+        "defense_note": "守 13.72 结构位",
+        "policy_tag": "电车与消费补贴",
+        "vol_state": "dry_drop",
+        "vol_label": "无量阴跌·缺资金",
+        "vol_note": "近5日量 0.41x · 阳/阴 0.86x · 20日-37.6%"
       }
     ],
     "shadow_asof_pending": [
@@ -706,7 +751,10 @@
         "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
       },
       {
         "code": "SH.601579",
@@ -733,7 +781,10 @@
         "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
       },
       {
         "code": "SH.603169",
@@ -763,7 +814,10 @@
         "activity_mult": 0.56,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
       },
       {
         "code": "SH.603496",
@@ -794,7 +848,10 @@
         "activity_mult": 0.57,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
       },
       {
         "code": "SH.605179",
@@ -821,7 +878,10 @@
         "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
       },
       {
         "code": "SH.920171",
@@ -848,7 +908,10 @@
         "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
-        "policy_tag": null
+        "policy_tag": null,
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
       }
     ]
   },
@@ -1622,7 +1685,7 @@
           {
             "code": "SH.603960",
             "name": "克来机电",
-            "bucket": "重点关注"
+            "bucket": "备选池"
           }
         ]
       },
@@ -1651,7 +1714,7 @@
           {
             "code": "SH.603960",
             "name": "克来机电",
-            "bucket": "重点关注"
+            "bucket": "备选池"
           }
         ]
       },
@@ -1699,12 +1762,12 @@
           {
             "code": "SZ.002298",
             "name": "中电鑫龙",
-            "bucket": "重点关注"
+            "bucket": "备选池"
           },
           {
             "code": "SH.600839",
             "name": "四川长虹",
-            "bucket": "重点关注"
+            "bucket": "备选池"
           },
           {
             "code": "SH.688313",
@@ -1757,12 +1820,12 @@
           {
             "code": "SZ.002298",
             "name": "中电鑫龙",
-            "bucket": "重点关注"
+            "bucket": "备选池"
           },
           {
             "code": "SH.600839",
             "name": "四川长虹",
-            "bucket": "重点关注"
+            "bucket": "备选池"
           },
           {
             "code": "SH.688313",
@@ -1791,12 +1854,12 @@
           {
             "code": "SZ.002298",
             "name": "中电鑫龙",
-            "bucket": "重点关注"
+            "bucket": "备选池"
           },
           {
             "code": "SH.600839",
             "name": "四川长虹",
-            "bucket": "重点关注"
+            "bucket": "备选池"
           },
           {
             "code": "SH.688313",
@@ -3049,8 +3112,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 11:11",
-      "updated": "2026-12-30T11:11:46+08:00",
+      "asof": "2026-12-30 11:13",
+      "updated": "2026-12-30T11:13:05+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
