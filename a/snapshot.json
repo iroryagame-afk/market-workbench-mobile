@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T11:31:26+08:00",
+  "generated_at": "2026-12-30T11:35:10+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 11:28",
+        "asof": "2026-12-30 11:30",
         "note": null
       },
       "a_activity": {
@@ -112,38 +112,38 @@
     "hot_sectors": [
       {
         "name": "通用设备",
-        "change_pct": -3.72,
-        "heat": 96.5,
-        "driver": "成交活跃"
+        "change_pct": -3.84,
+        "heat": 96.9,
+        "driver": "回落活跃"
       },
       {
         "name": "元件",
-        "change_pct": -3.68,
+        "change_pct": -3.78,
         "heat": 95.0,
         "driver": "回落活跃"
       },
       {
-        "name": "自动化设备",
-        "change_pct": -3.35,
-        "heat": 92.3,
-        "driver": "回落活跃"
-      },
-      {
         "name": "通信设备",
-        "change_pct": -2.72,
-        "heat": 92.0,
+        "change_pct": -2.88,
+        "heat": 92.9,
         "driver": "成交活跃"
       },
       {
+        "name": "自动化设备",
+        "change_pct": -3.44,
+        "heat": 92.7,
+        "driver": "回落活跃"
+      },
+      {
         "name": "光学光电子",
-        "change_pct": -3.2,
+        "change_pct": -3.29,
         "heat": 90.4,
         "driver": "回落活跃"
       },
       {
         "name": "电池",
         "change_pct": 2.53,
-        "heat": 88.4,
+        "heat": 87.5,
         "driver": "成交活跃"
       }
     ],
@@ -223,7 +223,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
+          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
           "中字头中军 · 近20日+27.4% · 贴近MA10(13.55)",
           "成交85.5亿 · 守12.94/峰值-8%止盈 · 弱市观察控仓"
         ],
@@ -387,36 +387,6 @@
         "vol_state": "probe",
         "vol_label": "有资金试盘·红肥绿瘦",
         "vol_note": "近10日试盘 1.9x · 阳量/阴量 2.1x"
-      },
-      {
-        "code": "SZ.301591",
-        "name": "肯特股份",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 51.5,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-25",
-        "close_px": 29.75,
-        "defense_px": 29.02,
-        "target_px": 30.11,
-        "upside_pct": 1.2,
-        "risk_pct": 2.5,
-        "activity_mult": 1.56,
-        "swing_status": "回踩买区",
-        "defense_note": "守 29.02 结构位",
-        "policy_tag": null,
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.85x · 阳/阴 1.19x"
       }
     ],
     "reserve_pool": [
@@ -436,7 +406,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
+          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
           "缠论day 笔二买（已确认）"
         ],
         "horizon_code": "swing",
@@ -471,7 +441,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
+          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
           "缠论day 笔类二买（已确认）"
         ],
         "horizon_code": "swing",
@@ -555,6 +525,36 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 0.81x · 阳/阴 0.95x"
+      },
+      {
+        "code": "SZ.301591",
+        "name": "肯特股份",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 51.5,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-25",
+        "close_px": 29.75,
+        "defense_px": 29.02,
+        "target_px": 30.11,
+        "upside_pct": 1.2,
+        "risk_pct": 2.5,
+        "activity_mult": 1.56,
+        "swing_status": "回踩买区",
+        "defense_note": "守 29.02 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.85x · 阳/阴 1.19x"
       },
       {
         "code": "SH.600378",
@@ -651,41 +651,6 @@
         "vol_state": "stale",
         "vol_label": "量能缓存过期(2026-12-01)",
         "vol_note": "本地日线仅截至 2026-12-01，量能待核"
-      },
-      {
-        "code": "SZ.002298",
-        "name": "中电鑫龙",
-        "sector": "军工信息化",
-        "concepts": [
-          "军工信息化",
-          "华为算力",
-          "光纤概念"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 51.7,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
-          "缠论day 笔二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 7.27,
-        "defense_px": 7.03,
-        "target_px": 8.69,
-        "upside_pct": 19.5,
-        "risk_pct": 3.3,
-        "activity_mult": 0.88,
-        "swing_status": "回踩买区",
-        "defense_note": "守 7.03 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "dry_drop",
-        "vol_label": "无量阴跌·缺资金",
-        "vol_note": "近5日量 0.22x · 阳/阴 0.75x · 20日-11.6%"
       }
     ],
     "shadow_asof_pending": [
@@ -885,17 +850,8 @@
   "active_pool_summary": {
     "effective_date": "2026-12-30",
     "stage": "new_rules",
-    "count": 7,
+    "count": 4,
     "rows": [
-      {
-        "code": "SH.600839",
-        "name": "四川长虹",
-        "concepts": [
-          "军工信息化",
-          "华为欧拉"
-        ],
-        "lane": "腿2·缠论/低位·政策催化"
-      },
       {
         "code": "SH.603906",
         "name": "龙蟠科技",
@@ -904,14 +860,6 @@
           "磷酸铁锂"
         ],
         "lane": "低位放量突破·政策催化"
-      },
-      {
-        "code": "SH.603960",
-        "name": "克来机电",
-        "concepts": [
-          "汽车热管理"
-        ],
-        "lane": "腿2·缠论/低位·政策催化"
       },
       {
         "code": "SZ.000066",
@@ -923,22 +871,13 @@
         "lane": "主线中军回踩·政策催化"
       },
       {
-        "code": "SZ.000582",
-        "name": "北部湾港",
+        "code": "SZ.000635",
+        "name": "英力特",
         "concepts": [
-          "港口概念",
-          "航运概念"
+          "电力改革",
+          "PVC"
         ],
-        "lane": "低位放量突破·政策催化"
-      },
-      {
-        "code": "SZ.002298",
-        "name": "中电鑫龙",
-        "concepts": [
-          "军工信息化",
-          "华为算力"
-        ],
-        "lane": "腿2·缠论/低位·政策催化"
+        "lane": "腿2·缠论/低位"
       },
       {
         "code": "SZ.002882",
@@ -1438,15 +1377,15 @@
         "policy_catalysts": [
           {
             "theme": "AI算力与国产芯片",
-            "headline": "中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
-            "time": "2026-12-29T20:52:06+08:00",
-            "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324644.html"
-          },
-          {
-            "theme": "AI算力与国产芯片",
             "headline": "华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张；华为将集中资源投入AI工厂及算力基础设施",
             "time": "2026-12-30T10:07:33+08:00",
             "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5212588.d.html"
+          },
+          {
+            "theme": "AI算力与国产芯片",
+            "headline": "华为轮值董事长徐直军在新年致辞中表示，华为将集中资源投入AI工厂及算力基础设施",
+            "time": "2026-12-30T10:07:46+08:00",
+            "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqeq0838922.d.html"
           }
         ]
       },
@@ -1536,15 +1475,15 @@
         "policy_catalysts": [
           {
             "theme": "AI算力与国产芯片",
-            "headline": "中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
-            "time": "2026-12-29T20:52:06+08:00",
-            "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324644.html"
-          },
-          {
-            "theme": "AI算力与国产芯片",
             "headline": "华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张；华为将集中资源投入AI工厂及算力基础设施",
             "time": "2026-12-30T10:07:33+08:00",
             "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5212588.d.html"
+          },
+          {
+            "theme": "AI算力与国产芯片",
+            "headline": "华为轮值董事长徐直军在新年致辞中表示，华为将集中资源投入AI工厂及算力基础设施",
+            "time": "2026-12-30T10:07:46+08:00",
+            "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqeq0838922.d.html"
           }
         ]
       }
@@ -1624,7 +1563,7 @@
     "controls": []
   },
   "policy_catalysts": {
-    "published": "2026-12-30T10:32:40+08:00",
+    "published": "2026-12-30T11:34:43+08:00",
     "count": 9,
     "items": [
       {
@@ -1686,6 +1625,35 @@
         ]
       },
       {
+        "theme": "电车与消费补贴",
+        "polarity": "bullish",
+        "headline": "两新首批资金与设备项目清单：2027年首批设备约490亿消费400亿报道",
+        "time": "2026-12-30T10:38:26+08:00",
+        "url": "https://finance.eastmoney.com/a/202612303967799359.html",
+        "sectors": [
+          "新能源汽车",
+          "固态电池",
+          "家电消费"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SH.603906",
+            "name": "龙蟠科技",
+            "bucket": "低位突破"
+          },
+          {
+            "code": "SZ.002882",
+            "name": "金龙羽",
+            "bucket": "低位突破"
+          },
+          {
+            "code": "SH.603960",
+            "name": "克来机电",
+            "bucket": "备选池"
+          }
+        ]
+      },
+      {
         "theme": "锂电与新能源链",
         "polarity": "bullish",
         "headline": "天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计225万吨及另购六氟磷酸锂",
@@ -1706,40 +1674,6 @@
             "code": "SZ.002882",
             "name": "金龙羽",
             "bucket": "低位突破"
-          }
-        ]
-      },
-      {
-        "theme": "AI算力与国产芯片",
-        "polarity": "bullish",
-        "headline": "中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
-        "time": "2026-12-29T20:52:06+08:00",
-        "url": "https://data.eastmoney.com/notices/detail/002129/AN202612291833324644.html",
-        "sectors": [
-          "AI算力",
-          "半导体芯片",
-          "通信设备"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.000066",
-            "name": "中国长城",
-            "bucket": "主线捞股"
-          },
-          {
-            "code": "SZ.002298",
-            "name": "中电鑫龙",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SH.600839",
-            "name": "四川长虹",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SH.688313",
-            "name": "仕佳光子",
-            "bucket": "备选池"
           }
         ]
       },
@@ -1861,8 +1795,44 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T10:32:40+08:00",
+    "global_news_published": "2026-12-30T11:34:43+08:00",
     "global_news": [
+      {
+        "topic": "吉赞炼油厂附近油轮安全事件",
+        "headline": "吉赞炼油厂附近油轮安全事件：报道 2026-12-30 11:31:28+08:00，采集 2026-12-30 11:31:46+08:00，首发待核",
+        "detail": "快讯转述UKMTO称一艘油轮遭击，船名和损伤待核，不能据此认定炼厂受损或归因；关联EVT-20261230-005",
+        "step": "吉赞油轮遭不明抛射物报道",
+        "time": "2026-12-30T11:31:28+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqek9438523.d.html"
+      },
+      {
+        "topic": "科兴制药英夫利西单抗巴西注册",
+        "headline": "科兴制药英夫利西单抗巴西注册：报道 2026-12-30 11:18:20+08:00，采集 2026-12-30 11:19:02+08:00，首发待核",
+        "detail": "据公司消息转述，与迈博太科合作的类停继亚洲及秘鲁等市场后获巴西注册，未核ANVISA证书日期；注册并非放量，竞品压价可抵消增量",
+        "step": "类停巴西获批报道",
+        "time": "2026-12-30T11:18:20+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqek9429046.d.html"
+      },
+      {
+        "topic": "甲骨文采购OpenAI定制芯片融资",
+        "headline": "甲骨文采购OpenAI定制芯片融资：报道 2026-12-30 10:40:19+08:00，采集 2026-12-30 10:42:03+08:00，首发待核",
+        "detail": "匿名消息称甲骨文拟借款至多160亿美元用于购买OpenAI定制芯片；融资额度不等于实际采购，24小时查公司文件，7天核放款与采购条件，30天看交付及资本开支",
+        "step": "至多160亿美元融资报道",
+        "time": "2026-12-30T10:40:19+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqek9396882.d.html"
+      },
+      {
+        "topic": "两新首批资金与设备项目清单",
+        "headline": "两新首批资金与设备项目清单：报道 2026-12-30 10:38:26+08:00，采集 2026-12-30 10:42:02+08:00，首发待核",
+        "detail": "关联EVT-20261229-028；媒体称设备更新约490亿元覆盖约2500个项目，另有400亿元消费品以旧换新资金",
+        "step": "2027年首批设备约490亿消费400亿报道",
+        "time": "2026-12-30T10:38:26+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202612303967799359.html"
+      },
       {
         "topic": "昇腾950规模应用与供应约束",
         "headline": "昇腾950规模应用与供应约束：快讯 2026-12-30 10:07:54+08:00，采集 2026-12-30 10:14:09+08:00",
@@ -1934,42 +1904,6 @@
         "time": "2026-12-30T08:12:47+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwu1446520.d.html"
-      },
-      {
-        "topic": "首程旗下基金投资蚂蚁灵波",
-        "headline": "首程旗下基金投资蚂蚁灵波：报道或公告列表 2026-12-30 07:24:03+08:00，采集 2026-12-30 07:27:59+08:00",
-        "detail": "首程控股公告旗下公司管理的基金投资上海蚂蚁灵波，涉及具身基础模型研发；基金投资不等于上市公司直接持股，未核投资额、归属比例或硬件订单",
-        "step": "基金投资具身智能基础模型企业",
-        "time": "2026-12-30T07:24:03+08:00",
-        "major": false,
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833337117_1.pdf"
-      },
-      {
-        "topic": "谷歌与英伟达芯片供给预期",
-        "headline": "谷歌与英伟达芯片供给预期：报道或公告列表 2026-12-30 07:03:39+08:00，采集 2026-12-30 07:22:41+08:00",
-        "detail": "原产量预测不续期；IT之家转引路透匿名消息称Meta拟租Crux AI明年大部分TPU算力，未获当事方确认",
-        "step": "Meta租用Crux AI算力传闻",
-        "time": "2026-12-30T07:03:39+08:00",
-        "major": false,
-        "url": "https://www.ithome.com/1/049/442.htm"
-      },
-      {
-        "topic": "陆金所控股盈利预警与业务调整",
-        "headline": "陆金所控股盈利预警与业务调整：全球重大资讯监控｜北京时间 2026-12-30 06时 陆金所控股预警第四季度净亏148亿至175亿元人民币，同时大幅收缩部分零售信贷业务",
-        "detail": "港股陆控（06623）与美股陆金所（LU）是同一家公司；核心风险是未来盈利能力下调，不能把全部亏损当成现金流出",
-        "step": "20261229董事会批准收缩零售信贷及第四季度预亏148至175亿元",
-        "time": "2026-12-30T06:14:03+08:00",
-        "major": true,
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833335604_1.pdf"
-      },
-      {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：快讯称进港油轮被不明弹体击中，船员安全",
-        "detail": "与此前出港船、伊方触雷说法方向或原因不同；未排重不累计，无停航证据",
-        "step": "进港油轮不明弹体报告待核身份",
-        "time": "2026-12-30T06:03:58+08:00",
-        "major": false,
-        "url": "https://finance.sina.com.cn/7x24/#5309637"
       }
     ]
   },
@@ -2599,15 +2533,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 11:29:00",
-      "updated": "2026-12-30T11:29:46+08:00",
+      "asof": "2026-12-30 11:30:00",
+      "updated": "2026-12-30T11:33:49+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 93593.21,
+      "sim_nav": 93527.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -6.41,
-      "sim_max_dd_pct": -6.41,
+      "sim_return_pct": -6.47,
+      "sim_max_dd_pct": -6.47,
       "sim_realized": 0.0,
-      "sim_floating": -6406.79,
+      "sim_floating": -6472.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.3,
       "sim_curve": [
@@ -2638,7 +2572,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 93593.21,
+          "sim_nav": 93527.21,
           "sim_exposure_pct": 91.3
         }
       ],
@@ -2660,7 +2594,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -6406.79,
+          "sim_floating": -6472.79,
           "open_count": 5
         },
         {
@@ -2681,10 +2615,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.26,
-          "market_val": 16130.0,
-          "sim_pnl": -1397.51,
-          "sim_ret_pct": -7.97,
+          "mark_px": 32.21,
+          "market_val": 16105.0,
+          "sim_pnl": -1422.51,
+          "sim_ret_pct": -8.12,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2694,10 +2628,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.62,
-          "market_val": 18102.0,
-          "sim_pnl": -1678.76,
-          "sim_ret_pct": -8.49,
+          "mark_px": 8.61,
+          "market_val": 18081.0,
+          "sim_pnl": -1699.76,
+          "sim_ret_pct": -8.59,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2707,10 +2641,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 42.22,
-          "market_val": 12666.0,
-          "sim_pnl": -2409.06,
-          "sim_ret_pct": -15.98,
+          "mark_px": 42.26,
+          "market_val": 12678.0,
+          "sim_pnl": -2397.06,
+          "sim_ret_pct": -15.9,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2720,10 +2654,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.56,
-          "market_val": 18496.0,
-          "sim_pnl": -1011.49,
-          "sim_ret_pct": -5.19,
+          "mark_px": 11.54,
+          "market_val": 18464.0,
+          "sim_pnl": -1043.49,
+          "sim_ret_pct": -5.35,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3079,8 +3013,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 11:31",
-      "updated": "2026-12-30T11:31:26+08:00",
+      "asof": "2026-12-30 11:35",
+      "updated": "2026-12-30T11:35:09+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
