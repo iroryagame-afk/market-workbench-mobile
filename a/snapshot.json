@@ -1,12 +1,12 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T15:02:47+08:00",
+  "generated_at": "2026-12-30T15:10:21+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 15:01:25",
-    "p0_count": 3,
+    "at": "2026-12-30 15:06:26",
+    "p0_count": 2,
     "other_count": 22
   },
   "market_temp": {
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 14:59",
+        "asof": "2026-12-30 15:00",
         "note": null
       },
       "a_activity": {
@@ -105,45 +105,45 @@
       "picks_low2": {
         "status": "unverified",
         "day": null,
-        "asof": "2026-12-29 15:00",
+        "asof": "2026-12-30 15:00",
         "note": null
       }
     },
     "hot_sectors": [
       {
+        "name": "通用设备",
+        "change_pct": -3.23,
+        "heat": 95.7,
+        "driver": "成交活跃"
+      },
+      {
         "name": "电池",
-        "change_pct": 2.96,
+        "change_pct": 2.99,
         "heat": 95.6,
         "driver": "成交活跃"
       },
       {
-        "name": "通用设备",
-        "change_pct": -3.2,
-        "heat": 95.3,
-        "driver": "成交活跃"
-      },
-      {
         "name": "自动化设备",
-        "change_pct": -2.9,
+        "change_pct": -2.89,
         "heat": 92.7,
         "driver": "回落活跃"
       },
       {
         "name": "小金属",
-        "change_pct": 2.47,
-        "heat": 89.5,
-        "driver": "成交活跃"
-      },
-      {
-        "name": "通信设备",
-        "change_pct": -1.83,
-        "heat": 86.5,
+        "change_pct": 2.46,
+        "heat": 89.1,
         "driver": "成交活跃"
       },
       {
         "name": "光学光电子",
         "change_pct": -2.31,
-        "heat": 86.0,
+        "heat": 86.4,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "通信设备",
+        "change_pct": -1.82,
+        "heat": 85.7,
         "driver": "成交活跃"
       }
     ],
@@ -201,10 +201,10 @@
     "mainline_regime": {
       "checked": true,
       "below_ma20": true,
-      "day": "2026-12-29",
-      "close": 3562.5,
-      "ma20": 3614.46,
-      "label": "沪指 3562.50 < MA20 3614.46 · 弱市观察控仓"
+      "day": "2026-12-30",
+      "close": 3587.36,
+      "ma20": 3610.44,
+      "label": "沪指 3587.36 < MA20 3610.44 · 弱市观察控仓"
     },
     "mainline_scoops": [
       {
@@ -221,7 +221,7 @@
         ],
         "score": 91.7,
         "asof_verified": false,
-        "shadow_only_reason": "日线截至 2026-12-21（未对齐最新交易日 2026-12-29）",
+        "shadow_only_reason": "日线截至 2026-12-21（未对齐最新交易日 2026-12-30）",
         "evidences": [
           "政策/新闻催化(锂电与新能源链)：天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计2",
           "钠离子电池中军 · 近20日+27.4% · 贴近MA10(13.55)",
@@ -241,7 +241,7 @@
         "policy_tag": "锂电与新能源链",
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-21)",
-        "vol_note": "本地日线仅截至 2026-12-21（未同步至 2026-12-29）"
+        "vol_note": "本地日线仅截至 2026-12-21（未同步至 2026-12-30）"
       },
       {
         "code": "SH.600444",
@@ -293,10 +293,10 @@
         ],
         "score": 86.9,
         "asof_verified": false,
-        "shadow_only_reason": "日线缓存截至 2026-12-28（未同步至 2026-12-29）",
+        "shadow_only_reason": "日线缓存截至 2026-12-28（未同步至 2026-12-30）",
         "evidences": [
           "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
-          "缓存截至 2026-12-28(非最新交易日 2026-12-29) · 60日低位 39% · 放量 3.7x 破20日高(14.91) · +6.9%(未涨停)",
+          "缓存截至 2026-12-28(非最新交易日 2026-12-30) · 60日低位 39% · 放量 3.7x 破20日高(14.91) · +6.9%(未涨停)",
           "硬止损 14.66(-8%) · 浮盈≥8%回撤5%移动止盈 · 弱市观察控仓 / 电风扇禁追高"
         ],
         "horizon_code": "swing",
@@ -313,7 +313,7 @@
         "policy_tag": "电车与消费补贴",
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-28)",
-        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-30）"
       },
       {
         "code": "SZ.002882",
@@ -329,10 +329,10 @@
         ],
         "score": 86.8,
         "asof_verified": false,
-        "shadow_only_reason": "日线缓存截至 2026-12-28（未同步至 2026-12-29）",
+        "shadow_only_reason": "日线缓存截至 2026-12-28（未同步至 2026-12-30）",
         "evidences": [
           "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
-          "缓存截至 2026-12-28(非最新交易日 2026-12-29) · 60日低位 37% · 放量 3.6x 破20日高(21.02) · +2.0%(未涨停)",
+          "缓存截至 2026-12-28(非最新交易日 2026-12-30) · 60日低位 37% · 放量 3.6x 破20日高(21.02) · +2.0%(未涨停)",
           "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈 · 弱市观察控仓 / 电风扇禁追高"
         ],
         "horizon_code": "swing",
@@ -349,81 +349,45 @@
         "policy_tag": "电车与消费补贴",
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-28)",
-        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
-      },
-      {
-        "code": "SZ.000582",
-        "name": "北部湾港",
-        "sector": "港口概念",
-        "concepts": [
-          "港口概念",
-          "航运概念"
-        ],
-        "legs": [
-          "低位放量突破"
-        ],
-        "score": 81.4,
-        "asof_verified": false,
-        "shadow_only_reason": "日线缓存截至 2026-12-25（未同步至 2026-12-29）",
-        "evidences": [
-          "政策/新闻催化(汽车出海与航运港口)：港股汽车股持续走高 比亚迪股份涨近7%",
-          "缓存截至 2026-12-25(非最新交易日 2026-12-29) · 60日低位 44% · 放量 3.0x 破20日高(8.29) · +5.0%(未涨停)",
-          "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈 · 弱市观察控仓 / 电风扇禁追高"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-25",
-        "close_px": 8.42,
-        "defense_px": 7.75,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": 0.0,
-        "swing_status": "近2日缓存(2026-12-25)",
-        "defense_note": "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈",
-        "policy_tag": "汽车出海与航运港口",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-25)",
-        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-29）"
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-30）"
       }
     ],
-    "core_top3": [
+    "core_top3": [],
+    "reserve_pool": [
       {
-        "code": "SZ.000635",
-        "name": "英力特",
-        "sector": "电力改革",
+        "code": "SH.603960",
+        "name": "克来机电",
+        "sector": "汽车热管理",
         "concepts": [
-          "电力改革",
-          "PVC",
-          "消毒液"
+          "汽车热管理"
         ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 66.0,
+        "score": 84.4,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "缠论day 笔类二买（已确认）"
+          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
+          "缠论day 笔类二买（已确认）",
+          "缠论30m 笔盘背一买（已确认） · 与前一收盘日线同向"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-25",
-        "close_px": 6.42,
-        "defense_px": 6.3,
-        "target_px": 8.81,
-        "upside_pct": 37.2,
-        "risk_pct": 1.9,
-        "activity_mult": 1.93,
+        "signal_time": "2026-12-28",
+        "close_px": 14.13,
+        "defense_px": 13.72,
+        "target_px": 14.89,
+        "upside_pct": 5.4,
+        "risk_pct": 2.9,
+        "activity_mult": 0.0,
         "swing_status": "回踩买区",
-        "defense_note": "守 6.30 结构位",
-        "policy_tag": null,
-        "vol_state": "probe",
-        "vol_label": "上涨放量·下跌缩量",
-        "vol_note": "近10日单日放量 1.9倍 · 涨时量是跌时 2.1倍"
-      }
-    ],
-    "reserve_pool": [
+        "defense_note": "守 13.72 结构位",
+        "policy_tag": "电车与消费补贴",
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-29)",
+        "vol_note": "本地日线仅截至 2026-12-29（未同步至 2026-12-30）"
+      },
       {
         "code": "SZ.300720",
         "name": "海川智能",
@@ -458,7 +422,7 @@
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-25)",
-        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-29）"
+        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-30）"
       },
       {
         "code": "SZ.002436",
@@ -494,7 +458,7 @@
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-28)",
-        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-30）"
       },
       {
         "code": "SH.688807",
@@ -530,42 +494,41 @@
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-25)",
-        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-29）"
+        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-30）"
       },
       {
-        "code": "SH.600839",
-        "name": "四川长虹",
-        "sector": "军工信息化",
+        "code": "SZ.000635",
+        "name": "英力特",
+        "sector": "电力改革",
         "concepts": [
-          "军工信息化",
-          "华为欧拉",
-          "磁悬浮"
+          "电力改革",
+          "PVC",
+          "消毒液"
         ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 60.4,
+        "score": 55.0,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：华为轮值董事长在新年致辞中表示，预计先进半导体制程、设备及材料供应将长期紧张",
-          "缠论day 笔二买（已确认）"
+          "缠论day 笔类二买（已确认）"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 5.77,
-        "defense_px": 5.65,
-        "target_px": 6.45,
-        "upside_pct": 11.8,
-        "risk_pct": 2.1,
-        "activity_mult": 0.93,
+        "signal_time": "2026-12-25",
+        "close_px": 6.42,
+        "defense_px": 6.3,
+        "target_px": 8.81,
+        "upside_pct": 37.2,
+        "risk_pct": 1.9,
+        "activity_mult": 0.0,
         "swing_status": "回踩买区",
-        "defense_note": "守 5.65 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.31倍 · 涨/跌量比 1.22倍"
+        "defense_note": "守 6.30 结构位",
+        "policy_tag": null,
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-29)",
+        "vol_note": "本地日线仅截至 2026-12-29（未同步至 2026-12-30）"
       },
       {
         "code": "SZ.300223",
@@ -578,7 +541,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 56.3,
+        "score": 52.3,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -592,13 +555,13 @@
         "target_px": 94.45,
         "upside_pct": 20.3,
         "risk_pct": 2.6,
-        "activity_mult": 0.91,
+        "activity_mult": 0.0,
         "swing_status": "回踩买区",
         "defense_note": "守 76.46 结构位",
         "policy_tag": null,
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.63倍 · 涨/跌量比 0.93倍"
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-29)",
+        "vol_note": "本地日线仅截至 2026-12-29（未同步至 2026-12-30）"
       },
       {
         "code": "SZ.300679",
@@ -631,7 +594,7 @@
         "policy_tag": null,
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-25)",
-        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-29）"
+        "vol_note": "本地日线仅截至 2026-12-25（未同步至 2026-12-30）"
       },
       {
         "code": "SH.600378",
@@ -665,39 +628,7 @@
         "policy_tag": null,
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-28)",
-        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
-      },
-      {
-        "code": "SH.688233",
-        "name": "神工股份",
-        "sector": "HALO",
-        "concepts": [
-          "HALO"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 42.4,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔盘背一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 47.76,
-        "defense_px": 46.18,
-        "target_px": 68.49,
-        "upside_pct": 43.4,
-        "risk_pct": 3.3,
-        "activity_mult": 0.0,
-        "swing_status": "回踩买区",
-        "defense_note": "守 46.18 结构位",
-        "policy_tag": null,
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-01)",
-        "vol_note": "本地日线仅截至 2026-12-01（未同步至 2026-12-29）"
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-30）"
       }
     ],
     "shadow_asof_pending": [
@@ -2138,9 +2069,9 @@
             "bucket": "低位突破"
           },
           {
-            "code": "SZ.002805",
-            "name": "丰元股份",
-            "bucket": "主线龙头"
+            "code": "SH.603960",
+            "name": "克来机电",
+            "bucket": "备选池"
           }
         ]
       },
@@ -2167,9 +2098,9 @@
             "bucket": "低位突破"
           },
           {
-            "code": "SZ.002805",
-            "name": "丰元股份",
-            "bucket": "主线龙头"
+            "code": "SH.603960",
+            "name": "克来机电",
+            "bucket": "备选池"
           }
         ]
       },
@@ -2196,9 +2127,9 @@
             "bucket": "低位突破"
           },
           {
-            "code": "SZ.002805",
-            "name": "丰元股份",
-            "bucket": "主线龙头"
+            "code": "SH.603960",
+            "name": "克来机电",
+            "bucket": "备选池"
           }
         ]
       },
@@ -3004,7 +2935,7 @@
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
       "asof": "2026-12-30 15:00:00",
-      "updated": "2026-12-30T15:01:41+08:00",
+      "updated": "2026-12-30T15:05:44+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 94680.21,
       "sim_cash": 8124.21,
@@ -3483,8 +3414,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 15:02",
-      "updated": "2026-12-30T15:02:46+08:00",
+      "asof": "2026-12-30 15:10",
+      "updated": "2026-12-30T15:10:20+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
