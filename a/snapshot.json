@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T10:31:04+08:00",
+  "generated_at": "2026-12-30T10:39:58+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 10:30:47",
-    "p0_count": 3,
-    "other_count": 15
+    "at": "2026-12-30 10:35:47",
+    "p0_count": 4,
+    "other_count": 16
   },
   "market_temp": {
     "status": "ok",
@@ -87,7 +87,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-30 10:29",
+        "asof": "2026-12-30 10:34",
         "note": null
       },
       "a_activity": {
@@ -111,40 +111,40 @@
     },
     "hot_sectors": [
       {
-        "name": "电池",
-        "change_pct": 2.52,
-        "heat": 95.6,
-        "driver": "成交活跃"
-      },
-      {
         "name": "通用设备",
-        "change_pct": -2.65,
-        "heat": 95.3,
+        "change_pct": -3.09,
+        "heat": 95.7,
         "driver": "成交活跃"
       },
       {
         "name": "元件",
-        "change_pct": -2.79,
-        "heat": 94.7,
+        "change_pct": -3.21,
+        "heat": 95.1,
         "driver": "回落活跃"
       },
       {
         "name": "自动化设备",
-        "change_pct": -2.41,
-        "heat": 92.3,
+        "change_pct": -2.86,
+        "heat": 93.2,
         "driver": "回落活跃"
       },
       {
         "name": "通信设备",
-        "change_pct": -2.08,
-        "heat": 91.6,
+        "change_pct": -2.39,
+        "heat": 92.9,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "电池",
+        "change_pct": 2.33,
+        "heat": 91.8,
         "driver": "成交活跃"
       },
       {
         "name": "光学光电子",
-        "change_pct": -2.18,
-        "heat": 89.2,
-        "driver": "成交活跃"
+        "change_pct": -2.6,
+        "heat": 89.7,
+        "driver": "回落活跃"
       }
     ],
     "strong_retention": {
@@ -234,6 +234,8 @@
         "defense_px": 12.94,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": null,
         "swing_status": "回踩买区",
         "defense_note": "守 MA10 下沿 12.94",
         "policy_tag": "AI算力与国产芯片"
@@ -267,6 +269,8 @@
         "defense_px": 14.66,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": null,
         "swing_status": "放量起爆(非涨停)",
         "defense_note": "硬止损 14.66(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "电车与消费补贴"
@@ -298,6 +302,8 @@
         "defense_px": 19.73,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": null,
         "swing_status": "放量起爆(非涨停)",
         "defense_note": "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "电车与消费补贴"
@@ -328,125 +334,14 @@
         "defense_px": 7.75,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": null,
         "swing_status": "放量起爆(非涨停)",
         "defense_note": "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "汽车出海与航运港口"
       }
     ],
     "core_top3": [
-      {
-        "code": "SZ.000635",
-        "name": "英力特",
-        "sector": "电力改革",
-        "concepts": [
-          "电力改革",
-          "PVC",
-          "消毒液"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 51.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(电网电力与能源)：炬华科技南网计量设备：20261229正式中标10包40453.46641万",
-          "缠论day 笔类二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-25",
-        "close_px": 6.42,
-        "defense_px": 6.3,
-        "target_px": 8.81,
-        "upside_pct": 37.2,
-        "swing_status": "回踩买区",
-        "defense_note": "守 6.30 结构位",
-        "policy_tag": "电网电力与能源"
-      },
-      {
-        "code": "SZ.002179",
-        "name": "中航光电",
-        "sector": "超节点",
-        "concepts": [
-          "超节点",
-          "光纤概念",
-          "印巴冲突概念"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 45.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔类二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 34.88,
-        "defense_px": 33.13,
-        "target_px": 35.35,
-        "upside_pct": 1.3,
-        "swing_status": "临近目标",
-        "defense_note": "守 33.13 结构位",
-        "policy_tag": null
-      },
-      {
-        "code": "SZ.002238",
-        "name": "天威视讯",
-        "sector": "VPN",
-        "concepts": [
-          "VPN"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 45.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 5.46,
-        "defense_px": 5.11,
-        "target_px": 5.83,
-        "upside_pct": 6.8,
-        "swing_status": "临近目标",
-        "defense_note": "守 5.11 结构位",
-        "policy_tag": null
-      }
-    ],
-    "reserve_pool": [
-      {
-        "code": "SZ.002256",
-        "name": "兆新股份",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 45.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔盘背一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 2.11,
-        "defense_px": 1.99,
-        "target_px": 2.56,
-        "upside_pct": 21.3,
-        "swing_status": "守线持有",
-        "defense_note": "守 1.99 结构位",
-        "policy_tag": null
-      },
       {
         "code": "SZ.002298",
         "name": "中电鑫龙",
@@ -459,10 +354,11 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 45.0,
+        "score": 61.7,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
           "缠论day 笔二买（已确认）"
         ],
         "horizon_code": "swing",
@@ -472,77 +368,121 @@
         "defense_px": 7.03,
         "target_px": 8.69,
         "upside_pct": 19.5,
+        "risk_pct": 3.3,
+        "activity_mult": null,
         "swing_status": "回踩买区",
         "defense_note": "守 7.03 结构位",
-        "policy_tag": null
+        "policy_tag": "AI算力与国产芯片"
       },
       {
-        "code": "SZ.002384",
-        "name": "东山精密",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 45.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 67.09,
-        "defense_px": 62.9,
-        "target_px": 70.01,
-        "upside_pct": 4.4,
-        "swing_status": "临近目标",
-        "defense_note": "守 62.90 结构位",
-        "policy_tag": null
-      },
-      {
-        "code": "SZ.002436",
-        "name": "兴森科技",
-        "sector": "CPU概念",
+        "code": "SH.600839",
+        "name": "四川长虹",
+        "sector": "军工信息化",
         "concepts": [
-          "CPU概念",
-          "光通信",
-          "共封装光模块(CPO)"
+          "军工信息化",
+          "华为欧拉",
+          "磁悬浮"
         ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 45.0,
+        "score": 60.4,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
           "缠论day 笔二买（已确认）"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-25",
-        "close_px": 26.56,
-        "defense_px": 24.65,
-        "target_px": 27.31,
-        "upside_pct": 2.8,
-        "swing_status": "临近目标",
-        "defense_note": "守 24.65 结构位",
-        "policy_tag": null
+        "signal_time": "2026-12-28",
+        "close_px": 5.77,
+        "defense_px": 5.65,
+        "target_px": 6.45,
+        "upside_pct": 11.8,
+        "risk_pct": 2.1,
+        "activity_mult": null,
+        "swing_status": "回踩买区",
+        "defense_note": "守 5.65 结构位",
+        "policy_tag": "AI算力与国产芯片"
       },
       {
-        "code": "SZ.002843",
-        "name": "泰嘉股份",
-        "sector": "军工",
+        "code": "SH.603960",
+        "name": "克来机电",
+        "sector": "汽车热管理",
         "concepts": [
-          "军工",
-          "快充概念",
-          "商业航天"
+          "汽车热管理"
         ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 45.0,
+        "score": 58.4,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
+          "缠论day 笔类二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 14.13,
+        "defense_px": 13.72,
+        "target_px": 14.89,
+        "upside_pct": 5.4,
+        "risk_pct": 2.9,
+        "activity_mult": null,
+        "swing_status": "回踩买区",
+        "defense_note": "守 13.72 结构位",
+        "policy_tag": "电车与消费补贴"
+      }
+    ],
+    "reserve_pool": [
+      {
+        "code": "SH.688313",
+        "name": "仕佳光子",
+        "sector": "光芯片",
+        "concepts": [
+          "光芯片",
+          "光纤概念",
+          "光通信"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 43.8,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：中环领先合肥大硅片扩产拟议：合肥82亿元方案待股东会",
+          "缠论day 笔类二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 79.15,
+        "defense_px": 74.61,
+        "target_px": 92.28,
+        "upside_pct": 16.6,
+        "risk_pct": 5.7,
+        "activity_mult": null,
+        "swing_status": "守线持有",
+        "defense_note": "守 74.61 结构位",
+        "policy_tag": "AI算力与国产芯片"
+      },
+      {
+        "code": "SZ.000635",
+        "name": "英力特",
+        "sector": "电力改革",
+        "concepts": [
+          "电力改革",
+          "PVC",
+          "消毒液"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 59.0,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -550,13 +490,15 @@
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 13.72,
-        "defense_px": 13.05,
-        "target_px": 14.91,
-        "upside_pct": 8.7,
-        "swing_status": "临近目标",
-        "defense_note": "守 13.05 结构位",
+        "signal_time": "2026-12-25",
+        "close_px": 6.42,
+        "defense_px": 6.3,
+        "target_px": 8.81,
+        "upside_pct": 37.2,
+        "risk_pct": 1.9,
+        "activity_mult": null,
+        "swing_status": "回踩买区",
+        "defense_note": "守 6.30 结构位",
         "policy_tag": null
       },
       {
@@ -570,7 +512,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 45.0,
+        "score": 56.3,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -583,23 +525,82 @@
         "defense_px": 76.46,
         "target_px": 94.45,
         "upside_pct": 20.3,
+        "risk_pct": 2.6,
+        "activity_mult": null,
         "swing_status": "回踩买区",
         "defense_note": "守 76.46 结构位",
         "policy_tag": null
       },
       {
-        "code": "SZ.300308",
-        "name": "中际旭创",
-        "sector": "光芯片",
+        "code": "SZ.300679",
+        "name": "电连技术",
+        "sector": "太赫兹",
         "concepts": [
-          "光芯片",
-          "光通信",
-          "F5G"
+          "太赫兹",
+          "电子烟"
         ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 45.0,
+        "score": 55.3,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔盘背一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 27.88,
+        "defense_px": 27.42,
+        "target_px": 31.86,
+        "upside_pct": 14.3,
+        "risk_pct": 1.6,
+        "activity_mult": null,
+        "swing_status": "回踩买区",
+        "defense_note": "守 27.42 结构位",
+        "policy_tag": null
+      },
+      {
+        "code": "SH.600378",
+        "name": "昊华科技",
+        "sector": "俄乌冲突概念",
+        "concepts": [
+          "俄乌冲突概念",
+          "航母概念",
+          "页岩气"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 51.5,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 28.56,
+        "defense_px": 27.41,
+        "target_px": 34.25,
+        "upside_pct": 19.9,
+        "risk_pct": 4.0,
+        "activity_mult": null,
+        "swing_status": "守线持有",
+        "defense_note": "守 27.41 结构位",
+        "policy_tag": null
+      },
+      {
+        "code": "SZ.301591",
+        "name": "肯特股份",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 51.5,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -607,42 +608,71 @@
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 382.32,
-        "defense_px": 359.0,
-        "target_px": 427.34,
-        "upside_pct": 11.8,
-        "swing_status": "守线持有",
-        "defense_note": "守 359.00 结构位",
+        "signal_time": "2026-12-25",
+        "close_px": 29.75,
+        "defense_px": 29.02,
+        "target_px": 30.11,
+        "upside_pct": 1.2,
+        "risk_pct": 2.5,
+        "activity_mult": null,
+        "swing_status": "回踩买区",
+        "defense_note": "守 29.02 结构位",
         "policy_tag": null
       },
       {
-        "code": "SZ.300346",
-        "name": "南大光电",
-        "sector": "氟化工概念",
+        "code": "SZ.002256",
+        "name": "兆新股份",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 51.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔盘背一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 2.11,
+        "defense_px": 1.99,
+        "target_px": 2.56,
+        "upside_pct": 21.3,
+        "risk_pct": 5.7,
+        "activity_mult": null,
+        "swing_status": "守线持有",
+        "defense_note": "守 1.99 结构位",
+        "policy_tag": null
+      },
+      {
+        "code": "SH.688233",
+        "name": "神工股份",
+        "sector": "HALO",
         "concepts": [
-          "氟化工概念",
-          "磷化工",
-          "第四代半导体"
+          "HALO"
         ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 45.0,
+        "score": 46.4,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "缠论day 笔类二买（已确认）"
+          "缠论day 笔盘背一买（已确认）"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-24",
-        "close_px": 45.0,
-        "defense_px": 42.6,
-        "target_px": 46.47,
-        "upside_pct": 3.3,
-        "swing_status": "临近目标",
-        "defense_note": "守 42.60 结构位",
+        "signal_time": "2026-12-28",
+        "close_px": 47.76,
+        "defense_px": 46.18,
+        "target_px": 68.49,
+        "upside_pct": 43.4,
+        "risk_pct": 3.3,
+        "activity_mult": null,
+        "swing_status": "回踩买区",
+        "defense_note": "守 46.18 结构位",
         "policy_tag": null
       }
     ],
@@ -672,6 +702,8 @@
         "defense_px": null,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
         "policy_tag": null
@@ -697,6 +729,8 @@
         "defense_px": null,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
         "policy_tag": null
@@ -725,6 +759,8 @@
         "defense_px": null,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": 0.56,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
         "policy_tag": null
@@ -754,6 +790,8 @@
         "defense_px": null,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": 0.57,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
         "policy_tag": null
@@ -779,6 +817,8 @@
         "defense_px": null,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
         "policy_tag": null
@@ -804,6 +844,8 @@
         "defense_px": null,
         "target_px": null,
         "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日溢价与承接",
         "policy_tag": null
@@ -813,14 +855,31 @@
   "active_pool_summary": {
     "effective_date": "2026-12-30",
     "stage": "new_rules",
-    "count": 8,
+    "count": 7,
     "rows": [
+      {
+        "code": "SH.600839",
+        "name": "四川长虹",
+        "concepts": [
+          "军工信息化",
+          "华为欧拉"
+        ],
+        "lane": "现役今日组"
+      },
       {
         "code": "SH.603906",
         "name": "龙蟠科技",
         "concepts": [
           "固态电池",
           "磷酸铁锂"
+        ],
+        "lane": "现役今日组"
+      },
+      {
+        "code": "SH.603960",
+        "name": "克来机电",
+        "concepts": [
+          "汽车热管理"
         ],
         "lane": "现役今日组"
       },
@@ -843,29 +902,11 @@
         "lane": "现役今日组"
       },
       {
-        "code": "SZ.000635",
-        "name": "英力特",
+        "code": "SZ.002298",
+        "name": "中电鑫龙",
         "concepts": [
-          "电力改革",
-          "PVC"
-        ],
-        "lane": "现役今日组"
-      },
-      {
-        "code": "SZ.002179",
-        "name": "中航光电",
-        "concepts": [
-          "超节点",
-          "光纤概念"
-        ],
-        "lane": "现役今日组"
-      },
-      {
-        "code": "SZ.002491",
-        "name": "通鼎互联",
-        "concepts": [
-          "数字水印",
-          "光纤概念"
+          "军工信息化",
+          "华为算力"
         ],
         "lane": "现役今日组"
       },
@@ -875,15 +916,6 @@
         "concepts": [
           "电网设备",
           "固态电池"
-        ],
-        "lane": "现役今日组"
-      },
-      {
-        "code": "SZ.002987",
-        "name": "京北方",
-        "concepts": [
-          "电子身份证",
-          "国产操作系统"
         ],
         "lane": "现役今日组"
       }
@@ -1532,7 +1564,7 @@
     "controls": []
   },
   "policy_catalysts": {
-    "published": "2026-12-30T09:25:57+08:00",
+    "published": "2026-12-30T10:32:40+08:00",
     "count": 9,
     "items": [
       {
@@ -1556,6 +1588,11 @@
             "code": "SZ.002882",
             "name": "金龙羽",
             "bucket": "低位突破"
+          },
+          {
+            "code": "SH.603960",
+            "name": "克来机电",
+            "bucket": "备选池"
           }
         ]
       },
@@ -1580,6 +1617,11 @@
             "code": "SZ.002882",
             "name": "金龙羽",
             "bucket": "低位突破"
+          },
+          {
+            "code": "SH.603960",
+            "name": "克来机电",
+            "bucket": "备选池"
           }
         ]
       },
@@ -1623,6 +1665,21 @@
             "code": "SZ.000066",
             "name": "中国长城",
             "bucket": "主线捞股"
+          },
+          {
+            "code": "SZ.002298",
+            "name": "中电鑫龙",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.600839",
+            "name": "四川长虹",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.688313",
+            "name": "仕佳光子",
+            "bucket": "备选池"
           }
         ]
       },
@@ -1661,6 +1718,21 @@
             "code": "SZ.000066",
             "name": "中国长城",
             "bucket": "主线捞股"
+          },
+          {
+            "code": "SZ.002298",
+            "name": "中电鑫龙",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.600839",
+            "name": "四川长虹",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.688313",
+            "name": "仕佳光子",
+            "bucket": "备选池"
           }
         ]
       },
@@ -1680,8 +1752,34 @@
             "code": "SZ.000066",
             "name": "中国长城",
             "bucket": "主线捞股"
+          },
+          {
+            "code": "SZ.002298",
+            "name": "中电鑫龙",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.600839",
+            "name": "四川长虹",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.688313",
+            "name": "仕佳光子",
+            "bucket": "备选池"
           }
         ]
+      },
+      {
+        "theme": "公告风险避雷",
+        "polarity": "risk",
+        "headline": "Tower与格芯半导体专利争议：337-TA-1535正式立案",
+        "time": "2026-12-30T10:18:14+08:00",
+        "url": "https://www.usitc.gov/press_room/news_release/2026/er1229_69722.htm",
+        "sectors": [
+          "个股风险"
+        ],
+        "matched_stocks": []
       },
       {
         "theme": "公告风险避雷",
@@ -1693,24 +1791,40 @@
           "个股风险"
         ],
         "matched_stocks": []
-      },
-      {
-        "theme": "公告风险避雷",
-        "polarity": "risk",
-        "headline": "京东方墨西哥二期整机厂火灾：初估损失上限待理赔",
-        "time": "2026-12-29T20:19:13+08:00",
-        "url": "https://data.eastmoney.com/notices/detail/000725/AN202612291833323614.html",
-        "sectors": [
-          "个股风险"
-        ],
-        "matched_stocks": []
       }
     ]
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T09:25:57+08:00",
+    "global_news_published": "2026-12-30T10:32:40+08:00",
     "global_news": [
+      {
+        "topic": "昇腾950规模应用与供应约束",
+        "headline": "昇腾950规模应用与供应约束：快讯 2026-12-30 10:07:54+08:00，采集 2026-12-30 10:14:09+08:00",
+        "detail": "快讯称昇腾950已规模服务互联网及大模型企业，管理层预计先进制程、设备和材料仍紧张；24小时查完整致辞，7天核客户部署，30天跟踪封装材料认证与交付",
+        "step": "新年致辞称已规模服务互联网与模型企业",
+        "time": "2026-12-30T10:07:54+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqek9365804.d.html"
+      },
+      {
+        "topic": "Tower与格芯半导体专利争议",
+        "headline": "Tower与格芯半导体专利争议：快讯 2026-12-30 10:18:14+08:00，采集 2026-12-30 10:21:00+08:00",
+        "detail": "Tower等11月24日投诉、12月15日补充，美国ITC当地12月29日对格芯三家实体立案，首发时分未核；涉及半导体器件、含该器件的产品及组件",
+        "step": "337-TA-1535正式立案",
+        "time": "2026-12-30T10:18:14+08:00",
+        "major": false,
+        "url": "https://www.usitc.gov/press_room/news_release/2026/er1229_69722.htm"
+      },
+      {
+        "topic": "银企直联安全事件",
+        "headline": "银企直联安全事件：快讯 2026-12-30 09:35:07+08:00，采集 2026-12-30 09:38:17+08:00",
+        "detail": "此前多家银行已排查；协会初核为企业财务系统零星受攻击，支付机构未接入银企直连付款通道",
+        "step": "支付清算协会澄清直连通道与企业端风险",
+        "time": "2026-12-30T09:35:07+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202612303967760327.html"
+      },
       {
         "topic": "美国与古巴紧张局势",
         "headline": "美国与古巴紧张局势：报道 2026-12-30 08:47:15+08:00，采集 2026-12-30 08:49:10+08:00",
@@ -1791,33 +1905,6 @@
         "time": "2026-12-30T06:03:58+08:00",
         "major": false,
         "url": "https://finance.sina.com.cn/7x24/#5309637"
-      },
-      {
-        "topic": "光模块成本传导与国产DSP验证",
-        "headline": "光模块成本传导与国产DSP验证：证券时报12月29日22:59报道部分厂商涨价，分销商未见DSP涨价函",
-        "detail": "华工科技10月已披露推进国产DSP验证，非首次；成本若无法转嫁则压缩模块利润，不能将验证视为订单",
-        "step": "部分厂商确认涨价但分销未见DSP涨价函",
-        "time": "2026-12-29T22:59:00+08:00",
-        "major": false,
-        "url": "https://egs.stcn.com/news/detail/2378875.html"
-      },
-      {
-        "topic": "Taylor Devices财报订单转化",
-        "headline": "Taylor Devices财报订单转化：报道或预研 2026-12-30 05:22:59+08:00，采集 2026-12-30 05:22:59+08:00",
-        "detail": "时间仅为预研登记，非首发；29日盘前未核得业绩，ATLAS改列30日，EPS估0.88美元；AskMelon列0.92美元及营收1400万美元，具体发布时段、调整口径与一致预期均待核",
-        "step": "20261230盘前日历分歧复核",
-        "time": "2026-12-30T05:22:59+08:00",
-        "major": false,
-        "url": "https://www.atlas-stocks.com/calendar/earnings/day/2026-12-30"
-      },
-      {
-        "topic": "也门摩卡港周边冲突",
-        "headline": "也门摩卡港周边冲突：报道或预研 2026-12-30 04:42:06+08:00，采集 2026-12-30 04:43:25+08:00",
-        "detail": "摩卡港冲突后胡塞方面宣称袭击沙特阿美泵站，沙方未确认，未证实停输；若影响东西管道可能削弱霍尔木兹绕行能力并推高运保成本",
-        "step": "胡塞方面称袭击延布以东泵站",
-        "time": "2026-12-30T04:42:06+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhu5384980.d.html"
       }
     ]
   },
@@ -2447,15 +2534,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 10:28:00",
-      "updated": "2026-12-30T10:29:02+08:00",
+      "asof": "2026-12-30 10:39:00",
+      "updated": "2026-12-30T10:39:09+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 94722.21,
+      "sim_nav": 94358.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -5.28,
-      "sim_max_dd_pct": -5.41,
+      "sim_return_pct": -5.64,
+      "sim_max_dd_pct": -5.64,
       "sim_realized": 0.0,
-      "sim_floating": -5277.79,
+      "sim_floating": -5641.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.4,
       "sim_curve": [
@@ -2486,7 +2573,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 94722.21,
+          "sim_nav": 94358.21,
           "sim_exposure_pct": 91.4
         }
       ],
@@ -2508,7 +2595,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -5277.79,
+          "sim_floating": -5641.79,
           "open_count": 5
         },
         {
@@ -2529,10 +2616,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.83,
-          "market_val": 16415.0,
-          "sim_pnl": -1112.51,
-          "sim_ret_pct": -6.35,
+          "mark_px": 32.54,
+          "market_val": 16270.0,
+          "sim_pnl": -1257.51,
+          "sim_ret_pct": -7.17,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2542,10 +2629,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.75,
-          "market_val": 18375.0,
-          "sim_pnl": -1405.76,
-          "sim_ret_pct": -7.11,
+          "mark_px": 8.72,
+          "market_val": 18312.0,
+          "sim_pnl": -1468.76,
+          "sim_ret_pct": -7.43,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2555,10 +2642,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.2,
-          "market_val": 12960.0,
-          "sim_pnl": -2115.06,
-          "sim_ret_pct": -14.03,
+          "mark_px": 42.84,
+          "market_val": 12852.0,
+          "sim_pnl": -2223.06,
+          "sim_ret_pct": -14.75,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2568,10 +2655,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.63,
-          "market_val": 18608.0,
-          "sim_pnl": -899.49,
-          "sim_ret_pct": -4.61,
+          "mark_px": 11.6,
+          "market_val": 18560.0,
+          "sim_pnl": -947.49,
+          "sim_ret_pct": -4.86,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2594,7 +2681,7 @@
         {
           "signal_at": "2026-12-30 10:28:08",
           "code": "SZ.000635",
-          "name": "SZ.000635",
+          "name": "英力特",
           "side": "卖点",
           "source": "分时",
           "result": "无模拟持仓",
@@ -2927,8 +3014,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 10:31",
-      "updated": "2026-12-30T10:31:03+08:00",
+      "asof": "2026-12-30 10:39",
+      "updated": "2026-12-30T10:39:57+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
