@@ -1,12 +1,12 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T20:40:41+08:00",
+  "generated_at": "2026-12-30T20:48:19+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 20:37:51",
-    "p0_count": 2,
+    "at": "2026-12-30 20:47:54",
+    "p0_count": 5,
     "other_count": 18
   },
   "market_temp": {
@@ -207,7 +207,7 @@
       "headline": "31日操作参考 · 适用 2026-12-31（基于 12-30 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "20:40",
+      "updated_hm": "20:48",
       "next_update": "21:55 晚间公告终核",
       "strategies": {
         "scoop": {
@@ -1852,7 +1852,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-30T19:40:57+08:00",
+    "published": "2026-12-30T20:43:06+08:00",
     "count": 9,
     "items": [
       {
@@ -2084,8 +2084,17 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T19:40:57+08:00",
+    "global_news_published": "2026-12-30T20:43:06+08:00",
     "global_news": [
+      {
+        "topic": "Sharon AI出口管制后算力转签与融资",
+        "headline": "Sharon AI出口管制后算力转签与融资：Sharon AI（US.SHAZ）新签9.2亿美元GPU算力合同，但合同总额较11月减少7亿美元",
+        "detail": "盘前已上涨约9%，暂不列为正式候选；北京时间12月30日20:00:00 新闻稿发布，20:04:35采集",
+        "step": "转签10.6MW及融资3.3亿美元组合TCV降至89亿美元",
+        "time": "2026-12-30T20:00:00+08:00",
+        "major": true,
+        "url": "https://sharonai.com/press-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years/"
+      },
       {
         "topic": "龙蟠科技宁德时代采购框架",
         "headline": "龙蟠科技宁德时代采购框架：2025年境内采购应付额30.508亿元，2026年截至公告日74.07亿元",
@@ -2184,15 +2193,6 @@
         "time": "2026-12-30T15:11:58+08:00",
         "major": false,
         "url": "https://finance.sina.com.cn/7x24/#5310709"
-      },
-      {
-        "topic": "美国国家太空安全战略",
-        "headline": "美国国家太空安全战略：报道 2026-12-30 14:08:01+08:00，采集 2026-12-30 14:12:30+08:00，首发时分待核",
-        "detail": "白宫文件涉及通信、导航、天气、农业、运输、金融、能源和应急服务；发布时间与媒体报道时间可能不同，不按今日首发处理",
-        "step": "新版战略文件涉及近地至地月空间",
-        "time": "2026-12-30T14:08:01+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612303967881579.html"
       }
     ]
   },
@@ -3305,8 +3305,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 20:40",
-      "updated": "2026-12-30T20:40:40+08:00",
+      "asof": "2026-12-30 20:48",
+      "updated": "2026-12-30T20:48:18+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
