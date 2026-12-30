@@ -1,11 +1,11 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T15:10:21+08:00",
+  "generated_at": "2026-12-30T15:13:40+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 15:06:26",
+    "at": "2026-12-30 15:11:27",
     "p0_count": 2,
     "other_count": 22
   },
@@ -916,7 +916,7 @@
     {
       "stamp": "2026-12-30T14:20:14+08:00",
       "code": "SH.603219",
-      "name": "",
+      "name": "富佳股份",
       "concepts": [],
       "side": "买点",
       "source": "Pivot 突破",
@@ -928,7 +928,7 @@
     {
       "stamp": "2026-12-30T14:00:35.842791+08:00",
       "code": "SZ.301260",
-      "name": "",
+      "name": "格力博",
       "concepts": [],
       "side": "买点",
       "source": "缠论信号",
@@ -985,7 +985,7 @@
     {
       "stamp": "2026-12-30T13:30:18+08:00",
       "code": "SZ.301260",
-      "name": "",
+      "name": "格力博",
       "concepts": [],
       "side": "买点",
       "source": "Pivot 突破",
@@ -2401,31 +2401,31 @@
     "active": {
       "status": "ok",
       "scope": "现役 review11（仅 T+1 / T+3，MFE/MAE 为次日口径；已按百分数原值展示）",
-      "total_events": 2303,
-      "t1_count": 944,
-      "t1_win_pct": 62.5,
-      "t1_avg_pct": 0.85,
-      "t3_count": 8,
-      "t3_win_pct": 12.5,
-      "t3_avg_pct": -5.99,
-      "next_day_mfe_avg": 3.15,
-      "next_day_mae_avg": -3.44,
+      "total_events": 4513,
+      "t1_count": 2303,
+      "t1_win_pct": 40.1,
+      "t1_avg_pct": -1.12,
+      "t3_count": 24,
+      "t3_win_pct": 16.7,
+      "t3_avg_pct": -3.72,
+      "next_day_mfe_avg": 2.41,
+      "next_day_mae_avg": -4.14,
       "cohorts": [
         {
           "origin": "live",
           "side": "买点",
-          "count": 1136,
-          "t1_count": 399,
-          "t1_avg_pct": 0.29,
+          "count": 2065,
+          "t1_count": 1136,
+          "t1_avg_pct": -1.95,
           "t3_count": 0,
           "t3_avg_pct": null
         },
         {
           "origin": "live",
           "side": "卖点",
-          "count": 1134,
-          "t1_count": 512,
-          "t1_avg_pct": 1.43,
+          "count": 2415,
+          "t1_count": 1134,
+          "t1_avg_pct": -0.29,
           "t3_count": 0,
           "t3_avg_pct": null
         },
@@ -2435,8 +2435,8 @@
           "count": 2,
           "t1_count": 2,
           "t1_avg_pct": -1.7,
-          "t3_count": 0,
-          "t3_avg_pct": null
+          "t3_count": 2,
+          "t3_avg_pct": -1.45
         },
         {
           "origin": "replay",
@@ -2444,8 +2444,8 @@
           "count": 13,
           "t1_count": 13,
           "t1_avg_pct": -2.65,
-          "t3_count": 5,
-          "t3_avg_pct": -6.36
+          "t3_count": 9,
+          "t3_avg_pct": -6.86
         },
         {
           "origin": "replay",
@@ -2453,8 +2453,8 @@
           "count": 18,
           "t1_count": 18,
           "t1_avg_pct": -0.38,
-          "t3_count": 3,
-          "t3_avg_pct": -5.36
+          "t3_count": 13,
+          "t3_avg_pct": -1.9
         }
       ]
     },
@@ -3414,8 +3414,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 15:10",
-      "updated": "2026-12-30T15:10:20+08:00",
+      "asof": "2026-12-30 15:13",
+      "updated": "2026-12-30T15:13:39+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
