@@ -698,7 +698,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-30</span>
           <span>·</span>
-          <span>更新 19:00</span>
+          <span>更新 19:05</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -734,7 +734,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
       <div class="metric-cell">
         <div class="m-top"><span>31日推荐 & 巡检</span><a class="m-link up" href="open.html#audit">待处理 2</a></div>
         <div class="m-val tnum">3<span class="unit"> 只轻仓观察</span></div>
-        <div class="m-sub">弱市禁强推 · 巡检 18:57</div>
+        <div class="m-sub">弱市禁强推 · 巡检 19:02</div>
       </div>
     </section>
 
@@ -748,7 +748,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="panel-title"><span>31日推荐名单</span><span class="muted micro tnum">适用 2026-12-31 · 共 3 只 · 风险总闸已开(沪指&lt;MA20 / 连板留存13.3% / 轮动预警)·限轻仓低吸</span><span class="chip chip-warn">沪指 3583.57 &lt; MA20 3610.25 · 弱市观察控仓</span><span class="chip chip-warn">电风扇轮动 · 禁追高打板</span></div>
             <a class="more-link" href="picks.html">按策略分类与备选池 →</a>
           </div>
-          <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-warn">部分已更至 12-30 · 低位突破/缠论量价待补日线</span><span class="muted micro tnum">核验 19:00 · 下次 21:55 晚间公告终核</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-30</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-warn">待补 12-30 日线</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-warn">缠论已更·1只量能待补</span></span></div></div>
+          <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-warn">部分已更至 12-30 · 低位突破/缠论量价待补日线</span><span class="muted micro tnum">核验 19:05 · 下次 21:55 晚间公告终核</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-30</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-warn">待补 12-30 日线</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-warn">缠论已更·1只量能待补</span></span></div></div>
           <div class="panel-body flush-y">
             <div class="ticker-list">
         <article class="ticker-row" data-group="recommended" data-horizon="swing" data-search="sz.002139 002139 拓邦股份 磷酸铁锂 钠离子电池 超节点 政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机 磷酸铁锂中军 · 近20日+24.2% · 贴近ma10(11.85) 成交13.6亿 · 次日触发守11.23(含t+1跳空风险) · 弱市观察控仓 波段 · 数天–数周 回踩买区 a">
@@ -1045,13 +1045,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T19:00:37+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T19:05:54+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-30T19:00:37+08:00');
+    const ts = Date.parse('2026-12-30T19:05:54+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T19:00:37+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T19:05:54+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
