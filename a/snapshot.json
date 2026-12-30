@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T16:34:37+08:00",
+  "generated_at": "2026-12-30T16:39:12+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 16:31:55",
+    "at": "2026-12-30 16:36:55",
     "p0_count": 2,
-    "other_count": 21
+    "other_count": 20
   },
   "market_temp": {
     "status": "stale_date",
@@ -79,10 +79,10 @@
     "rule_note": "主选股仅腿1(主线热点)+腿2(缠论/低位)，按代码去重，核心≤3只(允许0只)；四外部源零名额不加塞",
     "sources": {
       "tracking_workbench": {
-        "status": "asof_missing_shadow_only",
+        "status": "ok",
         "day": "2026-12-29",
-        "asof": null,
-        "note": "截点缺失或未通过收盘口径核验·仅影子观察"
+        "asof": "2026-12-29T15:00:00+08:00",
+        "note": "收盘已核（对齐quant_live收盘）"
       },
       "sector_hot": {
         "status": "ok",
@@ -624,199 +624,7 @@
         "vol_note": "本地日线仅截至 2026-12-29（未同步至 2026-12-30）"
       }
     ],
-    "shadow_asof_pending": [
-      {
-        "code": "SH.600271",
-        "name": "航天信息",
-        "sector": "财税改革",
-        "concepts": [
-          "财税改革",
-          "电子身份证",
-          "征信"
-        ],
-        "legs": [
-          "腿1·主线热点(待补截点)"
-        ],
-        "score": 0.0,
-        "asof_verified": false,
-        "shadow_only_reason": "腿1截点待补·仅影子观察",
-        "evidences": [
-          "[未核截点] 热点擒龙 ACTIONABLE(74.7)"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": null,
-        "close_px": null,
-        "defense_px": null,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": null,
-        "swing_status": null,
-        "defense_note": "看次日溢价与承接",
-        "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null
-      },
-      {
-        "code": "SH.601579",
-        "name": "会稽山",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿1·主线热点(待补截点)"
-        ],
-        "score": 0.0,
-        "asof_verified": false,
-        "shadow_only_reason": "腿1截点待补·仅影子观察",
-        "evidences": [
-          "[未核截点] 热点擒龙 STAR_RESCUE(56.3)"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": null,
-        "close_px": null,
-        "defense_px": null,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": null,
-        "swing_status": null,
-        "defense_note": "看次日溢价与承接",
-        "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null
-      },
-      {
-        "code": "SH.603169",
-        "name": "兰石重装",
-        "sector": "可控核聚变",
-        "concepts": [
-          "可控核聚变",
-          "机器人"
-        ],
-        "legs": [
-          "腿1·主线热点(待补截点)"
-        ],
-        "score": 0.0,
-        "asof_verified": false,
-        "shadow_only_reason": "腿1截点待补·仅影子观察",
-        "evidences": [
-          "[未核截点] 热点擒龙 STAR_RESCUE(60.7)"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": null,
-        "close_px": null,
-        "defense_px": null,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": 0.56,
-        "swing_status": null,
-        "defense_note": "看次日溢价与承接",
-        "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null
-      },
-      {
-        "code": "SH.603496",
-        "name": "恒为科技",
-        "sector": "国产操作系统",
-        "concepts": [
-          "国产操作系统",
-          "超节点",
-          "算力一体机"
-        ],
-        "legs": [
-          "腿1·主线热点(待补截点)"
-        ],
-        "score": 0.0,
-        "asof_verified": false,
-        "shadow_only_reason": "腿1截点待补·仅影子观察",
-        "evidences": [
-          "[未核截点] 热点擒龙 ACTIONABLE(69.9)"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": null,
-        "close_px": null,
-        "defense_px": null,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": 0.57,
-        "swing_status": null,
-        "defense_note": "看次日溢价与承接",
-        "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null
-      },
-      {
-        "code": "SH.605179",
-        "name": "一鸣食品",
-        "sector": "龙头股",
-        "concepts": [],
-        "legs": [
-          "腿1·主线热点(待补截点)"
-        ],
-        "score": 0.0,
-        "asof_verified": false,
-        "shadow_only_reason": "腿1截点待补·仅影子观察",
-        "evidences": [
-          "[未核截点] 热点擒龙 ACTIONABLE(72.5)"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": null,
-        "close_px": null,
-        "defense_px": null,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": null,
-        "swing_status": null,
-        "defense_note": "看次日溢价与承接",
-        "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null
-      },
-      {
-        "code": "SH.920171",
-        "name": "志晟信息",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿1·主线热点(待补截点)"
-        ],
-        "score": 0.0,
-        "asof_verified": false,
-        "shadow_only_reason": "腿1截点待补·仅影子观察",
-        "evidences": [
-          "[未核截点] 热点擒龙 STAR_RESCUE(51.8)"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": null,
-        "close_px": null,
-        "defense_px": null,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": null,
-        "swing_status": null,
-        "defense_note": "看次日溢价与承接",
-        "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null
-      }
-    ]
+    "shadow_asof_pending": []
   },
   "active_pool_summary": {
     "effective_date": "2026-12-30",
@@ -2033,7 +1841,8 @@
         "source_asof": "2026-12-30T14:56:03+08:00",
         "first_seen_at": "2026-12-30T14:56:03+08:00"
       }
-    ]
+    ],
+    "tail_latest": null
   },
   "policy_catalysts": {
     "published": "2026-12-30T16:33:17+08:00",
@@ -3427,8 +3236,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 16:34",
-      "updated": "2026-12-30T16:34:36+08:00",
+      "asof": "2026-12-30 16:39",
+      "updated": "2026-12-30T16:39:11+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
