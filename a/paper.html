@@ -698,7 +698,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-31</span>
           <span>·</span>
-          <span>更新 06:51</span>
+          <span>更新 06:56</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -742,7 +742,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
               <b style="font-size:14px">新策略模拟盘（B 盘）</b>
               <div class="muted small">10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损</div>
             </div>
-            <span class="chip chip-ok">B 盘 · 2026-12-31 06:51</span>
+            <span class="chip chip-ok">B 盘 · 2026-12-31 06:56</span>
           </div>
           <div class="stat-row" style="margin-bottom:0">
             <div class="stat-cell"><div class="lbl">模拟总净值</div><div class="val mono">100,000.00</div></div>
@@ -939,13 +939,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-31T06:51:30+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-31T06:56:58+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-31T06:51:30+08:00');
+    const ts = Date.parse('2026-12-31T06:56:58+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-31T06:51:30+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-31T06:56:58+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
