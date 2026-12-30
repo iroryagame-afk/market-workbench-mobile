@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T16:47:41+08:00",
+  "generated_at": "2026-12-30T16:51:55+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -80,8 +80,8 @@
     "sources": {
       "tracking_workbench": {
         "status": "ok",
-        "day": "2026-12-29",
-        "asof": "2026-12-29T15:00:00+08:00",
+        "day": "2026-12-30",
+        "asof": "2026-12-30T15:00:00+08:00",
         "note": "收盘已核（对齐quant_live收盘）"
       },
       "sector_hot": {
@@ -207,42 +207,6 @@
       "label": "沪指 3583.57 < MA20 3610.25 · 弱市观察控仓"
     },
     "mainline_scoops": [
-      {
-        "code": "SZ.000066",
-        "name": "中国长城",
-        "sector": "钠离子电池",
-        "concepts": [
-          "钠离子电池",
-          "CPU概念",
-          "算力一体机"
-        ],
-        "legs": [
-          "主线中军回踩"
-        ],
-        "score": 91.7,
-        "asof_verified": false,
-        "shadow_only_reason": "日线截至 2026-12-21（未对齐最新交易日 2026-12-30）",
-        "evidences": [
-          "政策/新闻催化(锂电与新能源链)：天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计2",
-          "钠离子电池中军 · 近20日+27.4% · 贴近MA10(13.55)",
-          "成交85.5亿 · 次日触发守12.94(含T+1跳空风险) · 弱市观察控仓"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-21",
-        "close_px": 13.77,
-        "defense_px": 12.94,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": 0.0,
-        "swing_status": "回踩买区",
-        "defense_note": "次日触发守 MA10 下沿 12.94",
-        "policy_tag": "锂电与新能源链",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-21)",
-        "vol_note": "本地日线仅截至 2026-12-21（未同步至 2026-12-30）"
-      },
       {
         "code": "SH.600444",
         "name": "国机通用",
@@ -1966,11 +1930,6 @@
         ],
         "matched_stocks": [
           {
-            "code": "SZ.000066",
-            "name": "中国长城",
-            "bucket": "主线回踩"
-          },
-          {
             "code": "SH.600444",
             "name": "国机通用",
             "bucket": "主线回踩"
@@ -2024,11 +1983,6 @@
         ],
         "matched_stocks": [
           {
-            "code": "SZ.000066",
-            "name": "中国长城",
-            "bucket": "主线回踩"
-          },
-          {
             "code": "SZ.300720",
             "name": "海川智能",
             "bucket": "备选池"
@@ -2041,6 +1995,11 @@
           {
             "code": "SZ.300308",
             "name": "中际旭创",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.688709",
+            "name": "成都华微",
             "bucket": "备选池"
           }
         ]
@@ -2058,11 +2017,6 @@
         ],
         "matched_stocks": [
           {
-            "code": "SZ.000066",
-            "name": "中国长城",
-            "bucket": "主线回踩"
-          },
-          {
             "code": "SZ.300720",
             "name": "海川智能",
             "bucket": "备选池"
@@ -2075,6 +2029,11 @@
           {
             "code": "SZ.300308",
             "name": "中际旭创",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SH.688709",
+            "name": "成都华微",
             "bucket": "备选池"
           }
         ]
@@ -3326,8 +3285,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 16:47",
-      "updated": "2026-12-30T16:47:40+08:00",
+      "asof": "2026-12-30 16:51",
+      "updated": "2026-12-30T16:51:54+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
