@@ -569,7 +569,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
       </div>
       <div class="mkt-row"><a class="mkt-btn" href="../index.html">总入口</a><a class="mkt-btn active" href="./index.html">A 股</a><a class="mkt-btn" href="../us/index.html">美股</a></div>
       <nav class="side-nav" aria-label="主导航">
-        <a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></span><span class="nav-txt">主线梯队</span><span class="nav-count tnum">8</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-count tnum">1</span></a><a class="nav-link" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-count tnum">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-count tnum">A/B</span></a><a class="nav-link active" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-count tnum">12</span></a>
+        <a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></span><span class="nav-txt">主线梯队</span><span class="nav-count tnum">8</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">今日精选池</span><span class="nav-count tnum">1</span></a><a class="nav-link" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-count tnum">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-count tnum">A/B</span></a><a class="nav-link active" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-count tnum">16</span></a>
       </nav>
     </div>
     <div class="side-foot">
@@ -611,7 +611,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-30</span>
           <span>·</span>
-          <span>更新 14:51</span>
+          <span>更新 14:53</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -623,19 +623,79 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="panel-head">
           <div class="panel-title">
             <span>盘中异动与梯队雷达</span>
-            <span class="muted micro tnum">2026-12-30 · 3 条异动 · 历史实时记录</span>
+            <span class="muted micro tnum">2026-12-30 · 6 条异动 · 含盘中实时信号</span>
           </div>
           <div class="seg-group" id="radarSeg">
-            <button type="button" class="seg-btn active" onclick="filterRadar('all',this)">全部 (3)</button>
+            <button type="button" class="seg-btn active" onclick="filterRadar('all',this)">全部 (8)</button>
             <button type="button" class="seg-btn" onclick="filterRadar('leader_follow',this)">前排带后排 (1)</button>
             <button type="button" class="seg-btn" onclick="filterRadar('sector_surge',this)">板块共振 (0)</button>
             <button type="button" class="seg-btn" onclick="filterRadar('trend_core',this)">逆势/守线 (2)</button>
-            <button type="button" class="seg-btn" onclick="filterRadar('tail_rush',this)">尾盘个股异动 (0)</button>
-            <button type="button" class="seg-btn" onclick="filterRadar('control',this)">对照反例 (0)</button>
+            <button type="button" class="seg-btn" onclick="filterRadar('tail_rush',this)">尾盘个股异动 (3)</button>
+            <button type="button" class="seg-btn" onclick="filterRadar('control',this)">对照反例 (2)</button>
           </div>
         </div>
         <div class="panel-body">
           <div class="radar-grid">
+    <article class="radar-card" data-rtype="tail_rush" data-ctrl="0">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-muted">尾盘个股异动</span>
+          <span class="muted micro">煤化工概念</span>
+          <span class="chip chip-ok">盘中实时</span>
+        </div>
+        <span class="muted micro tnum">行情 14:52</span>
+      </div>
+      <div class="radar-title">尾盘抢筹：中国石化（煤化工概念）贴高走强 +2.92%</div>
+      <div class="radar-leader">
+        <span class="muted micro">异动个股</span>
+        <b>中国石化</b>
+        <button type="button" class="code-btn" data-copy="600028">600028</button>
+        <span class="tnum up"><b>+2.9%</b></span>
+        
+      </div>
+      
+      <div class="radar-reason">现价 6.00 紧贴高点 6.01(距高-0.17%) · 成交 13.27亿 · 量比 1.53x · 换手 0.2% · 次日触发止损 5.70(含T+1跳空风险)</div>
+    </article>
+    <article class="radar-card" data-rtype="tail_rush" data-ctrl="0">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-muted">尾盘个股异动</span>
+          <span class="muted micro">煤化工概念</span>
+          <span class="chip chip-ok">盘中实时</span>
+        </div>
+        <span class="muted micro tnum">行情 14:52</span>
+      </div>
+      <div class="radar-title">尾盘抢筹：万华化学（煤化工概念）贴高走强 +2.73%</div>
+      <div class="radar-leader">
+        <span class="muted micro">异动个股</span>
+        <b>万华化学</b>
+        <button type="button" class="code-btn" data-copy="600309">600309</button>
+        <span class="tnum up"><b>+2.7%</b></span>
+        
+      </div>
+      
+      <div class="radar-reason">现价 69.23 紧贴高点 69.30(距高-0.10%) · 成交 18.17亿 · 量比 1.59x · 换手 0.8% · 次日触发止损 65.77(含T+1跳空风险)</div>
+    </article>
+    <article class="radar-card" data-rtype="tail_rush" data-ctrl="0">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-muted">尾盘个股异动</span>
+          <span class="muted micro">煤化工概念</span>
+          <span class="chip chip-ok">盘中实时</span>
+        </div>
+        <span class="muted micro tnum">行情 14:52</span>
+      </div>
+      <div class="radar-title">尾盘抢筹：中煤能源（煤化工概念）贴高走强 +4.76%</div>
+      <div class="radar-leader">
+        <span class="muted micro">异动个股</span>
+        <b>中煤能源</b>
+        <button type="button" class="code-btn" data-copy="601898">601898</button>
+        <span class="tnum up"><b>+4.8%</b></span>
+        
+      </div>
+      
+      <div class="radar-reason">现价 14.74 紧贴高点 14.80(距高-0.41%) · 成交 5.09亿 · 量比 1.80x · 换手 0.4% · 14:30起涨 14.72(+0.14%) · 尾盘量 1.45x · 次日触发止损 14.00(含T+1跳空风险)</div>
+    </article>
     <article class="radar-card" data-rtype="trend_core" data-ctrl="0">
       <div class="radar-top">
         <div class="ticker-title">
@@ -695,6 +755,46 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
       </div>
       <div class="radar-fol"><span class="muted micro">同板块未封跟进</span><div class="inline-stock-list"><span class="inline-stock"><b>天融信</b><button type="button" class="code-btn" data-copy="002212">002212</button><span class="tnum up">+7.3%</span><span class="muted micro">36.5亿 · 炸板8次·换手28.0%</span></span><span class="inline-stock"><b>国机通用</b><button type="button" class="code-btn" data-copy="600444">600444</button><span class="tnum up">+6.8%</span><span class="muted micro">3.4亿 · 炸板1次·换手14.3%</span></span></div></div>
       <div class="radar-reason">板块涨幅 -0.01%（共 7 只涨停），3连板高标 天地源（首封 09:25），以下为同概念未涨停且不重复的活跃跟进标的。</div>
+    </article>
+    <article class="radar-card radar-ctrl" data-rtype="tail_rush" data-ctrl="1">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-muted">对照反例</span>
+          <span class="muted micro">煤化工概念</span>
+          <span class="chip chip-ok">盘中实时</span>
+        </div>
+        <span class="muted micro tnum">行情 14:52</span>
+      </div>
+      <div class="radar-title">对照反例：中化装备（煤化工概念）尾盘冲高回落（距高 -3.5%）</div>
+      <div class="radar-leader">
+        <span class="muted micro">反例标的</span>
+        <b>中化装备</b>
+        <button type="button" class="code-btn" data-copy="600579">600579</button>
+        <span class="tnum up"><b>+6.1%</b></span>
+        
+      </div>
+      
+      <div class="radar-reason">最高 7.94 回落至 7.66（成交 3.42亿 · 换手 9.3%），留作对照样本。</div>
+    </article>
+    <article class="radar-card radar-ctrl" data-rtype="tail_rush" data-ctrl="1">
+      <div class="radar-top">
+        <div class="ticker-title">
+          <span class="chip chip-muted">对照反例</span>
+          <span class="muted micro">动力电池回收</span>
+          <span class="chip chip-ok">盘中实时</span>
+        </div>
+        <span class="muted micro tnum">行情 14:52</span>
+      </div>
+      <div class="radar-title">对照反例：国机通用（动力电池回收）尾盘冲高回落（距高 -5.4%）</div>
+      <div class="radar-leader">
+        <span class="muted micro">反例标的</span>
+        <b>国机通用</b>
+        <button type="button" class="code-btn" data-copy="600444">600444</button>
+        <span class="tnum up"><b>+4.0%</b></span>
+        
+      </div>
+      
+      <div class="radar-reason">最高 16.76 回落至 15.85（成交 4.61亿 · 换手 19.4%），留作对照样本。</div>
     </article></div>
         </div>
       </section>
@@ -703,7 +803,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="panel-head">
           <div class="panel-title"><span>盘中实时买卖信号流</span><span class="muted micro">每次新提醒自动更新</span></div>
           <div class="seg-group" id="liveSigSeg">
-            <button type="button" class="seg-btn active" onclick="filterLiveSig('all',this)">全部 (22)</button>
+            <button type="button" class="seg-btn active" onclick="filterLiveSig('all',this)">全部 (25)</button>
             <button type="button" class="seg-btn" onclick="filterLiveSig('acc',this)">仅看已触发</button>
           </div>
         </div>
@@ -711,7 +811,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
           <div class="table-wrap">
             <table>
               <thead><tr><th>触发时间</th><th>股票</th><th>概念 / 板块</th><th>方向</th><th>来源</th><th class="num">触发价</th><th>状态</th></tr></thead>
-              <tbody><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 14:33:07</td><td><span class="t-name">恒宝股份</span> <button type="button" class="code-btn" data-copy="002104">002104</button></td><td class="muted micro">电子身份证 · 国产操作系统</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>11.73</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 14:20:14</td><td><span class="t-name">603219</span> <button type="button" class="code-btn" data-copy="603219">603219</button></td><td class="muted micro">—</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>11.30</b></td><td><span class="muted micro">已过滤(未发提醒)</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 14:00:35</td><td><span class="t-name">301260</span> <button type="button" class="code-btn" data-copy="301260">301260</button></td><td class="muted micro">—</td><td><span class="fw-600 up">买点</span></td><td class="micro">缠论信号</td><td class="num tnum"><b>9.31</b></td><td><span class="muted micro">已过滤(未发提醒)</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 13:58:54</td><td><span class="t-name">电科网安</span> <button type="button" class="code-btn" data-copy="002268">002268</button></td><td class="muted micro">财税改革 · 交换机</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>31.35</b></td><td><span class="muted micro">已过滤(未发提醒)</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 13:42:07</td><td><span class="t-name">格尔软件</span> <button type="button" class="code-btn" data-copy="603232">603232</button></td><td class="muted micro">军工信息化 · 量子计算</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>26.04</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 13:40:30</td><td><span class="t-name">天融信</span> <button type="button" class="code-btn" data-copy="002212">002212</button></td><td class="muted micro">财税改革 · 华为昇腾</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>10.35</b></td><td><span class="muted micro">已失效</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 13:30:18</td><td><span class="t-name">301260</span> <button type="button" class="code-btn" data-copy="301260">301260</button></td><td class="muted micro">—</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>9.49</b></td><td><span class="muted micro">盘中基线</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 13:07:05</td><td><span class="t-name">华勤技术</span> <button type="button" class="code-btn" data-copy="603296">603296</button></td><td class="muted micro">超节点 · 腾讯云概念</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>64.99</b></td><td><span class="muted micro">已过滤(未发提醒)</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 13:00:07</td><td><span class="t-name">内蒙一机</span> <button type="button" class="code-btn" data-copy="600967">600967</button></td><td class="muted micro">印巴冲突概念 · 减速器</td><td><span class="fw-600 up">A仓硬止损跌破</span></td><td class="micro">盘中策略</td><td class="num tnum"><b>10.89</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 11:03:07</td><td><span class="t-name">华勤技术</span> <button type="button" class="code-btn" data-copy="603296">603296</button></td><td class="muted micro">超节点 · 腾讯云概念</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>63.91</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 11:00:42</td><td><span class="t-name">日发精机</span> <button type="button" class="code-btn" data-copy="002520">002520</button></td><td class="muted micro">减速器 · 人形机器人</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">缠论信号</td><td class="num tnum"><b>8.77</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 11:00:41</td><td><span class="t-name">格尔软件</span> <button type="button" class="code-btn" data-copy="603232">603232</button></td><td class="muted micro">军工信息化 · 量子计算</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">缠论信号</td><td class="num tnum"><b>27.14</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 11:00:39</td><td><span class="t-name">石头科技</span> <button type="button" class="code-btn" data-copy="688169">688169</button></td><td class="muted micro">顺周期</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">缠论信号</td><td class="num tnum"><b>163.01</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 10:46:14</td><td><span class="t-name">四川长虹</span> <button type="button" class="code-btn" data-copy="600839">600839</button></td><td class="muted micro">军工信息化 · 华为欧拉</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>5.52</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 10:28:07</td><td><span class="t-name">英力特</span> <button type="button" class="code-btn" data-copy="000635">000635</button></td><td class="muted micro">电力改革 · PVC</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>6.39</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 10:25:07</td><td><span class="t-name">华勤技术</span> <button type="button" class="code-btn" data-copy="603296">603296</button></td><td class="muted micro">超节点 · 腾讯云概念</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>64.57</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 10:12:07</td><td><span class="t-name">内蒙一机</span> <button type="button" class="code-btn" data-copy="600967">600967</button></td><td class="muted micro">印巴冲突概念 · 减速器</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>10.98</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 10:04:08</td><td><span class="t-name">春光科技</span> <button type="button" class="code-btn" data-copy="603657">603657</button></td><td class="muted micro">—</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>21.47</b></td><td><span class="muted micro">状态:merged</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 10:04:07</td><td><span class="t-name">春光科技</span> <button type="button" class="code-btn" data-copy="603657">603657</button></td><td class="muted micro">—</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>21.47</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 09:53:08</td><td><span class="t-name">兆威机电</span> <button type="button" class="code-btn" data-copy="003021">003021</button></td><td class="muted micro">减速器 · 华为汽车</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>98.47</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 09:52:06</td><td><span class="t-name">中电鑫龙</span> <button type="button" class="code-btn" data-copy="002298">002298</button></td><td class="muted micro">军工信息化 · 华为算力</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>7.00</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 09:30:27</td><td><span class="t-name">兆威机电</span> <button type="button" class="code-btn" data-copy="003021">003021</button></td><td class="muted micro">减速器 · 华为汽车</td><td><span class="fw-600 up">A仓硬止损跌破</span></td><td class="micro">盘中策略</td><td class="num tnum"><b>99.66</b></td><td><span class="muted micro">未知</span></td></tr></tbody>
+              <tbody><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 14:33:07</td><td><span class="t-name">恒宝股份</span> <button type="button" class="code-btn" data-copy="002104">002104</button></td><td class="muted micro">电子身份证 · 国产操作系统</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>11.73</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 14:20:14</td><td><span class="t-name">603219</span> <button type="button" class="code-btn" data-copy="603219">603219</button></td><td class="muted micro">—</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>11.30</b></td><td><span class="muted micro">已过滤(未发提醒)</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 14:00:42</td><td><span class="t-name">金龙羽</span> <button type="button" class="code-btn" data-copy="002882">002882</button></td><td class="muted micro">电网设备 · 固态电池</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>21.67</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 14:00:35</td><td><span class="t-name">301260</span> <button type="button" class="code-btn" data-copy="301260">301260</button></td><td class="muted micro">—</td><td><span class="fw-600 up">买点</span></td><td class="micro">缠论信号</td><td class="num tnum"><b>9.31</b></td><td><span class="muted micro">已过滤(未发提醒)</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 13:58:54</td><td><span class="t-name">电科网安</span> <button type="button" class="code-btn" data-copy="002268">002268</button></td><td class="muted micro">财税改革 · 交换机</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>31.35</b></td><td><span class="muted micro">已过滤(未发提醒)</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 13:42:07</td><td><span class="t-name">格尔软件</span> <button type="button" class="code-btn" data-copy="603232">603232</button></td><td class="muted micro">军工信息化 · 量子计算</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>26.04</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 13:40:30</td><td><span class="t-name">天融信</span> <button type="button" class="code-btn" data-copy="002212">002212</button></td><td class="muted micro">财税改革 · 华为昇腾</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>10.35</b></td><td><span class="muted micro">已失效</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 13:30:18</td><td><span class="t-name">301260</span> <button type="button" class="code-btn" data-copy="301260">301260</button></td><td class="muted micro">—</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>9.49</b></td><td><span class="muted micro">盘中基线</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 13:07:05</td><td><span class="t-name">华勤技术</span> <button type="button" class="code-btn" data-copy="603296">603296</button></td><td class="muted micro">超节点 · 腾讯云概念</td><td><span class="fw-600 up">买点</span></td><td class="micro">Pivot 突破</td><td class="num tnum"><b>64.99</b></td><td><span class="muted micro">已过滤(未发提醒)</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 13:00:07</td><td><span class="t-name">内蒙一机</span> <button type="button" class="code-btn" data-copy="600967">600967</button></td><td class="muted micro">印巴冲突概念 · 减速器</td><td><span class="fw-600 up">A仓硬止损跌破</span></td><td class="micro">盘中策略</td><td class="num tnum"><b>10.89</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 11:03:07</td><td><span class="t-name">华勤技术</span> <button type="button" class="code-btn" data-copy="603296">603296</button></td><td class="muted micro">超节点 · 腾讯云概念</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>63.91</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 11:00:42</td><td><span class="t-name">日发精机</span> <button type="button" class="code-btn" data-copy="002520">002520</button></td><td class="muted micro">减速器 · 人形机器人</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">缠论信号</td><td class="num tnum"><b>8.77</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 11:00:41</td><td><span class="t-name">格尔软件</span> <button type="button" class="code-btn" data-copy="603232">603232</button></td><td class="muted micro">军工信息化 · 量子计算</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">缠论信号</td><td class="num tnum"><b>27.14</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 11:00:39</td><td><span class="t-name">石头科技</span> <button type="button" class="code-btn" data-copy="688169">688169</button></td><td class="muted micro">顺周期</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">缠论信号</td><td class="num tnum"><b>163.01</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 10:46:14</td><td><span class="t-name">四川长虹</span> <button type="button" class="code-btn" data-copy="600839">600839</button></td><td class="muted micro">军工信息化 · 华为欧拉</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>5.52</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 10:46:08</td><td><span class="t-name">科创半导体ETF华夏</span> <button type="button" class="code-btn" data-copy="588170">588170</button></td><td class="muted micro">—</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>0.69</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 10:45:05</td><td><span class="t-name">科创半导体ETF华夏</span> <button type="button" class="code-btn" data-copy="588170">588170</button></td><td class="muted micro">—</td><td><span class="fw-600 up">A仓硬止损跌破</span></td><td class="micro">盘中策略</td><td class="num tnum"><b>0.69</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 10:28:07</td><td><span class="t-name">英力特</span> <button type="button" class="code-btn" data-copy="000635">000635</button></td><td class="muted micro">电力改革 · PVC</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>6.39</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 10:25:07</td><td><span class="t-name">华勤技术</span> <button type="button" class="code-btn" data-copy="603296">603296</button></td><td class="muted micro">超节点 · 腾讯云概念</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>64.57</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 10:12:07</td><td><span class="t-name">内蒙一机</span> <button type="button" class="code-btn" data-copy="600967">600967</button></td><td class="muted micro">印巴冲突概念 · 减速器</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>10.98</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 10:04:08</td><td><span class="t-name">春光科技</span> <button type="button" class="code-btn" data-copy="603657">603657</button></td><td class="muted micro">—</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>21.47</b></td><td><span class="muted micro">状态:merged</span></td></tr><tr class="live-sig-row" data-acc="1"><td class="tnum muted">2026-12-30 10:04:07</td><td><span class="t-name">春光科技</span> <button type="button" class="code-btn" data-copy="603657">603657</button></td><td class="muted micro">—</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>21.47</b></td><td><span class="muted micro">已触发</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 09:53:08</td><td><span class="t-name">兆威机电</span> <button type="button" class="code-btn" data-copy="003021">003021</button></td><td class="muted micro">减速器 · 华为汽车</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>98.47</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 09:52:06</td><td><span class="t-name">中电鑫龙</span> <button type="button" class="code-btn" data-copy="002298">002298</button></td><td class="muted micro">军工信息化 · 华为算力</td><td><span class="fw-600 dn">卖点</span></td><td class="micro">分时回踩</td><td class="num tnum"><b>7.00</b></td><td><span class="muted micro">未知</span></td></tr><tr class="live-sig-row" data-acc="0"><td class="tnum muted">2026-12-30 09:30:27</td><td><span class="t-name">兆威机电</span> <button type="button" class="code-btn" data-copy="003021">003021</button></td><td class="muted micro">减速器 · 华为汽车</td><td><span class="fw-600 up">A仓硬止损跌破</span></td><td class="micro">盘中策略</td><td class="num tnum"><b>99.66</b></td><td><span class="muted micro">未知</span></td></tr></tbody>
             </table>
           </div>
         </div>
@@ -906,13 +1006,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T14:51:13+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-30T14:53:34+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-30T14:51:13+08:00');
+    const ts = Date.parse('2026-12-30T14:53:34+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T14:51:13+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-30T14:53:34+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');

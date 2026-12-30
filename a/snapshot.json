@@ -1,11 +1,11 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T14:51:13+08:00",
+  "generated_at": "2026-12-30T14:53:34+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 14:46:23",
+    "at": "2026-12-30 14:51:24",
     "p0_count": 3,
     "other_count": 22
   },
@@ -208,6 +208,42 @@
     },
     "mainline_scoops": [
       {
+        "code": "SZ.000066",
+        "name": "中国长城",
+        "sector": "钠离子电池",
+        "concepts": [
+          "钠离子电池",
+          "CPU概念",
+          "算力一体机"
+        ],
+        "legs": [
+          "主线中军回踩"
+        ],
+        "score": 91.7,
+        "asof_verified": false,
+        "shadow_only_reason": "日线截至 2026-12-21（未对齐最新交易日 2026-12-29）",
+        "evidences": [
+          "政策/新闻催化(锂电与新能源链)：天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计2",
+          "钠离子电池中军 · 近20日+27.4% · 贴近MA10(13.55)",
+          "成交85.5亿 · 次日触发守12.94(含T+1跳空风险) · 弱市观察控仓"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-21",
+        "close_px": 13.77,
+        "defense_px": 12.94,
+        "target_px": null,
+        "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": 0.0,
+        "swing_status": "回踩买区",
+        "defense_note": "次日触发守 MA10 下沿 12.94",
+        "policy_tag": "锂电与新能源链",
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-21)",
+        "vol_note": "本地日线仅截至 2026-12-21（未同步至 2026-12-29）"
+      },
+      {
         "code": "SH.600444",
         "name": "国机通用",
         "sector": "动力电池回收",
@@ -217,13 +253,13 @@
         "legs": [
           "龙头带后排"
         ],
-        "score": 75.3,
+        "score": 73.6,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
           "政策/新闻催化(锂电与新能源链)：天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计2",
-          "龙头 中国海诚(日内首封前排) 封板带动 · 未封板 +5.64%",
-          "成交 4.5 亿 · 拒绝追高尾巴 · 弱市观察控仓"
+          "龙头 中国海诚(日内首封前排) 封板带动 · 未封板 +4.79%",
+          "成交 4.6 亿 · 拒绝追高尾巴 · 弱市观察控仓"
         ],
         "horizon_code": "short",
         "horizon_label": "短线 · 1–3天",
@@ -233,13 +269,13 @@
         "target_px": null,
         "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": 0.0,
+        "activity_mult": null,
         "swing_status": null,
         "defense_note": "看次日龙头溢价与承接",
         "policy_tag": "锂电与新能源链",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-17)",
-        "vol_note": "本地日线仅截至 2026-12-17（未同步至 2026-12-29）"
+        "vol_state": null,
+        "vol_label": null,
+        "vol_note": null
       }
     ],
     "low_breakouts": [
@@ -274,6 +310,42 @@
         "activity_mult": 0.0,
         "swing_status": "近2日缓存(2026-12-28)",
         "defense_note": "硬止损 14.66(-8%) · 浮盈≥8%回撤5%移动止盈",
+        "policy_tag": "电车与消费补贴",
+        "vol_state": "stale",
+        "vol_label": "量能缓存未对齐(2026-12-28)",
+        "vol_note": "本地日线仅截至 2026-12-28（未同步至 2026-12-29）"
+      },
+      {
+        "code": "SZ.002882",
+        "name": "金龙羽",
+        "sector": "电网设备",
+        "concepts": [
+          "电网设备",
+          "固态电池",
+          "机器人电池"
+        ],
+        "legs": [
+          "低位放量突破"
+        ],
+        "score": 86.8,
+        "asof_verified": false,
+        "shadow_only_reason": "日线缓存截至 2026-12-28（未同步至 2026-12-29）",
+        "evidences": [
+          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
+          "缓存截至 2026-12-28(非最新交易日 2026-12-29) · 60日低位 37% · 放量 3.6x 破20日高(21.02) · +2.0%(未涨停)",
+          "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈 · 弱市观察控仓 / 电风扇禁追高"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 21.45,
+        "defense_px": 19.73,
+        "target_px": null,
+        "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": 0.0,
+        "swing_status": "近2日缓存(2026-12-28)",
+        "defense_note": "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "电车与消费补贴",
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-28)",
@@ -837,6 +909,15 @@
         "lane": "低位放量突破·政策催化"
       },
       {
+        "code": "SZ.000066",
+        "name": "中国长城",
+        "concepts": [
+          "CPU概念",
+          "算力一体机"
+        ],
+        "lane": "主线中军回踩·政策催化"
+      },
+      {
         "code": "SZ.000635",
         "name": "英力特",
         "concepts": [
@@ -844,6 +925,15 @@
           "PVC"
         ],
         "lane": "腿2·缠论/低位"
+      },
+      {
+        "code": "SZ.002882",
+        "name": "金龙羽",
+        "concepts": [
+          "电网设备",
+          "固态电池"
+        ],
+        "lane": "低位放量突破·政策催化"
       }
     ]
   },
@@ -903,6 +993,21 @@
       "level": 11.3,
       "raw_status": "filtered",
       "display_state": "已过滤(未发提醒)"
+    },
+    {
+      "stamp": "2026-12-30T14:00:42+08:00",
+      "code": "SZ.002882",
+      "name": "金龙羽",
+      "concepts": [
+        "电网设备",
+        "固态电池"
+      ],
+      "side": "卖点",
+      "source": "Pivot 突破",
+      "price": 21.67,
+      "level": 21.72,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
     },
     {
       "stamp": "2026-12-30T14:00:35.842791+08:00",
@@ -1078,6 +1183,30 @@
       "display_state": "未知"
     },
     {
+      "stamp": "2026-12-30T10:46:08.854697+08:00",
+      "code": "SH.588170",
+      "name": "科创半导体ETF华夏",
+      "concepts": [],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 0.686,
+      "level": 0.688,
+      "raw_status": "unknown",
+      "display_state": "未知"
+    },
+    {
+      "stamp": "2026-12-30T10:45:05+08:00",
+      "code": "SH.588170",
+      "name": "科创半导体ETF华夏",
+      "concepts": [],
+      "side": "A仓硬止损跌破",
+      "source": "盘中策略",
+      "price": 0.688,
+      "level": 0.688,
+      "raw_status": "unknown",
+      "display_state": "未知"
+    },
+    {
       "stamp": "2026-12-30T10:28:07.752719+08:00",
       "code": "SZ.000635",
       "name": "英力特",
@@ -1196,7 +1325,7 @@
     "status": "ok",
     "trade_date": "2026-12-30",
     "source_db": "quant_intraday",
-    "updated_at": "2026-12-30T14:42:04+08:00",
+    "updated_at": "2026-12-30T14:50:13+08:00",
     "max_board_height": 3,
     "total_limit_up": 12,
     "themes": [
@@ -1211,7 +1340,7 @@
             "code": "SH.603906",
             "name": "龙蟠科技",
             "pct": 10.0,
-            "amount_yi": 18.77,
+            "amount_yi": 18.83,
             "boards": 1,
             "seal_time": "11:11",
             "role_tag": "日内首封前排",
@@ -1221,7 +1350,7 @@
             "code": "SZ.002805",
             "name": "丰元股份",
             "pct": 9.98,
-            "amount_yi": 3.2,
+            "amount_yi": 3.23,
             "boards": 1,
             "seal_time": "11:15",
             "role_tag": "日内首封前排",
@@ -1233,7 +1362,7 @@
             "code": "SH.603026",
             "name": "石大胜华",
             "pct": 10.01,
-            "amount_yi": 10.04,
+            "amount_yi": 10.05,
             "boards": null,
             "seal_time": "",
             "role_tag": "大成交涨停中军",
@@ -1291,7 +1420,7 @@
       {
         "sector": "动力电池回收",
         "aliases": [],
-        "pct_chg": 3.08,
+        "pct_chg": 3.09,
         "limit_up_count": 2,
         "constituent_count": 90,
         "dragons": [
@@ -1309,7 +1438,7 @@
             "code": "SH.603906",
             "name": "龙蟠科技",
             "pct": 10.0,
-            "amount_yi": 18.77,
+            "amount_yi": 18.83,
             "boards": 1,
             "seal_time": "11:11",
             "role_tag": "日内首封前排",
@@ -1332,11 +1461,11 @@
           {
             "code": "SH.600444",
             "name": "国机通用",
-            "pct": 5.64,
-            "amount_yi": 4.53,
+            "pct": 4.79,
+            "amount_yi": 4.59,
             "boards": null,
             "seal_time": "",
-            "role_tag": "炸板1次·换手19.1%",
+            "role_tag": "炸板1次·换手19.3%",
             "live_quote": true
           },
           {
@@ -1387,9 +1516,74 @@
         ]
       },
       {
-        "sector": "钠离子电池",
+        "sector": "钼概念",
         "aliases": [],
         "pct_chg": 2.97,
+        "limit_up_count": 2,
+        "constituent_count": 26,
+        "dragons": [
+          {
+            "code": "SZ.001257",
+            "name": "盛龙股份",
+            "pct": 9.99,
+            "amount_yi": 4.45,
+            "boards": 1,
+            "seal_time": "13:10",
+            "role_tag": "日内首封前排",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.000688",
+            "name": "国城矿业",
+            "pct": 9.99,
+            "amount_yi": 6.96,
+            "boards": 1,
+            "seal_time": "13:26",
+            "role_tag": "日内首封前排",
+            "live_quote": true
+          }
+        ],
+        "cores": [
+          {
+            "code": "SZ.002149",
+            "name": "西部材料",
+            "pct": null,
+            "amount_yi": 11.9,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.000993",
+            "name": "闽东电力",
+            "pct": null,
+            "amount_yi": 10.9,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          }
+        ],
+        "followers": [
+          {
+            "code": "SH.603399",
+            "name": "永杉锂业",
+            "pct": null,
+            "amount_yi": 5.2,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          }
+        ],
+        "other_limit_ups": [],
+        "policy_catalysts": []
+      },
+      {
+        "sector": "钠离子电池",
+        "aliases": [],
+        "pct_chg": 2.96,
         "limit_up_count": 5,
         "constituent_count": 135,
         "dragons": [
@@ -1397,7 +1591,7 @@
             "code": "SH.603876",
             "name": "鼎胜新材",
             "pct": 10.04,
-            "amount_yi": 5.5,
+            "amount_yi": 5.51,
             "boards": 1,
             "seal_time": "09:36",
             "role_tag": "日内首封前排",
@@ -1407,7 +1601,7 @@
             "code": "SZ.301292",
             "name": "海科新源",
             "pct": 19.99,
-            "amount_yi": 11.25,
+            "amount_yi": 11.27,
             "boards": 1,
             "seal_time": "10:26",
             "role_tag": "20cm领封",
@@ -1416,10 +1610,20 @@
         ],
         "cores": [
           {
+            "code": "SZ.000066",
+            "name": "中国长城",
+            "pct": null,
+            "amount_yi": 85.5,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          },
+          {
             "code": "SZ.002812",
             "name": "恩捷股份",
             "pct": 10.01,
-            "amount_yi": 14.83,
+            "amount_yi": 14.96,
             "boards": null,
             "seal_time": "",
             "role_tag": "大成交涨停中军",
@@ -1506,74 +1710,9 @@
         ]
       },
       {
-        "sector": "钼概念",
-        "aliases": [],
-        "pct_chg": 2.95,
-        "limit_up_count": 2,
-        "constituent_count": 26,
-        "dragons": [
-          {
-            "code": "SZ.001257",
-            "name": "盛龙股份",
-            "pct": 9.99,
-            "amount_yi": 4.37,
-            "boards": 1,
-            "seal_time": "13:10",
-            "role_tag": "日内首封前排",
-            "live_quote": true
-          },
-          {
-            "code": "SZ.000688",
-            "name": "国城矿业",
-            "pct": 9.99,
-            "amount_yi": 6.9,
-            "boards": 1,
-            "seal_time": "13:26",
-            "role_tag": "日内首封前排",
-            "live_quote": true
-          }
-        ],
-        "cores": [
-          {
-            "code": "SZ.002149",
-            "name": "西部材料",
-            "pct": null,
-            "amount_yi": 11.9,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          },
-          {
-            "code": "SZ.000993",
-            "name": "闽东电力",
-            "pct": null,
-            "amount_yi": 10.9,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          }
-        ],
-        "followers": [
-          {
-            "code": "SH.603399",
-            "name": "永杉锂业",
-            "pct": null,
-            "amount_yi": 5.2,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          }
-        ],
-        "other_limit_ups": [],
-        "policy_catalysts": []
-      },
-      {
         "sector": "陕西国企改革",
         "aliases": [],
-        "pct_chg": 2.19,
+        "pct_chg": 2.15,
         "limit_up_count": 1,
         "constituent_count": 32,
         "dragons": [
@@ -1631,7 +1770,7 @@
           "反内卷",
           "智能汽车"
         ],
-        "pct_chg": 4.12,
+        "pct_chg": 4.14,
         "limit_up_count": 1,
         "constituent_count": 14,
         "dragons": [
@@ -1639,7 +1778,7 @@
             "code": "SZ.002812",
             "name": "恩捷股份",
             "pct": 10.01,
-            "amount_yi": 14.83,
+            "amount_yi": 14.96,
             "boards": 1,
             "seal_time": "13:19",
             "role_tag": "日内首封前排",
@@ -1731,7 +1870,7 @@
         "aliases": [
           "汽车整车概念"
         ],
-        "pct_chg": 3.05,
+        "pct_chg": 3.06,
         "limit_up_count": 1,
         "constituent_count": 41,
         "dragons": [
@@ -1829,7 +1968,7 @@
       {
         "sector": "盐湖提锂",
         "aliases": [],
-        "pct_chg": 2.36,
+        "pct_chg": 2.35,
         "limit_up_count": 1,
         "constituent_count": 49,
         "dragons": [
@@ -1886,6 +2025,57 @@
     "status": "ok",
     "day": "2026-12-30",
     "events": [
+      {
+        "day": "2026-12-30",
+        "mode": "live",
+        "display_mode": "live_now",
+        "alert_type": "tail_rush",
+        "title": "尾盘抢筹：中国石化（煤化工概念）贴高走强 +2.92%",
+        "sector": "煤化工概念",
+        "leader_code": "SH.600028",
+        "leader_name": "中国石化",
+        "leader_pct": 2.92,
+        "followers": [],
+        "reason": "现价 6.00 紧贴高点 6.01(距高-0.17%) · 成交 13.27亿 · 量比 1.53x · 换手 0.2% · 次日触发止损 5.70(含T+1跳空风险)",
+        "is_control": false,
+        "rule_version": "futu-tail-v1",
+        "source_asof": "2026-12-30T14:52:08+08:00",
+        "first_seen_at": "2026-12-30T14:52:08+08:00"
+      },
+      {
+        "day": "2026-12-30",
+        "mode": "live",
+        "display_mode": "live_now",
+        "alert_type": "tail_rush",
+        "title": "尾盘抢筹：万华化学（煤化工概念）贴高走强 +2.73%",
+        "sector": "煤化工概念",
+        "leader_code": "SH.600309",
+        "leader_name": "万华化学",
+        "leader_pct": 2.73,
+        "followers": [],
+        "reason": "现价 69.23 紧贴高点 69.30(距高-0.10%) · 成交 18.17亿 · 量比 1.59x · 换手 0.8% · 次日触发止损 65.77(含T+1跳空风险)",
+        "is_control": false,
+        "rule_version": "futu-tail-v1",
+        "source_asof": "2026-12-30T14:52:08+08:00",
+        "first_seen_at": "2026-12-30T14:52:08+08:00"
+      },
+      {
+        "day": "2026-12-30",
+        "mode": "live",
+        "display_mode": "live_now",
+        "alert_type": "tail_rush",
+        "title": "尾盘抢筹：中煤能源（煤化工概念）贴高走强 +4.76%",
+        "sector": "煤化工概念",
+        "leader_code": "SH.601898",
+        "leader_name": "中煤能源",
+        "leader_pct": 4.76,
+        "followers": [],
+        "reason": "现价 14.74 紧贴高点 14.80(距高-0.41%) · 成交 5.09亿 · 量比 1.80x · 换手 0.4% · 14:30起涨 14.72(+0.14%) · 尾盘量 1.45x · 次日触发止损 14.00(含T+1跳空风险)",
+        "is_control": false,
+        "rule_version": "futu-tail-v1",
+        "source_asof": "2026-12-30T14:52:08+08:00",
+        "first_seen_at": "2026-12-30T14:52:08+08:00"
+      },
       {
         "day": "2026-12-30",
         "mode": "live",
@@ -1953,7 +2143,42 @@
         "first_seen_at": "2026-12-30T10:17:44+08:00"
       }
     ],
-    "controls": []
+    "controls": [
+      {
+        "day": "2026-12-30",
+        "mode": "live",
+        "display_mode": "live_now",
+        "alert_type": "tail_rush",
+        "title": "对照反例：中化装备（煤化工概念）尾盘冲高回落（距高 -3.5%）",
+        "sector": "煤化工概念",
+        "leader_code": "SH.600579",
+        "leader_name": "中化装备",
+        "leader_pct": 6.09,
+        "followers": [],
+        "reason": "最高 7.94 回落至 7.66（成交 3.42亿 · 换手 9.3%），留作对照样本。",
+        "is_control": true,
+        "rule_version": "futu-tail-v1",
+        "source_asof": "2026-12-30T14:52:08+08:00",
+        "first_seen_at": "2026-12-30T14:52:08+08:00"
+      },
+      {
+        "day": "2026-12-30",
+        "mode": "live",
+        "display_mode": "live_now",
+        "alert_type": "tail_rush",
+        "title": "对照反例：国机通用（动力电池回收）尾盘冲高回落（距高 -5.4%）",
+        "sector": "动力电池回收",
+        "leader_code": "SH.600444",
+        "leader_name": "国机通用",
+        "leader_pct": 4.0,
+        "followers": [],
+        "reason": "最高 16.76 回落至 15.85（成交 4.61亿 · 换手 19.4%），留作对照样本。",
+        "is_control": true,
+        "rule_version": "futu-tail-v1",
+        "source_asof": "2026-12-30T14:52:08+08:00",
+        "first_seen_at": "2026-12-30T14:52:08+08:00"
+      }
+    ]
   },
   "policy_catalysts": {
     "published": "2026-12-30T14:34:38+08:00",
@@ -1977,9 +2202,14 @@
             "bucket": "低位突破"
           },
           {
-            "code": "SH.603960",
-            "name": "克来机电",
-            "bucket": "缠论量价"
+            "code": "SZ.002882",
+            "name": "金龙羽",
+            "bucket": "低位突破"
+          },
+          {
+            "code": "SZ.002805",
+            "name": "丰元股份",
+            "bucket": "主线龙头"
           }
         ]
       },
@@ -2001,9 +2231,14 @@
             "bucket": "低位突破"
           },
           {
-            "code": "SH.603960",
-            "name": "克来机电",
-            "bucket": "缠论量价"
+            "code": "SZ.002882",
+            "name": "金龙羽",
+            "bucket": "低位突破"
+          },
+          {
+            "code": "SZ.002805",
+            "name": "丰元股份",
+            "bucket": "主线龙头"
           }
         ]
       },
@@ -2025,9 +2260,14 @@
             "bucket": "低位突破"
           },
           {
-            "code": "SH.603960",
-            "name": "克来机电",
-            "bucket": "缠论量价"
+            "code": "SZ.002882",
+            "name": "金龙羽",
+            "bucket": "低位突破"
+          },
+          {
+            "code": "SZ.002805",
+            "name": "丰元股份",
+            "bucket": "主线龙头"
           }
         ]
       },
@@ -2044,6 +2284,11 @@
         ],
         "matched_stocks": [
           {
+            "code": "SZ.000066",
+            "name": "中国长城",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SH.600444",
             "name": "国机通用",
             "bucket": "主线回踩"
@@ -2051,6 +2296,11 @@
           {
             "code": "SH.603906",
             "name": "龙蟠科技",
+            "bucket": "低位突破"
+          },
+          {
+            "code": "SZ.002882",
+            "name": "金龙羽",
             "bucket": "低位突破"
           }
         ]
@@ -2067,6 +2317,11 @@
           "机器人零部件"
         ],
         "matched_stocks": [
+          {
+            "code": "SZ.002882",
+            "name": "金龙羽",
+            "bucket": "低位突破"
+          },
           {
             "code": "SZ.002439",
             "name": "启明星辰",
@@ -2086,6 +2341,11 @@
           "通信设备"
         ],
         "matched_stocks": [
+          {
+            "code": "SZ.000066",
+            "name": "中国长城",
+            "bucket": "主线回踩"
+          },
           {
             "code": "SH.688807",
             "name": "优迅股份",
@@ -2115,6 +2375,11 @@
           "通信设备"
         ],
         "matched_stocks": [
+          {
+            "code": "SZ.000066",
+            "name": "中国长城",
+            "bucket": "主线回踩"
+          },
           {
             "code": "SH.688807",
             "name": "优迅股份",
@@ -2346,11 +2611,11 @@
       "trade_date": "2026-12-30",
       "state_code": "ROTATION_WARN",
       "state_label": "轮动预警",
-      "prev_zt_premium_pct": 8.45,
-      "break_rate_pct": 32.8,
+      "prev_zt_premium_pct": 8.51,
+      "break_rate_pct": 31.0,
       "max_board_height": 3,
       "max_board_broken": false,
-      "top_sector_premium_pct": 7.43,
+      "top_sector_premium_pct": 7.39,
       "promotion_rate_pct": 33.3,
       "max_exposure_pct": 35.0,
       "notes": "全市场炸板率偏高，谨慎接力"
@@ -2371,7 +2636,7 @@
         ],
         "close_px": 28.56,
         "pct_chg": 10.02,
-        "amount_yi": 4.09,
+        "amount_yi": 4.11,
         "turnover_pct": 8.2,
         "dim_sector": 6.0,
         "dim_volume": 30.0,
@@ -2397,7 +2662,7 @@
         ],
         "close_px": 8.07,
         "pct_chg": 9.95,
-        "amount_yi": 1.31,
+        "amount_yi": 1.32,
         "turnover_pct": 6.8,
         "dim_sector": 6.0,
         "dim_volume": 26.5,
@@ -2503,7 +2768,7 @@
         ],
         "close_px": 21.3,
         "pct_chg": 10.02,
-        "amount_yi": 56.97,
+        "amount_yi": 57.07,
         "turnover_pct": 37.4,
         "dim_sector": 6.0,
         "dim_volume": 5.0,
@@ -2531,10 +2796,10 @@
         ],
         "close_px": 7.6,
         "pct_chg": 9.99,
-        "amount_yi": 10.08,
-        "turnover_pct": 24.8,
+        "amount_yi": 10.17,
+        "turnover_pct": 25.0,
         "dim_sector": 6.0,
-        "dim_volume": 24.0,
+        "dim_volume": 19.5,
         "dim_hot": 10.5,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
@@ -2555,7 +2820,7 @@
         "concepts": [],
         "close_px": 1.85,
         "pct_chg": 10.12,
-        "amount_yi": 2.64,
+        "amount_yi": 2.68,
         "turnover_pct": 4.8,
         "dim_sector": 6.0,
         "dim_volume": 21.0,
@@ -2578,8 +2843,8 @@
         "concepts": [],
         "close_px": 2.6,
         "pct_chg": 10.17,
-        "amount_yi": 5.75,
-        "turnover_pct": 5.7,
+        "amount_yi": 5.84,
+        "turnover_pct": 5.8,
         "dim_sector": 6.0,
         "dim_volume": 28.5,
         "dim_hot": 3.5,
@@ -2604,7 +2869,7 @@
         ],
         "close_px": 2.87,
         "pct_chg": 9.96,
-        "amount_yi": 5.17,
+        "amount_yi": 5.2,
         "turnover_pct": 2.7,
         "dim_sector": 6.0,
         "dim_volume": 19.5,
@@ -2628,7 +2893,7 @@
         "concepts": [],
         "close_px": 9.08,
         "pct_chg": 19.95,
-        "amount_yi": 2.3,
+        "amount_yi": 2.31,
         "turnover_pct": 10.6,
         "dim_sector": 6.0,
         "dim_volume": 26.5,
@@ -2706,7 +2971,7 @@
         ],
         "close_px": 17.05,
         "pct_chg": 10.0,
-        "amount_yi": 18.77,
+        "amount_yi": 18.83,
         "turnover_pct": 17.9,
         "dim_sector": 28.0,
         "dim_volume": 30.0,
@@ -2733,7 +2998,7 @@
         ],
         "close_px": 43.29,
         "pct_chg": 10.01,
-        "amount_yi": 14.83,
+        "amount_yi": 14.96,
         "turnover_pct": 4.3,
         "dim_sector": 26.0,
         "dim_volume": 26.5,
@@ -2749,12 +3014,12 @@
     "sectors": [
       {
         "name": "刀片电池",
-        "pct_chg": 4.49,
+        "pct_chg": 4.53,
         "count": 12
       },
       {
         "name": "固液电池",
-        "pct_chg": 4.12,
+        "pct_chg": 4.14,
         "count": 14
       },
       {
@@ -2764,7 +3029,7 @@
       },
       {
         "name": "汽车拆解",
-        "pct_chg": 3.6,
+        "pct_chg": 3.61,
         "count": 22
       },
       {
@@ -2774,28 +3039,28 @@
       },
       {
         "name": "反内卷",
-        "pct_chg": 3.11,
+        "pct_chg": 3.14,
         "count": 62
       },
       {
         "name": "动力电池回收",
-        "pct_chg": 3.08,
+        "pct_chg": 3.09,
         "count": 90
       },
       {
         "name": "共享经济",
-        "pct_chg": 3.05,
+        "pct_chg": 3.06,
         "count": 41
       },
       {
-        "name": "航海装备概念",
-        "pct_chg": 2.97,
+        "name": "PTA",
+        "pct_chg": 2.99,
         "count": 10
       },
       {
-        "name": "钠离子电池",
+        "name": "钼概念",
         "pct_chg": 2.97,
-        "count": 135
+        "count": 26
       }
     ],
     "lhb": []
@@ -2807,15 +3072,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-30 14:49:00",
-      "updated": "2026-12-30T14:49:33+08:00",
+      "asof": "2026-12-30 14:51:00",
+      "updated": "2026-12-30T14:51:34+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 94820.21,
+      "sim_nav": 94727.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -5.18,
+      "sim_return_pct": -5.27,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -5179.79,
+      "sim_floating": -5272.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.4,
       "sim_curve": [
@@ -2846,7 +3111,7 @@
         },
         {
           "day": "2026-12-30",
-          "sim_nav": 94820.21,
+          "sim_nav": 94727.21,
           "sim_exposure_pct": 91.4
         }
       ],
@@ -2868,7 +3133,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -5179.79,
+          "sim_floating": -5272.79,
           "open_count": 5
         },
         {
@@ -2889,10 +3154,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 32.59,
-          "market_val": 16295.0,
-          "sim_pnl": -1232.51,
-          "sim_ret_pct": -7.03,
+          "mark_px": 32.64,
+          "market_val": 16320.0,
+          "sim_pnl": -1207.51,
+          "sim_ret_pct": -6.89,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2902,10 +3167,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 8.77,
-          "market_val": 18417.0,
-          "sim_pnl": -1363.76,
-          "sim_ret_pct": -6.89,
+          "mark_px": 8.74,
+          "market_val": 18354.0,
+          "sim_pnl": -1426.76,
+          "sim_ret_pct": -7.21,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2941,10 +3206,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 5500,
           "entry_px": 3.63,
-          "mark_px": 3.7,
-          "market_val": 20350.0,
-          "sim_pnl": 365.03,
-          "sim_ret_pct": 1.83,
+          "mark_px": 3.69,
+          "market_val": 20295.0,
+          "sim_pnl": 310.03,
+          "sim_ret_pct": 1.55,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         }
@@ -2964,8 +3229,8 @@
         },
         {
           "signal_at": "2026-12-30 14:00:44",
-          "code": "[已脱敏]",
-          "name": "[已脱敏]",
+          "code": "SZ.002882",
+          "name": "金龙羽",
           "side": "卖点",
           "source": "Pivot",
           "result": "无模拟持仓",
@@ -3287,8 +3552,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 14:51",
-      "updated": "2026-12-30T14:51:12+08:00",
+      "asof": "2026-12-30 14:53",
+      "updated": "2026-12-30T14:53:33+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
