@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T18:20:51+08:00",
+  "generated_at": "2026-12-30T18:22:04+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
@@ -201,11 +201,13 @@
     "pool_freshness": {
       "session_mode": "next_day",
       "target_trade_day": "2026-12-31",
+      "target_day_short": "31日",
       "expected_close_day": "2026-12-30",
+      "close_day_short": "30日",
       "headline": "31日操作参考 · 适用 2026-12-31（基于 12-30 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "18:20",
+      "updated_hm": "18:22",
       "next_update": "21:55 晚间公告终核",
       "strategies": {
         "scoop": {
@@ -237,6 +239,50 @@
       "label": "沪指 3583.57 < MA20 3610.25 · 弱市观察控仓"
     },
     "mainline_scoops": [
+      {
+        "code": "SH.600444",
+        "name": "国机通用",
+        "sector": "动力电池回收",
+        "concepts": [
+          "动力电池回收",
+          "盐湖提锂"
+        ],
+        "legs": [
+          "龙头带后排"
+        ],
+        "score": 73.6,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(锂电与新能源链)：天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计2",
+          "龙头 中国海诚(日内首封前排) 封板带动 · 未封板 +4.79%",
+          "成交 4.6 亿 · 拒绝追高尾巴 · 弱市观察控仓"
+        ],
+        "horizon_code": "short",
+        "horizon_label": "短线 · 1–3天",
+        "signal_time": "2026-12-30",
+        "close_px": null,
+        "defense_px": null,
+        "target_px": null,
+        "upside_pct": null,
+        "risk_pct": null,
+        "activity_mult": 5.68,
+        "swing_status": null,
+        "defense_note": "看次日龙头溢价与承接",
+        "policy_tag": "锂电与新能源链",
+        "vol_state": "probe",
+        "vol_label": "上涨放量·下跌缩量",
+        "vol_note": "近10日单日放量 5.7倍 · 涨时量是跌时 6.4倍",
+        "score_100": 78,
+        "grade": "A",
+        "score_breakdown": {
+          "vol": 30,
+          "struct": 20,
+          "mainline": 20,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
+      },
       {
         "code": "SZ.002139",
         "name": "拓邦股份",
@@ -271,42 +317,16 @@
         "policy_tag": "电车与消费补贴",
         "vol_state": "wash",
         "vol_label": "缩量洗盘·涨放跌缩",
-        "vol_note": "涨时量是跌时 1.3倍 · 回调缩量"
-      },
-      {
-        "code": "SH.600444",
-        "name": "国机通用",
-        "sector": "动力电池回收",
-        "concepts": [
-          "动力电池回收",
-          "盐湖提锂"
-        ],
-        "legs": [
-          "龙头带后排"
-        ],
-        "score": 73.6,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(锂电与新能源链)：天赐材料与宁德时代电解液采购：20261228披露2027至2029年预计2",
-          "龙头 中国海诚(日内首封前排) 封板带动 · 未封板 +4.79%",
-          "成交 4.6 亿 · 拒绝追高尾巴 · 弱市观察控仓"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": "2026-12-30",
-        "close_px": null,
-        "defense_px": null,
-        "target_px": null,
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": 5.68,
-        "swing_status": null,
-        "defense_note": "看次日龙头溢价与承接",
-        "policy_tag": "锂电与新能源链",
-        "vol_state": "probe",
-        "vol_label": "上涨放量·下跌缩量",
-        "vol_note": "近10日单日放量 5.7倍 · 涨时量是跌时 6.4倍"
+        "vol_note": "涨时量是跌时 1.3倍 · 回调缩量",
+        "score_100": 78,
+        "grade": "A",
+        "score_breakdown": {
+          "vol": 24,
+          "struct": 26,
+          "mainline": 20,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
       }
     ],
     "low_breakouts": [],
@@ -344,7 +364,16 @@
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "wash",
         "vol_label": "缩量洗盘·涨放跌缩",
-        "vol_note": "涨时量是跌时 1.6倍 · 回调缩量"
+        "vol_note": "涨时量是跌时 1.6倍 · 回调缩量",
+        "score_100": 71,
+        "grade": "B+",
+        "score_breakdown": {
+          "vol": 24,
+          "struct": 24,
+          "mainline": 15,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
       }
     ],
     "reserve_pool": [
@@ -382,7 +411,16 @@
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 1.18倍 · 涨/跌量比 1.29倍"
+        "vol_note": "近5日量 1.18倍 · 涨/跌量比 1.29倍",
+        "score_100": 67,
+        "grade": "B+",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 30,
+          "mainline": 15,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
       },
       {
         "code": "SZ.002436",
@@ -418,7 +456,58 @@
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.73倍 · 涨/跌量比 1.22倍"
+        "vol_note": "近5日量 0.73倍 · 涨/跌量比 1.22倍",
+        "score_100": 63,
+        "grade": "B",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 30,
+          "mainline": 15,
+          "risk": 4,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.002176",
+        "name": "江特电机",
+        "sector": "反内卷",
+        "concepts": [
+          "反内卷"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 60.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
+          "缠论day 笔盘背一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-29",
+        "close_px": 6.41,
+        "defense_px": 6.27,
+        "target_px": 7.09,
+        "upside_pct": 10.6,
+        "risk_pct": 2.2,
+        "activity_mult": 1.16,
+        "swing_status": "回踩买区",
+        "defense_note": "守 6.27 结构位",
+        "policy_tag": "电车与消费补贴",
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.84倍 · 涨/跌量比 0.73倍",
+        "score_100": 61,
+        "grade": "B",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 15,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
       },
       {
         "code": "SZ.300308",
@@ -453,40 +542,138 @@
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.68倍 · 涨/跌量比 0.82倍"
+        "vol_note": "近5日量 0.68倍 · 涨/跌量比 0.82倍",
+        "score_100": 61,
+        "grade": "B",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 15,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
       },
       {
-        "code": "SZ.002176",
-        "name": "江特电机",
-        "sector": "反内卷",
+        "code": "SZ.300260",
+        "name": "新莱应材",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 87.8,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔二买（已确认）",
+          "缠论30m 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 38.81,
+        "defense_px": 37.58,
+        "target_px": 49.44,
+        "upside_pct": 27.4,
+        "risk_pct": 3.2,
+        "activity_mult": 1.33,
+        "swing_status": "回踩买区",
+        "defense_note": "守 37.58 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.71倍 · 涨/跌量比 0.98倍",
+        "score_100": 57,
+        "grade": "B",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 30,
+          "mainline": 5,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SH.603678",
+        "name": "火炬电子",
+        "sector": "陶瓷基板",
         "concepts": [
-          "反内卷"
+          "陶瓷基板"
         ],
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 60.0,
+        "score": 58.4,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(电车与消费补贴)：2027年设备更新及消费品以旧换新：20261229公布2027年扫地擦窗机",
+          "缠论day 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 25.85,
+        "defense_px": 25.3,
+        "target_px": 32.98,
+        "upside_pct": 27.6,
+        "risk_pct": 2.1,
+        "activity_mult": 1.06,
+        "swing_status": "回踩买区",
+        "defense_note": "守 25.30 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.68倍 · 涨/跌量比 0.94倍",
+        "score_100": 51,
+        "grade": "B",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.002256",
+        "name": "兆新股份",
+        "sector": "盐湖提锂",
+        "concepts": [
+          "盐湖提锂"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 56.9,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
           "缠论day 笔盘背一买（已确认）"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-29",
-        "close_px": 6.41,
-        "defense_px": 6.27,
-        "target_px": 7.09,
-        "upside_pct": 10.6,
-        "risk_pct": 2.2,
-        "activity_mult": 1.16,
+        "signal_time": "2026-12-28",
+        "close_px": 2.06,
+        "defense_px": 1.99,
+        "target_px": 2.56,
+        "upside_pct": 24.3,
+        "risk_pct": 3.4,
+        "activity_mult": 3.14,
         "swing_status": "回踩买区",
-        "defense_note": "守 6.27 结构位",
-        "policy_tag": "电车与消费补贴",
+        "defense_note": "守 1.99 结构位",
+        "policy_tag": null,
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.84倍 · 涨/跌量比 0.73倍"
+        "vol_note": "近5日量 0.88倍 · 涨/跌量比 1.18倍",
+        "score_100": 51,
+        "grade": "B",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
       },
       {
         "code": "SH.688709",
@@ -521,102 +708,16 @@
         "policy_tag": "电车与消费补贴",
         "vol_state": "stale",
         "vol_label": "量能缓存未对齐(2026-12-23)",
-        "vol_note": "本地日线仅截至 2026-12-23（未同步至 2026-12-30）"
-      },
-      {
-        "code": "SZ.300260",
-        "name": "新莱应材",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 87.8,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔二买（已确认）",
-          "缠论30m 笔二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 38.81,
-        "defense_px": 37.58,
-        "target_px": 49.44,
-        "upside_pct": 27.4,
-        "risk_pct": 3.2,
-        "activity_mult": 1.33,
-        "swing_status": "回踩买区",
-        "defense_note": "守 37.58 结构位",
-        "policy_tag": null,
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.71倍 · 涨/跌量比 0.98倍"
-      },
-      {
-        "code": "SH.603678",
-        "name": "火炬电子",
-        "sector": "陶瓷基板",
-        "concepts": [
-          "陶瓷基板"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 58.4,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 25.85,
-        "defense_px": 25.3,
-        "target_px": 32.98,
-        "upside_pct": 27.6,
-        "risk_pct": 2.1,
-        "activity_mult": 1.06,
-        "swing_status": "回踩买区",
-        "defense_note": "守 25.30 结构位",
-        "policy_tag": null,
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.68倍 · 涨/跌量比 0.94倍"
-      },
-      {
-        "code": "SZ.002256",
-        "name": "兆新股份",
-        "sector": "盐湖提锂",
-        "concepts": [
-          "盐湖提锂"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 56.9,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔盘背一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 2.06,
-        "defense_px": 1.99,
-        "target_px": 2.56,
-        "upside_pct": 24.3,
-        "risk_pct": 3.4,
-        "activity_mult": 3.14,
-        "swing_status": "回踩买区",
-        "defense_note": "守 1.99 结构位",
-        "policy_tag": null,
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.88倍 · 涨/跌量比 1.18倍"
+        "vol_note": "本地日线仅截至 2026-12-23（未同步至 2026-12-30）",
+        "score_100": 50,
+        "grade": "B",
+        "score_breakdown": {
+          "vol": 8,
+          "struct": 24,
+          "mainline": 15,
+          "risk": 8,
+          "cap_note": "量能待核封顶64"
+        }
       }
     ],
     "shadow_asof_pending": []
@@ -3489,8 +3590,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 18:20",
-      "updated": "2026-12-30T18:20:51+08:00",
+      "asof": "2026-12-30 18:22",
+      "updated": "2026-12-30T18:22:03+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
