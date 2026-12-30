@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T00:33:52+08:00",
+  "generated_at": "2026-12-31T00:38:05+08:00",
   "trade_date": "2026-12-31",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 00:31:16",
+    "at": "2026-12-31 00:36:22",
     "p0_count": 9,
-    "other_count": 46
+    "other_count": 47
   },
   "market_temp": {
     "status": "ok",
@@ -207,7 +207,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "00:33",
+      "updated_hm": "00:38",
       "next_update": "09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1852,7 +1852,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-30T23:36:57+08:00",
+    "published": "2026-12-31T00:37:03+08:00",
     "count": 9,
     "items": [
       {
@@ -2104,8 +2104,17 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-30T23:36:57+08:00",
+    "global_news_published": "2026-12-31T00:37:03+08:00",
     "global_news": [
+      {
+        "topic": "俄乌假日停火与战俘交换",
+        "headline": "俄乌假日停火与战俘交换：北京时间12月30日23:02:32换俘快讯，首采23:04:39",
+        "detail": "双方各交换350人，原计划各700人尚未全部核实；23:25:05俄方称明年1月拟在阿联酋再谈，采集23:26:25",
+        "step": "20261230各换俘350人及俄方称一月拟再谈",
+        "time": "2026-12-30T23:02:32+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrsa0764105.d.html"
+      },
       {
         "topic": "特斯拉和SpaceX访问Claude受限传闻",
         "headline": "特斯拉和SpaceX访问Claude受限传闻：快讯未获当事方证实",
@@ -2204,15 +2213,6 @@
         "time": "2026-12-30T15:32:49+08:00",
         "major": true,
         "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833379649_1.pdf"
-      },
-      {
-        "topic": "Rigetti印度量子计算机验收线索",
-        "headline": "Rigetti印度量子计算机验收线索：本地所见报道 2026-12-29 21:00:00+08:00，采集 2026-12-29 21:10:12+08:00",
-        "detail": "回读29日21时公司原文，印度108量子比特系统已验收，预计四季度确认相关收入，全年约2000万美元指引不变；24小时查追加采购，7天核其他交付，30天看回款",
-        "step": "补核C-DAC验收及全年指引不变",
-        "time": "2026-12-29T21:00:00+08:00",
-        "major": false,
-        "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
       }
     ]
   },
@@ -3325,8 +3325,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 00:33",
-      "updated": "2026-12-31T00:33:51+08:00",
+      "asof": "2026-12-31 00:38",
+      "updated": "2026-12-31T00:38:04+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
