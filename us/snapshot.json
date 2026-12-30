@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-30T11:42:41+08:00",
-  "ny_time": "2026-12-29 22:42 ET",
+  "generated_at": "2026-12-30T11:50:15+08:00",
+  "ny_time": "2026-12-29 22:50 ET",
   "trade_date": "2026-12-29",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2235,12 +2235,13 @@
   ],
   "active_discovery": {
     "scanned_total": 217,
-    "matched_total": 26,
+    "matched_total": 22,
     "counts": {
       "ma21_pullback": 3,
-      "vcp_tight": 18,
+      "vcp_tight": 11,
       "pead_drift": 7,
       "mainline_breakout": 1,
+      "chan_2buy": 4,
       "resonance": 3
     },
     "backtest_ref": {
@@ -2251,45 +2252,54 @@
     },
     "picks": [
       {
-        "ticker": "CRTO",
-        "name": "CRTO",
+        "ticker": "UUP",
+        "name": "UUP",
         "is_etf": false,
         "in_jinmei": false,
         "sector_name": "美股核心池",
         "sector_etf": "SPY",
         "sector_tier": "watch",
-        "price": 26.54,
-        "change_pct": 0.04,
-        "ma21": 24.23,
-        "ma50": 19.77,
-        "rs20": 37.67,
-        "high20": 26.73,
-        "avg_v20": 2575895.0,
-        "ud_vol": 4.79,
-        "vol_ratio": 0.23,
-        "vol3_ratio": 0.22,
-        "turnover_m": 65.7,
-        "primary_strategy": "VCP缩量突破",
-        "primary_key": "vcp_tight",
+        "price": 29.92,
+        "change_pct": 0.47,
+        "ma21": 29.51,
+        "ma50": 28.96,
+        "dist_ma21": 1.4,
+        "rs20": 1.92,
+        "high20": 29.92,
+        "avg_v20": 2311155.0,
+        "ud_vol": 1.15,
+        "vol_ratio": 0.66,
+        "vol3_ratio": 0.64,
+        "chan_top_div": true,
+        "chan_tag": "缠论顶背驰预警",
+        "turnover_m": 67.7,
+        "primary_strategy": "回踩21日线低吸",
+        "primary_key": "ma21_pullback",
         "strategies": [
-          "VCP缩量突破",
-          "PEAD财报/催化漂移"
+          "回踩21日线低吸",
+          "缠论多头二买",
+          "VCP缩量突破"
         ],
         "strategy_keys": [
-          "vcp_tight",
-          "pead_drift"
+          "ma21_pullback",
+          "chan_2buy",
+          "vcp_tight"
         ],
         "resonance": true,
-        "status_tag": "地量蓄势·等1.5x放量",
-        "entry_px": 26.7,
-        "stop_px": 26.03,
-        "reason": "地量锁筹(近5日缩量0.51x · U/D 4.79x)，振幅收窄至1.0%，放量破26.70触发",
+        "status_tag": "缩量到买区",
+        "entry_px": 29.92,
+        "tp1_px": 31.72,
+        "tp2_px": 32.31,
+        "be_px": 30.01,
+        "stop_px": 27.74,
+        "reason": "量能极健康(U/D 1.15x · 近3日缩量至0.64x)，多头排列回踩MA21(29.51，偏离+1.4%)",
         "all_reasons": [
-          "[VCP缩量突破] 地量锁筹(近5日缩量0.51x · U/D 4.79x)，振幅收窄至1.0%，放量破26.70触发",
-          "[PEAD财报/催化漂移] 12-08放3.4倍天量大涨+8.7%(U/D 4.79x)，死守缺口低点22.27，上破26.73延续"
+          "[回踩21日线低吸] 量能极健康(U/D 1.15x · 近3日缩量至0.64x)，多头排列回踩MA21(29.51，偏离+1.4%)",
+          "[缠论多头二买] 回踩低点29.64高于前低28.28(二买不破低)，MACD柱转强且放量站回MA21(29.51)，U/D 1.15x",
+          "[VCP缩量突破] 地量锁筹(近5日0.71x · U/D 1.15x · 乖离+1.4% · 注意顶背驰)，振幅收窄0.9%，破29.81触发"
         ],
-        "note_tpl": "优·美股核心池 CRTO｜破26.7买",
-        "score": 149.8
+        "note_tpl": "优·美股核心池 UUP｜破29.92买",
+        "score": 144.6
       },
       {
         "ticker": "CAE",
@@ -2303,12 +2313,15 @@
         "change_pct": 0.48,
         "ma21": 29.17,
         "ma50": 27.72,
+        "dist_ma21": 1.5,
         "rs20": 4.56,
         "high20": 30.18,
         "avg_v20": 876144.0,
         "ud_vol": 1.45,
         "vol_ratio": 0.69,
         "vol3_ratio": 0.53,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
         "turnover_m": 25.1,
         "primary_strategy": "回踩21日线低吸",
         "primary_key": "ma21_pullback",
@@ -2323,397 +2336,17 @@
         "resonance": true,
         "status_tag": "缩量到买区",
         "entry_px": 29.6,
+        "tp1_px": 31.38,
+        "tp2_px": 31.97,
+        "be_px": 29.69,
         "stop_px": 27.42,
         "reason": "量能极健康(U/D 1.45x · 近3日缩量至0.53x)，多头排列回踩MA21(29.17，偏离+1.5%)",
         "all_reasons": [
           "[回踩21日线低吸] 量能极健康(U/D 1.45x · 近3日缩量至0.53x)，多头排列回踩MA21(29.17，偏离+1.5%)",
-          "[VCP缩量突破] 地量锁筹(近5日缩量0.85x · U/D 1.45x)，振幅收窄至5.3%，放量破30.04触发"
+          "[VCP缩量突破] 地量锁筹(近5日0.85x · U/D 1.45x · 乖离+1.5% · 无顶背驰)，振幅收窄5.3%，破30.04触发"
         ],
         "note_tpl": "优·美股核心池 CAE｜破29.6买",
-        "score": 139.5
-      },
-      {
-        "ticker": "UUP",
-        "name": "UUP",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "美股核心池",
-        "sector_etf": "SPY",
-        "sector_tier": "watch",
-        "price": 29.92,
-        "change_pct": 0.47,
-        "ma21": 29.51,
-        "ma50": 28.96,
-        "rs20": 1.92,
-        "high20": 29.92,
-        "avg_v20": 2311155.0,
-        "ud_vol": 1.15,
-        "vol_ratio": 0.66,
-        "vol3_ratio": 0.64,
-        "turnover_m": 67.7,
-        "primary_strategy": "回踩21日线低吸",
-        "primary_key": "ma21_pullback",
-        "strategies": [
-          "回踩21日线低吸",
-          "VCP缩量突破"
-        ],
-        "strategy_keys": [
-          "ma21_pullback",
-          "vcp_tight"
-        ],
-        "resonance": true,
-        "status_tag": "缩量到买区",
-        "entry_px": 29.92,
-        "stop_px": 27.74,
-        "reason": "量能极健康(U/D 1.15x · 近3日缩量至0.64x)，多头排列回踩MA21(29.51，偏离+1.4%)",
-        "all_reasons": [
-          "[回踩21日线低吸] 量能极健康(U/D 1.15x · 近3日缩量至0.64x)，多头排列回踩MA21(29.51，偏离+1.4%)",
-          "[VCP缩量突破] 地量锁筹(近5日缩量0.71x · U/D 1.15x)，振幅收窄至0.9%，放量破29.81触发"
-        ],
-        "note_tpl": "优·美股核心池 UUP｜破29.92买",
-        "score": 134.6
-      },
-      {
-        "ticker": "S",
-        "name": "SentinelOne",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "网络安全概念",
-        "sector_etf": "CIBR",
-        "sector_tier": "strong",
-        "price": 36.58,
-        "change_pct": 5.02,
-        "ma21": 31.15,
-        "ma50": 26.61,
-        "rs20": 43.86,
-        "high20": 35.07,
-        "avg_v20": 13836105.0,
-        "ud_vol": 3.52,
-        "vol_ratio": 0.54,
-        "vol3_ratio": 0.38,
-        "turnover_m": 436.9,
-        "primary_strategy": "PEAD财报/催化漂移",
-        "primary_key": "pead_drift",
-        "strategies": [
-          "PEAD财报/催化漂移"
-        ],
-        "strategy_keys": [
-          "pead_drift"
-        ],
-        "resonance": false,
-        "status_tag": "守天量缺口蓄势",
-        "entry_px": 35.07,
-        "stop_px": 28.36,
-        "reason": "12-04放3.7倍天量大涨+20.0%(U/D 3.52x)，死守缺口低点28.65，上破35.07延续",
-        "all_reasons": [
-          "[PEAD财报/催化漂移] 12-04放3.7倍天量大涨+20.0%(U/D 3.52x)，死守缺口低点28.65，上破35.07延续"
-        ],
-        "note_tpl": "优·网络安全概念 S｜破35.07买",
-        "score": 138.0
-      },
-      {
-        "ticker": "RPD",
-        "name": "Rapid7",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "网络安全概念",
-        "sector_etf": "CIBR",
-        "sector_tier": "strong",
-        "price": 22.76,
-        "change_pct": 5.71,
-        "ma21": 18.67,
-        "ma50": 16.59,
-        "rs20": 32.55,
-        "high20": 21.95,
-        "avg_v20": 2295095.0,
-        "ud_vol": 2.23,
-        "vol_ratio": 0.84,
-        "vol3_ratio": 0.89,
-        "turnover_m": 50.2,
-        "primary_strategy": "PEAD财报/催化漂移",
-        "primary_key": "pead_drift",
-        "strategies": [
-          "PEAD财报/催化漂移"
-        ],
-        "strategy_keys": [
-          "pead_drift"
-        ],
-        "resonance": false,
-        "status_tag": "守天量缺口蓄势",
-        "entry_px": 21.95,
-        "stop_px": 19.05,
-        "reason": "12-18放5.7倍天量大涨+7.4%(U/D 2.23x)，死守缺口低点19.24，上破21.95延续",
-        "all_reasons": [
-          "[PEAD财报/催化漂移] 12-18放5.7倍天量大涨+7.4%(U/D 2.23x)，死守缺口低点19.24，上破21.95延续"
-        ],
-        "note_tpl": "优·网络安全概念 RPD｜破21.95买",
-        "score": 134.3
-      },
-      {
-        "ticker": "ANET",
-        "name": "ANET",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "AI网络",
-        "sector_etf": "XLK",
-        "sector_tier": "strong",
-        "price": 232.72,
-        "change_pct": -0.84,
-        "ma21": 207.23,
-        "ma50": 191.44,
-        "rs20": 27.0,
-        "high20": 237.46,
-        "avg_v20": 7569188.0,
-        "ud_vol": 3.06,
-        "vol_ratio": 0.63,
-        "vol3_ratio": 0.61,
-        "turnover_m": 1520.0,
-        "primary_strategy": "VCP缩量突破",
-        "primary_key": "vcp_tight",
-        "strategies": [
-          "VCP缩量突破"
-        ],
-        "strategy_keys": [
-          "vcp_tight"
-        ],
-        "resonance": false,
-        "status_tag": "地量蓄势·等1.5x放量",
-        "entry_px": 236.23,
-        "stop_px": 217.78,
-        "reason": "地量锁筹(近5日缩量0.75x · U/D 3.06x)，振幅收窄至7.0%，放量破236.23触发",
-        "all_reasons": [
-          "[VCP缩量突破] 地量锁筹(近5日缩量0.75x · U/D 3.06x)，振幅收窄至7.0%，放量破236.23触发"
-        ],
-        "note_tpl": "优·AI网络 ANET｜破236.23买",
-        "score": 131.5
-      },
-      {
-        "ticker": "PANW",
-        "name": "Palo Alto Networks",
-        "is_etf": false,
-        "in_jinmei": true,
-        "sector_name": "网络安全概念",
-        "sector_etf": "CIBR",
-        "sector_tier": "strong",
-        "price": 507.71,
-        "change_pct": 1.52,
-        "ma21": 460.27,
-        "ma50": 395.67,
-        "rs20": 24.9,
-        "high20": 513.68,
-        "avg_v20": 8141110.0,
-        "ud_vol": 2.28,
-        "vol_ratio": 0.64,
-        "vol3_ratio": 0.48,
-        "turnover_m": 3595.3,
-        "primary_strategy": "VCP缩量突破",
-        "primary_key": "vcp_tight",
-        "strategies": [
-          "VCP缩量突破"
-        ],
-        "strategy_keys": [
-          "vcp_tight"
-        ],
-        "resonance": false,
-        "status_tag": "地量蓄势·等1.5x放量",
-        "entry_px": 506.91,
-        "stop_px": 472.1,
-        "reason": "地量锁筹(近5日缩量0.59x · U/D 2.28x)，振幅收窄至6.8%，放量破506.91触发",
-        "all_reasons": [
-          "[VCP缩量突破] 地量锁筹(近5日缩量0.59x · U/D 2.28x)，振幅收窄至6.8%，放量破506.91触发"
-        ],
-        "note_tpl": "优·网络安全概念 PANW｜破506.91买",
-        "score": 130.4
-      },
-      {
-        "ticker": "ATEN",
-        "name": "A10 Networks",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "网络安全概念",
-        "sector_etf": "CIBR",
-        "sector_tier": "strong",
-        "price": 47.29,
-        "change_pct": 2.14,
-        "ma21": 39.17,
-        "ma50": 32.18,
-        "rs20": 45.27,
-        "high20": 47.62,
-        "avg_v20": 2188550.0,
-        "ud_vol": 4.43,
-        "vol_ratio": 0.66,
-        "vol3_ratio": 0.53,
-        "turnover_m": 88.9,
-        "primary_strategy": "PEAD财报/催化漂移",
-        "primary_key": "pead_drift",
-        "strategies": [
-          "PEAD财报/催化漂移"
-        ],
-        "strategy_keys": [
-          "pead_drift"
-        ],
-        "resonance": false,
-        "status_tag": "守天量缺口蓄势",
-        "entry_px": 47.62,
-        "stop_px": 40.45,
-        "reason": "12-18放4.0倍天量大涨+9.1%(U/D 4.43x)，死守缺口低点40.86，上破47.62延续",
-        "all_reasons": [
-          "[PEAD财报/催化漂移] 12-18放4.0倍天量大涨+9.1%(U/D 4.43x)，死守缺口低点40.86，上破47.62延续"
-        ],
-        "note_tpl": "优·网络安全概念 ATEN｜破47.62买",
-        "score": 130.0
-      },
-      {
-        "ticker": "PLTR",
-        "name": "PLTR",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "AI应用",
-        "sector_etf": "IGV",
-        "sector_tier": "strong",
-        "price": 208.53,
-        "change_pct": 0.83,
-        "ma21": 189.69,
-        "ma50": 181.16,
-        "rs20": 23.06,
-        "high20": 210.97,
-        "avg_v20": 18980685.0,
-        "ud_vol": 1.78,
-        "vol_ratio": 0.59,
-        "vol3_ratio": 0.56,
-        "turnover_m": 3448.3,
-        "primary_strategy": "VCP缩量突破",
-        "primary_key": "vcp_tight",
-        "strategies": [
-          "VCP缩量突破"
-        ],
-        "strategy_keys": [
-          "vcp_tight"
-        ],
-        "resonance": false,
-        "status_tag": "地量蓄势·等1.5x放量",
-        "entry_px": 210.97,
-        "stop_px": 198.97,
-        "reason": "地量锁筹(近5日缩量0.84x · U/D 1.78x)，振幅收窄至4.3%，放量破210.97触发",
-        "all_reasons": [
-          "[VCP缩量突破] 地量锁筹(近5日缩量0.84x · U/D 1.78x)，振幅收窄至4.3%，放量破210.97触发"
-        ],
-        "note_tpl": "优·AI应用 PLTR｜破210.97买",
-        "score": 127.7
-      },
-      {
-        "ticker": "LDOS",
-        "name": "Leidos",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "网络安全概念",
-        "sector_etf": "CIBR",
-        "sector_tier": "strong",
-        "price": 139.73,
-        "change_pct": 0.89,
-        "ma21": 137.71,
-        "ma50": 134.77,
-        "rs20": 5.25,
-        "high20": 145.99,
-        "avg_v20": 1301425.0,
-        "ud_vol": 1.33,
-        "vol_ratio": 0.36,
-        "vol3_ratio": 0.4,
-        "turnover_m": 180.2,
-        "primary_strategy": "回踩21日线低吸",
-        "primary_key": "ma21_pullback",
-        "strategies": [
-          "回踩21日线低吸"
-        ],
-        "strategy_keys": [
-          "ma21_pullback"
-        ],
-        "resonance": false,
-        "status_tag": "缩量到买区",
-        "entry_px": 139.73,
-        "stop_px": 129.45,
-        "reason": "量能极健康(U/D 1.33x · 近3日缩量至0.4x)，多头排列回踩MA21(137.71，偏离+1.5%)",
-        "all_reasons": [
-          "[回踩21日线低吸] 量能极健康(U/D 1.33x · 近3日缩量至0.4x)，多头排列回踩MA21(137.71，偏离+1.5%)"
-        ],
-        "note_tpl": "优·网络安全概念 LDOS｜破139.73买",
-        "score": 125.4
-      },
-      {
-        "ticker": "APP",
-        "name": "APP",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "AI应用",
-        "sector_etf": "IGV",
-        "sector_tier": "strong",
-        "price": 493.94,
-        "change_pct": -1.03,
-        "ma21": 449.39,
-        "ma50": 380.2,
-        "rs20": 20.02,
-        "high20": 509.68,
-        "avg_v20": 5585956.0,
-        "ud_vol": 3.03,
-        "vol_ratio": 0.5,
-        "vol3_ratio": 0.43,
-        "turnover_m": 2390.2,
-        "primary_strategy": "PEAD财报/催化漂移",
-        "primary_key": "pead_drift",
-        "strategies": [
-          "PEAD财报/催化漂移"
-        ],
-        "strategy_keys": [
-          "pead_drift"
-        ],
-        "resonance": false,
-        "status_tag": "守天量缺口蓄势",
-        "entry_px": 509.68,
-        "stop_px": 442.69,
-        "reason": "12-18放2.6倍天量大涨+9.2%(U/D 3.03x)，死守缺口低点447.16，上破509.68延续",
-        "all_reasons": [
-          "[PEAD财报/催化漂移] 12-18放2.6倍天量大涨+9.2%(U/D 3.03x)，死守缺口低点447.16，上破509.68延续"
-        ],
-        "note_tpl": "优·AI应用 APP｜破509.68买",
-        "score": 120.0
-      },
-      {
-        "ticker": "SHOP",
-        "name": "SHOP",
-        "is_etf": false,
-        "in_jinmei": false,
-        "sector_name": "美股核心池",
-        "sector_etf": "SPY",
-        "sector_tier": "watch",
-        "price": 177.28,
-        "change_pct": 1.26,
-        "ma21": 159.82,
-        "ma50": 155.04,
-        "rs20": 28.75,
-        "high20": 184.5,
-        "avg_v20": 17523838.0,
-        "ud_vol": 2.24,
-        "vol_ratio": 0.29,
-        "vol3_ratio": 0.35,
-        "turnover_m": 2799.0,
-        "primary_strategy": "PEAD财报/催化漂移",
-        "primary_key": "pead_drift",
-        "strategies": [
-          "PEAD财报/催化漂移"
-        ],
-        "strategy_keys": [
-          "pead_drift"
-        ],
-        "resonance": false,
-        "status_tag": "守天量缺口蓄势",
-        "entry_px": 184.5,
-        "stop_px": 145.08,
-        "reason": "12-11放11.4倍天量大涨+10.3%(U/D 2.24x)，死守缺口低点146.55，上破184.50延续",
-        "all_reasons": [
-          "[PEAD财报/催化漂移] 12-11放11.4倍天量大涨+10.3%(U/D 2.24x)，死守缺口低点146.55，上破184.50延续"
-        ],
-        "note_tpl": "美股核心池 SHOP｜破184.5买",
-        "score": 112.4
+        "score": 144.5
       },
       {
         "ticker": "BRK.B",
@@ -2727,13 +2360,503 @@
         "change_pct": 0.29,
         "ma21": 574.35,
         "ma50": 568.98,
+        "dist_ma21": 2.9,
         "rs20": 2.14,
         "high20": 591.53,
         "avg_v20": 5244050.0,
         "ud_vol": 2.29,
         "vol_ratio": 0.43,
         "vol3_ratio": 0.43,
+        "chan_top_div": false,
+        "chan_tag": "缠论二买确认",
         "turnover_m": 2857.9,
+        "primary_strategy": "VCP缩量突破",
+        "primary_key": "vcp_tight",
+        "strategies": [
+          "VCP缩量突破",
+          "缠论多头二买"
+        ],
+        "strategy_keys": [
+          "vcp_tight",
+          "chan_2buy"
+        ],
+        "resonance": true,
+        "status_tag": "地量蓄势·等1.5x放量",
+        "entry_px": 591.53,
+        "tp1_px": 627.02,
+        "tp2_px": 638.85,
+        "be_px": 593.3,
+        "stop_px": 566.18,
+        "reason": "地量锁筹(近5日0.6x · U/D 2.29x · 乖离+2.9% · 无顶背驰)，振幅收窄2.8%，破591.53触发",
+        "all_reasons": [
+          "[VCP缩量突破] 地量锁筹(近5日0.6x · U/D 2.29x · 乖离+2.9% · 无顶背驰)，振幅收窄2.8%，破591.53触发",
+          "[缠论多头二买] 回踩低点580.60高于前低549.59(二买不破低)，MACD柱转强且放量站回MA21(574.35)，U/D 2.29x"
+        ],
+        "note_tpl": "优·美股核心池 BRK.B｜破591.53买",
+        "score": 139.1
+      },
+      {
+        "ticker": "S",
+        "name": "SentinelOne",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "网络安全概念",
+        "sector_etf": "CIBR",
+        "sector_tier": "strong",
+        "price": 36.58,
+        "change_pct": 5.02,
+        "ma21": 31.15,
+        "ma50": 26.61,
+        "dist_ma21": 17.4,
+        "rs20": 43.86,
+        "high20": 35.07,
+        "avg_v20": 13836105.0,
+        "ud_vol": 3.52,
+        "vol_ratio": 0.54,
+        "vol3_ratio": 0.38,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 436.9,
+        "primary_strategy": "PEAD财报/催化漂移",
+        "primary_key": "pead_drift",
+        "strategies": [
+          "PEAD财报/催化漂移"
+        ],
+        "strategy_keys": [
+          "pead_drift"
+        ],
+        "resonance": false,
+        "status_tag": "守天量缺口蓄势",
+        "entry_px": 35.07,
+        "tp1_px": 37.17,
+        "tp2_px": 37.88,
+        "be_px": 35.18,
+        "stop_px": 28.36,
+        "reason": "12-04放3.7倍天量大涨+20.0%(U/D 3.52x)，死守缺口低点28.65，上破35.07延续",
+        "all_reasons": [
+          "[PEAD财报/催化漂移] 12-04放3.7倍天量大涨+20.0%(U/D 3.52x)，死守缺口低点28.65，上破35.07延续"
+        ],
+        "note_tpl": "优·网络安全概念 S｜破35.07买",
+        "score": 143.0
+      },
+      {
+        "ticker": "RPD",
+        "name": "Rapid7",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "网络安全概念",
+        "sector_etf": "CIBR",
+        "sector_tier": "strong",
+        "price": 22.76,
+        "change_pct": 5.71,
+        "ma21": 18.67,
+        "ma50": 16.59,
+        "dist_ma21": 21.9,
+        "rs20": 32.55,
+        "high20": 21.95,
+        "avg_v20": 2295095.0,
+        "ud_vol": 2.23,
+        "vol_ratio": 0.84,
+        "vol3_ratio": 0.89,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 50.2,
+        "primary_strategy": "PEAD财报/催化漂移",
+        "primary_key": "pead_drift",
+        "strategies": [
+          "PEAD财报/催化漂移"
+        ],
+        "strategy_keys": [
+          "pead_drift"
+        ],
+        "resonance": false,
+        "status_tag": "守天量缺口蓄势",
+        "entry_px": 21.95,
+        "tp1_px": 23.27,
+        "tp2_px": 23.71,
+        "be_px": 22.02,
+        "stop_px": 19.05,
+        "reason": "12-18放5.7倍天量大涨+7.4%(U/D 2.23x)，死守缺口低点19.24，上破21.95延续",
+        "all_reasons": [
+          "[PEAD财报/催化漂移] 12-18放5.7倍天量大涨+7.4%(U/D 2.23x)，死守缺口低点19.24，上破21.95延续"
+        ],
+        "note_tpl": "优·网络安全概念 RPD｜破21.95买",
+        "score": 139.3
+      },
+      {
+        "ticker": "ATEN",
+        "name": "A10 Networks",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "网络安全概念",
+        "sector_etf": "CIBR",
+        "sector_tier": "strong",
+        "price": 47.29,
+        "change_pct": 2.14,
+        "ma21": 39.17,
+        "ma50": 32.18,
+        "dist_ma21": 20.7,
+        "rs20": 45.27,
+        "high20": 47.62,
+        "avg_v20": 2188550.0,
+        "ud_vol": 4.43,
+        "vol_ratio": 0.66,
+        "vol3_ratio": 0.53,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 88.9,
+        "primary_strategy": "PEAD财报/催化漂移",
+        "primary_key": "pead_drift",
+        "strategies": [
+          "PEAD财报/催化漂移"
+        ],
+        "strategy_keys": [
+          "pead_drift"
+        ],
+        "resonance": false,
+        "status_tag": "守天量缺口蓄势",
+        "entry_px": 47.62,
+        "tp1_px": 50.48,
+        "tp2_px": 51.43,
+        "be_px": 47.76,
+        "stop_px": 40.45,
+        "reason": "12-18放4.0倍天量大涨+9.1%(U/D 4.43x)，死守缺口低点40.86，上破47.62延续",
+        "all_reasons": [
+          "[PEAD财报/催化漂移] 12-18放4.0倍天量大涨+9.1%(U/D 4.43x)，死守缺口低点40.86，上破47.62延续"
+        ],
+        "note_tpl": "优·网络安全概念 ATEN｜破47.62买",
+        "score": 135.0
+      },
+      {
+        "ticker": "LDOS",
+        "name": "Leidos",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "网络安全概念",
+        "sector_etf": "CIBR",
+        "sector_tier": "strong",
+        "price": 139.73,
+        "change_pct": 0.89,
+        "ma21": 137.71,
+        "ma50": 134.77,
+        "dist_ma21": 1.5,
+        "rs20": 5.25,
+        "high20": 145.99,
+        "avg_v20": 1301425.0,
+        "ud_vol": 1.33,
+        "vol_ratio": 0.36,
+        "vol3_ratio": 0.4,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 180.2,
+        "primary_strategy": "回踩21日线低吸",
+        "primary_key": "ma21_pullback",
+        "strategies": [
+          "回踩21日线低吸"
+        ],
+        "strategy_keys": [
+          "ma21_pullback"
+        ],
+        "resonance": false,
+        "status_tag": "缩量到买区",
+        "entry_px": 139.73,
+        "tp1_px": 148.11,
+        "tp2_px": 150.91,
+        "be_px": 140.15,
+        "stop_px": 129.45,
+        "reason": "量能极健康(U/D 1.33x · 近3日缩量至0.4x)，多头排列回踩MA21(137.71，偏离+1.5%)",
+        "all_reasons": [
+          "[回踩21日线低吸] 量能极健康(U/D 1.33x · 近3日缩量至0.4x)，多头排列回踩MA21(137.71，偏离+1.5%)"
+        ],
+        "note_tpl": "优·网络安全概念 LDOS｜破139.73买",
+        "score": 130.4
+      },
+      {
+        "ticker": "TENB",
+        "name": "Tenable Holdings",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "网络安全概念",
+        "sector_etf": "CIBR",
+        "sector_tier": "strong",
+        "price": 59.51,
+        "change_pct": 2.67,
+        "ma21": 53.66,
+        "ma50": 48.06,
+        "dist_ma21": 10.9,
+        "rs20": 25.27,
+        "high20": 58.72,
+        "avg_v20": 3251690.0,
+        "ud_vol": 1.42,
+        "vol_ratio": 0.62,
+        "vol3_ratio": 0.45,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 195.1,
+        "primary_strategy": "PEAD财报/催化漂移",
+        "primary_key": "pead_drift",
+        "strategies": [
+          "PEAD财报/催化漂移"
+        ],
+        "strategy_keys": [
+          "pead_drift"
+        ],
+        "resonance": false,
+        "status_tag": "守天量缺口蓄势",
+        "entry_px": 58.72,
+        "tp1_px": 62.24,
+        "tp2_px": 63.42,
+        "be_px": 58.9,
+        "stop_px": 54.16,
+        "reason": "12-18放2.8倍天量大涨+7.8%(U/D 1.42x)，死守缺口低点54.71，上破58.72延续",
+        "all_reasons": [
+          "[PEAD财报/催化漂移] 12-18放2.8倍天量大涨+7.8%(U/D 1.42x)，死守缺口低点54.71，上破58.72延续"
+        ],
+        "note_tpl": "优·网络安全概念 TENB｜破58.72买",
+        "score": 129.5
+      },
+      {
+        "ticker": "APP",
+        "name": "APP",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "AI应用",
+        "sector_etf": "IGV",
+        "sector_tier": "strong",
+        "price": 493.94,
+        "change_pct": -1.03,
+        "ma21": 449.39,
+        "ma50": 380.2,
+        "dist_ma21": 9.9,
+        "rs20": 20.02,
+        "high20": 509.68,
+        "avg_v20": 5585956.0,
+        "ud_vol": 3.03,
+        "vol_ratio": 0.5,
+        "vol3_ratio": 0.43,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 2390.2,
+        "primary_strategy": "PEAD财报/催化漂移",
+        "primary_key": "pead_drift",
+        "strategies": [
+          "PEAD财报/催化漂移"
+        ],
+        "strategy_keys": [
+          "pead_drift"
+        ],
+        "resonance": false,
+        "status_tag": "守天量缺口蓄势",
+        "entry_px": 509.68,
+        "tp1_px": 540.26,
+        "tp2_px": 550.45,
+        "be_px": 511.21,
+        "stop_px": 442.69,
+        "reason": "12-18放2.6倍天量大涨+9.2%(U/D 3.03x)，死守缺口低点447.16，上破509.68延续",
+        "all_reasons": [
+          "[PEAD财报/催化漂移] 12-18放2.6倍天量大涨+9.2%(U/D 3.03x)，死守缺口低点447.16，上破509.68延续"
+        ],
+        "note_tpl": "优·AI应用 APP｜破509.68买",
+        "score": 125.0
+      },
+      {
+        "ticker": "APH",
+        "name": "安费诺",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "光通信",
+        "sector_etf": "XLK",
+        "sector_tier": "strong",
+        "price": 78.38,
+        "change_pct": -0.78,
+        "ma21": 77.38,
+        "ma50": 77.41,
+        "dist_ma21": 1.3,
+        "rs20": 3.53,
+        "high20": 84.91,
+        "avg_v20": 15069060.0,
+        "ud_vol": 1.96,
+        "vol_ratio": 0.46,
+        "vol3_ratio": 0.47,
+        "chan_top_div": false,
+        "chan_tag": "缠论二买确认",
+        "turnover_m": 1154.4,
+        "primary_strategy": "缠论多头二买",
+        "primary_key": "chan_2buy",
+        "strategies": [
+          "缠论多头二买"
+        ],
+        "strategy_keys": [
+          "chan_2buy"
+        ],
+        "resonance": false,
+        "status_tag": "二买站回MA21",
+        "entry_px": 78.38,
+        "tp1_px": 83.08,
+        "tp2_px": 84.65,
+        "be_px": 78.62,
+        "stop_px": 75.17,
+        "reason": "回踩低点76.31高于前低67.80(二买不破低)，MACD柱转强且放量站回MA21(77.38)，U/D 1.96x",
+        "all_reasons": [
+          "[缠论多头二买] 回踩低点76.31高于前低67.80(二买不破低)，MACD柱转强且放量站回MA21(77.38)，U/D 1.96x"
+        ],
+        "note_tpl": "优·光通信 APH｜破78.38买",
+        "score": 123.8
+      },
+      {
+        "ticker": "XLC",
+        "name": "通信与互联网",
+        "is_etf": true,
+        "in_jinmei": false,
+        "sector_name": "通信与互联网",
+        "sector_etf": "XLC",
+        "sector_tier": "strong",
+        "price": 116.02,
+        "change_pct": -0.84,
+        "ma21": 111.54,
+        "ma50": 107.92,
+        "dist_ma21": 4.0,
+        "rs20": 7.17,
+        "high20": 118.09,
+        "avg_v20": 6177725.0,
+        "ud_vol": 1.95,
+        "vol_ratio": 0.76,
+        "vol3_ratio": 0.67,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 699.9,
+        "primary_strategy": "主线不追高突破",
+        "primary_key": "mainline_breakout",
+        "strategies": [
+          "主线不追高突破"
+        ],
+        "strategy_keys": [
+          "mainline_breakout"
+        ],
+        "resonance": false,
+        "status_tag": "低乖离蓄势·等1.4x放量",
+        "entry_px": 118.09,
+        "tp1_px": 125.18,
+        "tp2_px": 127.54,
+        "be_px": 118.44,
+        "stop_px": 107.9,
+        "reason": "主线强板块(通信与互联网) + 距MA21仅+4.0% + 无顶背驰 + U/D 1.95x，破118.09触发",
+        "all_reasons": [
+          "[主线不追高突破] 主线强板块(通信与互联网) + 距MA21仅+4.0% + 无顶背驰 + U/D 1.95x，破118.09触发"
+        ],
+        "note_tpl": "优·通信与互联网 XLC｜破118.09买",
+        "score": 122.6
+      },
+      {
+        "ticker": "CRTO",
+        "name": "CRTO",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "美股核心池",
+        "sector_etf": "SPY",
+        "sector_tier": "watch",
+        "price": 26.54,
+        "change_pct": 0.04,
+        "ma21": 24.23,
+        "ma50": 19.77,
+        "dist_ma21": 9.5,
+        "rs20": 37.67,
+        "high20": 26.73,
+        "avg_v20": 2575895.0,
+        "ud_vol": 4.79,
+        "vol_ratio": 0.23,
+        "vol3_ratio": 0.22,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 65.7,
+        "primary_strategy": "PEAD财报/催化漂移",
+        "primary_key": "pead_drift",
+        "strategies": [
+          "PEAD财报/催化漂移"
+        ],
+        "strategy_keys": [
+          "pead_drift"
+        ],
+        "resonance": false,
+        "status_tag": "守天量缺口蓄势",
+        "entry_px": 26.73,
+        "tp1_px": 28.33,
+        "tp2_px": 28.87,
+        "be_px": 26.81,
+        "stop_px": 22.05,
+        "reason": "12-08放3.4倍天量大涨+8.7%(U/D 4.79x)，死守缺口低点22.27，上破26.73延续",
+        "all_reasons": [
+          "[PEAD财报/催化漂移] 12-08放3.4倍天量大涨+8.7%(U/D 4.79x)，死守缺口低点22.27，上破26.73延续"
+        ],
+        "note_tpl": "美股核心池 CRTO｜破26.73买",
+        "score": 121.8
+      },
+      {
+        "ticker": "XLE",
+        "name": "传统能源",
+        "is_etf": true,
+        "in_jinmei": false,
+        "sector_name": "传统能源",
+        "sector_etf": "XLE",
+        "sector_tier": "strong",
+        "price": 63.11,
+        "change_pct": 1.3,
+        "ma21": 60.92,
+        "ma50": 62.86,
+        "dist_ma21": 3.6,
+        "rs20": 1.33,
+        "high20": 63.81,
+        "avg_v20": 29444572.0,
+        "ud_vol": 1.64,
+        "vol_ratio": 1.01,
+        "vol3_ratio": 0.65,
+        "chan_top_div": false,
+        "chan_tag": "缠论二买确认",
+        "turnover_m": 1904.3,
+        "primary_strategy": "缠论多头二买",
+        "primary_key": "chan_2buy",
+        "strategies": [
+          "缠论多头二买"
+        ],
+        "strategy_keys": [
+          "chan_2buy"
+        ],
+        "resonance": false,
+        "status_tag": "二买站回MA21",
+        "entry_px": 63.11,
+        "tp1_px": 66.9,
+        "tp2_px": 68.16,
+        "be_px": 63.3,
+        "stop_px": 59.98,
+        "reason": "回踩低点60.89高于前低56.33(二买不破低)，MACD柱转强且放量站回MA21(60.92)，U/D 1.64x",
+        "all_reasons": [
+          "[缠论多头二买] 回踩低点60.89高于前低56.33(二买不破低)，MACD柱转强且放量站回MA21(60.92)，U/D 1.64x"
+        ],
+        "note_tpl": "优·传统能源 XLE｜破63.11买",
+        "score": 119.1
+      },
+      {
+        "ticker": "IBM",
+        "name": "IBM",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "美股核心池",
+        "sector_etf": "SPY",
+        "sector_tier": "watch",
+        "price": 284.51,
+        "change_pct": 0.97,
+        "ma21": 272.66,
+        "ma50": 255.94,
+        "dist_ma21": 4.3,
+        "rs20": 15.23,
+        "high20": 290.34,
+        "avg_v20": 7064368.0,
+        "ud_vol": 1.23,
+        "vol_ratio": 0.34,
+        "vol3_ratio": 0.3,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 1842.2,
         "primary_strategy": "VCP缩量突破",
         "primary_key": "vcp_tight",
         "strategies": [
@@ -2744,14 +2867,17 @@
         ],
         "resonance": false,
         "status_tag": "地量蓄势·等1.5x放量",
-        "entry_px": 591.53,
-        "stop_px": 566.18,
-        "reason": "地量锁筹(近5日缩量0.6x · U/D 2.29x)，振幅收窄至2.8%，放量破591.53触发",
+        "entry_px": 285.78,
+        "tp1_px": 302.93,
+        "tp2_px": 308.64,
+        "be_px": 286.64,
+        "stop_px": 274.35,
+        "reason": "地量锁筹(近5日0.49x · U/D 1.23x · 乖离+4.3% · 无顶背驰)，振幅收窄2.5%，破285.78触发",
         "all_reasons": [
-          "[VCP缩量突破] 地量锁筹(近5日缩量0.6x · U/D 2.29x)，振幅收窄至2.8%，放量破591.53触发"
+          "[VCP缩量突破] 地量锁筹(近5日0.49x · U/D 1.23x · 乖离+4.3% · 无顶背驰)，振幅收窄2.5%，破285.78触发"
         ],
-        "note_tpl": "美股核心池 BRK.B｜破591.53买",
-        "score": 107.1
+        "note_tpl": "美股核心池 IBM｜破285.78买",
+        "score": 112.2
       },
       {
         "ticker": "AMZN",
@@ -2765,12 +2891,15 @@
         "change_pct": -0.02,
         "ma21": 261.32,
         "ma50": 258.56,
+        "dist_ma21": 4.8,
         "rs20": 5.11,
         "high20": 275.6,
         "avg_v20": 39829747.0,
         "ud_vol": 1.4,
         "vol_ratio": 0.46,
         "vol3_ratio": 0.45,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
         "turnover_m": 10019.7,
         "primary_strategy": "VCP缩量突破",
         "primary_key": "vcp_tight",
@@ -2783,13 +2912,16 @@
         "resonance": false,
         "status_tag": "地量蓄势·等1.5x放量",
         "entry_px": 275.6,
+        "tp1_px": 292.14,
+        "tp2_px": 297.65,
+        "be_px": 276.43,
         "stop_px": 263.02,
-        "reason": "地量锁筹(近5日缩量0.7x · U/D 1.4x)，振幅收窄至3.1%，放量破275.60触发",
+        "reason": "地量锁筹(近5日0.7x · U/D 1.4x · 乖离+4.8% · 无顶背驰)，振幅收窄3.1%，破275.60触发",
         "all_reasons": [
-          "[VCP缩量突破] 地量锁筹(近5日缩量0.7x · U/D 1.4x)，振幅收窄至3.1%，放量破275.60触发"
+          "[VCP缩量突破] 地量锁筹(近5日0.7x · U/D 1.4x · 乖离+4.8% · 无顶背驰)，振幅收窄3.1%，破275.60触发"
         ],
         "note_tpl": "电商云 AMZN｜破275.6买",
-        "score": 102.2
+        "score": 109.2
       }
     ]
   },
@@ -2812,8 +2944,8 @@
       },
       {
         "label": "恒生科技",
-        "price": 3527.47,
-        "change_pct": 0.42
+        "price": 3527.85,
+        "change_pct": 0.44
       },
       {
         "label": "上证指数",
@@ -2917,32 +3049,32 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": 0.34,
+        "avg_change_pct": 0.4,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3527.47,
-            "change_pct": 0.42
+            "price": 3527.85,
+            "change_pct": 0.44
           },
           {
             "code": "HK.09988",
             "name": "阿里巴巴-W",
-            "price": 81.75,
-            "change_pct": 1.05
+            "price": 81.9,
+            "change_pct": 1.24
           },
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 58.75,
-            "change_pct": -0.25
+            "price": 58.8,
+            "change_pct": -0.17
           },
           {
             "code": "HK.00981",
             "name": "中芯国际",
-            "price": 42.18,
-            "change_pct": 0.14
+            "price": 42.16,
+            "change_pct": 0.09
           }
         ],
         "us_targets": [
@@ -3007,7 +3139,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-30T11:42:19.299253+08:00",
+    "health_at": "2026-12-30T11:50:20.590253+08:00",
     "faults": 0,
     "slot_faults": 0,
     "start_day": "2026-12-29",
@@ -3049,7 +3181,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-30T11:42:45+08:00",
+    "updated_at": "2026-12-30T11:50:35+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {

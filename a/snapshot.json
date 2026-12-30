@@ -1,12 +1,12 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-30T11:43:53+08:00",
+  "generated_at": "2026-12-30T11:52:17+08:00",
   "trade_date": "2026-12-30",
   "system_health": {
     "status": "ok",
-    "at": "2026-12-30 11:40:57",
-    "p0_count": 3,
+    "at": "2026-12-30 11:50:59",
+    "p0_count": 4,
     "other_count": 18
   },
   "market_temp": {
@@ -240,8 +240,8 @@
         "defense_note": "守 MA10 下沿 12.94",
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "wash",
-        "vol_label": "缩量回踩·阳强阴弱",
-        "vol_note": "阳量/阴量 1.3x · 缩量洗盘"
+        "vol_label": "缩量洗盘·涨放跌缩",
+        "vol_note": "涨时量是跌时 1.3倍 · 回调缩量"
       }
     ],
     "low_breakouts": [
@@ -278,8 +278,8 @@
         "defense_note": "硬止损 14.66(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "电车与消费补贴",
         "vol_state": "probe",
-        "vol_label": "有资金试盘·红肥绿瘦",
-        "vol_note": "近10日试盘 4.6x · 阳量/阴量 2.0x"
+        "vol_label": "上涨放量·下跌缩量",
+        "vol_note": "近10日单日放量 4.6倍 · 涨时量是跌时 2.0倍"
       },
       {
         "code": "SZ.002882",
@@ -314,8 +314,8 @@
         "defense_note": "硬止损 19.73(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "电车与消费补贴",
         "vol_state": "ambush",
-        "vol_label": "资金潜伏·温和堆量",
-        "vol_note": "近5日堆量 2.0x · 阳量/阴量 2.4x"
+        "vol_label": "持续放量·涨放跌缩",
+        "vol_note": "近5日均量放大 2.0倍 · 涨时放量是跌时 2.4倍"
       },
       {
         "code": "SZ.000582",
@@ -349,8 +349,8 @@
         "defense_note": "硬止损 7.75(-8%) · 浮盈≥8%回撤5%移动止盈",
         "policy_tag": "汽车出海与航运港口",
         "vol_state": "probe",
-        "vol_label": "有资金试盘·红肥绿瘦",
-        "vol_note": "近10日试盘 2.7x · 阳量/阴量 1.9x"
+        "vol_label": "上涨放量·下跌缩量",
+        "vol_note": "近10日单日放量 2.7倍 · 涨时量是跌时 1.9倍"
       }
     ],
     "core_top3": [
@@ -385,8 +385,8 @@
         "defense_note": "守 6.30 结构位",
         "policy_tag": null,
         "vol_state": "probe",
-        "vol_label": "有资金试盘·红肥绿瘦",
-        "vol_note": "近10日试盘 1.9x · 阳量/阴量 2.1x"
+        "vol_label": "上涨放量·下跌缩量",
+        "vol_note": "近10日单日放量 1.9倍 · 涨时量是跌时 2.1倍"
       }
     ],
     "reserve_pool": [
@@ -423,7 +423,7 @@
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.31x · 阳/阴 1.22x"
+        "vol_note": "近5日量 0.31倍 · 涨/跌量比 1.22倍"
       },
       {
         "code": "SH.688313",
@@ -457,8 +457,8 @@
         "defense_note": "守 74.61 结构位",
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "wash",
-        "vol_label": "缩量回踩·阳强阴弱",
-        "vol_note": "阳量/阴量 1.3x · 缩量洗盘"
+        "vol_label": "缩量洗盘·涨放跌缩",
+        "vol_note": "涨时量是跌时 1.3倍 · 回调缩量"
       },
       {
         "code": "SZ.300223",
@@ -491,7 +491,7 @@
         "policy_tag": null,
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.63x · 阳/阴 0.93x"
+        "vol_note": "近5日量 0.63倍 · 涨/跌量比 0.93倍"
       },
       {
         "code": "SZ.300679",
@@ -524,7 +524,7 @@
         "policy_tag": null,
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.81x · 阳/阴 0.95x"
+        "vol_note": "近5日量 0.81倍 · 涨/跌量比 0.95倍"
       },
       {
         "code": "SZ.301591",
@@ -554,7 +554,7 @@
         "policy_tag": null,
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.85x · 阳/阴 1.19x"
+        "vol_note": "近5日量 0.85倍 · 涨/跌量比 1.19倍"
       },
       {
         "code": "SH.600378",
@@ -588,7 +588,7 @@
         "policy_tag": null,
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.53x · 阳/阴 1.19x"
+        "vol_note": "近5日量 0.53倍 · 涨/跌量比 1.19倍"
       },
       {
         "code": "SZ.002256",
@@ -3013,8 +3013,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-30 11:43",
-      "updated": "2026-12-30T11:43:52+08:00",
+      "asof": "2026-12-30 11:52",
+      "updated": "2026-12-30T11:52:16+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
