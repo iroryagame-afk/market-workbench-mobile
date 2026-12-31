@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T08:43:03+08:00",
+  "generated_at": "2026-12-31T08:43:27+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -70,8 +70,8 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 08:38:05",
-    "p0_count": 10,
+    "at": "2026-12-31 08:43:09",
+    "p0_count": 9,
     "other_count": 51
   },
   "market_temp": {
@@ -3505,7 +3505,7 @@
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
       "asof": "2026-12-31 08:43",
-      "updated": "2026-12-31T08:43:03+08:00",
+      "updated": "2026-12-31T08:43:27+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,

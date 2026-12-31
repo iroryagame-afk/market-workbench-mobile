@@ -728,7 +728,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
     <div class="side-foot">
       <div class="foot-row">
         <span>数据源 4/5 · 风控 防守</span>
-        <a class="up" href="open.html#audit">巡检 10</a>
+        <a class="up" href="open.html#audit">巡检 9</a>
       </div>
       <div class="theme-seg" aria-label="明暗主题切换">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')"><svg class="th-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>浅色</span></button>
@@ -819,9 +819,9 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="m-sub tnum">2026-12-30：前日涨停 60 → 连板 8 · 电风扇轮动 · 禁追高打板</div>
       </div>
       <div class="metric-cell">
-        <div class="m-top"><span>31日推荐 & 巡检</span><a class="m-link up" href="open.html#audit">待处理 10</a></div>
+        <div class="m-top"><span>31日推荐 & 巡检</span><a class="m-link up" href="open.html#audit">待处理 9</a></div>
         <div class="m-val tnum">3<span class="unit"> 只轻仓观察</span></div>
-        <div class="m-sub">弱市禁强推 · 巡检 08:38</div>
+        <div class="m-sub">弱市禁强推 · 巡检 08:43</div>
       </div>
     </section>
 
@@ -1125,13 +1125,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-31T08:43:03+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-31T08:43:27+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-31T08:43:03+08:00');
+    const ts = Date.parse('2026-12-31T08:43:27+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-31T08:43:03+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-31T08:43:27+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
