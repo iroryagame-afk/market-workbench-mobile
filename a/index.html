@@ -764,7 +764,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-01</span>
           <span>·</span>
-          <span>更新 00:26</span>
+          <span>更新 00:27</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -835,7 +835,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="panel-title"><span>4日推荐名单</span><span class="chip chip-blue">当前时段主看</span><span class="muted micro tnum">适用 2027-01-04 · 共 2 只 · 风险总闸已开(连板留存17.1%)·限轻仓低吸</span><span class="chip chip-ok">沪指 3610.97 ≥ MA20 3607.60 · 首日站上(轻仓低吸试探)</span><span class="chip chip-warn">电风扇轮动 · 禁追高打板</span></div>
             <a class="more-link" href="picks.html">按策略分类与备选池 →</a>
           </div>
-          <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-ok">3项策略均已更新至 12-31 收盘</span><span class="muted micro tnum">核验 00:26 · 下次 01-04 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-ok">已更 12-31(0只)</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-ok">已更 12-31</span></span></div></div>
+          <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-ok">3项策略均已更新至 12-31 收盘</span><span class="muted micro tnum">核验 00:27 · 下次 01-04 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-ok">已更 12-31(0只)</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-ok">已更 12-31</span></span></div></div>
           <div class="panel-body flush-y">
             <div class="ticker-list">
         <article class="ticker-row" data-group="recommended" data-horizon="short" data-search="sz.300311 300311 任子行 电子身份证 vpn 龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.08% 成交 4.0 亿 · 拒绝追高尾巴 短线 · 1–3天 回踩买区 a">
@@ -1100,13 +1100,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-01T00:26:00+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-01T00:27:01+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-01T00:26:00+08:00');
+    const ts = Date.parse('2027-01-01T00:27:01+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-01T00:26:00+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-01T00:27:01+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
