@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T14:56:20+08:00",
+  "generated_at": "2026-12-31T15:00:34+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -18,16 +18,16 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-31 01:52 ET",
-    "updated_at": "2026-12-31T14:52:43+08:00"
+    "ny_time": "2026-12-31 01:57 ET",
+    "updated_at": "2026-12-31T14:57:59+08:00"
   },
   "session_stage": {
     "code": "tail_rush",
     "label": "尾盘抢筹",
     "time_hint": "14:30–15:05",
-    "focus": "尾盘主战场：优先看下方「尾盘抢筹建议」，严禁追涨停、单板块限 1 只",
-    "auto_adjust_note": "14:36 首扫锚定 → 14:42 / 14:50 仅在名单变化或失效时发 Server酱提醒。",
-    "next_trigger": "15:05 收盘切换与 15:20 盘后扫描",
+    "focus": "收盘对齐中（15:00–15:05）· 即将切换至下一交易日参考并启动盘后扫描",
+    "auto_adjust_note": "15:05 切换下一交易日参考，15:20 自动补日线与红利长仓前复权扫描。",
+    "next_trigger": "15:05 收盘汇总 / 15:20 红利扫描",
     "is_trading_day": true,
     "steps": [
       {
@@ -330,7 +330,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 14:53:07",
+    "at": "2026-12-31 14:58:10",
     "p0_count": 4,
     "other_count": 60
   },
@@ -529,10 +529,10 @@
       "target_day_short": "31日",
       "expected_close_day": "2026-12-30",
       "close_day_short": "30日",
-      "headline": "31日盘中参考 · 适用 2026-12-31",
+      "headline": "31日收盘对齐中 · 等待15:05收盘汇总",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "14:56",
+      "updated_hm": "15:00",
       "next_update": "15:20 盘后收盘初版",
       "strategies": {
         "scoop": {
@@ -580,7 +580,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(量子与网络安全)：Rigetti印度量子计算机验收线索：补核C-DAC验收及全年指引不变",
+          "政策/新闻催化(量子与网络安全)：报告：全球超2000个网站存在针对iPhone的恶意软件或脚本，涉银行、政府",
           "数字水印前排 · 近20日+28.2% · 贴近MA10(11.46)",
           "成交3.3亿 · 次日触发守10.93(含T+1跳空风险) · 弱市观察控仓"
         ],
@@ -590,7 +590,7 @@
         "close_px": 11.63,
         "live_px": 12.79,
         "live_pct": 9.97,
-        "live_time": "14:56",
+        "live_time": "15:00",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": 10.93,
@@ -644,9 +644,9 @@
         "horizon_label": "短线 · 1–3天",
         "signal_time": "2026-12-31",
         "close_px": 21.3,
-        "live_px": 22.71,
-        "live_pct": 6.62,
-        "live_time": "14:56",
+        "live_px": 22.82,
+        "live_pct": 7.14,
+        "live_time": "15:00",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": 20.02,
@@ -702,7 +702,7 @@
         "close_px": null,
         "live_px": 7.71,
         "live_pct": 6.34,
-        "live_time": "14:56",
+        "live_time": "15:00",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": null,
@@ -756,9 +756,9 @@
         "horizon_label": "短线 · 1–3天",
         "signal_time": "2026-12-31",
         "close_px": null,
-        "live_px": 73.3,
-        "live_pct": 15.45,
-        "live_time": "14:56",
+        "live_px": 73.68,
+        "live_pct": 16.05,
+        "live_time": "15:00",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": null,
@@ -814,9 +814,9 @@
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
         "close_px": 6.03,
-        "live_px": 6.44,
-        "live_pct": 6.8,
-        "live_time": "14:56",
+        "live_px": 6.45,
+        "live_pct": 6.97,
+        "live_time": "15:00",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": 5.91,
@@ -871,7 +871,7 @@
         "close_px": 6.41,
         "live_px": 6.62,
         "live_pct": 3.28,
-        "live_time": "14:56",
+        "live_time": "15:00",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 6.27,
@@ -924,9 +924,9 @@
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
         "close_px": 368.25,
-        "live_px": 365.37,
-        "live_pct": -0.78,
-        "live_time": "14:56",
+        "live_px": 364.79,
+        "live_pct": -0.94,
+        "live_time": "15:00",
         "intraday_flag": "in_buy_zone",
         "intraday_note": "盘中已入买区",
         "defense_px": 359.0,
@@ -979,9 +979,9 @@
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
         "close_px": 32.64,
-        "live_px": 33.07,
-        "live_pct": 1.32,
-        "live_time": "14:56",
+        "live_px": 33.04,
+        "live_pct": 1.23,
+        "live_time": "15:00",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 32.05,
@@ -1030,9 +1030,9 @@
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
         "close_px": 182.82,
-        "live_px": 180.92,
-        "live_pct": -1.04,
-        "live_time": "14:56",
+        "live_px": 180.83,
+        "live_pct": -1.09,
+        "live_time": "15:00",
         "intraday_flag": "in_buy_zone",
         "intraday_note": "盘中已入买区",
         "defense_px": 174.95,
@@ -1082,9 +1082,9 @@
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
         "close_px": 25.85,
-        "live_px": 26.39,
-        "live_pct": 2.09,
-        "live_time": "14:56",
+        "live_px": 26.38,
+        "live_pct": 2.05,
+        "live_time": "15:00",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 25.3,
@@ -1134,9 +1134,9 @@
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
         "close_px": 2.06,
-        "live_px": 2.1,
-        "live_pct": 1.94,
-        "live_time": "14:56",
+        "live_px": 2.11,
+        "live_pct": 2.43,
+        "live_time": "15:00",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 1.99,
@@ -1184,9 +1184,9 @@
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
         "close_px": 38.81,
-        "live_px": 39.72,
-        "live_pct": 2.34,
-        "live_time": "14:56",
+        "live_px": 39.71,
+        "live_pct": 2.32,
+        "live_time": "15:00",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 37.58,
@@ -1239,9 +1239,9 @@
         "horizon_label": "波段 · 数天–数周",
         "signal_time": "2026-12-28",
         "close_px": 18.96,
-        "live_px": 20.37,
-        "live_pct": 7.44,
-        "live_time": "14:56",
+        "live_px": 20.38,
+        "live_pct": 7.49,
+        "live_time": "15:00",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": 18.59,
@@ -1604,15 +1604,15 @@
         "policy_catalysts": [
           {
             "theme": "量子与网络安全",
-            "headline": "Rigetti印度量子计算机验收线索：补核C-DAC验收及全年指引不变",
-            "time": "2026-12-29T21:00:00+08:00",
-            "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
-          },
-          {
-            "theme": "量子与网络安全",
             "headline": "报告：全球超2000个网站存在针对iPhone的恶意软件或脚本，涉银行、政府机构和医院等：网络安全机构ReconX当地时间12月30日发布报告称",
             "time": "2026-12-31T09:05:20+08:00",
             "url": "https://finance.eastmoney.com/a/202612313968869889.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "富士通计划在日本投资18亿美元建设量子计算能力",
+            "time": "2026-12-31T09:24:12+08:00",
+            "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfytcs0991632.d.html"
           }
         ]
       },
@@ -2374,7 +2374,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹【持续确认】：鼎捷数智（华为欧拉）贴高走强 +13.34%",
         "sector": "华为欧拉",
@@ -2391,7 +2391,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹【持续确认】：汉得信息（华为昇腾）贴高走强 +8.14%",
         "sector": "华为昇腾",
@@ -2408,7 +2408,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹【持续确认】：博思软件（财税改革）贴高走强 +10.20%",
         "sector": "财税改革",
@@ -2425,7 +2425,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹【持续确认】：鼎捷数智（ERP概念）贴高走强 +12.73%",
         "sector": "ERP概念",
@@ -2442,7 +2442,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹【持续确认】：汉得信息（华为昇腾）贴高走强 +8.21%",
         "sector": "华为昇腾",
@@ -2459,7 +2459,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹【持续确认】：博思软件（财税改革）贴高走强 +10.48%",
         "sector": "财税改革",
@@ -2476,7 +2476,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹：鼎捷数智（ERP概念）贴高走强 +13.28%",
         "sector": "ERP概念",
@@ -2493,7 +2493,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹：汉得信息（华为昇腾）贴高走强 +8.49%",
         "sector": "华为昇腾",
@@ -2510,7 +2510,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "尾盘抢筹：博思软件（财税改革）贴高走强 +8.92%",
         "sector": "财税改革",
@@ -2632,7 +2632,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "对照反例：中亦科技（IT服务Ⅱ）尾盘冲高回落（距高 -5.9%）",
         "sector": "IT服务Ⅱ",
@@ -2649,7 +2649,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "对照反例：卡莱特（华为昇腾）尾盘冲高回落（距高 -7.6%）",
         "sector": "华为昇腾",
@@ -2666,7 +2666,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "对照反例：中亦科技（IT服务Ⅱ）尾盘冲高回落（距高 -6.9%）",
         "sector": "IT服务Ⅱ",
@@ -2683,7 +2683,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "对照反例：卡莱特（华为昇腾）尾盘冲高回落（距高 -7.5%）",
         "sector": "华为昇腾",
@@ -2700,7 +2700,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "对照反例：中亦科技（IT服务Ⅱ）尾盘冲高回落（距高 -6.4%）",
         "sector": "IT服务Ⅱ",
@@ -2717,7 +2717,7 @@
       {
         "day": "2026-12-31",
         "mode": "live",
-        "display_mode": "live_now",
+        "display_mode": "live_history",
         "alert_type": "tail_rush",
         "title": "对照反例：卡莱特（华为昇腾）尾盘冲高回落（距高 -7.0%）",
         "sector": "华为昇腾",
@@ -2738,7 +2738,7 @@
       "batch_id": "2026-12-31_tail_1450_145002",
       "source": "futu_opend_live",
       "asof": "2026-12-31T14:50:02+08:00",
-      "display_mode": "live_now",
+      "display_mode": "live_history",
       "created_at": "2026-12-31T14:50:02+08:00",
       "picks": [
         {
@@ -3074,7 +3074,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T13:56:14+08:00",
+    "published": "2026-12-31T14:58:08+08:00",
     "count": 9,
     "items": [
       {
@@ -3281,8 +3281,35 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2026-12-31T13:56:14+08:00",
+    "global_news_published": "2026-12-31T14:58:08+08:00",
     "global_news": [
+      {
+        "topic": "阿斯利康莎伏乐中国准入",
+        "headline": "阿斯利康莎伏乐中国准入：北京时间12月31日14:32:00报道，14:34:17采集",
+        "detail": "媒体称莎伏乐近日获批联合常规治疗中重度活动性自身抗体阳性系统性红斑狼疮成人，实际批件时间待核；推演：新增治疗选择，集团盈利增量未知",
+        "step": "媒体转述在华获批",
+        "time": "2026-12-31T14:32:00+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202612313969130058.html"
+      },
+      {
+        "topic": "亿航斯里兰卡运营许可",
+        "headline": "亿航斯里兰卡运营许可：北京时间12月30日22:58:00公司发布，23:00:23采集",
+        "detail": "斯里兰卡运营主体取得EH216-S商业运营许可；31日14:46:30中文转载无新增，补核保留原时点",
+        "step": "海外首张电动垂直起降航空器运营合格证",
+        "time": "2026-12-30T22:58:00+08:00",
+        "major": false,
+        "url": "https://www.globenewswire.com/news-release/2026/12/30/3428549/0/en/ehang-obtains-first-evtol-air-operator-certificate-outside-china-in-sri-lanka-advancing-commercial-operations-of-its-global-fast-track-program.html"
+      },
+      {
+        "topic": "信达生物IBI354卵巢癌上市申请",
+        "headline": "信达生物IBI354卵巢癌上市申请：北京时间12月31日14:10:33公告列表，14:12:57采集",
+        "detail": "此前三期结果积极，本次HER2表达铂耐药卵巢癌等适应症上市申请获受理并纳入优先审评；推演：有望缩短等待期，尚未获批，缺定价与渗透率",
+        "step": "受理并纳入优先审评",
+        "time": "2026-12-31T14:10:33+08:00",
+        "major": false,
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833504189_1.pdf"
+      },
       {
         "topic": "三星生物制剂收购PolyPeptide",
         "headline": "三星生物制剂收购PolyPeptide：北京时间12月31日12:58:55报道，12:59:59采集",
@@ -3363,33 +3390,6 @@
         "time": "2026-12-31T10:39:01+08:00",
         "major": true,
         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
-      },
-      {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：北京时间12月31日09:07:47报道，采集09:09:20",
-        "detail": "匿名官员称美方讨论再次打击伊朗，未证实已下令；既有通航风险背景下，油价已有反应，未证实新增断供",
-        "step": "美以消息人士称海湖庄园讨论对伊行动",
-        "time": "2026-12-31T09:07:47+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfytcs0976717.d.html"
-      },
-      {
-        "topic": "五部门节水型社会建设行动方案",
-        "headline": "五部门节水型社会建设行动方案：北京时间12月31日快讯09:05:36，采集09:09:20",
-        "detail": "五部门发布2030年目标，万元GDP和工业增加值用水量较2025年均降10%；黄河流域超强制定额须限期改造，不能外推为全国新增采购",
-        "step": "发改环资1867号黄河流域超定额改造",
-        "time": "2026-12-31T09:05:36+08:00",
-        "major": false,
-        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261231325241868837.pdf"
-      },
-      {
-        "topic": "美国预测市场战争死亡类合约限制",
-        "headline": "美国预测市场战争死亡类合约限制：北京时间12月31日06:56:31白宫发布65项签署清单，08:19:33采集到清单报道，08:50:43核实原文",
-        "detail": "S.4035签署获确认，沿用04:37:22快讯时间；白宫清单 · 早期快讯 修订商品交易法，限制战争、死亡等相关合约挂牌",
-        "step": "白宫清单确认S4035签署",
-        "time": "2026-12-31T04:37:22+08:00",
-        "major": false,
-        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
       }
     ]
   },
@@ -4030,15 +4030,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-31 14:54:00",
-      "updated": "2026-12-31T14:54:19+08:00",
+      "asof": "2026-12-31 15:00:00",
+      "updated": "2026-12-31T15:00:26+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 97310.21,
+      "sim_nav": 97319.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -2.69,
+      "sim_return_pct": -2.68,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -2689.79,
+      "sim_floating": -2680.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.7,
       "sim_curve": [
@@ -4074,7 +4074,7 @@
         },
         {
           "day": "2026-12-31",
-          "sim_nav": 97310.21,
+          "sim_nav": 97319.21,
           "sim_exposure_pct": 91.7
         }
       ],
@@ -4096,7 +4096,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -2689.79,
+          "sim_floating": -2680.79,
           "open_count": 5
         },
         {
@@ -4117,10 +4117,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 34.36,
-          "market_val": 17180.0,
-          "sim_pnl": -347.51,
-          "sim_ret_pct": -1.98,
+          "mark_px": 34.34,
+          "market_val": 17170.0,
+          "sim_pnl": -357.51,
+          "sim_ret_pct": -2.04,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -4130,10 +4130,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 9.44,
-          "market_val": 19824.0,
-          "sim_pnl": 43.24,
-          "sim_ret_pct": 0.22,
+          "mark_px": 9.43,
+          "market_val": 19803.0,
+          "sim_pnl": 22.24,
+          "sim_ret_pct": 0.11,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -4143,10 +4143,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.52,
-          "market_val": 13056.0,
-          "sim_pnl": -2019.06,
-          "sim_ret_pct": -13.39,
+          "mark_px": 43.47,
+          "market_val": 13041.0,
+          "sim_pnl": -2034.06,
+          "sim_ret_pct": -13.49,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -4169,10 +4169,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 5500,
           "entry_px": 3.63,
-          "mark_px": 3.62,
-          "market_val": 19910.0,
-          "sim_pnl": -74.97,
-          "sim_ret_pct": -0.38,
+          "mark_px": 3.63,
+          "market_val": 19965.0,
+          "sim_pnl": -19.97,
+          "sim_ret_pct": -0.1,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         }
@@ -4515,8 +4515,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 14:56",
-      "updated": "2026-12-31T14:56:18+08:00",
+      "asof": "2026-12-31 15:00",
+      "updated": "2026-12-31T15:00:33+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
