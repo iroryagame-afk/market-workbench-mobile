@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="市场工作台">
+<meta name="theme-color" content="#F5F5F7" id="metaThemeColor">
+<title>全球财经关键电讯 · 美股动态工作台</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --font-sans: "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.0625rem;
+  --text-xl: clamp(1.35rem, 1.8vw, 1.6rem);
+  --text-2xl: clamp(1.75rem, 2.4vw, 2.125rem);
+  --radius-sm: 8px; --radius-md: 12px; --radius-lg: 16px;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 160ms;
+}
+:root, html[data-theme="light"] {
+  --bg-canvas: #F5F5F7; --bg-sidebar: #EFEFF2; --bg-surface: #FFFFFF; --bg-elevated: #F7F7FA; --bg-hover: #EFEFF4;
+  --text-primary: #141416; --text-secondary: #4E4F59; --text-muted: #767885;
+  --border-subtle: rgba(20, 20, 22, 0.085); --border-strong: rgba(20, 20, 22, 0.17);
+  --accent: #18181B; --accent-contrast: #FAFAFA; --accent-soft: rgba(20, 20, 22, 0.07);
+  --shadow-sm: 0 1px 2px rgba(9, 9, 11, 0.035), 0 4px 12px rgba(9, 9, 11, 0.03);
+  --shadow-md: 0 10px 28px rgba(9, 9, 11, 0.06);
+  --up: #D92D20; --up-bg: rgba(217, 45, 32, 0.08);
+  --dn: #079455; --dn-bg: rgba(7, 148, 85, 0.08);
+  --ok: #079455; --ok-bg: rgba(7, 148, 85, 0.09);
+  --warn: #B54708; --warn-bg: rgba(220, 104, 3, 0.09);
+  --bad: #D92D20; --bad-bg: rgba(217, 45, 32, 0.08);
+  --blue: #175CD3; --blue-bg: rgba(23, 92, 211, 0.08);
+}
+html[data-theme="dark"] {
+  --bg-canvas: #09090B; --bg-sidebar: #0E0E11; --bg-surface: #121216; --bg-elevated: #1A1A20; --bg-hover: #22222A;
+  --text-primary: #F4F4F6; --text-secondary: #A6A8B4; --text-muted: #767885;
+  --border-subtle: rgba(255, 255, 255, 0.085); --border-strong: rgba(255, 255, 255, 0.18);
+  --accent: #FAFAFA; --accent-contrast: #09090B; --accent-soft: rgba(255, 255, 255, 0.09);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35); --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.48);
+  --up: #F97066; --up-bg: rgba(249, 112, 102, 0.14);
+  --dn: #32D583; --dn-bg: rgba(50, 213, 131, 0.14);
+  --ok: #32D583; --ok-bg: rgba(50, 213, 131, 0.13);
+  --warn: #FDB022; --warn-bg: rgba(253, 176, 34, 0.13);
+  --bad: #F97066; --bad-bg: rgba(249, 112, 102, 0.14);
+  --blue: #53B1FD; --blue-bg: rgba(83, 177, 253, 0.14);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+html, body { margin: 0; padding: 0; background: var(--bg-canvas); color: var(--text-primary); }
+body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.6; -webkit-font-smoothing: antialiased; padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
+.tnum { font-variant-numeric: tabular-nums; font-feature-settings: "tnum" 1; }
+.up { color: var(--up); } .dn { color: var(--dn); } .neu { color: var(--text-secondary); } .muted { color: var(--text-muted); }
+.small { font-size: var(--text-xs); line-height: 1.5; } .fw-600 { font-weight: 600; } .unit { font-size: var(--text-sm); font-weight: 400; color: var(--text-muted); }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; } }
+
+.app-shell { display: flex; min-height: 100vh; }
+.sidebar { display: none; width: 232px; flex-shrink: 0; position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--bg-sidebar); border-right: 1px solid var(--border-subtle); padding: 20px 14px 16px; flex-direction: column; justify-content: space-between; gap: 18px; }
+.side-brand { display: flex; align-items: center; padding: 2px 10px 14px; font-size: var(--text-base); font-weight: 600; gap: 9px; }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--ok); flex-shrink: 0; }
+.mkt-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; padding: 3px; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); margin-bottom: 16px; }
+.mkt-btn { text-align: center; text-decoration: none; color: var(--text-muted); font-size: var(--text-xs); font-weight: 500; padding: 5px 4px; border-radius: 6px; }
+.mkt-btn.active { background: var(--accent-soft); color: var(--text-primary); font-weight: 600; }
+.side-nav { display: flex; flex-direction: column; gap: 3px; }
+.nav-link { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-secondary); padding: 9px 10px; border-radius: var(--radius-sm); font-size: var(--text-sm); font-weight: 500; }
+.nav-link:hover { background: var(--bg-hover); color: var(--text-primary); }
+.nav-link.active { background: var(--bg-surface); color: var(--text-primary); font-weight: 600; box-shadow: var(--shadow-sm); }
+.nav-ic { display: inline-flex; width: 16px; height: 16px; flex-shrink: 0; opacity: 0.72; }
+.nav-link.active .nav-ic { opacity: 1; }
+.nav-ic svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.7; }
+.side-foot { border-top: 1px solid var(--border-subtle); padding: 14px 4px 0; display: flex; flex-direction: column; gap: 12px; font-size: var(--text-xs); color: var(--text-muted); }
+.foot-row { display: flex; justify-content: space-between; align-items: center; padding: 0 4px; }
+.theme-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; padding: 3px; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); }
+.theme-seg button { display: inline-flex; align-items: center; justify-content: center; gap: 5px; background: none; border: none; color: var(--text-muted); font-size: var(--text-xs); font-weight: 500; padding: 5px 8px; border-radius: 6px; cursor: pointer; }
+.theme-seg button.active { background: var(--accent-soft); color: var(--text-primary); font-weight: 600; }
+.th-ic { width: 13.5px; height: 13.5px; stroke: currentColor; fill: none; stroke-width: 1.75; }
+
+.mob-bar { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--bg-surface) 92%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border-subtle); padding: calc(10px + env(safe-area-inset-top)) 14px 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mob-title { font-size: var(--text-base); font-weight: 600; display: flex; align-items: center; gap: 7px; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.mob-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.back-pill { text-decoration: none; color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; padding: 4px 9px; border-radius: 6px; background: var(--bg-elevated); border: 1px solid var(--border-subtle); white-space: nowrap; flex-shrink: 0; }
+.refresh-btn { height: 28px; padding: 0 9px; border-radius: 6px; cursor: pointer; background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; flex-shrink: 0; }
+
+.main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.page-wrap { max-width: 1320px; width: 100%; margin: 0 auto; padding: 20px 16px 32px; }
+.page-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px 14px; flex-wrap: wrap; margin-bottom: 20px; }
+.page-header h1 { margin: 0; font-size: var(--text-2xl); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; }
+.page-header p { margin: 6px 0 0; font-size: var(--text-sm); color: var(--text-muted); max-width: 68ch; }
+.hdr-meta { font-size: var(--text-xs); color: var(--text-muted); display: flex; align-items: center; gap: 6px 8px; flex-wrap: wrap; max-width: 100%; }
+
+.metric-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; margin-bottom: 22px; }
+.metric-cell { padding: 16px 18px; display: flex; flex-direction: column; gap: 7px; border-bottom: 1px solid var(--border-subtle); border-right: 1px solid var(--border-subtle); }
+.m-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: var(--text-xs); color: var(--text-muted); }
+.m-val { font-size: var(--text-xl); font-weight: 700; letter-spacing: -0.025em; line-height: 1.2; }
+.m-sub { font-size: var(--text-xs); color: var(--text-muted); }
+
+.ov-grid, .col-stack, .bento-grid, .sim-grid-2, .radar-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.panel { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; display: flex; flex-direction: column; }
+.panel-head { padding: 15px 20px; border-bottom: 1px solid var(--border-subtle); display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.panel-title { font-size: var(--text-lg); font-weight: 600; letter-spacing: -0.015em; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.panel-body { padding: 16px 20px; } .panel-body.flush-y { padding-top: 6px; padding-bottom: 6px; }
+.more-link { text-decoration: none; color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; }
+.more-link:hover { color: var(--text-primary); }
+
+.flat-list { display: flex; flex-direction: column; }
+.flat-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border-subtle); }
+.flat-row:last-child { border-bottom: none; }
+.flat-left { display: flex; align-items: baseline; gap: 7px; min-width: 0; flex: 1; flex-wrap: wrap; }
+.flat-right { display: flex; align-items: baseline; gap: 8px; flex-shrink: 0; font-size: var(--text-sm); }
+.disc-mini-row { display: flex; flex-direction: column; gap: 6px; padding: 11px 0; border-bottom: 1px solid var(--border-subtle); }
+.disc-mini-row:last-child { border-bottom: none; }
+.disc-mini-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.chip-subrow { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 4px; }
+.disc-mini-row .chip-subrow { margin-top: 0; }
+.chip-subrow .chip, .chip-subrow .tag-accent { font-size: 11px; padding: 1px 6px; line-height: 1.45; }
+
+.tbl-hdr { display: grid; align-items: center; padding: 7px 20px; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); font-size: 11px; font-weight: 600; color: var(--text-muted); letter-spacing: 0.02em; line-height: 1.3; white-space: nowrap; }
+.tbl-hdr.in-body { margin: 8px -20px 2px; border-top: 1px solid var(--border-subtle); }
+.tbl-hdr .num, .grid-row .num { text-align: right; }
+.grid-row { display: grid; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border-subtle); font-size: var(--text-sm); }
+.grid-row:last-child { border-bottom: none; }
+.cell-main { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.cell-top { display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+.chg-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; line-height: 1.2; }
+.chg-inline { display: inline-flex; flex-direction: column; align-items: flex-end; gap: 2px; line-height: 1.2; }
+.src-pill { display: inline-flex; align-items: center; font-size: 10px; font-weight: 600; padding: 1px 5px; border-radius: 4px; line-height: 1.25; white-space: nowrap; }
+.src-close { background: var(--bg-elevated); color: var(--text-muted); border: 1px solid var(--border-subtle); }
+.src-live { background: var(--blue-bg); color: var(--blue); border: 1px solid color-mix(in srgb, var(--blue) 22%, transparent); }
+.temp-hot { background: var(--warn-bg); color: var(--warn); }
+.temp-strong { background: var(--up-bg); color: var(--up); }
+.temp-mild { background: var(--blue-bg); color: var(--blue); }
+.temp-cool { background: var(--bg-elevated); color: var(--text-secondary); border: 1px solid var(--border-subtle); }
+.temp-cold { background: var(--dn-bg); color: var(--dn); }
+
+.g-disc { grid-template-columns: minmax(0, 1fr) 72px 86px 74px; gap: 10px; }
+.g-focus { grid-template-columns: minmax(0, 1fr) 72px 76px 74px 64px 140px; gap: 10px; }
+.g-day { grid-template-columns: minmax(0, 1fr) 86px 64px 138px; gap: 8px; }
+.focus-panel { border-color: var(--border-strong); }
+.focus-rk { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 20px; padding: 0 6px; border-radius: 5px; font-size: 11px; font-weight: 700; background: var(--bg-elevated); color: var(--text-secondary); flex-shrink: 0; white-space: nowrap; }
+.focus-rk.top1 { background: var(--up); color: #FFFFFF; }
+.focus-rk.top2 { background: var(--accent); color: var(--accent-contrast); }
+.g-etf { grid-template-columns: minmax(0, 1fr) 68px 84px 72px 68px; gap: 8px; }
+.g-jm { grid-template-columns: minmax(0, 1fr) 64px 74px 64px; gap: 8px; }
+.g-ev { grid-template-columns: minmax(0, 1fr) 68px 74px; gap: 8px; }
+.g-ech { grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.g-pick-hdr { grid-template-columns: minmax(0, 1fr) 98px 76px; gap: 12px; }
+.day-tab-bar { padding: 10px 20px 8px; border-bottom: 1px solid var(--border-subtle); background: var(--bg-surface); }
+.ext-rule-bar { padding: 9px 20px; background: var(--blue-bg); border-bottom: 1px solid var(--border-subtle); font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.5; }
+.day-hint { line-height: 1.45; margin-top: 2px; }
+.day-act-cell { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
+.ok-txt { color: var(--ok); } .warn-txt { color: var(--warn); }
+.mob-rs, .mob-px { display: none; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+.dual-split { display: grid; grid-template-columns: 1fr; }
+.dual-cell { padding: 16px 20px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 6px; border-bottom: 1px solid var(--border-subtle); }
+.dual-cell:last-child { border-bottom: none; }
+.dual-nav { font-size: var(--text-xl); font-weight: 700; letter-spacing: -0.025em; }
+
+.ech-preview-row { padding: 13px 0; border-bottom: 1px solid var(--border-subtle); display: flex; flex-direction: column; gap: 6px; }
+.ech-preview-row:last-child { border-bottom: none; }
+.ech-prev-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.ech-prev-grid { display: flex; flex-direction: column; gap: 4px; font-size: var(--text-sm); }
+.ep-item { display: flex; align-items: baseline; gap: 7px; }
+.ep-val { color: var(--text-secondary); }
+.role-dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; flex-shrink: 0; position: relative; top: -1px; }
+.dot-up { background: var(--up); } .dot-blue { background: var(--blue); } .dot-dn { background: var(--dn); }
+
+.toolbar-row { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px; }
+.toolbar-title { display: flex; flex-direction: column; gap: 2px; font-size: var(--text-base); font-weight: 600; }
+.theme-name { font-size: var(--text-lg); font-weight: 600; } .theme-pct { font-size: var(--text-base); font-weight: 600; }
+.ech-cols { display: grid; grid-template-columns: 1fr; }
+.ech-col { padding: 15px 20px; display: flex; flex-direction: column; gap: 9px; border-bottom: 1px solid var(--border-subtle); }
+.ech-col:last-child { border-bottom: none; }
+.ech-col-head { display: flex; align-items: center; gap: 7px; font-size: var(--text-xs); font-weight: 600; color: var(--text-secondary); }
+.ech-stock { display: flex; flex-direction: column; gap: 2px; padding: 7px 0; border-top: 1px solid var(--border-subtle); }
+.ech-stock:first-of-type { border-top: none; padding-top: 0; }
+.ech-s-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ech-val { font-size: var(--text-sm); font-weight: 600; }
+
+.code-btn { font-family: var(--font-mono); font-variant-numeric: tabular-nums; background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-primary); font-size: var(--text-xs); font-weight: 600; padding: 1px 6px; border-radius: 5px; cursor: pointer; white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; vertical-align: middle; flex-shrink: 0; }
+.code-btn:hover { background: var(--bg-hover); }
+.tag-accent { font-size: var(--text-xs); color: var(--blue); background: var(--blue-bg); padding: 2px 7px; border-radius: 5px; font-weight: 500; }
+.inline-stock-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.sub-lbl { font-size: var(--text-xs); font-weight: 600; color: var(--text-muted); }
+.radar-reason { font-size: var(--text-sm); color: var(--text-secondary); line-height: 1.55; }
+
+.ticker-list { display: flex; flex-direction: column; }
+.ticker-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--border-subtle); }
+.ticker-row:last-child { border-bottom: none; }
+.ticker-main { display: flex; align-items: flex-start; gap: 10px; min-width: 0; flex: 1; }
+.ticker-rank { font-size: var(--text-xs); color: var(--text-muted); font-weight: 500; width: 22px; flex-shrink: 0; padding-top: 2px; }
+.ticker-id { min-width: 0; flex: 1; }
+.ticker-title { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+.t-name { font-size: var(--text-base); font-weight: 600; }
+.row-sub { font-size: var(--text-xs); margin-top: 3px; }
+.swing-plan { font-size: var(--text-xs); color: var(--text-secondary); margin-top: 5px; }
+.ticker-right { display: grid; grid-template-columns: 98px 76px; gap: 12px; align-items: center; flex-shrink: 0; }
+.row-metric { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; }
+.score-num { font-size: var(--text-base); font-weight: 600; }
+.pool-section-lbl { font-size: var(--text-xs); font-weight: 600; color: var(--text-muted); margin: 14px 0 4px; display: flex; justify-content: space-between; align-items: center; }
+.pool-section-lbl:first-child { margin-top: 0; }
+
+.seg-group { display: inline-flex; gap: 3px; padding: 3px; border-radius: var(--radius-sm); background: var(--bg-elevated); border: 1px solid var(--border-subtle); flex-wrap: wrap; }
+.seg-btn { background: none; border: none; color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; padding: 5px 10px; border-radius: 6px; cursor: pointer; }
+.seg-btn.active { background: var(--bg-surface); color: var(--text-primary); font-weight: 600; box-shadow: var(--shadow-sm); }
+.search-box { position: relative; min-width: 220px; max-width: 300px; flex: 1; }
+.search-box input { width: 100%; height: 34px; padding: 0 12px 0 34px; border-radius: var(--radius-sm); background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-primary); font-size: var(--text-sm); outline: none; }
+.search-box .s-ic { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; stroke: var(--text-muted); fill: none; stroke-width: 1.75; pointer-events: none; }
+
+.act-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(152px, 1fr)); gap: 10px; }
+.act-chip { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); background: var(--bg-elevated); min-width: 0; }
+.act-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; font-size: var(--text-xs); min-width: 0; }
+.g-link { grid-template-columns: minmax(0, 1fr) 120px 210px; gap: 14px; }
+
+.stat-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.stat-cell { border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 12px 14px; background: var(--bg-elevated); }
+.stat-cell .lbl { font-size: var(--text-xs); color: var(--text-muted); }
+.stat-cell .val { font-size: var(--text-lg); font-weight: 600; margin-top: 4px; }
+
+.wire-list { display: flex; flex-direction: column; }
+.ev-clock-box { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--warn-bg); border: 1px solid var(--border-subtle); margin-bottom: 10px; font-size: var(--text-xs); line-height: 1.5; }
+.ev-clock-line { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.ev-empty-formal { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; padding: 4px 0 6px; }
+.ev-sec-lbl { font-size: var(--text-xs); font-weight: 600; color: var(--text-muted); margin: 10px 0 6px; }
+.ev-lead-row, .ev-risk-row { padding: 10px 0; border-bottom: 1px solid var(--border-subtle); display: flex; flex-direction: column; gap: 6px; }
+.ev-lead-row:last-child, .ev-risk-row:last-child { border-bottom: none; padding-bottom: 2px; }
+.ev-row-head { display: grid; align-items: center; font-size: var(--text-sm); }
+.ev-row-head .num { text-align: right; }
+.ev-lead-desc { font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.55; }
+.ev-risk-desc { font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.55; border-left: 2px solid var(--warn); padding-left: 8px; }
+.wire-row { display: grid; grid-template-columns: 50px 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--border-subtle); }
+.wire-row:last-child { border-bottom: none; }
+.wire-ts { font-size: var(--text-xs); color: var(--text-muted); padding-top: 2px; }
+.wire-title { font-size: var(--text-sm); font-weight: 500; line-height: 1.5; }
+.wire-sub { font-size: var(--text-xs); color: var(--text-secondary); margin-top: 3px; line-height: 1.55; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+th { text-align: left; font-size: var(--text-xs); color: var(--text-muted); font-weight: 500; padding: 9px 8px; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+td { padding: 10px 8px; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+th.num, td.num { text-align: right; }
+
+.chip { display: inline-flex; align-items: center; font-size: var(--text-xs); font-weight: 500; padding: 2px 7px; border-radius: 6px; white-space: nowrap; }
+.chip-ok { background: var(--ok-bg); color: var(--ok); }
+.chip-warn { background: var(--warn-bg); color: var(--warn); }
+.chip-danger { background: var(--bad-bg); color: var(--bad); }
+.chip-blue { background: var(--blue-bg); color: var(--blue); }
+.chip-muted { background: var(--bg-elevated); color: var(--text-secondary); }
+.empty-box { text-align: center; padding: 20px 12px; font-size: var(--text-sm); color: var(--text-muted); }
+
+.mobile-dock { position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); z-index: 50; background: color-mix(in srgb, var(--bg-surface) 94%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); display: grid; grid-template-columns: repeat(6, 1fr); padding: 4px; }
+.mobile-dock a { text-decoration: none; color: var(--text-muted); display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 7px 1px; border-radius: 10px; font-size: 10.5px; font-weight: 500; white-space: nowrap; }
+.mobile-dock a.active { color: var(--text-primary); background: var(--accent-soft); font-weight: 600; }
+.mobile-dock svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.75; }
+
+.toast { position: fixed; top: 20px; right: 24px; z-index: 90; background: var(--accent); color: var(--accent-contrast); padding: 9px 16px; border-radius: var(--radius-sm); font-size: var(--text-xs); font-weight: 500; box-shadow: var(--shadow-md); opacity: 0; transform: translateY(-6px); transition: all var(--duration-fast) var(--ease-out); pointer-events: none; }
+.toast.show { opacity: 1; transform: translateY(0); }
+
+.vault-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; padding: 12px 20px; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); }
+.vault-form { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; }
+.vault-input { height: 32px; width: 150px; padding: 0 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-primary); font-size: var(--text-sm); outline: none; }
+.vault-input:focus { border-color: var(--blue); }
+.vault-btn { height: 32px; padding: 0 14px; border: none; border-radius: var(--radius-sm); background: var(--accent); color: var(--accent-contrast); font-size: var(--text-xs); font-weight: 600; cursor: pointer; white-space: nowrap; }
+.g-hold { grid-template-columns: minmax(0, 1.5fr) 110px 175px minmax(140px, 1.2fr); gap: 12px; align-items: center; }
+.hold-lvl-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; font-size: 12px; }
+.hold-act-cell { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
+.hold-mob-lvl { display: none; }
+.drop-zone { border-top: 1px dashed var(--border-strong); background: color-mix(in srgb, var(--bg-elevated) 65%, transparent); padding: 8px 20px 10px; }
+.drop-zone-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; font-weight: 600; color: var(--text-secondary); padding: 4px 0 6px; }
+.drop-zone-empty { border-top: 1px dashed var(--border-subtle); background: color-mix(in srgb, var(--bg-elevated) 40%, transparent); padding: 9px 20px; }
+.g-drop { grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; align-items: center; padding: 8px 0; opacity: 0.85; }
+.drop-code { text-decoration: line-through; opacity: 0.75; }
+
+@media (min-width: 1024px) {
+  body { padding-bottom: 0; }
+  .sidebar { display: flex; }
+  .mob-bar, .mobile-dock { display: none; }
+  .page-wrap { padding: 28px 36px 48px; }
+  .metric-strip.metric-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .metric-cell { border-bottom: none; }
+  .metric-cell:last-child { border-right: none; }
+  .ov-grid { grid-template-columns: 7fr 5fr; gap: 22px; align-items: start; }
+  .dual-split { grid-template-columns: 1fr 1fr; }
+  .dual-cell { border-bottom: none; border-right: 1px solid var(--border-subtle); }
+  .dual-cell:last-child { border-right: none; }
+  .ech-cols { grid-template-columns: 1fr 1fr 1fr; }
+  .ech-col { border-bottom: none; border-right: 1px solid var(--border-subtle); }
+  .ech-col:last-child { border-right: none; }
+  .bento-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 22px; align-items: start; }
+  .span-6 { grid-column: span 6; } .span-12 { grid-column: span 12; }
+  .sim-grid-2, .radar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 719px) {
+  .col-rs, .col-sp, .col-px { display: none; }
+  .mob-rs, .mob-px { display: inline; }
+  .tbl-hdr.g-focus, .tbl-hdr.g-day, .tbl-hdr.g-pick-hdr, .tbl-hdr.g-link { display: none; }
+  .g-link { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; align-items: start; }
+  .g-link .link-targets { grid-column: 1 / -1; padding-top: 6px; border-top: 1px dashed var(--border-subtle); }
+  .panel-head { padding: 13px 16px; }
+  .panel-body { padding: 14px 16px; }
+  .panel-body.flush-y { padding-top: 6px; padding-bottom: 6px; }
+  .day-tab-bar { padding: 8px 16px; }
+  .tbl-hdr { padding: 7px 16px; }
+  .tbl-hdr.in-body { margin: 8px -16px 2px; }
+  .metric-cell { padding: 12px 13px; gap: 5px; }
+  .m-val { font-size: 1.05rem; display: flex; align-items: baseline; gap: 4px; flex-wrap: nowrap; }
+  .m-val .src-pill { font-size: 9.5px; padding: 1px 4px; }
+  .g-focus, .g-day { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; align-items: start; }
+  .g-focus .day-act-cell, .g-day .day-act-cell { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; align-items: center; padding-top: 7px; border-top: 1px dashed var(--border-subtle); }
+  .tbl-hdr.g-hold, .col-lvl { display: none; }
+  .g-hold { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; align-items: start; }
+  .g-hold .hold-act-cell { grid-column: 1 / -1; align-items: flex-start; text-align: left; padding-top: 7px; border-top: 1px dashed var(--border-subtle); }
+  .hold-mob-lvl { display: block; font-size: 11.5px; color: var(--text-secondary); margin-top: 3px; }
+  .vault-bar { padding: 12px 16px; }
+  .vault-input { width: 132px; }
+  .g-disc { grid-template-columns: minmax(0, 1fr) 64px 74px; gap: 6px; }
+  .g-etf { grid-template-columns: minmax(0, 1fr) 60px 72px 58px; gap: 6px; }
+  .g-jm { grid-template-columns: minmax(0, 1fr) 56px 70px 56px; gap: 6px; }
+  .ticker-row { flex-direction: column; align-items: stretch; gap: 8px; }
+  .ticker-right { display: flex; justify-content: space-between; align-items: center; padding-top: 7px; border-top: 1px dashed var(--border-subtle); }
+  .row-metric { align-items: flex-start; }
+  .row-metric:last-child { align-items: flex-end; }
+}
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div>
+      <div class="side-brand"><span class="live-dot"></span><span>美股动态工作台</span></div>
+      <div class="mkt-row">
+        <a class="mkt-btn" href="../index.html">总入口</a>
+        <a class="mkt-btn" href="../a/index.html">A 股</a>
+        <a class="mkt-btn active" href="index.html">美 股</a>
+      </div>
+      <nav class="side-nav"><a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">今日总览</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">板块梯队</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">策略全池</span></a><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">夜盘盘前</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟复盘</span></a><a class="nav-link active" href="news.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg></span><span class="nav-txt">全球电讯</span></a></nav>
+    </div>
+    <div class="side-foot">
+      <div class="foot-row"><span id="sideValveText">安全阀 · 防守停开</span><span class="tnum">2026-12-31</span></div>
+      <div class="theme-seg">
+        <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')"><svg class="th-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>浅色</span></button>
+        <button type="button" data-set-theme="dark" onclick="setTheme('dark')"><svg class="th-ic" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>深色</span></button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="mob-bar">
+      <a class="back-pill" href="../index.html">← 总入口</a>
+      <div class="mob-title"><span class="live-dot"></span><span class="truncate">全球电讯</span></div>
+      <div class="mob-right">
+        <a class="back-pill" href="../a/index.html">A股</a>
+        <button type="button" class="refresh-btn" onclick="refreshApp()">刷新</button>
+      </div>
+    </header>
+
+    <main class="page-wrap">
+      <div class="page-header">
+        <div>
+          <h1>全球财经关键电讯</h1>
+          <p>实时全球财经关键电讯、宏观时钟、已核验事件催化与利空避雷</p>
+        </div>
+        <div class="hdr-meta tnum">
+          <span class="chip chip-muted" id="liveBadge">静态快照</span>
+          <span>交易日 2026-12-31</span>
+          <span>·</span>
+          <span id="hdrUpdated">北京时间 01:42</span>
+        </div>
+      </div>
+      
+    
+        <section class="panel" id="event-intel" style="margin-bottom:22px">
+          <div class="panel-head">
+            <div class="panel-title"><span>事件催化 &amp; 关键时点（北京时间）</span><span class="chip chip-muted">正式 0 · 观察 6 · 避雷 2</span></div>
+            <span class="small muted">2026年12月30日 16:30场｜北京时间 16:33:00</span>
+          </div>
+          <div class="panel-body">
+            <div class="ev-clock-box"><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>24小时：北京时间22:30常规开盘，重点核对SK海力士采购原件。31日03:00美联储会议纪要若强化紧缩预期，高估值科技股承压。</span></div><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>7天：追踪设备交付期及电池交易条款。1月6日Cal-Maine及Conagra财报分别关注蛋价与食品销量。</span></div></div>
+            <div class="ev-empty-formal"><span class="chip chip-muted">正式候选：暂无</span><span class="small muted">未获原件确认或净收益未量化，宁缺毋滥</span></div>
+            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="ASML">ASML</button><span class="fw-600 truncate">阿斯麦</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1344.90</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-1.66%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVGO">AVGO</button><span class="fw-600 truncate">博通</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">385.70</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-2.03%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="STLA">STLA</button><span class="fw-600 truncate">Stellantis NV</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">2.95</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="STLA">-2.62%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="RGTI">RGTI</button><span class="fw-600 truncate">Rigetti Computing</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">9.80</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="RGTI">-6.40%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="MRNA">MRNA</button><span class="fw-600 truncate">Moderna</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="MRNA">250.81</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="MRNA">-3.49%</span><span class="src-pill src-close" data-live-src="MRNA">昨收</span></div></div><div class="ev-lead-desc">莫德纳专利案降低额外付款风险，MRNA常规盘已涨6.89%，盘后基本持平。权利方称仍未终局</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="TAYD">TAYD</button><span class="fw-600 truncate">Taylor Devices</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="TAYD">56.45</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="TAYD">-3.59%</span><span class="src-pill src-close" data-live-src="TAYD">昨收</span></div></div><div class="ev-lead-desc">TAYD日历与另一来源分别预估EPS 0.88和0.92美元，后者估营收1400万美元。时点、口径和公司指引未确认，重点看上季5520万美元在手订单能否转化</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="LU">LU</button><span class="fw-600 truncate">陆金所控股</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.35</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+1.80%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="ev-risk-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVXL">AVXL</button><span class="fw-600 truncate">Anavex Life Sciences</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.54</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVXL">-4.64%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="ev-risk-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
+          </div>
+        </section>
+    <section class="panel">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span>全球财经关键电讯（15 条）</span>
+          <span class="small muted">脱敏同步 · 按时间倒序</span>
+        </div>
+        <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="newsSearch" type="search" placeholder="搜代码或关键词 (/)" oninput="filterNews()"></div>
+      </div>
+      <div class="day-tab-bar">
+        <div class="seg-group" id="newsSeg">
+          <button type="button" class="seg-btn active" onclick="setNewsCat('all',this)">全部 (15)</button>
+          <button type="button" class="seg-btn" onclick="setNewsCat('formal',this)">正式催化 (0)</button>
+          <button type="button" class="seg-btn" onclick="setNewsCat('focus',this)">重点事件 (1)</button>
+          <button type="button" class="seg-btn" onclick="setNewsCat('wire',this)">全球快讯 (14)</button>
+        </div>
+      </div>
+      <div class="panel-body"><div class="wire-list"><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 starcloud轨道数据中心许可：媒体称8.8万颗卫星获许可待核批文 北京时间1月1日00:13:23报道，00:14:04采集。快讯称fcc授权starcloud运营，尚未核实批准令及限制条件。"><div class="wire-ts tnum">00:13</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>Starcloud轨道数据中心许可：媒体称8.8万颗卫星获许可待核批文</div><div class="wire-sub">北京时间1月1日00:13:23报道，00:14:04采集。快讯称FCC授权Starcloud运营，尚未核实批准令及限制条件。</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 印度原棉进口关税豁免：48号通知延长至2027年6月底 北京时间12月31日23:57:01快讯，23:58:40采集。印度12月31日48/2026号通知，公报首发分秒未知。"><div class="wire-ts tnum">23:57</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>印度原棉进口关税豁免：48号通知延长至2027年6月底</div><div class="wire-sub">北京时间12月31日23:57:01快讯，23:58:40采集。印度12月31日48/2026号通知，公报首发分秒未知。</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 cpv西弗吉尼亚shay燃气电站容量协议：2.1gw项目签约约11年容量销售 北京时间12月31日23:01公司通稿列表，23:04:13采集。此前设备协议后，2.1gw项目新增约11年容量销售协议，买方为超大规模云服务商关联方。"><div class="wire-ts tnum">23:01</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>CPV西弗吉尼亚Shay燃气电站容量协议：2.1GW项目签约约11年容量销售</div><div class="wire-sub">北京时间12月31日23:01公司通稿列表，23:04:13采集。此前设备协议后，2.1GW项目新增约11年容量销售协议，买方为超大规模云服务商关联方。</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 俄乌假日停火与战俘交换：第二批700人获释，两日合计1400人 第二批700人获释，两日合计1400人，北京时间22:55:56为公告列表或报道时点，非实际发生时刻。"><div class="wire-ts tnum">22:55</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>俄乌假日停火与战俘交换：第二批700人获释，两日合计1400人</div><div class="wire-sub">第二批700人获释，两日合计1400人，北京时间22:55:56为公告列表或报道时点，非实际发生时刻。</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 山鹰国际终止上市程序：连续20日收盘低于1元收到事先告知书 连续20日收盘低于1元收到事先告知书，北京时间22:51:14为公告列表或报道时点，非实际发生时刻。"><div class="wire-ts tnum">22:51</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>山鹰国际终止上市程序：连续20日收盘低于1元收到事先告知书</div><div class="wire-sub">连续20日收盘低于1元收到事先告知书，北京时间22:51:14为公告列表或报道时点，非实际发生时刻。</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 盖蒂图片社债务重组：预打包重组计划获法院批准报道 预打包重组计划获法院批准报道，北京时间22:45:10为公告列表或报道时点，非实际发生时刻。"><div class="wire-ts tnum">22:45</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>盖蒂图片社债务重组：预打包重组计划获法院批准报道</div><div class="wire-sub">预打包重组计划获法院批准报道，北京时间22:45:10为公告列表或报道时点，非实际发生时刻。</div></div></div><div class="wire-row news-item" data-ncat="focus" data-nsearch="重点事件 卢克石油境外资产出售：eldridge财团达成收购lig附条件协议，dfc披露估值100亿美元 eldridge财团达成收购lig附条件协议，dfc披露估值100亿美元，北京时间22:45:01为公告列表或报道时点，非实际发生时刻。"><div class="wire-ts tnum">22:45</div><div><div class="wire-title"><span class="chip chip-blue" style="margin-right:6px">重点事件</span>卢克石油境外资产出售：Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元</div><div class="wire-sub">Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元，北京时间22:45:01为公告列表或报道时点，非实际发生时刻。</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 海油工程天津基地码头开放：口岸开放资质获批报道 待核，页面或列表时间，首发时分未知。口岸开放资质获批报道"><div class="wire-ts tnum">21:33</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>海油工程天津基地码头开放：口岸开放资质获批报道</div><div class="wire-sub">待核，页面或列表时间，首发时分未知。口岸开放资质获批报道</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 长电先进b2厂火情与复产：获准有序复产拟元旦起逐步恢复 待核，页面或列表时间，首发时分未知。获准有序复产拟元旦起逐步恢复"><div class="wire-ts tnum">21:31</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>长电先进B2厂火情与复产：获准有序复产拟元旦起逐步恢复</div><div class="wire-sub">待核，页面或列表时间，首发时分未知。获准有序复产拟元旦起逐步恢复</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 土耳其进口关税与附加税调整：2027税则及涂层织物豁免报道 待核，页面或列表时间，首发时分未知。2027税则及涂层织物豁免报道"><div class="wire-ts tnum">21:26</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>土耳其进口关税与附加税调整：2027税则及涂层织物豁免报道</div><div class="wire-sub">待核，页面或列表时间，首发时分未知。2027税则及涂层织物豁免报道</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 蓝箭航天与垣信卫星发射服务：11月签约一箭18星披露报道 待核，页面或列表时间，首发时分未知。11月签约一箭18星披露报道"><div class="wire-ts tnum">21:10</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>蓝箭航天与垣信卫星发射服务：11月签约一箭18星披露报道</div><div class="wire-sub">待核，页面或列表时间，首发时分未知。11月签约一箭18星披露报道</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 土耳其对乌克兰进口优惠配额：报道2027年起钢材配额41.1万吨 待核，页面或列表时间，首发时分未知。报道2027年起钢材配额41.1万吨"><div class="wire-ts tnum">21:03</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>土耳其对乌克兰进口优惠配额：报道2027年起钢材配额41.1万吨</div><div class="wire-sub">待核，页面或列表时间，首发时分未知。报道2027年起钢材配额41.1万吨</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 大唐电信拟转让大唐联诚股权：筹划向控股股东体系现金转让不超44% 北京时间12月31日18:26:06公告列表，18:27:50采集。现持股95.001%，拟向中国信科集团或其指定下属企业转让不超过44%，拟继续并表。"><div class="wire-ts tnum">18:26</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>大唐电信拟转让大唐联诚股权：筹划向控股股东体系现金转让不超44%</div><div class="wire-sub">北京时间12月31日18:26:06公告列表，18:27:50采集。现持股95.001%，拟向中国信科集团或其指定下属企业转让不超过44%，拟继续并表。</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 宁波中百拟收购广东洋基：签署投资意向协议并收到交易所问询报道 北京时间12月31日18:10:38公告列表，18:17:31采集。百货零售商拟现金取得广东洋基控制权，尚处意向阶段。"><div class="wire-ts tnum">18:10</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>宁波中百拟收购广东洋基：签署投资意向协议并收到交易所问询报道</div><div class="wire-sub">北京时间12月31日18:10:38公告列表，18:17:31采集。百货零售商拟现金取得广东洋基控制权，尚处意向阶段。</div></div></div><div class="wire-row news-item" data-ncat="wire" data-nsearch="全球催化 第三次全国污染源普查：国务院决定2027年开展第三次全国污染源普查 国务院网站仅标日期，时分取东方财富快讯"><div class="wire-ts tnum">17:02</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">全球催化</span>第三次全国污染源普查：国务院决定2027年开展第三次全国污染源普查</div><div class="wire-sub">国务院网站仅标日期，时分取东方财富快讯</div></div></div></div></div>
+    </section>
+    </main>
+  </div>
+</div>
+
+<nav class="mobile-dock"><a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>今日总览</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>板块梯队</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>策略全池</span></a><a class="" href="extended.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg><span>夜盘盘前</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>模拟复盘</span></a><a class="active" href="news.html"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg><span>全球电讯</span></a></nav>
+<div id="toast" class="toast"></div>
+
+<script>
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(window.__tt);
+  window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
+}
+window.__valveValidUntilMs = Date.parse("2027-01-01T02:02:07+08:00");
+window.__valveAllowBuy = false;
+window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
+function syncBuyCopyButtons(blocked, reason) {
+  window.__valveBlockReason = blocked ? (reason || '当前安全阀暂停开仓') : '';
+  document.querySelectorAll('[data-buy-copy]').forEach(btn => {
+    if (!btn.getAttribute('data-orig-label')) btn.setAttribute('data-orig-label', btn.textContent || '复制买单');
+    btn.disabled = !!blocked;
+    btn.style.opacity = blocked ? '0.45' : '';
+    btn.style.cursor = blocked ? 'not-allowed' : '';
+    btn.textContent = blocked ? '暂停开仓' : btn.getAttribute('data-orig-label');
+    btn.title = blocked ? window.__valveBlockReason : '';
+  });
+}
+function enforceValveFreshness() {
+  const nowMs = Date.now();
+  const validMs = window.__valveValidUntilMs;
+  const expired = !Number.isFinite(validMs) || (nowMs > validMs);
+  const staleTick = Number.isFinite(window.__lastTickMs) && (nowMs - window.__lastTickMs > 5 * 60 * 1000);
+  if (expired || staleTick || !window.__valveAllowBuy) {
+    const why = expired ? '安全阀已过期，暂停复制买单' : (staleTick ? '实时心跳偏旧，暂停复制买单' : (window.__valveBlockReason || '安全阀防守/暂停'));
+    if (expired || staleTick) {
+      const vChip = document.getElementById('valveChip');
+      if (vChip) { vChip.textContent = '状态偏旧·暂停开仓'; vChip.className = 'chip chip-warn'; }
+      const sFoot = document.getElementById('sideValveText');
+      if (sFoot) sFoot.textContent = '安全阀 · 状态偏旧';
+    }
+    syncBuyCopyButtons(true, why);
+  }
+}
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-copy]');
+  if (!btn) return;
+  if (btn.hasAttribute('data-buy-copy')) {
+    enforceValveFreshness();
+    if (btn.disabled || !window.__valveAllowBuy) {
+      showToast(window.__valveBlockReason || '当前暂停新开仓，已拦截买单复制');
+      return;
+    }
+  }
+  const txt = btn.getAttribute('data-copy');
+  if (navigator.clipboard && txt) navigator.clipboard.writeText(txt).then(() => showToast('已复制 ' + txt)).catch(() => {});
+});
+function filterThemes() {
+  const q = ((document.getElementById('themeSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.theme-card').forEach(c => {
+    c.style.display = (!q || (c.getAttribute('data-tsearch') || '').includes(q)) ? '' : 'none';
+  });
+  document.querySelectorAll('.etf-row').forEach(r => {
+    r.style.display = (!q || (r.getAttribute('data-esearch') || '').includes(q)) ? '' : 'none';
+  });
+}
+let discFilter = 'all';
+function setDiscFilter(key, btn) {
+  discFilter = key;
+  document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  filterDisc();
+}
+function filterDisc() {
+  const q = ((document.getElementById('discSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.disc-row').forEach(r => {
+    const skeys = (r.getAttribute('data-skeys') || '').split(',');
+    const isRes = r.getAttribute('data-res') === '1';
+    const matchTab = discFilter === 'all' || (discFilter === 'resonance' ? isRes : skeys.includes(discFilter));
+    const matchQ = !q || (r.getAttribute('data-dsearch') || '').includes(q);
+    r.style.display = (matchTab && matchQ) ? '' : 'none';
+  });
+}
+function filterEtfs(tier, btn) {
+  document.querySelectorAll('#etfSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.etf-row').forEach(r => {
+    r.style.display = (tier === 'all' || r.getAttribute('data-tier') === tier) ? '' : 'none';
+  });
+}
+let newsCat = 'all';
+function setNewsCat(cat, btn) {
+  newsCat = cat;
+  document.querySelectorAll('#newsSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  filterNews();
+}
+function filterNews() {
+  const q = ((document.getElementById('newsSearch') || {}).value || '').trim().toLowerCase();
+  document.querySelectorAll('.news-item').forEach(r => {
+    const matchCat = newsCat === 'all' || r.getAttribute('data-ncat') === newsCat;
+    const matchQ = !q || (r.getAttribute('data-nsearch') || '').includes(q);
+    r.style.display = (matchCat && matchQ) ? '' : 'none';
+  });
+}
+function setDayTab(bucket, btn) {
+  document.querySelectorAll('#daySeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  document.querySelectorAll('.day-row').forEach(r => {
+    r.style.display = (r.getAttribute('data-dbucket') === bucket) ? '' : 'none';
+  });
+}
+function setTheme(theme) {
+  const t = theme === 'dark' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+  document.querySelectorAll('[data-set-theme]').forEach(btn => btn.classList.toggle('active', btn.getAttribute('data-set-theme') === t));
+  const mt = document.getElementById('metaThemeColor');
+  if (mt) mt.setAttribute('content', t === 'dark' ? '#09090B' : '#F5F5F7');
+  try { localStorage.setItem('mw_theme_v2', t); } catch (e) {}
+}
+const LIVE_TICK_URL = "https://storage.googleapis.com/ai-workspace-2026-market-mobile/market-workbench/us/live_tick.json";
+const VAULT_URL = "https://storage.googleapis.com/ai-workspace-2026-market-mobile/market-workbench/us/vault_us.json";
+const LOCAL_CHECKUP_URL = "";
+const VAULT_LS_KEY = "us_vault_pass_v1";
+
+function escHtml(s) {
+  return String(s === null || s === undefined ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function b64ToBytes(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+async function decryptUsVault(blob, pass) {
+  const enc = new TextEncoder();
+  const km = await crypto.subtle.importKey('raw', enc.encode(pass), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey(
+    { name: 'PBKDF2', salt: b64ToBytes(blob.salt), iterations: Number(blob.iter || 100000), hash: 'SHA-256' },
+    km, { name: 'AES-GCM', length: 256 }, false, ['decrypt']
+  );
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64ToBytes(blob.iv) }, key, b64ToBytes(blob.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function renderUsHoldings(data, isLocalMode) {
+  const panel = document.getElementById('usHoldingsPanel');
+  if (!panel) return;
+  const chip = document.getElementById('usHoldSummaryChip');
+  const meta = document.getElementById('usHoldMeta');
+  const hdr = document.getElementById('usHoldHdr');
+  const body = document.getElementById('usHoldBody');
+  const vbar = document.getElementById('usVaultBar');
+  const lbtn = document.getElementById('usVaultLockBtn');
+  if (vbar) vbar.style.display = 'none';
+  if (lbtn) lbtn.style.display = isLocalMode ? 'none' : '';
+  window.__usHoldData = data;
+  if (!data || !data.available) {
+    if (chip) { chip.textContent = '待核验'; chip.className = 'chip chip-warn'; }
+    if (hdr) hdr.style.display = 'none';
+    if (body) body.innerHTML = '<div class="empty-box">' + escHtml((data && data.stale_reason) || '暂未读到美股实盘数据') + '</div>';
+    return;
+  }
+  const items = Array.isArray(data.items) ? data.items : [];
+  const s = data.summary || {};
+  const pnlPct = Number(s.pnl_pct || 0);
+  const pnlUsd = Number(s.pnl_usd || 0);
+  if (chip) {
+    chip.textContent = items.length ? (items.length + ' 只 · 总浮盈 ' + (pnlPct >= 0 ? '+' : '') + pnlPct.toFixed(2) + '% (' + (pnlUsd >= 0 ? '+' : '') + pnlUsd.toFixed(1) + '$)') : '当前空仓';
+    chip.className = (s.warn_count > 0 ? 'chip chip-warn' : (pnlPct >= 0 ? 'chip chip-ok' : 'chip chip-blue'));
+  }
+  if (meta) {
+    const hm = String(data.updated_bj || '').slice(11, 16) || '—';
+    meta.textContent = (data.stale ? '偏旧 · ' : '') + '更新 ' + hm;
+  }
+  if (!items.length) {
+    if (hdr) hdr.style.display = 'none';
+    if (body) body.innerHTML = '<div class="empty-box">当前无美股实盘持仓</div>';
+    return;
+  }
+  if (hdr) hdr.style.display = '';
+  const stClsMap = { danger: 'chip-warn', warn: 'chip-warn', verify: 'chip-muted', profit: 'chip-blue', watch: 'chip-muted', ok: 'chip-ok' };
+  body.innerHTML = items.map(x => {
+    const pPct = Number(x.pnl_pct || 0);
+    const pCls = pPct > 0 ? 'up' : (pPct < 0 ? 'dn' : 'neu');
+    const pTxt = (pPct > 0 ? '+' : '') + pPct.toFixed(2) + '%';
+    const dChg = fmtSignedPct(x.day_chg);
+    const sup = x.support ? Number(x.support).toFixed(2) : '—';
+    const stp = x.stop_flr ? Number(x.stop_flr).toFixed(2) : '—';
+    const res = x.resistance ? Number(x.resistance).toFixed(2) : '—';
+    const vwapTxt = x.vwap ? (' · 均价 ' + Number(x.vwap).toFixed(2)) : '';
+    const liveAttr = x.is_option ? '' : (' data-hold-px="' + escHtml(x.ticker) + '"');
+    const pnlAttr = x.is_option ? '' : (' data-hold-pnl="' + escHtml(x.ticker) + '" data-hold-cost="' + Number(x.cost || 0) + '" data-hold-side="' + escHtml(x.side) + '"');
+    return '<div class="grid-row g-hold">'
+      + '<div class="cell-main">'
+      +   '<div class="cell-top">'
+      +     '<button type="button" class="code-btn" data-copy="' + escHtml(x.ticker) + '">' + escHtml(x.ticker) + '</button>'
+      +     '<span class="fw-600 truncate">' + escHtml(x.name) + '</span>'
+      +     '<span class="chip chip-muted">' + escHtml(x.side) + ' ' + escHtml(x.qty) + '股</span>'
+      +   '</div>'
+      +   '<div class="small muted tnum">成本 ' + Number(x.cost || 0).toFixed(2) + vwapTxt + ' · 日线:' + escHtml(x.chan_day) + ' / 30分:' + escHtml(x.chan_m30) + '</div>'
+      +   '<div class="hold-mob-lvl tnum">减仓 ' + sup + ' ｜ 硬止损 ' + stp + ' ｜ 压力 ' + res + '</div>'
+      + '</div>'
+      + '<div class="chg-stack tnum">'
+      +   '<span class="fw-600"' + liveAttr + '>' + Number(x.price || 0).toFixed(2) + '</span>'
+      +   '<span class="small ' + pCls + ' fw-600"' + pnlAttr + '>' + pTxt + '</span>'
+      +   '<span class="small ' + dChg.cls + '" data-live-chg="' + escHtml(x.ticker) + '">' + dChg.txt + '</span>'
+      + '</div>'
+      + '<div class="hold-lvl-stack tnum col-lvl">'
+      +   '<span>减仓 <strong>' + sup + '</strong></span>'
+      +   '<span class="warn-txt">硬止损 <strong>' + stp + '</strong></span>'
+      +   '<span class="ok-txt">压力 <strong>' + res + '</strong></span>'
+      + '</div>'
+      + '<div class="hold-act-cell">'
+      +   '<span class="chip ' + (stClsMap[x.status_code] || 'chip-muted') + '">' + escHtml(x.status_lbl) + '</span>'
+      +   '<span class="small muted">' + escHtml(x.action_txt) + '</span>'
+      + '</div>'
+      + '</div>';
+  }).join('');
+}
+function showUsVaultLocked(errMsg) {
+  const chip = document.getElementById('usHoldSummaryChip');
+  const hdr = document.getElementById('usHoldHdr');
+  const body = document.getElementById('usHoldBody');
+  const vbar = document.getElementById('usVaultBar');
+  const lbtn = document.getElementById('usVaultLockBtn');
+  const errEl = document.getElementById('usVaultErr');
+  if (chip) { chip.textContent = '已加密锁定'; chip.className = 'chip chip-blue'; }
+  if (hdr) hdr.style.display = 'none';
+  if (vbar) vbar.style.display = '';
+  if (lbtn) lbtn.style.display = 'none';
+  if (body) body.innerHTML = '<div class="empty-box">实盘持仓已加密保护，请在上方输入口令解锁（本机记住一次，后续自动显示）</div>';
+  if (errEl) { errEl.textContent = errMsg || ''; errEl.style.display = errMsg ? '' : 'none'; }
+}
+async function loadUsHoldings() {
+  if (!document.getElementById('usHoldingsPanel')) return;
+  if (LOCAL_CHECKUP_URL) {
+    try {
+      const r = await fetch(LOCAL_CHECKUP_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+      if (r.ok) { renderUsHoldings(await r.json(), true); return; }
+    } catch (e) {}
+  }
+  let savedPass = '';
+  try { savedPass = localStorage.getItem(VAULT_LS_KEY) || ''; } catch (e) {}
+  if (!savedPass) { showUsVaultLocked(''); return; }
+  await _tryUnlockWithPass(savedPass, false);
+}
+async function _tryUnlockWithPass(pass, manual) {
+  if (!window.crypto || !crypto.subtle) { showUsVaultLocked('当前浏览器环境不支持解密（需 HTTPS 或本机）'); return; }
+  try {
+    const r = await fetch(VAULT_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) { showUsVaultLocked('暂未拉到加密体检包，请稍后刷新'); return; }
+    const blob = await r.json();
+    const data = await decryptUsVault(blob, pass);
+    try { localStorage.setItem(VAULT_LS_KEY, pass); } catch (e) {}
+    renderUsHoldings(data, false);
+    if (manual) showToast('美股实盘体检已解锁并记住口令');
+  } catch (e) {
+    if (!manual) { try { localStorage.removeItem(VAULT_LS_KEY); } catch (ex) {} }
+    showUsVaultLocked(manual ? '口令不正确，请重试' : '');
+  }
+}
+function unlockUsVault() {
+  const inp = document.getElementById('usVaultInput');
+  const pass = (inp && inp.value || '').trim();
+  if (!pass) { showUsVaultLocked('请输入口令'); return; }
+  _tryUnlockWithPass(pass, true);
+}
+function lockUsVault() {
+  try { localStorage.removeItem(VAULT_LS_KEY); } catch (e) {}
+  const inp = document.getElementById('usVaultInput');
+  if (inp) inp.value = '';
+  showUsVaultLocked('');
+  showToast('已锁定美股持仓体检');
+}
+function fmtSignedPct(v) {
+  if (v === null || v === undefined || Number.isNaN(Number(v))) return { txt: '—', cls: 'neu' };
+  const n = Number(v);
+  return { txt: (n > 0 ? '+' : '') + n.toFixed(2) + '%', cls: n > 0 ? 'up' : (n < 0 ? 'dn' : 'neu') };
+}
+function applyLiveTick(tick) {
+  if (!tick || !tick.quotes) return;
+  const tickMs = tick.at ? Date.parse(tick.at) : NaN;
+  if (Number.isFinite(tickMs) && window.__lastTickMs && tickMs < window.__lastTickMs) return;
+  if (Number.isFinite(tickMs)) window.__lastTickMs = tickMs;
+  const isStale = Number.isFinite(tickMs) && (Date.now() - tickMs > 5 * 60 * 1000);
+  const phaseShort = { overnight: '夜盘实时', premarket: '盘前实时', regular: '盘中实时', afterhours: '盘后实时', closed: '休市静态' };
+  const pLbl = phaseShort[tick.phase] || '30s 实时';
+  const badge = document.getElementById('liveBadge');
+  if (badge) {
+    badge.textContent = (isStale ? '快照偏旧' : pLbl) + (tick.bj_hms ? (' ' + tick.bj_hms.slice(0, 5)) : '');
+    badge.className = isStale ? 'chip chip-warn' : 'chip chip-ok';
+  }
+  const hdrU = document.getElementById('hdrUpdated');
+  if (hdrU && tick.bj_hms) hdrU.textContent = (isStale ? '偏旧 ' : '实时 ') + tick.bj_hms;
+  if (!tick.safety_valve || typeof tick.safety_valve !== 'object' || !tick.safety_valve.state) {
+    window.__valveAllowBuy = false;
+    window.__valveValidUntilMs = NaN;
+    const vChip = document.getElementById('valveChip');
+    if (vChip) { vChip.textContent = '安全阀缺失·暂停'; vChip.className = 'chip chip-warn'; }
+    const sFoot = document.getElementById('sideValveText');
+    if (sFoot) sFoot.textContent = '安全阀 · 缺失核验';
+    syncBuyCopyButtons(true, '实时tick缺少新版安全阀，已暂停买单复制');
+  } else {
+    const sv = tick.safety_valve;
+    const validMs = sv.valid_until ? Date.parse(sv.valid_until) : NaN;
+    window.__valveValidUntilMs = validMs;
+    const svExpired = isStale || !Number.isFinite(validMs) || (Date.now() > validMs);
+    const svAllow = !svExpired && (sv.state === 'ATTACK' || sv.state === 'CAUTIOUS') && (sv.allow_plan_cond_order === true || sv.allow_new_buy === true);
+    window.__valveAllowBuy = svAllow;
+    const vChip = document.getElementById('valveChip');
+    const vSub = document.getElementById('valveReasons');
+    const sFoot = document.getElementById('sideValveText');
+    const effLabel = svExpired ? '状态偏旧·暂停开仓' : ((sv.short_label || sv.state || '未知') + ' · 预算' + (sv.risk_budget_pct ?? 0) + '%');
+    const effCls = svExpired ? 'chip chip-warn' : (sv.level === 'ok' ? 'chip chip-ok' : (sv.level === 'warn' ? 'chip chip-warn' : 'chip chip-danger'));
+    if (vChip) {
+      vChip.textContent = effLabel;
+      vChip.className = effCls;
+    }
+    if (sFoot) {
+      sFoot.textContent = '安全阀 · ' + (svExpired ? '状态偏旧' : (sv.short_label || sv.state || '未知'));
+    }
+    if (vSub) {
+      const bits = [];
+      const vx = sv.vix || {};
+      if (vx.price !== null && vx.price !== undefined) {
+        let vt = 'VIX ' + Number(vx.price).toFixed(2);
+        if (vx.change_pct !== null && vx.change_pct !== undefined) vt += '(' + (vx.change_pct > 0 ? '+' : '') + Number(vx.change_pct).toFixed(1) + '%)';
+        if (vx.ratio_vix3m !== null && vx.ratio_vix3m !== undefined) vt += ' · R=' + Number(vx.ratio_vix3m).toFixed(2);
+        if (vx.delayed) vt += '(延迟)';
+        bits.push(vt);
+      } else {
+        bits.push('VIX不可用');
+      }
+      const qs = sv.qqq_spy || {};
+      if (qs.spread_pp !== null && qs.spread_pp !== undefined) {
+        bits.push('QQQ-SPY ' + (qs.spread_pp > 0 ? '+' : '') + Number(qs.spread_pp).toFixed(2) + 'pp' + (qs.growth_breakout_warn ? '⚠' : ''));
+      }
+      if (Array.isArray(sv.reasons)) sv.reasons.slice(0, 2).forEach(r => bits.push(r));
+      if (Array.isArray(sv.bg_tags)) sv.bg_tags.slice(0, 2).forEach(t => bits.push(t));
+      if (svExpired) bits.unshift('状态已过期/缺少有效期');
+      vSub.textContent = bits.join(' · ');
+    }
+    syncBuyCopyButtons(!svAllow, svExpired ? '安全阀已过期，暂停买单复制' : ((sv.reasons && sv.reasons[0]) || '当前安全阀暂停开仓'));
+  }
+  document.querySelectorAll('[data-live-px]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-px')];
+    if (q && q.px !== undefined) el.textContent = Number(q.px).toFixed(2);
+  });
+  document.querySelectorAll('[data-hold-px]').forEach(el => {
+    const tk = el.getAttribute('data-hold-px');
+    const q = tick.quotes[tk];
+    if (q && q.px !== undefined) el.textContent = Number(q.px).toFixed(2);
+  });
+  document.querySelectorAll('[data-hold-pnl]').forEach(el => {
+    const tk = el.getAttribute('data-hold-pnl');
+    const cost = Number(el.getAttribute('data-hold-cost') || 0);
+    const side = el.getAttribute('data-hold-side') || '多';
+    const q = tick.quotes[tk];
+    if (q && q.px !== undefined && cost > 0) {
+      const sgn = side === '空' ? -1 : 1;
+      const pct = sgn * (Number(q.px) / cost - 1) * 100;
+      el.textContent = (pct > 0 ? '+' : '') + pct.toFixed(2) + '%';
+      el.classList.remove('up', 'dn', 'neu');
+      el.classList.add(pct > 0 ? 'up' : (pct < 0 ? 'dn' : 'neu'));
+    }
+  });
+  document.querySelectorAll('[data-live-chg]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-chg')];
+    if (q && q.chg !== undefined) {
+      const f = fmtSignedPct(q.chg);
+      el.textContent = f.txt;
+      el.classList.remove('up', 'dn', 'neu');
+      el.classList.add(f.cls);
+    }
+  });
+  document.querySelectorAll('[data-live-src]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-src')];
+    const src = (q && q.src) ? q.src : '昨收';
+    el.textContent = src;
+    const isLive = !isStale && src !== '昨收';
+    el.classList.toggle('src-live', isLive);
+    el.classList.toggle('src-close', !isLive);
+  });
+  document.querySelectorAll('[data-live-sp]').forEach(el => {
+    const q = tick.quotes[el.getAttribute('data-live-sp')];
+    if (q && q.sp !== null && q.sp !== undefined) {
+      const sp = Number(q.sp);
+      el.textContent = sp.toFixed(2) + '%';
+      el.classList.toggle('ok-txt', sp <= 0.35);
+      el.classList.toggle('warn-txt', sp > 0.35);
+      el.classList.remove('muted');
+    }
+  });
+  if (tick.global) {
+    document.querySelectorAll('[data-live-gpx]').forEach(el => {
+      const g = tick.global[el.getAttribute('data-live-gpx')];
+      if (g && g.px !== null && g.px !== undefined) el.textContent = Number(g.px).toFixed(2);
+    });
+    document.querySelectorAll('[data-live-gchg]').forEach(el => {
+      const g = tick.global[el.getAttribute('data-live-gchg')];
+      if (g && g.chg !== null && g.chg !== undefined) {
+        const f = fmtSignedPct(g.chg);
+        el.textContent = f.txt;
+        el.classList.remove('up', 'dn', 'neu');
+        el.classList.add(f.cls);
+      }
+    });
+  }
+  const rp = document.getElementById('liveRadarPanel');
+  const rl = document.getElementById('liveRadarList');
+  if (rp && rl && Array.isArray(tick.alerts) && tick.alerts.length > 0) {
+    rp.style.display = '';
+    const pc = document.getElementById('livePhaseChip');
+    if (pc) pc.textContent = tick.phase_label || '监听中';
+    const rt = document.getElementById('liveRadarTs');
+    if (rt) rt.textContent = tick.bj_hms || '';
+    rl.innerHTML = tick.alerts.slice(0, 6).map(a => {
+      const hm = String(a.at || '').slice(11, 16) || '刚刚';
+      const div = document.createElement('div');
+      div.className = 'wire-row';
+      div.innerHTML = '<div class="wire-ts tnum"></div><div><div class="wire-title"></div><div class="wire-sub"></div></div>';
+      div.querySelector('.wire-ts').textContent = hm;
+      div.querySelector('.wire-title').textContent = a.title || '';
+      div.querySelector('.wire-sub').textContent = a.body || '';
+      return div.outerHTML;
+    }).join('');
+  }
+}
+async function fetchLiveTick(manual) {
+  try {
+    const res = await fetch(LIVE_TICK_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) return;
+    const tick = await res.json();
+    applyLiveTick(tick);
+    if (manual) showToast('已同步 30 秒实时行情 (' + (tick.bj_hms || '') + ')');
+  } catch (e) {
+    const badge = document.getElementById('liveBadge');
+    if (badge && (!window.__lastTickMs || Date.now() - window.__lastTickMs > 5 * 60 * 1000)) {
+      badge.textContent = '静态快照(离线)';
+      badge.className = 'chip chip-muted';
+    }
+    if (manual) {
+      const u = new URL(location.href);
+      u.searchParams.set('_t', String(Date.now()));
+      location.replace(u.toString());
+    }
+  }
+}
+function refreshApp() {
+  fetchLiveTick(true);
+  loadUsHoldings();
+}
+loadUsHoldings();
+fetchLiveTick(false);
+enforceValveFreshness();
+setInterval(() => { if (!document.hidden) fetchLiveTick(false); }, 30000);
+setInterval(() => { enforceValveFreshness(); }, 15000);
+(function() {
+  let saved = 'light';
+  try { const s = localStorage.getItem('mw_theme_v2'); if (s === 'dark' || s === 'light') saved = s; } catch (e) {}
+  setTheme(saved);
+})();
+document.addEventListener('keydown', (e) => {
+  if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+  if (e.key === '/') {
+    const inp = document.getElementById('themeSearch');
+    if (inp) { e.preventDefault(); inp.focus(); }
+  }
+});
+</script>
+</body>
+</html>
