@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T16:52:01+08:00",
+  "generated_at": "2026-12-31T17:02:17+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-31 03:51 ET",
-    "updated_at": "2026-12-31T16:51:20+08:00"
+    "ny_time": "2026-12-31 04:00 ET",
+    "updated_at": "2026-12-31T17:00:55+08:00"
   },
   "session_stage": {
     "code": "post_close",
@@ -240,7 +240,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 16:49:38",
+    "at": "2026-12-31 16:59:47",
     "p0_count": 6,
     "other_count": 63
   },
@@ -442,7 +442,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-31 · 低位突破/缠论量价待补日线",
-      "updated_hm": "16:52",
+      "updated_hm": "17:02",
       "next_update": "17:55 龙虎榜定版",
       "strategies": {
         "scoop": {
@@ -2855,7 +2855,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T16:31:26+08:00",
+    "published": "2026-12-31T16:58:06+08:00",
     "count": 9,
     "items": [
       {
@@ -3092,8 +3092,26 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2026-12-31T16:31:26+08:00",
+    "global_news_published": "2026-12-31T16:58:06+08:00",
     "global_news": [
+      {
+        "topic": "恒瑞医药HRS-8427上市申请",
+        "headline": "恒瑞医药HRS-8427上市申请：12月31日北京时间16:48:55报道，16:52:30采集同题快讯，16:54:34采集公告列表",
+        "detail": "三期达到主要终点后上市申请获受理；恒瑞公告适应症为敏感革兰阴性菌所致成人复杂性尿路感染",
+        "step": "复杂性尿路感染上市申请受理",
+        "time": "2026-12-31T16:48:55+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202612313969223256.html"
+      },
+      {
+        "topic": "君实生物与复星万邦JS203授权",
+        "headline": "君实生物与复星万邦JS203授权：12月31日北京时间16:03:40财联社报道，16:05:44采集同题快讯，16:07:50、16:38:58分别采集复星及君实公告列表",
+        "detail": "此前处注册三期阶段，现签约生效；君实公告与复星公告交叉核对：君实取得不可退含税首付款权利2.18亿元",
+        "step": "大中华区许可签署生效首付2.18亿元",
+        "time": "2026-12-31T16:03:40+08:00",
+        "major": false,
+        "url": "https://www.cls.cn/detail/2578495"
+      },
       {
         "topic": "霍尔木兹海峡油轮通航风险",
         "headline": "霍尔木兹海峡油轮通航风险：北京时间12月31日14:19:03报道，14:21:14采集，本轮补核",
@@ -3183,24 +3201,6 @@
         "time": "2026-12-31T11:16:33+08:00",
         "major": false,
         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
-      },
-      {
-        "topic": "美国对索马里付款限制",
-        "headline": "美国对索马里付款限制：北京时间12月31日10:36:36白宫行政令发布，10:36:39采集",
-        "detail": "对索马里付款限制由表态转为行政令，覆盖从美国、经美国或由美国人进行的直接或间接汇款；政府公务和获准的人道、商业活动等有例外",
-        "step": "行政令明确汇款禁令及许可例外",
-        "time": "2026-12-31T10:36:36+08:00",
-        "major": false,
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
-      },
-      {
-        "topic": "加拿大农水产品对华附加税调整",
-        "headline": "加拿大农水产品对华附加税调整：北京时间12月31日财政部页面标注08:34（精确到分钟），10:51:53快讯，10:52:42采集",
-        "detail": "2027至2028年，加拿大油渣饼、豌豆继续免加征100%，龙虾、蟹继续免加征25%；新增不加征25%的包括海参、象拔蚌等软体动物及部分虾、猪肉和鱼",
-        "step": "2027年至2028年扩大不加征清单",
-        "time": "2026-12-31T08:34:00+08:00",
-        "major": true,
-        "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm"
       }
     ]
   },
@@ -4326,8 +4326,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 16:52",
-      "updated": "2026-12-31T16:52:00+08:00",
+      "asof": "2026-12-31 17:02",
+      "updated": "2026-12-31T17:02:15+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
