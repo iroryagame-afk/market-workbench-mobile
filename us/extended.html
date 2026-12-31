@@ -356,7 +356,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-30</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 19:59</span>
+          <span id="hdrUpdated">北京时间 20:05</span>
         </div>
       </div>
       
@@ -369,13 +369,39 @@ th.num, td.num { text-align: right; }
           <div class="ext-rule-bar"><span><strong>执行纪律</strong>：北京时间 09:00–22:20（冬令时） · 买卖价差 ≤ 0.35% 且未涨透用限价单先买半仓；价差过宽改挂正盘条件单免熬夜；盘前冲高 +2.5%/+4% 分批止盈。</span></div>
           <div class="day-tab-bar">
             <div class="seg-group" id="daySeg">
-              <button type="button" class="seg-btn active" onclick="setDayTab('buy_now',this)">盘前/夜盘可现买 (3)</button>
-              <button type="button" class="seg-btn " onclick="setDayTab('cond_order',this)">挂正盘条件单·免熬夜 (21)</button>
+              <button type="button" class="seg-btn active" onclick="setDayTab('buy_now',this)">盘前/夜盘可现买 (6)</button>
+              <button type="button" class="seg-btn " onclick="setDayTab('cond_order',this)">挂正盘条件单·免熬夜 (18)</button>
               <button type="button" class="seg-btn " onclick="setDayTab('no_chase',this)">已涨透勿追 (0)</button>
             </div>
           </div>
           <div class="tbl-hdr g-day"><span>标的 / 说明</span><span class="num">现价/涨跌</span><span class="num col-sp" title="买卖价差=(卖一-买一)/中间价，≤0.35% 滑点极低">买卖价差</span><span class="num">操作建议</span></div>
           <div class="panel-body flush-y">
+            <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="LDOS">LDOS</button>
+                  <span class="fw-600 truncate">网络安全概念</span>
+                  
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">回踩21日线低吸+缠论多头二买</span>
+                  <span class="tag-accent">已在今美</span>
+                  
+                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买1/卖1</span>
+                </div>
+                <div class="small muted day-hint">买卖价差 0.28% 极窄 · 未涨透（盘前 +0.10%）· 盘前/夜盘限价先买50%，止损 130.31</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="LDOS">142.30</span>
+                <span class="small up fw-600" data-live-chg="LDOS">+0.10%</span>
+                <span class="src-pill src-live" data-live-src="LDOS">盘前</span>
+              </div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="LDOS">0.28%</div>
+              <div class="day-act-cell">
+                <span class="chip chip-ok">限价 142.54 买半仓</span>
+                <button type="button" class="code-btn" data-copy="LDOS 盘前/夜盘限价买142.54(半仓)｜止损130.31｜盘前+2.5%/波段+6%(151.09)分批止盈">复制买单</button>
+              </div>
+            </div>
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
               <div class="cell-main">
                 <div class="cell-top">
@@ -387,19 +413,19 @@ th.num, td.num { text-align: right; }
                   <span class="chip chip-muted">VCP缩量突破</span>
                   <span class="tag-accent">已在今美</span>
                   
-                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买79/卖2</span>
+                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买2/卖169</span>
                 </div>
-                <div class="small muted day-hint">买卖价差 0.07% 极窄 · 未涨透（盘前 -0.75%）· 盘前/夜盘限价先买50%，止损 265.83</div>
+                <div class="small muted day-hint">买卖价差 0.18% 极窄 · 未涨透（盘前 -0.68%）· 盘前/夜盘限价先买50%，止损 265.83</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="AMZN">269.80</span>
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.75%</span>
+                <span class="fw-600" data-live-px="AMZN">270.00</span>
+                <span class="small dn fw-600" data-live-chg="AMZN">-0.68%</span>
                 <span class="src-pill src-live" data-live-src="AMZN">盘前</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.07%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.18%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">限价 269.77 买半仓</span>
-                <button type="button" class="code-btn" data-copy="AMZN 盘前/夜盘限价买269.77(半仓)｜止损265.83｜盘前+2.5%/波段+6%(285.96)分批止盈">复制买单</button>
+                <span class="chip chip-ok">限价 269.68 买半仓</span>
+                <button type="button" class="code-btn" data-copy="AMZN 盘前/夜盘限价买269.68(半仓)｜止损265.83｜盘前+2.5%/波段+6%(285.86)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
@@ -413,19 +439,19 @@ th.num, td.num { text-align: right; }
                   <span class="chip chip-muted">缠论多头二买+VCP缩量突破</span>
                   
                   
-                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买6/卖5</span>
+                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买197/卖10</span>
                 </div>
-                <div class="small muted day-hint">买卖价差 0.00% 极窄 · 未涨透（盘前 -0.06%）· 盘前/夜盘限价先买50%，止损 576.09</div>
+                <div class="small muted day-hint">买卖价差 0.12% 极窄 · 未涨透（盘前 -0.11%）· 盘前/夜盘限价先买50%，止损 576.09</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="BRK.B">590.99</span>
-                <span class="small dn fw-600" data-live-chg="BRK.B">-0.06%</span>
+                <span class="fw-600" data-live-px="BRK.B">590.70</span>
+                <span class="small dn fw-600" data-live-chg="BRK.B">-0.11%</span>
                 <span class="src-pill src-live" data-live-src="BRK.B">盘前</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="BRK.B">0.00%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="BRK.B">0.12%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">限价 590.99 买半仓</span>
-                <button type="button" class="code-btn" data-copy="BRK.B 盘前/夜盘限价买590.99(半仓)｜止损576.09｜盘前+2.5%/波段+6%(626.45)分批止盈">复制买单</button>
+                <span class="chip chip-ok">限价 590.52 买半仓</span>
+                <button type="button" class="code-btn" data-copy="BRK.B 盘前/夜盘限价买590.52(半仓)｜止损576.09｜盘前+2.5%/波段+6%(625.95)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
@@ -439,19 +465,71 @@ th.num, td.num { text-align: right; }
                   <span class="chip chip-muted">VCP缩量突破</span>
                   
                   
-                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买3/卖1</span>
+                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买2/卖1</span>
                 </div>
-                <div class="small muted day-hint">买卖价差 0.22% 极窄 · 未涨透（盘前 -0.21%）· 盘前/夜盘限价先买50%，止损 428.97</div>
+                <div class="small muted day-hint">买卖价差 0.22% 极窄 · 未涨透（盘前 -0.15%）· 盘前/夜盘限价先买50%，止损 428.97</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="V">442.19</span>
-                <span class="small dn fw-600" data-live-chg="V">-0.21%</span>
+                <span class="fw-600" data-live-px="V">442.42</span>
+                <span class="small dn fw-600" data-live-chg="V">-0.15%</span>
                 <span class="src-pill src-live" data-live-src="V">盘前</span>
               </div>
               <div class="num tnum col-sp ok-txt fw-600" data-live-sp="V">0.22%</div>
               <div class="day-act-cell">
                 <span class="chip chip-ok">限价 442.35 买半仓</span>
                 <button type="button" class="code-btn" data-copy="V 盘前/夜盘限价买442.35(半仓)｜止损428.97｜盘前+2.5%/波段+6%(468.89)分批止盈">复制买单</button>
+              </div>
+            </div>
+            <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="XLE">XLE</button>
+                  <span class="fw-600 truncate">传统能源</span>
+                  
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">主线1x ETF</span>
+                  <span class="chip chip-muted">1x ETF</span>
+                  <span class="src-pill temp-mild">盘前占昨量 0.3%</span>
+                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买1/卖800</span>
+                </div>
+                <div class="small muted day-hint">买卖价差 0.27% 极窄 · 未涨透（盘前 +1.38%）· 盘前/夜盘限价先买50%，止损 58.91</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="XLE">63.53</span>
+                <span class="small up fw-600" data-live-chg="XLE">+1.38%</span>
+                <span class="src-pill src-live" data-live-src="XLE">盘前</span>
+              </div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="XLE">0.27%</div>
+              <div class="day-act-cell">
+                <span class="chip chip-ok">限价 63.45 买半仓</span>
+                <button type="button" class="code-btn" data-copy="XLE 盘前/夜盘限价买63.45(半仓)｜止损58.91｜盘前+2.5%/波段+6%(67.26)分批止盈">复制买单</button>
+              </div>
+            </div>
+            <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="CIBR">CIBR</button>
+                  <span class="fw-600 truncate">网络安全</span>
+                  
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">主线1x ETF</span>
+                  <span class="chip chip-muted">1x ETF</span>
+                  
+                  
+                </div>
+                <div class="small muted day-hint">买卖价差 0.25% 极窄 · 未涨透（盘前 +1.24%）· 盘前/夜盘限价先买50%，止损 109.75</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="CIBR">125.84</span>
+                <span class="small up fw-600" data-live-chg="CIBR">+1.24%</span>
+                <span class="src-pill src-live" data-live-src="CIBR">盘前</span>
+              </div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="CIBR">0.25%</div>
+              <div class="day-act-cell">
+                <span class="chip chip-ok">限价 125.81 买半仓</span>
+                <button type="button" class="code-btn" data-copy="CIBR 盘前/夜盘限价买125.81(半仓)｜止损109.75｜盘前+2.5%/波段+6%(133.36)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
@@ -470,8 +548,8 @@ th.num, td.num { text-align: right; }
                 <div class="small muted day-hint">盘外买卖价差 1.18% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 321.51 限价≤323.12，止损 295.45</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="ADP">321.13</span>
-                <span class="small dn fw-600" data-live-chg="ADP">-0.12%</span>
+                <span class="fw-600" data-live-px="ADP">321.51</span>
+                <span class="small neu fw-600" data-live-chg="ADP">0.00%</span>
                 <span class="src-pill src-live" data-live-src="ADP">盘前</span>
               </div>
               <div class="num tnum col-sp warn-txt fw-600" data-live-sp="ADP">1.18%</div>
@@ -483,27 +561,27 @@ th.num, td.num { text-align: right; }
             <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
               <div class="cell-main">
                 <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="LDOS">LDOS</button>
-                  <span class="fw-600 truncate">网络安全概念</span>
+                  <button type="button" class="code-btn" data-copy="IOT">IOT</button>
+                  <span class="fw-600 truncate">AI应用软件股</span>
                   
                 </div>
                 <div class="chip-subrow">
-                  <span class="chip chip-muted">回踩21日线低吸+缠论多头二买</span>
+                  <span class="chip chip-muted">VCP缩量突破</span>
                   <span class="tag-accent">已在今美</span>
                   
-                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买3/卖5</span>
+                  
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 7.71% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 142.15 限价≤142.86，止损 130.31</div>
+                <div class="small muted day-hint">盘外买卖价差 1.25% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 43.9 限价≤44.12，止损 41.52</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="LDOS">142.90</span>
-                <span class="small up fw-600" data-live-chg="LDOS">+0.53%</span>
-                <span class="src-pill src-live" data-live-src="LDOS">盘前</span>
+                <span class="fw-600" data-live-px="IOT">44.75</span>
+                <span class="small up fw-600" data-live-chg="IOT">+0.45%</span>
+                <span class="src-pill src-live" data-live-src="IOT">盘前</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="LDOS">7.71%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="IOT">1.25%</div>
               <div class="day-act-cell">
-                <span class="chip chip-blue">挂条件单 破142.15买</span>
-                <button type="button" class="code-btn" data-copy="LDOS 富途正盘条件单：上穿142.15限价≤142.86买｜止损130.31｜+6%半仓止盈150.68">复制买单</button>
+                <span class="chip chip-blue">挂条件单 破43.9买</span>
+                <button type="button" class="code-btn" data-copy="IOT 富途正盘条件单：上穿43.9限价≤44.12买｜止损41.52｜+6%半仓止盈46.53">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
@@ -519,14 +597,14 @@ th.num, td.num { text-align: right; }
                   
                   <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买20/卖25</span>
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 10.76% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 173.77 限价≤174.64，止损 159.58</div>
+                <div class="small muted day-hint">盘外买卖价差 7.12% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 173.77 限价≤174.64，止损 159.58</div>
               </div>
               <div class="chg-stack tnum">
                 <span class="fw-600" data-live-px="GH">173.77</span>
                 <span class="small up fw-600" data-live-chg="GH">+0.13%</span>
                 <span class="src-pill src-close" data-live-src="GH">昨收</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="GH">10.76%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="GH">7.12%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">挂条件单 破173.77买</span>
                 <button type="button" class="code-btn" data-copy="GH 富途正盘条件单：上穿173.77限价≤174.64买｜止损159.58｜+6%半仓止盈184.2">复制买单</button>
@@ -543,16 +621,16 @@ th.num, td.num { text-align: right; }
                   <span class="chip chip-muted">PEAD财报/催化漂移</span>
                   
                   
-                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买4/卖10</span>
+                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买14/卖10</span>
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 0.46% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 509.68 限价≤512.23，止损 442.69</div>
+                <div class="small muted day-hint">盘外买卖价差 0.51% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 509.68 限价≤512.23，止损 442.69</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="APP">490.95</span>
-                <span class="small dn fw-600" data-live-chg="APP">-0.85%</span>
+                <span class="fw-600" data-live-px="APP">491.00</span>
+                <span class="small dn fw-600" data-live-chg="APP">-0.84%</span>
                 <span class="src-pill src-live" data-live-src="APP">盘前</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="APP">0.46%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="APP">0.51%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">挂条件单 破509.68买</span>
                 <button type="button" class="code-btn" data-copy="APP 富途正盘条件单：上穿509.68限价≤512.23买｜止损442.69｜+6%半仓止盈540.26">复制买单</button>
@@ -569,16 +647,16 @@ th.num, td.num { text-align: right; }
                   <span class="chip chip-muted">VCP缩量突破</span>
                   
                   
-                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买3/卖3</span>
+                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买5/卖20</span>
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 0.43% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 285.78 限价≤287.21，止损 274.35</div>
+                <div class="small muted day-hint">盘外买卖价差 0.46% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 285.78 限价≤287.21，止损 274.35</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IBM">285.40</span>
-                <span class="small dn fw-600" data-live-chg="IBM">-0.07%</span>
+                <span class="fw-600" data-live-px="IBM">285.23</span>
+                <span class="small dn fw-600" data-live-chg="IBM">-0.13%</span>
                 <span class="src-pill src-live" data-live-src="IBM">盘前</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="IBM">0.43%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="IBM">0.46%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">挂条件单 破285.78买</span>
                 <button type="button" class="code-btn" data-copy="IBM 富途正盘条件单：上穿285.78限价≤287.21买｜止损274.35｜+6%半仓止盈302.93">复制买单</button>
@@ -597,43 +675,17 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 0.43% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 45.29 限价≤45.52，止损 43.36</div>
+                <div class="small muted day-hint">盘外买卖价差 0.41% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 45.29 限价≤45.52，止损 43.36</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="XLRE">44.29</span>
-                <span class="small neu fw-600" data-live-chg="XLRE">0.00%</span>
+                <span class="fw-600" data-live-px="XLRE">44.20</span>
+                <span class="small dn fw-600" data-live-chg="XLRE">-0.20%</span>
                 <span class="src-pill src-live" data-live-src="XLRE">盘前</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="XLRE">0.43%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="XLRE">0.41%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">挂条件单 破45.29买</span>
                 <button type="button" class="code-btn" data-copy="XLRE 富途正盘条件单：上穿45.29限价≤45.52买｜止损43.36｜+6%半仓止盈48.01">复制买单</button>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="IOT">IOT</button>
-                  <span class="fw-600 truncate">AI应用软件股</span>
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">VCP缩量突破</span>
-                  <span class="tag-accent">已在今美</span>
-                  
-                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买500/卖20</span>
-                </div>
-                <div class="small muted day-hint">盘外买卖价差 7.51% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 43.9 限价≤44.12，止损 41.52</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IOT">44.65</span>
-                <span class="small up fw-600" data-live-chg="IOT">+0.22%</span>
-                <span class="src-pill src-live" data-live-src="IOT">盘前</span>
-              </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="IOT">7.51%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">挂条件单 破43.9买</span>
-                <button type="button" class="code-btn" data-copy="IOT 富途正盘条件单：上穿43.9限价≤44.12买｜止损41.52｜+6%半仓止盈46.53">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
@@ -649,14 +701,14 @@ th.num, td.num { text-align: right; }
                   
                   <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买1/卖2</span>
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 2.37% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 686.0 限价≤689.43，止损 652.11</div>
+                <div class="small muted day-hint">盘外买卖价差 2.07% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 686.0 限价≤689.43，止损 652.11</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="MA">677.00</span>
-                <span class="small up fw-600" data-live-chg="MA">+0.07%</span>
+                <span class="fw-600" data-live-px="MA">676.25</span>
+                <span class="small dn fw-600" data-live-chg="MA">-0.04%</span>
                 <span class="src-pill src-live" data-live-src="MA">盘前</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="MA">2.37%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="MA">2.07%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">挂条件单 破686.0买</span>
                 <button type="button" class="code-btn" data-copy="MA 富途正盘条件单：上穿686.0限价≤689.43买｜止损652.11｜+6%半仓止盈727.16">复制买单</button>
@@ -678,8 +730,8 @@ th.num, td.num { text-align: right; }
                 <div class="small muted day-hint">盘外买卖价差 0.57% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 184.5 限价≤185.42，止损 145.08</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="SHOP">174.57</span>
-                <span class="small dn fw-600" data-live-chg="SHOP">-0.85%</span>
+                <span class="fw-600" data-live-px="SHOP">174.66</span>
+                <span class="small dn fw-600" data-live-chg="SHOP">-0.80%</span>
                 <span class="src-pill src-live" data-live-src="SHOP">盘前</span>
               </div>
               <div class="num tnum col-sp warn-txt fw-600" data-live-sp="SHOP">0.57%</div>
@@ -701,14 +753,14 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 3.15% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 44.89 限价≤45.11，止损 41.42</div>
+                <div class="small muted day-hint">盘外买卖价差 3.11% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 44.89 限价≤45.11，止损 41.42</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="WCLD">44.38</span>
-                <span class="small up fw-600" data-live-chg="WCLD">+0.09%</span>
+                <span class="fw-600" data-live-px="WCLD">44.50</span>
+                <span class="small up fw-600" data-live-chg="WCLD">+0.36%</span>
                 <span class="src-pill src-live" data-live-src="WCLD">盘前</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="WCLD">3.15%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="WCLD">3.11%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">挂条件单 破44.89买</span>
                 <button type="button" class="code-btn" data-copy="WCLD 富途正盘条件单：上穿44.89限价≤45.11买｜止损41.42｜+6%半仓止盈47.58">复制买单</button>
@@ -730,8 +782,8 @@ th.num, td.num { text-align: right; }
                 <div class="small muted day-hint">盘外买卖价差 5.56% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 240.12 限价≤241.32，止损 232.09</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="DHR">237.30</span>
-                <span class="small up fw-600" data-live-chg="DHR">+0.03%</span>
+                <span class="fw-600" data-live-px="DHR">236.05</span>
+                <span class="small dn fw-600" data-live-chg="DHR">-0.50%</span>
                 <span class="src-pill src-live" data-live-src="DHR">盘前</span>
               </div>
               <div class="num tnum col-sp warn-txt fw-600" data-live-sp="DHR">5.56%</div>
@@ -751,19 +803,45 @@ th.num, td.num { text-align: right; }
                   <span class="chip chip-muted">VCP缩量突破</span>
                   
                   
-                  
+                  <span class="src-pill temp-hot" title="一档挂单极薄，严禁市价单">一档薄 买100/卖35</span>
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 19.05% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 233.15 限价≤234.32，止损 212.47</div>
+                <div class="small muted day-hint">盘外买卖价差 14.44% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 233.15 限价≤234.32，止损 212.47</div>
               </div>
               <div class="chg-stack tnum">
                 <span class="fw-600" data-live-px="MOH">232.50</span>
                 <span class="small neu fw-600" data-live-chg="MOH">0.00%</span>
                 <span class="src-pill src-live" data-live-src="MOH">盘前</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="MOH">19.05%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="MOH">14.44%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">挂条件单 破233.15买</span>
                 <button type="button" class="code-btn" data-copy="MOH 富途正盘条件单：上穿233.15限价≤234.32买｜止损212.47｜+6%半仓止盈247.14">复制买单</button>
+              </div>
+            </div>
+            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="XLV">XLV</button>
+                  <span class="fw-600 truncate">医疗健康</span>
+                  
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">主线1x ETF</span>
+                  <span class="chip chip-muted">1x ETF</span>
+                  
+                  
+                </div>
+                <div class="small muted day-hint">盘外买卖价差 1.33% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 185.79 限价≤186.72，止损 169.86</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="XLV">180.30</span>
+                <span class="small dn fw-600" data-live-chg="XLV">-0.22%</span>
+                <span class="src-pill src-live" data-live-src="XLV">盘前</span>
+              </div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="XLV">1.33%</div>
+              <div class="day-act-cell">
+                <span class="chip chip-blue">挂条件单 破185.79买</span>
+                <button type="button" class="code-btn" data-copy="XLV 富途正盘条件单：上穿185.79限价≤186.72买｜止损169.86｜+6%半仓止盈196.94">复制买单</button>
               </div>
             </div></div>
         </section>
