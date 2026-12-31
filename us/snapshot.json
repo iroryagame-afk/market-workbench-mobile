@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-31T08:39:38+08:00",
-  "ny_time": "2026-12-30 19:39 ET",
+  "generated_at": "2026-12-31T08:42:58+08:00",
+  "ny_time": "2026-12-30 19:42 ET",
   "trade_date": "2026-12-30",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -69,7 +69,7 @@
       "above_ma20": true,
       "high20": 121.42,
       "dist_high20_pct": 2.37,
-      "turnover_m": 770.4,
+      "turnover_m": 770.5,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 20.42
@@ -649,7 +649,7 @@
       "above_ma20": false,
       "high20": 352.91,
       "dist_high20_pct": -8.69,
-      "turnover_m": 2029.4,
+      "turnover_m": 2029.7,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -6.02
@@ -669,7 +669,7 @@
       "above_ma20": false,
       "high20": 137.88,
       "dist_high20_pct": -10.26,
-      "turnover_m": 1163.9,
+      "turnover_m": 1164.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -6.45
@@ -709,7 +709,7 @@
       "above_ma20": false,
       "high20": 472.5,
       "dist_high20_pct": -7.48,
-      "turnover_m": 2912.3,
+      "turnover_m": 2912.5,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -7.1
@@ -729,7 +729,7 @@
       "above_ma20": false,
       "high20": 83.47,
       "dist_high20_pct": -11.25,
-      "turnover_m": 1399.8,
+      "turnover_m": 1399.9,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -7.24
@@ -829,7 +829,7 @@
       "above_ma20": false,
       "high20": 42.55,
       "dist_high20_pct": -14.41,
-      "turnover_m": 647.5,
+      "turnover_m": 647.7,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -8.74
@@ -889,7 +889,7 @@
       "above_ma20": false,
       "high20": 34.67,
       "dist_high20_pct": -21.26,
-      "turnover_m": 1230.9,
+      "turnover_m": 1232.7,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -10.28
@@ -955,7 +955,7 @@
       "rs20": 10.97,
       "ma20": 154.41,
       "above_ma20": true,
-      "turnover_yi": 322.1,
+      "turnover_yi": 322.2,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 8.06
@@ -987,7 +987,7 @@
       "rs20": 7.06,
       "ma20": 101.01,
       "above_ma20": true,
-      "turnover_yi": 396.7,
+      "turnover_yi": 396.8,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 7.68
@@ -1019,7 +1019,7 @@
       "rs20": 7.06,
       "ma20": 101.01,
       "above_ma20": true,
-      "turnover_yi": 870.0,
+      "turnover_yi": 870.2,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 7.31
@@ -1227,7 +1227,7 @@
       "rs20": -1.81,
       "ma20": 117.43,
       "above_ma20": true,
-      "turnover_yi": 612.3,
+      "turnover_yi": 612.4,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 3.02
@@ -1243,7 +1243,7 @@
       "rs20": -0.86,
       "ma20": 30.67,
       "above_ma20": true,
-      "turnover_yi": 448.4,
+      "turnover_yi": 448.5,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": 2.48
@@ -1307,7 +1307,7 @@
       "rs20": -2.26,
       "ma20": 442.15,
       "above_ma20": false,
-      "turnover_yi": 778.5,
+      "turnover_yi": 778.6,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -5.15
@@ -1355,7 +1355,7 @@
       "rs20": -2.26,
       "ma20": 442.15,
       "above_ma20": false,
-      "turnover_yi": 289.0,
+      "turnover_yi": 289.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -5.53
@@ -1371,7 +1371,7 @@
       "rs20": -2.26,
       "ma20": 442.15,
       "above_ma20": false,
-      "turnover_yi": 678.6,
+      "turnover_yi": 678.7,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -5.88
@@ -1387,7 +1387,7 @@
       "rs20": -4.63,
       "ma20": 158.61,
       "above_ma20": false,
-      "turnover_yi": 458.0,
+      "turnover_yi": 458.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -6.31
@@ -1458,7 +1458,7 @@
       "code": "US.LIST2153",
       "name": "ARK持仓",
       "change_pct": -0.92,
-      "turnover_yi": 1405.7
+      "turnover_yi": 1405.8
     },
     {
       "code": "US.LIST2555",
@@ -1496,7 +1496,7 @@
           "name": "Rubrik",
           "price": 164.62,
           "change_pct": 10.17,
-          "turnover_m": 1206.6
+          "turnover_m": 1206.8
         },
         {
           "code": "US.NTSK",
@@ -1504,7 +1504,7 @@
           "name": "Netskope",
           "price": 44.88,
           "change_pct": 8.17,
-          "turnover_m": 596.5
+          "turnover_m": 596.6
         }
       ],
       "cores": [
@@ -1514,7 +1514,7 @@
           "name": "Palo Alto Networks",
           "price": 522.92,
           "change_pct": 3.0,
-          "turnover_m": 4275.9
+          "turnover_m": 4276.1
         },
         {
           "code": "US.CSCO",
@@ -1522,7 +1522,7 @@
           "name": "思科",
           "price": 137.38,
           "change_pct": 1.8,
-          "turnover_m": 3115.6
+          "turnover_m": 3115.7
         }
       ],
       "followers": [
@@ -1532,7 +1532,7 @@
           "name": "SentinelOne",
           "price": 39.41,
           "change_pct": 7.74,
-          "turnover_m": 1326.9
+          "turnover_m": 1327.0
         },
         {
           "code": "US.OSPN",
@@ -1580,7 +1580,7 @@
           "name": "Rubrik",
           "price": 164.62,
           "change_pct": 10.17,
-          "turnover_m": 1206.6
+          "turnover_m": 1206.8
         },
         {
           "code": "US.FSLY",
@@ -1598,7 +1598,7 @@
           "name": "Palantir",
           "price": 212.92,
           "change_pct": 2.11,
-          "turnover_m": 4602.2
+          "turnover_m": 4602.6
         },
         {
           "code": "US.NET",
@@ -1606,7 +1606,7 @@
           "name": "Cloudflare",
           "price": 417.01,
           "change_pct": 4.9,
-          "turnover_m": 1846.4
+          "turnover_m": 1846.8
         }
       ],
       "followers": [
@@ -1672,7 +1672,7 @@
           "name": "慧与科技",
           "price": 49.44,
           "change_pct": 0.69,
-          "turnover_m": 339.5
+          "turnover_m": 339.6
         }
       ],
       "cores": [
@@ -1682,7 +1682,7 @@
           "name": "Meta Platforms",
           "price": 705.19,
           "change_pct": -2.34,
-          "turnover_m": 8224.4
+          "turnover_m": 8224.9
         },
         {
           "code": "US.MSFT",
@@ -1708,7 +1708,7 @@
           "name": "阿里巴巴",
           "price": 81.58,
           "change_pct": -0.12,
-          "turnover_m": 930.9
+          "turnover_m": 931.1
         },
         {
           "code": "US.AMZN",
@@ -1716,7 +1716,7 @@
           "name": "亚马逊",
           "price": 271.84,
           "change_pct": -0.78,
-          "turnover_m": 6879.6
+          "turnover_m": 6880.6
         }
       ]
     },
@@ -1730,7 +1730,7 @@
       "above_ma20": true,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "turnover_yi": 322.1,
+      "turnover_yi": 322.2,
       "breadth_up": 1,
       "breadth_total": 7,
       "proxy_etf": {
@@ -1766,7 +1766,7 @@
           "name": "英伟达",
           "price": 136.67,
           "change_pct": -2.46,
-          "turnover_m": 21645.6
+          "turnover_m": 21651.3
         },
         {
           "code": "US.AMD",
@@ -1774,7 +1774,7 @@
           "name": "美国超微公司",
           "price": 473.05,
           "change_pct": -0.82,
-          "turnover_m": 6208.2
+          "turnover_m": 6208.6
         }
       ],
       "followers": [
@@ -1792,7 +1792,7 @@
           "name": "英特尔",
           "price": 56.57,
           "change_pct": -1.62,
-          "turnover_m": 3186.7
+          "turnover_m": 3187.1
         },
         {
           "code": "US.MCHP",
@@ -1814,7 +1814,7 @@
       "above_ma20": true,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "turnover_yi": 396.7,
+      "turnover_yi": 396.8,
       "breadth_up": 15,
       "breadth_total": 29,
       "proxy_etf": {
@@ -1832,7 +1832,7 @@
           "name": "Okta",
           "price": 254.05,
           "change_pct": 4.76,
-          "turnover_m": 1502.9
+          "turnover_m": 1503.0
         },
         {
           "code": "US.DDOG",
@@ -1858,7 +1858,7 @@
           "name": "亚马逊",
           "price": 271.84,
           "change_pct": -0.78,
-          "turnover_m": 6879.6
+          "turnover_m": 6880.6
         }
       ],
       "followers": [
@@ -1868,7 +1868,7 @@
           "name": "CrowdStrike",
           "price": 272.1,
           "change_pct": 3.41,
-          "turnover_m": 2990.3
+          "turnover_m": 2990.5
         },
         {
           "code": "US.DOCU",
@@ -1982,7 +1982,7 @@
       "above_ma20": true,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "turnover_yi": 870.0,
+      "turnover_yi": 870.2,
       "breadth_up": 6,
       "breadth_total": 17,
       "proxy_etf": {
@@ -2000,7 +2000,7 @@
           "name": "思科",
           "price": 137.38,
           "change_pct": 1.8,
-          "turnover_m": 3115.6
+          "turnover_m": 3115.7
         },
         {
           "code": "US.SNOW",
@@ -2018,7 +2018,7 @@
           "name": "英伟达",
           "price": 136.67,
           "change_pct": -2.46,
-          "turnover_m": 21645.6
+          "turnover_m": 21651.4
         },
         {
           "code": "US.MU",
@@ -2026,7 +2026,7 @@
           "name": "美光科技",
           "price": 698.22,
           "change_pct": -1.98,
-          "turnover_m": 17723.5
+          "turnover_m": 17727.1
         }
       ],
       "followers": [
@@ -2095,7 +2095,7 @@
       "ma20": 247.65,
       "above_ma20": true,
       "high20": 278.37,
-      "turnover_m": 2990.3,
+      "turnover_m": 2990.5,
       "rank": 2,
       "is_top3": true,
       "note_tpl": "优·网络安全 CRWD｜突破278.37买"
@@ -2137,7 +2137,7 @@
       "ma20": 261.32,
       "above_ma20": true,
       "high20": 275.6,
-      "turnover_m": 6879.6,
+      "turnover_m": 6880.6,
       "rank": 4,
       "is_top3": false,
       "note_tpl": "云计算/电商 AMZN｜突破275.6买"
@@ -2179,7 +2179,7 @@
       "ma20": 574.35,
       "above_ma20": true,
       "high20": 591.53,
-      "turnover_m": 1780.6,
+      "turnover_m": 1781.2,
       "rank": 6,
       "is_top3": false,
       "note_tpl": "金融/伯克希尔 BRK.B｜突破591.53买"
@@ -2936,8 +2936,8 @@
         "name": "Leidos",
         "sector_name": "网络安全概念",
         "source_tag": "回踩21日线低吸+缠论多头二买",
-        "price": 142.66,
-        "change_pct": 0.36,
+        "price": 143.0,
+        "change_pct": 0.6,
         "src": "盘后",
         "bid": 142.6,
         "ask": 143.0,
@@ -2980,12 +2980,12 @@
         "change_pct": 0.0,
         "src": "盘后",
         "bid": 321.34,
-        "ask": 321.89,
+        "ask": 321.86,
         "bid_vol": 80,
         "ask_vol": 50,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.171,
+        "spread_pct": 0.162,
         "pre_vol": 192,
         "ov_vol": 259,
         "entry_px": 321.51,
@@ -3016,8 +3016,8 @@
         "name": "Samsara",
         "sector_name": "AI应用软件股",
         "source_tag": "VCP缩量突破",
-        "price": 44.44,
-        "change_pct": -0.25,
+        "price": 44.4,
+        "change_pct": -0.34,
         "src": "盘后",
         "bid": 43.38,
         "ask": 45.0,
@@ -3056,16 +3056,16 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.85,
-        "change_pct": 0.0,
+        "price": 272.0,
+        "change_pct": 0.06,
         "src": "盘后",
-        "bid": 271.67,
-        "ask": 271.97,
-        "bid_vol": 4,
-        "ask_vol": 1,
+        "bid": 271.9,
+        "ask": 272.12,
+        "bid_vol": 128,
+        "ask_vol": 4,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.11,
+        "spread_pct": 0.081,
         "pre_vol": 105454,
         "ov_vol": 60617,
         "entry_px": 275.6,
@@ -3096,8 +3096,8 @@
         "name": "BRK.B",
         "sector_name": "金融/伯克希尔",
         "source_tag": "缠论多头二买+VCP缩量突破",
-        "price": 591.3,
-        "change_pct": -0.01,
+        "price": 591.15,
+        "change_pct": -0.04,
         "src": "盘后",
         "bid": 590.95,
         "ask": 591.93,
@@ -3132,7 +3132,7 @@
       }
     ],
     "jinmei_sync": {
-      "checked_at": "2026-12-31 08:39",
+      "checked_at": "2026-12-31 08:42",
       "current_tickers": [
         "ZS",
         "CRWD",
@@ -3166,8 +3166,8 @@
         "name": "Leidos",
         "sector_name": "网络安全概念",
         "source_tag": "回踩21日线低吸+缠论多头二买",
-        "price": 142.66,
-        "change_pct": 0.36,
+        "price": 143.0,
+        "change_pct": 0.6,
         "src": "盘后",
         "bid": 142.6,
         "ask": 143.0,
@@ -3201,12 +3201,12 @@
         "change_pct": 0.0,
         "src": "盘后",
         "bid": 321.34,
-        "ask": 321.89,
+        "ask": 321.86,
         "bid_vol": 80,
         "ask_vol": 50,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.171,
+        "spread_pct": 0.162,
         "pre_vol": 192,
         "ov_vol": 259,
         "entry_px": 321.51,
@@ -3228,8 +3228,8 @@
         "name": "Samsara",
         "sector_name": "AI应用软件股",
         "source_tag": "VCP缩量突破",
-        "price": 44.44,
-        "change_pct": -0.25,
+        "price": 44.4,
+        "change_pct": -0.34,
         "src": "盘后",
         "bid": 43.38,
         "ask": 45.0,
@@ -3259,16 +3259,16 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.85,
-        "change_pct": 0.0,
+        "price": 272.0,
+        "change_pct": 0.06,
         "src": "盘后",
-        "bid": 271.67,
-        "ask": 271.97,
-        "bid_vol": 4,
-        "ask_vol": 1,
+        "bid": 271.9,
+        "ask": 272.12,
+        "bid_vol": 128,
+        "ask_vol": 4,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.11,
+        "spread_pct": 0.081,
         "pre_vol": 105454,
         "ov_vol": 60617,
         "entry_px": 275.6,
@@ -3290,8 +3290,8 @@
         "name": "BRK.B",
         "sector_name": "金融/伯克希尔",
         "source_tag": "缠论多头二买+VCP缩量突破",
-        "price": 591.3,
-        "change_pct": -0.01,
+        "price": 591.15,
+        "change_pct": -0.04,
         "src": "盘后",
         "bid": 590.95,
         "ask": 591.93,
@@ -3414,16 +3414,16 @@
         "name": "Applovin",
         "sector_name": "AI应用软件股",
         "source_tag": "PEAD财报/催化漂移",
-        "price": 493.99,
-        "change_pct": -0.23,
+        "price": 494.38,
+        "change_pct": -0.15,
         "src": "盘后",
         "bid": 493.98,
-        "ask": 494.38,
+        "ask": 494.75,
         "bid_vol": 25,
         "ask_vol": 5,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.081,
+        "spread_pct": 0.156,
         "pre_vol": 20633,
         "ov_vol": 1621,
         "entry_px": 509.68,
@@ -3445,16 +3445,16 @@
         "name": "IBM",
         "sector_name": "云计算/AI",
         "source_tag": "VCP缩量突破",
-        "price": 285.84,
-        "change_pct": 0.09,
+        "price": 285.6,
+        "change_pct": 0.0,
         "src": "盘后",
-        "bid": 285.47,
-        "ask": 285.97,
-        "bid_vol": 6,
-        "ask_vol": 50,
+        "bid": 285.1,
+        "ask": 286.13,
+        "bid_vol": 25,
+        "ask_vol": 7,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.175,
+        "spread_pct": 0.361,
         "pre_vol": 8534,
         "ov_vol": 4455,
         "entry_px": 285.78,
@@ -3467,7 +3467,7 @@
         "trigger_px": 285.78,
         "limit_cap": 287.21,
         "action_lbl": "挂条件单 破285.78买",
-        "order_hint": "盘外暂无活跃成交，勿盘前直接买 → 挂富途正盘条件单：上穿 285.78 限价≤287.21，止损 274.35",
+        "order_hint": "盘外买卖价差 0.36% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 285.78 限价≤287.21，止损 274.35",
         "copy_order": "IBM 富途正盘条件单：上穿285.78限价≤287.21买｜止损274.35｜+6%半仓止盈302.93",
         "is_strong_dragon": false
       },
@@ -3479,13 +3479,13 @@
         "price": 44.29,
         "change_pct": 0.0,
         "src": "盘后",
-        "bid": 44.25,
+        "bid": 44.26,
         "ask": 44.39,
-        "bid_vol": 1500,
+        "bid_vol": 300,
         "ask_vol": 1500,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.316,
+        "spread_pct": 0.293,
         "pre_vol": 1233,
         "ov_vol": 252,
         "entry_px": 45.29,
@@ -3507,16 +3507,16 @@
         "name": "V",
         "sector_name": "美股核心池",
         "source_tag": "VCP缩量突破",
-        "price": 443.04,
-        "change_pct": -0.01,
+        "price": 442.24,
+        "change_pct": -0.2,
         "src": "盘后",
-        "bid": 443.0,
+        "bid": 442.2,
         "ask": 443.25,
-        "bid_vol": 3,
+        "bid_vol": 10,
         "ask_vol": 100,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.056,
+        "spread_pct": 0.237,
         "pre_vol": 3463,
         "ov_vol": 1223,
         "entry_px": 448.63,
@@ -3840,7 +3840,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-31T08:39:45.733153+08:00",
+    "health_at": "2026-12-31T08:42:46.324593+08:00",
     "faults": 1,
     "slot_faults": 1,
     "start_day": "2026-12-29",
@@ -3882,7 +3882,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-31T08:39:47+08:00",
+    "updated_at": "2026-12-31T08:43:03+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
