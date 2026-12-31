@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-31T11:01:25+08:00",
-  "ny_time": "2026-12-30 22:01 ET",
+  "generated_at": "2026-12-31T11:07:54+08:00",
+  "ny_time": "2026-12-30 22:07 ET",
   "trade_date": "2026-12-30",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2932,6 +2932,45 @@
     "window_bj": "09:00–22:20（冬令时）",
     "today_focus": [
       {
+        "ticker": "AMZN",
+        "name": "AMZN",
+        "sector_name": "云计算/电商",
+        "source_tag": "VCP缩量突破",
+        "price": 271.82,
+        "change_pct": -0.01,
+        "src": "夜盘",
+        "bid": 271.75,
+        "ask": 271.93,
+        "bid_vol": 21,
+        "ask_vol": 25,
+        "thin_book": true,
+        "pre_vol_pct": null,
+        "spread_pct": 0.066,
+        "pre_vol": 191269,
+        "ov_vol": 19337,
+        "entry_px": 275.6,
+        "stop_px": 265.83,
+        "tp1_px": 292.14,
+        "rs20": 3.7,
+        "is_etf": false,
+        "in_jinmei": true,
+        "bucket": "buy_now",
+        "limit_px": 271.81,
+        "action_lbl": "限价 271.81 买半仓",
+        "order_hint": "买卖价差 0.07% 极窄 · 未涨透（夜盘 -0.01%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买271.81(半仓)｜止损265.83｜盘前+2.5%/波段+6%(288.12)分批止盈",
+        "is_strong_dragon": false,
+        "focus_score": 90,
+        "focus_grade": "S",
+        "focus_tags": [
+          "VCP缩量突破",
+          "主线强板块",
+          "价差0.07%可现买"
+        ],
+        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.07%可现买",
+        "focus_rank": 1
+      },
+      {
         "ticker": "LDOS",
         "name": "Leidos",
         "sector_name": "网络安全概念",
@@ -2969,7 +3008,7 @@
           "挂正盘条件单"
         ],
         "focus_verdict": "多策略共振 · 主线强板块 · 挂正盘条件单",
-        "focus_rank": 1
+        "focus_rank": 2
       },
       {
         "ticker": "ADP",
@@ -3009,7 +3048,7 @@
           "挂正盘条件单"
         ],
         "focus_verdict": "多策略共振 · 主线强板块 · 挂正盘条件单",
-        "focus_rank": 2
+        "focus_rank": 3
       },
       {
         "ticker": "GH",
@@ -3048,7 +3087,7 @@
           "挂正盘条件单"
         ],
         "focus_verdict": "多策略共振 · 挂正盘条件单",
-        "focus_rank": 3
+        "focus_rank": 4
       },
       {
         "ticker": "IOT",
@@ -3088,51 +3127,11 @@
           "挂正盘条件单"
         ],
         "focus_verdict": "VCP缩量突破 · 主线强板块 · 挂正盘条件单",
-        "focus_rank": 4
-      },
-      {
-        "ticker": "AMZN",
-        "name": "AMZN",
-        "sector_name": "云计算/电商",
-        "source_tag": "VCP缩量突破",
-        "price": 271.99,
-        "change_pct": 0.06,
-        "src": "夜盘",
-        "bid": 271.83,
-        "ask": 272.98,
-        "bid_vol": 25,
-        "ask_vol": 20,
-        "thin_book": true,
-        "pre_vol_pct": null,
-        "spread_pct": 0.422,
-        "pre_vol": 191269,
-        "ov_vol": 18831,
-        "entry_px": 275.6,
-        "stop_px": 265.83,
-        "tp1_px": 292.14,
-        "rs20": 3.7,
-        "is_etf": false,
-        "in_jinmei": true,
-        "bucket": "cond_order",
-        "trigger_px": 275.6,
-        "limit_cap": 276.98,
-        "action_lbl": "挂条件单 破275.6买",
-        "order_hint": "盘外买卖价差 0.42% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 275.6 限价≤276.98，止损 265.83",
-        "copy_order": "AMZN 富途正盘条件单：上穿275.6限价≤276.98买｜止损265.83｜+6%半仓止盈292.14",
-        "is_strong_dragon": false,
-        "focus_score": 78,
-        "focus_grade": "A",
-        "focus_tags": [
-          "VCP缩量突破",
-          "主线强板块",
-          "挂正盘条件单"
-        ],
-        "focus_verdict": "VCP缩量突破 · 主线强板块 · 挂正盘条件单",
         "focus_rank": 5
       }
     ],
     "jinmei_sync": {
-      "checked_at": "2026-12-31 11:01",
+      "checked_at": "2026-12-31 11:07",
       "current_tickers": [
         "ZS",
         "CRWD",
@@ -3143,30 +3142,60 @@
         "UUP"
       ],
       "target_tickers": [
+        "AMZN",
         "LDOS",
         "ADP",
         "GH",
-        "IOT",
-        "AMZN"
+        "IOT"
       ],
       "target_focus_tickers": [
+        "AMZN",
         "LDOS",
         "ADP",
         "GH",
-        "IOT",
-        "AMZN"
+        "IOT"
       ],
       "target_dragon_tickers": [],
       "in_sync": false
     },
     "buy_now": [
       {
+        "ticker": "AMZN",
+        "name": "AMZN",
+        "sector_name": "云计算/电商",
+        "source_tag": "VCP缩量突破",
+        "price": 271.82,
+        "change_pct": -0.01,
+        "src": "夜盘",
+        "bid": 271.75,
+        "ask": 271.93,
+        "bid_vol": 21,
+        "ask_vol": 25,
+        "thin_book": true,
+        "pre_vol_pct": null,
+        "spread_pct": 0.066,
+        "pre_vol": 191269,
+        "ov_vol": 19337,
+        "entry_px": 275.6,
+        "stop_px": 265.83,
+        "tp1_px": 292.14,
+        "rs20": 3.7,
+        "is_etf": false,
+        "in_jinmei": true,
+        "bucket": "buy_now",
+        "limit_px": 271.81,
+        "action_lbl": "限价 271.81 买半仓",
+        "order_hint": "买卖价差 0.07% 极窄 · 未涨透（夜盘 -0.01%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买271.81(半仓)｜止损265.83｜盘前+2.5%/波段+6%(288.12)分批止盈",
+        "is_strong_dragon": false
+      },
+      {
         "ticker": "SHOP",
         "name": "Shopify",
         "sector_name": "AI应用软件股",
         "source_tag": "PEAD财报/催化漂移",
-        "price": 176.37,
-        "change_pct": 0.18,
+        "price": 176.65,
+        "change_pct": 0.34,
         "src": "夜盘",
         "bid": 176.12,
         "ask": 176.69,
@@ -3176,7 +3205,7 @@
         "pre_vol_pct": null,
         "spread_pct": 0.323,
         "pre_vol": 20534,
-        "ov_vol": 2009,
+        "ov_vol": 2013,
         "entry_px": 184.5,
         "stop_px": 145.08,
         "tp1_px": 195.57,
@@ -3186,8 +3215,38 @@
         "bucket": "buy_now",
         "limit_px": 176.32,
         "action_lbl": "限价 176.32 买半仓",
-        "order_hint": "买卖价差 0.32% 极窄 · 未涨透（夜盘 +0.18%）· 盘前/夜盘限价先买50%，止损 145.08",
+        "order_hint": "买卖价差 0.32% 极窄 · 未涨透（夜盘 +0.34%）· 盘前/夜盘限价先买50%，止损 145.08",
         "copy_order": "SHOP 盘前/夜盘限价买176.32(半仓)｜止损145.08｜盘前+2.5%/波段+6%(186.9)分批止盈",
+        "is_strong_dragon": false
+      },
+      {
+        "ticker": "CIBR",
+        "name": "网络安全",
+        "sector_name": "网络安全",
+        "source_tag": "主线1x ETF",
+        "price": 125.94,
+        "change_pct": 1.32,
+        "src": "夜盘",
+        "bid": 125.57,
+        "ask": 125.99,
+        "bid_vol": 12,
+        "ask_vol": 4,
+        "thin_book": true,
+        "pre_vol_pct": null,
+        "spread_pct": 0.334,
+        "pre_vol": 188571,
+        "ov_vol": 21645,
+        "entry_px": 121.42,
+        "stop_px": 108.67,
+        "tp1_px": 128.71,
+        "rs20": 23.03,
+        "is_etf": true,
+        "in_jinmei": false,
+        "bucket": "buy_now",
+        "limit_px": 125.72,
+        "action_lbl": "限价 125.72 买半仓",
+        "order_hint": "买卖价差 0.33% 极窄 · 未涨透（夜盘 +1.32%）· 盘前/夜盘限价先买50%，止损 108.67",
+        "copy_order": "CIBR 盘前/夜盘限价买125.72(半仓)｜止损108.67｜盘前+2.5%/波段+6%(133.26)分批止盈",
         "is_strong_dragon": false
       }
     ],
@@ -3317,53 +3376,22 @@
         "is_strong_dragon": false
       },
       {
-        "ticker": "AMZN",
-        "name": "AMZN",
-        "sector_name": "云计算/电商",
-        "source_tag": "VCP缩量突破",
-        "price": 271.99,
-        "change_pct": 0.06,
-        "src": "夜盘",
-        "bid": 271.83,
-        "ask": 272.98,
-        "bid_vol": 25,
-        "ask_vol": 20,
-        "thin_book": true,
-        "pre_vol_pct": null,
-        "spread_pct": 0.422,
-        "pre_vol": 191269,
-        "ov_vol": 18831,
-        "entry_px": 275.6,
-        "stop_px": 265.83,
-        "tp1_px": 292.14,
-        "rs20": 3.7,
-        "is_etf": false,
-        "in_jinmei": true,
-        "bucket": "cond_order",
-        "trigger_px": 275.6,
-        "limit_cap": 276.98,
-        "action_lbl": "挂条件单 破275.6买",
-        "order_hint": "盘外买卖价差 0.42% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 275.6 限价≤276.98，止损 265.83",
-        "copy_order": "AMZN 富途正盘条件单：上穿275.6限价≤276.98买｜止损265.83｜+6%半仓止盈292.14",
-        "is_strong_dragon": false
-      },
-      {
         "ticker": "BRK.B",
         "name": "BRK.B",
         "sector_name": "金融/伯克希尔",
         "source_tag": "缠论多头二买+VCP缩量突破",
-        "price": 591.12,
-        "change_pct": -0.04,
+        "price": 590.89,
+        "change_pct": -0.08,
         "src": "夜盘",
         "bid": null,
-        "ask": 591.2,
+        "ask": 593.0,
         "bid_vol": 0,
-        "ask_vol": 3,
+        "ask_vol": 25,
         "thin_book": true,
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 15498,
-        "ov_vol": 738,
+        "ov_vol": 752,
         "entry_px": 591.36,
         "stop_px": 576.09,
         "tp1_px": 626.84,
@@ -3476,18 +3504,18 @@
         "name": "IBM",
         "sector_name": "云计算/AI",
         "source_tag": "VCP缩量突破",
-        "price": 285.9,
-        "change_pct": 0.11,
+        "price": 285.53,
+        "change_pct": -0.02,
         "src": "夜盘",
         "bid": null,
-        "ask": null,
+        "ask": 287.3,
         "bid_vol": 0,
-        "ask_vol": 0,
-        "thin_book": false,
+        "ask_vol": 10,
+        "thin_book": true,
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 17426,
-        "ov_vol": 1811,
+        "ov_vol": 1860,
         "entry_px": 285.78,
         "stop_px": 274.35,
         "tp1_px": 302.93,
@@ -3510,13 +3538,13 @@
         "price": 44.29,
         "change_pct": -1.29,
         "src": "昨收",
-        "bid": 44.19,
-        "ask": 44.54,
+        "bid": 44.18,
+        "ask": null,
         "bid_vol": 3000,
-        "ask_vol": 3000,
-        "thin_book": false,
+        "ask_vol": 0,
+        "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.789,
+        "spread_pct": null,
         "pre_vol": 3656,
         "ov_vol": 0,
         "entry_px": 45.29,
@@ -3529,7 +3557,7 @@
         "trigger_px": 45.29,
         "limit_cap": 45.52,
         "action_lbl": "挂条件单 破45.29买",
-        "order_hint": "盘外买卖价差 0.79% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 45.29 限价≤45.52，止损 43.36",
+        "order_hint": "盘外暂无活跃成交，勿盘前直接买 → 挂富途正盘条件单：上穿 45.29 限价≤45.52，止损 43.36",
         "copy_order": "XLRE 富途正盘条件单：上穿45.29限价≤45.52买｜止损43.36｜+6%半仓止盈48.01",
         "is_strong_dragon": false
       },
@@ -3541,11 +3569,11 @@
         "price": 443.49,
         "change_pct": 0.09,
         "src": "夜盘",
-        "bid": 434.01,
+        "bid": null,
         "ask": null,
-        "bid_vol": 200,
+        "bid_vol": 0,
         "ask_vol": 0,
-        "thin_book": true,
+        "thin_book": false,
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 6415,
@@ -3563,12 +3591,43 @@
         "order_hint": "盘外暂无活跃成交，勿盘前直接买 → 挂富途正盘条件单：上穿 448.63 限价≤450.87，止损 428.97",
         "copy_order": "V 富途正盘条件单：上穿448.63限价≤450.87买｜止损428.97｜+6%半仓止盈475.55",
         "is_strong_dragon": false
+      },
+      {
+        "ticker": "BAH",
+        "name": "博思艾伦咨询公司",
+        "sector_name": "网络安全概念",
+        "source_tag": "VCP缩量突破",
+        "price": 111.77,
+        "change_pct": 0.48,
+        "src": "夜盘",
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
+        "thin_book": false,
+        "pre_vol_pct": null,
+        "spread_pct": null,
+        "pre_vol": 1851,
+        "ov_vol": 1,
+        "entry_px": 109.49,
+        "stop_px": 104.45,
+        "tp1_px": 116.06,
+        "rs20": 27.89,
+        "is_etf": false,
+        "in_jinmei": false,
+        "bucket": "cond_order",
+        "trigger_px": 109.49,
+        "limit_cap": 110.04,
+        "action_lbl": "挂条件单 破109.49买",
+        "order_hint": "盘外暂无活跃成交，勿盘前直接买 → 挂富途正盘条件单：上穿 109.49 限价≤110.04，止损 104.45",
+        "copy_order": "BAH 富途正盘条件单：上穿109.49限价≤110.04买｜止损104.45｜+6%半仓止盈116.06",
+        "is_strong_dragon": false
       }
     ],
     "no_chase": [],
     "counts": {
-      "buy_now": 1,
-      "cond_order": 23,
+      "buy_now": 3,
+      "cond_order": 21,
       "no_chase": 0
     },
     "rules": "北京时间 09:00–22:20（冬令时）（美股夜盘+盘前）：仅对买卖价差≤0.35%、盘外有成交且未涨透(-2.5%~+1.5%)的标的限价买半仓；价差偏宽或休市改挂富途正盘条件单（免熬夜）；已涨>1.5%勿追高。"
@@ -3676,13 +3735,13 @@
       },
       {
         "label": "恒生科技",
-        "price": 3523.9,
-        "change_pct": -0.04
+        "price": 3513.15,
+        "change_pct": -0.35
       },
       {
         "label": "上证指数",
-        "price": 3594.0,
-        "change_pct": 0.29
+        "price": 3592.17,
+        "change_pct": 0.24
       },
       {
         "label": "德国DAX(EWG)",
@@ -3710,26 +3769,26 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -0.97,
-        "signal": "中性观察",
+        "avg_change_pct": -1.21,
+        "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 363.5,
-            "change_pct": -1.29
+            "price": 363.34,
+            "change_pct": -1.33
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 154.48,
-            "change_pct": -0.6
+            "price": 153.96,
+            "change_pct": -0.93
           },
           {
             "code": "SZ.300394",
             "name": "天孚通信",
-            "price": 126.89,
-            "change_pct": -1.02
+            "price": 126.43,
+            "change_pct": -1.38
           }
         ],
         "us_targets": [
@@ -3781,32 +3840,32 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": -0.42,
+        "avg_change_pct": -0.84,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3523.9,
-            "change_pct": -0.04
+            "price": 3513.15,
+            "change_pct": -0.35
           },
           {
             "code": "HK.09988",
             "name": "阿里巴巴-W",
-            "price": 81.0,
-            "change_pct": -0.74
+            "price": 80.85,
+            "change_pct": -0.92
           },
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 56.85,
-            "change_pct": -2.4
+            "price": 56.65,
+            "change_pct": -2.75
           },
           {
             "code": "HK.00981",
             "name": "中芯国际",
-            "price": 43.2,
-            "change_pct": 1.5
+            "price": 42.84,
+            "change_pct": 0.66
           }
         ],
         "us_targets": [
@@ -3871,7 +3930,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-31T11:01:04.515231+08:00",
+    "health_at": "2026-12-31T11:07:05.397861+08:00",
     "faults": 1,
     "slot_faults": 1,
     "start_day": "2026-12-29",
@@ -3913,7 +3972,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-31T11:01:50+08:00",
+    "updated_at": "2026-12-31T11:08:03+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
