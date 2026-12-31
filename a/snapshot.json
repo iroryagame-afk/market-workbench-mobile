@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T07:20:01+08:00",
+  "generated_at": "2027-01-01T07:24:13+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 18:17 ET",
-    "updated_at": "2027-01-01T07:17:43+08:00"
+    "ny_time": "2026-12-31 18:24 ET",
+    "updated_at": "2027-01-01T07:24:01+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,9 +277,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 07:16:10",
-    "p0_count": 8,
-    "other_count": 56
+    "at": "2027-01-01 07:21:17",
+    "p0_count": 7,
+    "other_count": 55
   },
   "market_temp": {
     "status": "ok",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "07:20",
+      "updated_hm": "07:24",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2931,7 +2931,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T06:25:12+08:00",
+    "published": "2027-01-01T07:24:03+08:00",
     "count": 9,
     "items": [
       {
@@ -3158,8 +3158,35 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T06:25:12+08:00",
+    "global_news_published": "2027-01-01T07:24:03+08:00",
     "global_news": [
+      {
+        "topic": "美国原油月度产量",
+        "headline": "美国原油月度产量：北京时间1月1日06:14:20报道，06:14:55采集快讯误写增加，06:36:49采集更正",
+        "detail": "EIA月表确认9月1392.9万桶降至10月1364.1万桶，原表12月31日发布时分未知；滞后月度数据不足以证明当下供应收紧",
+        "step": "2026年十月日均产量环比下降28.8万桶",
+        "time": "2027-01-01T06:14:20+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8589721.d.html"
+      },
+      {
+        "topic": "俄亥俄州数据中心税收优惠",
+        "headline": "俄亥俄州数据中心税收优惠：北京时间1月1日06:21:25报道，06:24:08采集",
+        "detail": "报道指州长签署HB176，未来数据中心销售税及使用税最高豁免减半；当地报道确认此前暂停新豁免审批，本次另涉及用电用水约束",
+        "step": "HB176签署收紧新增项目优惠",
+        "time": "2027-01-01T06:21:25+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4440535.d.html"
+      },
+      {
+        "topic": "美国对加拿大汽车关税与本土扩产激励",
+        "headline": "美国对加拿大汽车关税与本土扩产激励：北京时间1月1日07:00:38报道，07:01:43采集",
+        "detail": "卡尼称美方举措违反美墨加协定，属于加方立场，尚无正式反制清单；此前美国公布35%税率",
+        "step": "卡尼质疑协定合规性未公布反制清单",
+        "time": "2027-01-01T07:00:38+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4463737.d.html"
+      },
       {
         "topic": "美国与古巴紧张局势",
         "headline": "美国与古巴紧张局势：北京时间1月1日06:00:24白宫发布，06:03:33采集",
@@ -3168,15 +3195,6 @@
         "time": "2027-01-01T06:00:24+08:00",
         "major": false,
         "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
-      },
-      {
-        "topic": "美国对加拿大汽车关税与本土扩产激励",
-        "headline": "美国对加拿大汽车关税与本土扩产激励：全球重大资讯监控｜2027年1月1日06时（北京时间） 美国确认对部分加拿大汽车及核心零部件加征35%关税，同时为赴美扩产企业提供有条件优惠",
-        "detail": "此前“删除35%”的快讯不能视为取消关税；生效日尚待联邦公报通知",
-        "step": "加拿大乘用车及核心件35%与扩产优惠分文确认",
-        "time": "2027-01-01T05:30:00+08:00",
-        "major": true,
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/"
       },
       {
         "topic": "Taylor Devices财报订单转化",
@@ -3249,24 +3267,6 @@
         "time": "2026-12-31T23:01:00+08:00",
         "major": false,
         "url": "https://www.prnewswire.com/news-releases/opc-energys-us-subsidiary-cpv-enters-into-a-long-term-capacity-agreement-with-a-global-hyperscaler--------------------------------for-the-2-1-gw-shay-project-302977054.html"
-      },
-      {
-        "topic": "盖蒂图片社债务重组",
-        "headline": "盖蒂图片社债务重组：22:46:20采集",
-        "detail": "最高5.33亿美元股权承诺已见三季报，法院批准待核裁定原件；24小时查文件，7天查退出破产程序，30天核债务削减与原股东稀释",
-        "step": "预打包重组计划获法院批准报道",
-        "time": "2026-12-31T22:45:10+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzyxa0832588.d.html"
-      },
-      {
-        "topic": "山鹰国际终止上市程序",
-        "headline": "山鹰国际终止上市程序：公告列表22:51:14，22:53:48采集",
-        "detail": "已核临2027-002，快讯报道1月4日起停牌；触及条件并非最终裁决",
-        "step": "连续20日收盘低于1元收到事先告知书",
-        "time": "2026-12-31T22:51:14+08:00",
-        "major": false,
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833532295_1.pdf"
       }
     ]
   },
@@ -4394,8 +4394,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 07:20",
-      "updated": "2027-01-01T07:20:00+08:00",
+      "asof": "2027-01-01 07:24",
+      "updated": "2027-01-01T07:24:11+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
