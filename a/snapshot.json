@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T10:15:45+08:00",
+  "generated_at": "2026-12-31T10:18:19+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
     "level": "caution",
     "headline": "隔夜美股偏弱 · 严禁追高开，回踩低吸为主",
-    "metrics_line": "SPY -0.90% · QQQ -0.75% · 罗素IWM -1.55% · 韩国综合 -1.16% · 台湾加权 -0.57% · 原油 +2.74%",
+    "metrics_line": "SPY -0.90% · QQQ -0.75% · 罗素IWM -1.55% · 韩国综合 -0.91% · 台湾加权 -1.23% · 原油 -2.12%",
     "spy_chg": -0.9,
     "qqq_chg": -0.75,
     "iwm_chg": -1.55,
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-30 21:12 ET",
-    "updated_at": "2026-12-31T10:12:30+08:00"
+    "ny_time": "2026-12-30 21:18 ET",
+    "updated_at": "2026-12-31T10:18:11+08:00"
   },
   "session_stage": {
     "code": "midday",
@@ -272,7 +272,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "10:15",
+      "updated_hm": "10:18",
       "next_update": "14:36 尾盘抢筹首扫",
       "strategies": {
         "scoop": {
@@ -2517,6 +2517,7 @@
   "dragon_workbench": {
     "status": "ok",
     "trade_date": "2026-12-31",
+    "lhb_trade_date": "2026-12-30",
     "regime": {
       "trade_date": "2026-12-31",
       "state_code": "MAIN_RISE",
@@ -3001,7 +3002,78 @@
         "count": 99
       }
     ],
-    "lhb": []
+    "lhb": [
+      {
+        "code": "SZ.002439",
+        "name": "启明星辰",
+        "seats": 18,
+        "net_wan": 104599.7,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.301292",
+        "name": "海科新源",
+        "seats": 14,
+        "net_wan": 31111.5,
+        "reason": "日涨幅达到15%的前5只证券"
+      },
+      {
+        "code": "SZ.300779",
+        "name": "惠城环保",
+        "seats": 19,
+        "net_wan": 25711.0,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到30%的证券"
+      },
+      {
+        "code": "SZ.002474",
+        "name": "榕基软件",
+        "seats": 9,
+        "net_wan": 17046.7,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.002378",
+        "name": "章源钨业",
+        "seats": 9,
+        "net_wan": 15617.1,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.003029",
+        "name": "吉大正元",
+        "seats": 9,
+        "net_wan": 15595.3,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "SZ.002812",
+        "name": "恩捷股份",
+        "seats": 7,
+        "net_wan": 13624.6,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.000688",
+        "name": "国城矿业",
+        "seats": 6,
+        "net_wan": 12539.4,
+        "reason": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "SZ.000402",
+        "name": "金 融 街",
+        "seats": 9,
+        "net_wan": 10831.6,
+        "reason": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "SZ.300374",
+        "name": "中铁装配",
+        "seats": 8,
+        "net_wan": 5736.4,
+        "reason": "日涨幅达到15%的前5只证券"
+      }
+    ]
   },
   "paper_sim": {
     "virtual_only": true,
@@ -3010,15 +3082,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-31 10:15:00",
-      "updated": "2026-12-31T10:15:12+08:00",
+      "asof": "2026-12-31 10:17:00",
+      "updated": "2026-12-31T10:17:15+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 96637.21,
+      "sim_nav": 96716.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -3.36,
+      "sim_return_pct": -3.28,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -3362.79,
+      "sim_floating": -3283.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.6,
       "sim_curve": [
@@ -3054,7 +3126,7 @@
         },
         {
           "day": "2026-12-31",
-          "sim_nav": 96637.21,
+          "sim_nav": 96716.21,
           "sim_exposure_pct": 91.6
         }
       ],
@@ -3076,7 +3148,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -3362.79,
+          "sim_floating": -3283.79,
           "open_count": 5
         },
         {
@@ -3097,10 +3169,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 34.06,
-          "market_val": 17030.0,
-          "sim_pnl": -497.51,
-          "sim_ret_pct": -2.84,
+          "mark_px": 34.17,
+          "market_val": 17085.0,
+          "sim_pnl": -442.51,
+          "sim_ret_pct": -2.52,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3110,10 +3182,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 9.31,
-          "market_val": 19551.0,
-          "sim_pnl": -229.76,
-          "sim_ret_pct": -1.16,
+          "mark_px": 9.33,
+          "market_val": 19593.0,
+          "sim_pnl": -187.76,
+          "sim_ret_pct": -0.95,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3123,10 +3195,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.92,
-          "market_val": 13176.0,
-          "sim_pnl": -1899.06,
-          "sim_ret_pct": -12.6,
+          "mark_px": 43.86,
+          "market_val": 13158.0,
+          "sim_pnl": -1917.06,
+          "sim_ret_pct": -12.72,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3495,8 +3567,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 10:15",
-      "updated": "2026-12-31T10:15:44+08:00",
+      "asof": "2026-12-31 10:18",
+      "updated": "2026-12-31T10:18:18+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
