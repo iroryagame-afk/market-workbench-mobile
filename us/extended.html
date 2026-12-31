@@ -373,7 +373,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 23:17</span>
+          <span id="hdrUpdated">北京时间 23:23</span>
         </div>
       </div>
       
@@ -386,9 +386,9 @@ th.num, td.num { text-align: right; }
           <div class="ext-rule-bar"><span><strong>执行纪律</strong>：北京时间 09:00–22:20（冬令时） · 买卖价差 ≤ 0.35% 且未涨透用限价单先买半仓；价差过宽改挂正盘条件单免熬夜；盘前冲高 +2.5%/+4% 分批止盈。</span></div>
           <div class="day-tab-bar">
             <div class="seg-group" id="daySeg">
-              <button type="button" class="seg-btn active" onclick="setDayTab('buy_now',this)">盘前/夜盘可现买 (4)</button>
-              <button type="button" class="seg-btn " onclick="setDayTab('cond_order',this)">挂正盘条件单·免熬夜 (12)</button>
-              <button type="button" class="seg-btn " onclick="setDayTab('no_chase',this)">已涨透勿追 (2)</button>
+              <button type="button" class="seg-btn active" onclick="setDayTab('buy_now',this)">盘前/夜盘可现买 (2)</button>
+              <button type="button" class="seg-btn " onclick="setDayTab('cond_order',this)">挂正盘条件单·免熬夜 (15)</button>
+              <button type="button" class="seg-btn " onclick="setDayTab('no_chase',this)">已涨透勿追 (1)</button>
             </div>
           </div>
           <div class="tbl-hdr g-day"><span>标的 / 说明</span><span class="num">现价/涨跌</span><span class="num col-sp" title="买卖价差=(卖一-买一)/中间价，≤0.35% 滑点极低">买卖价差</span><span class="num">操作建议</span></div>
@@ -396,82 +396,28 @@ th.num, td.num { text-align: right; }
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
               <div class="cell-main">
                 <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="AMZN">AMZN</button>
-                  <span class="fw-600 truncate">云计算/电商</span>
+                  <button type="button" class="code-btn" data-copy="GH">GH</button>
+                  <span class="fw-600 truncate">美股核心池</span>
                   
-                  <span class="src-pill temp-mild tnum">盘中站均价 269.91</span>
+                  <span class="src-pill temp-mild tnum">盘中站均价 171.88</span>
                 </div>
                 <div class="chip-subrow">
-                  <span class="chip chip-muted">VCP缩量突破</span>
+                  <span class="chip chip-muted">回踩21日线低吸+VCP缩量突破</span>
                   <span class="tag-accent">已在今美</span>
                   
                   
                 </div>
-                <div class="small muted day-hint">买卖价差 0.01% 极窄 · 未涨透（盘中 -0.63%）· 盘中限价先买半仓(风险预算≤50%)，止损 265.83</div>
+                <div class="small muted day-hint">买卖价差 0.29% 极窄 · 未涨透（盘中 -0.83%）· 盘中限价先买半仓(风险预算≤50%)，止损 159.58</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="AMZN">270.12</span>
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.63%</span>
-                <span class="src-pill src-live" data-live-src="AMZN">盘中</span>
+                <span class="fw-600" data-live-px="GH">172.32</span>
+                <span class="small dn fw-600" data-live-chg="GH">-0.83%</span>
+                <span class="src-pill src-live" data-live-src="GH">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.01%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="GH">0.29%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">谨慎·限价 270.11 买半仓</span>
-                <button type="button" class="code-btn" data-buy-copy="1" data-copy="AMZN 盘中限价买270.11(半仓(风险预算≤50%))｜止损265.83｜盘前+2.5%/波段+6%(286.32)分批止盈">复制买单</button>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="APP">APP</button>
-                  <span class="fw-600 truncate">AI应用</span>
-                  
-                  <span class="src-pill temp-mild tnum">盘中站均价 487.00</span>
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">PEAD财报/催化漂移</span>
-                  
-                  
-                  
-                </div>
-                <div class="small muted day-hint">买卖价差 0.17% 极窄 · 未涨透（盘中 -1.63%）· 盘中限价先买半仓(风险预算≤50%)，止损 442.69</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="APP">487.06</span>
-                <span class="small dn fw-600" data-live-chg="APP">-1.63%</span>
-                <span class="src-pill src-live" data-live-src="APP">盘中</span>
-              </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="APP">0.17%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-ok">谨慎·限价 487.03 买半仓</span>
-                <button type="button" class="code-btn" data-buy-copy="1" data-copy="APP 盘中限价买487.03(半仓(风险预算≤50%))｜止损442.69｜盘前+2.5%/波段+6%(516.25)分批止盈">复制买单</button>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="XLRE">XLRE</button>
-                  <span class="fw-600 truncate">房地产</span>
-                  
-                  <span class="src-pill temp-mild tnum">盘中站均价 44.06</span>
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">主线1x ETF</span>
-                  <span class="chip chip-muted">1x ETF</span>
-                  
-                  
-                </div>
-                <div class="small muted day-hint">买卖价差 0.02% 极窄 · 未涨透（盘中 -0.58%）· 盘中限价先买半仓(风险预算≤50%)，止损 41.38</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="XLRE">44.03</span>
-                <span class="small dn fw-600" data-live-chg="XLRE">-0.58%</span>
-                <span class="src-pill src-live" data-live-src="XLRE">盘中</span>
-              </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="XLRE">0.02%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-ok">谨慎·限价 44.03 买半仓</span>
-                <button type="button" class="code-btn" data-buy-copy="1" data-copy="XLRE 盘中限价买44.03(半仓(风险预算≤50%))｜止损41.38｜盘前+2.5%/波段+6%(46.67)分批止盈">复制买单</button>
+                <span class="chip chip-ok">谨慎·限价 172.34 买半仓</span>
+                <button type="button" class="code-btn" data-buy-copy="1" data-copy="GH 盘中限价买172.34(半仓(风险预算≤50%))｜止损159.58｜盘前+2.5%/波段+6%(182.68)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
@@ -488,43 +434,43 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">买卖价差 0.02% 极窄 · 未涨透（盘中 +0.68%）· 盘中限价先买半仓(风险预算≤50%)，止损 59.3</div>
+                <div class="small muted day-hint">买卖价差 0.02% 极窄 · 未涨透（盘中 +0.56%）· 盘中限价先买半仓(风险预算≤50%)，止损 59.24</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="XLE">63.09</span>
-                <span class="small up fw-600" data-live-chg="XLE">+0.68%</span>
+                <span class="fw-600" data-live-px="XLE">63.02</span>
+                <span class="small up fw-600" data-live-chg="XLE">+0.56%</span>
                 <span class="src-pill src-live" data-live-src="XLE">盘中</span>
               </div>
               <div class="num tnum col-sp ok-txt fw-600" data-live-sp="XLE">0.02%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">谨慎·限价 63.09 买半仓</span>
-                <button type="button" class="code-btn" data-buy-copy="1" data-copy="XLE 盘中限价买63.09(半仓(风险预算≤50%))｜止损59.3｜盘前+2.5%/波段+6%(66.88)分批止盈">复制买单</button>
+                <span class="chip chip-ok">谨慎·限价 63.02 买半仓</span>
+                <button type="button" class="code-btn" data-buy-copy="1" data-copy="XLE 盘中限价买63.02(半仓(风险预算≤50%))｜止损59.24｜盘前+2.5%/波段+6%(66.8)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
               <div class="cell-main">
                 <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="GH">GH</button>
-                  <span class="fw-600 truncate">美股核心池</span>
+                  <button type="button" class="code-btn" data-copy="AMZN">AMZN</button>
+                  <span class="fw-600 truncate">云计算/电商</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 171.88</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 269.88</span>
                 </div>
                 <div class="chip-subrow">
-                  <span class="chip chip-muted">回踩21日线低吸+VCP缩量突破</span>
+                  <span class="chip chip-muted">VCP缩量突破</span>
                   <span class="tag-accent">已在今美</span>
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 171.60 低于均价 171.88（量比 0.7×），不急买 → 等放量站回均价 171.88 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 269.06 低于均价 269.88（量比 0.7×），不急买 → 等放量站回均价 269.88 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="GH">171.60</span>
-                <span class="small dn fw-600" data-live-chg="GH">-1.25%</span>
-                <span class="src-pill src-live" data-live-src="GH">盘中</span>
+                <span class="fw-600" data-live-px="AMZN">269.06</span>
+                <span class="small dn fw-600" data-live-chg="AMZN">-1.02%</span>
+                <span class="src-pill src-live" data-live-src="AMZN">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="GH">0.32%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.01%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 171.88</span>
+                <span class="chip chip-warn">破均价·等站回 269.88</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -534,7 +480,7 @@ th.num, td.num { text-align: right; }
                   <button type="button" class="code-btn" data-copy="DHR">DHR</button>
                   <span class="fw-600 truncate">美股核心池</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 235.99</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 235.93</span>
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">VCP缩量突破</span>
@@ -542,16 +488,43 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 235.49 低于均价 235.99（量比 0.6×），不急买 → 等放量站回均价 235.99 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 235.56 低于均价 235.93（量比 0.6×），不急买 → 等放量站回均价 235.93 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="DHR">235.49</span>
-                <span class="small dn fw-600" data-live-chg="DHR">-0.73%</span>
+                <span class="fw-600" data-live-px="DHR">235.56</span>
+                <span class="small dn fw-600" data-live-chg="DHR">-0.71%</span>
                 <span class="src-pill src-live" data-live-src="DHR">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="DHR">0.14%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="DHR">0.12%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 235.99</span>
+                <span class="chip chip-warn">破均价·等站回 235.93</span>
+                <span class="small muted">暂停开仓</span>
+              </div>
+            </div>
+            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="APP">APP</button>
+                  <span class="fw-600 truncate">AI应用</span>
+                  
+                  <span class="src-pill temp-hot tnum">盘中破均价 486.84</span>
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">PEAD财报/催化漂移</span>
+                  
+                  
+                  
+                </div>
+                <div class="small muted day-hint">盘中检查未过：现价 484.10 低于均价 486.84（量比 0.7×），不急买 → 等放量站回均价 486.84 上方再考虑</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="APP">484.10</span>
+                <span class="small dn fw-600" data-live-chg="APP">-2.23%</span>
+                <span class="src-pill src-live" data-live-src="APP">盘中</span>
+              </div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="APP">0.10%</div>
+              <div class="day-act-cell">
+                <span class="chip chip-warn">破均价·等站回 486.84</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -561,7 +534,7 @@ th.num, td.num { text-align: right; }
                   <button type="button" class="code-btn" data-copy="IBM">IBM</button>
                   <span class="fw-600 truncate">云计算/AI</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 283.32</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 283.05</span>
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">VCP缩量突破</span>
@@ -569,16 +542,16 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 281.89 低于均价 283.32（量比 0.4×），不急买 → 等放量站回均价 283.32 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 281.01 低于均价 283.05（量比 0.4×），不急买 → 等放量站回均价 283.05 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IBM">281.89</span>
-                <span class="small dn fw-600" data-live-chg="IBM">-1.30%</span>
+                <span class="fw-600" data-live-px="IBM">281.01</span>
+                <span class="small dn fw-600" data-live-chg="IBM">-1.60%</span>
                 <span class="src-pill src-live" data-live-src="IBM">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IBM">0.07%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IBM">0.08%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 283.32</span>
+                <span class="chip chip-warn">破均价·等站回 283.05</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -588,7 +561,7 @@ th.num, td.num { text-align: right; }
                   <button type="button" class="code-btn" data-copy="MA">MA</button>
                   <span class="fw-600 truncate">美股核心池</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 671.75</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 671.59</span>
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">VCP缩量突破</span>
@@ -596,16 +569,16 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 669.90 低于均价 671.75（量比 0.7×），不急买 → 等放量站回均价 671.75 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 669.17 低于均价 671.59（量比 0.6×），不急买 → 等放量站回均价 671.59 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="MA">669.90</span>
-                <span class="small dn fw-600" data-live-chg="MA">-0.98%</span>
+                <span class="fw-600" data-live-px="MA">669.17</span>
+                <span class="small dn fw-600" data-live-chg="MA">-1.09%</span>
                 <span class="src-pill src-live" data-live-src="MA">盘中</span>
               </div>
               <div class="num tnum col-sp ok-txt fw-600" data-live-sp="MA">0.03%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 671.75</span>
+                <span class="chip chip-warn">破均价·等站回 671.59</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -615,7 +588,7 @@ th.num, td.num { text-align: right; }
                   <button type="button" class="code-btn" data-copy="IGV">IGV</button>
                   <span class="fw-600 truncate">软件/SaaS</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 105.78</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 105.72</span>
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">主线1x ETF</span>
@@ -623,16 +596,16 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 105.48 低于均价 105.78，不急买 → 等放量站回均价 105.78 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 105.22 低于均价 105.72，不急买 → 等放量站回均价 105.72 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IGV">105.48</span>
-                <span class="small dn fw-600" data-live-chg="IGV">-0.10%</span>
+                <span class="fw-600" data-live-px="IGV">105.22</span>
+                <span class="small dn fw-600" data-live-chg="IGV">-0.35%</span>
                 <span class="src-pill src-live" data-live-src="IGV">盘中</span>
               </div>
               <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IGV">0.03%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 105.78</span>
+                <span class="chip chip-warn">破均价·等站回 105.72</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -642,7 +615,7 @@ th.num, td.num { text-align: right; }
                   <button type="button" class="code-btn" data-copy="WCLD">WCLD</button>
                   <span class="fw-600 truncate">云计算</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 44.26</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 44.25</span>
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">主线1x ETF</span>
@@ -650,16 +623,16 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 44.12 低于均价 44.26，不急买 → 等放量站回均价 44.26 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 44.02 低于均价 44.25，不急买 → 等放量站回均价 44.25 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="WCLD">44.12</span>
-                <span class="small dn fw-600" data-live-chg="WCLD">-0.50%</span>
+                <span class="fw-600" data-live-px="WCLD">44.02</span>
+                <span class="small dn fw-600" data-live-chg="WCLD">-0.72%</span>
                 <span class="src-pill src-live" data-live-src="WCLD">盘中</span>
               </div>
               <div class="num tnum col-sp ok-txt fw-600" data-live-sp="WCLD">0.07%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 44.26</span>
+                <span class="chip chip-warn">破均价·等站回 44.25</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -669,7 +642,7 @@ th.num, td.num { text-align: right; }
                   <button type="button" class="code-btn" data-copy="SKYY">SKYY</button>
                   <span class="fw-600 truncate">云基建</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 163.38</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 163.36</span>
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">主线1x ETF</span>
@@ -677,16 +650,16 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 163.03 低于均价 163.38，不急买 → 等放量站回均价 163.38 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 162.63 低于均价 163.36，不急买 → 等放量站回均价 163.36 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="SKYY">163.03</span>
-                <span class="small dn fw-600" data-live-chg="SKYY">-0.69%</span>
+                <span class="fw-600" data-live-px="SKYY">162.63</span>
+                <span class="small dn fw-600" data-live-chg="SKYY">-0.93%</span>
                 <span class="src-pill src-live" data-live-src="SKYY">盘中</span>
               </div>
               <div class="num tnum col-sp ok-txt fw-600" data-live-sp="SKYY">0.12%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 163.38</span>
+                <span class="chip chip-warn">破均价·等站回 163.36</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -696,7 +669,7 @@ th.num, td.num { text-align: right; }
                   <button type="button" class="code-btn" data-copy="XLC">XLC</button>
                   <span class="fw-600 truncate">通信与互联网</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 113.93</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 113.92</span>
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">主线1x ETF</span>
@@ -704,16 +677,16 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 113.80 低于均价 113.93，不急买 → 等放量站回均价 113.93 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 113.60 低于均价 113.92，不急买 → 等放量站回均价 113.92 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="XLC">113.80</span>
-                <span class="small dn fw-600" data-live-chg="XLC">-0.61%</span>
+                <span class="fw-600" data-live-px="XLC">113.60</span>
+                <span class="small dn fw-600" data-live-chg="XLC">-0.79%</span>
                 <span class="src-pill src-live" data-live-src="XLC">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="XLC">0.01%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="XLC">0.02%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 113.93</span>
+                <span class="chip chip-warn">破均价·等站回 113.92</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -731,16 +704,43 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 73.82 低于均价 73.90，不急买 → 等放量站回均价 73.90 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 73.74 低于均价 73.90，不急买 → 等放量站回均价 73.90 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="ITA">73.82</span>
-                <span class="small dn fw-600" data-live-chg="ITA">-1.35%</span>
+                <span class="fw-600" data-live-px="ITA">73.74</span>
+                <span class="small dn fw-600" data-live-chg="ITA">-1.46%</span>
                 <span class="src-pill src-live" data-live-src="ITA">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="ITA">0.04%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="ITA">0.03%</div>
               <div class="day-act-cell">
                 <span class="chip chip-warn">破均价·等站回 73.90</span>
+                <span class="small muted">暂停开仓</span>
+              </div>
+            </div>
+            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="XLRE">XLRE</button>
+                  <span class="fw-600 truncate">房地产</span>
+                  
+                  <span class="src-pill temp-hot tnum">盘中破均价 44.06</span>
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">主线1x ETF</span>
+                  <span class="chip chip-muted">1x ETF</span>
+                  
+                  
+                </div>
+                <div class="small muted day-hint">盘中检查未过：现价 43.99 低于均价 44.06，不急买 → 等放量站回均价 44.06 上方再考虑</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="XLRE">43.99</span>
+                <span class="small dn fw-600" data-live-chg="XLRE">-0.68%</span>
+                <span class="src-pill src-live" data-live-src="XLRE">盘中</span>
+              </div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="XLRE">0.02%</div>
+              <div class="day-act-cell">
+                <span class="chip chip-warn">破均价·等站回 44.06</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -750,7 +750,7 @@ th.num, td.num { text-align: right; }
                   <button type="button" class="code-btn" data-copy="MOH">MOH</button>
                   <span class="fw-600 truncate">美股核心池</span>
                   
-                  <span class="src-pill temp-hot tnum">盘中破均价 232.45</span>
+                  <span class="src-pill temp-hot tnum">盘中破均价 232.42</span>
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">VCP缩量突破</span>
@@ -758,70 +758,16 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中检查未过：现价 231.58 低于均价 232.45（量比 0.3×），不急买 → 等放量站回均价 232.45 上方再考虑</div>
+                <div class="small muted day-hint">盘中检查未过：现价 231.57 低于均价 232.42（量比 0.3×），不急买 → 等放量站回均价 232.42 上方再考虑</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="MOH">231.58</span>
+                <span class="fw-600" data-live-px="MOH">231.57</span>
                 <span class="small dn fw-600" data-live-chg="MOH">-0.40%</span>
                 <span class="src-pill src-live" data-live-src="MOH">盘中</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="MOH">0.66%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="MOH">0.59%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 232.45</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="SHOP">SHOP</button>
-                  <span class="fw-600 truncate">美股核心池</span>
-                  
-                  <span class="src-pill temp-hot tnum">盘中破均价 172.41</span>
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">PEAD财报/催化漂移</span>
-                  
-                  
-                  
-                </div>
-                <div class="small muted day-hint">盘中检查未过：现价 171.57 低于均价 172.41（量比 0.5×），不急买 → 等放量站回均价 172.41 上方再考虑</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="SHOP">171.57</span>
-                <span class="small dn fw-600" data-live-chg="SHOP">-2.55%</span>
-                <span class="src-pill src-live" data-live-src="SHOP">盘中</span>
-              </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="SHOP">0.16%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 172.41</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="CIBR">CIBR</button>
-                  <span class="fw-600 truncate">网络安全</span>
-                  
-                  <span class="src-pill temp-hot tnum">盘中破均价 124.49</span>
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">主线1x ETF</span>
-                  <span class="chip chip-muted">1x ETF</span>
-                  
-                  
-                </div>
-                <div class="small muted day-hint">盘中检查未过：现价 123.92 低于均价 124.49，不急买 → 等放量站回均价 124.49 上方再考虑</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="CIBR">123.92</span>
-                <span class="small dn fw-600" data-live-chg="CIBR">-0.31%</span>
-                <span class="src-pill src-live" data-live-src="CIBR">盘中</span>
-              </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="CIBR">0.06%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-warn">破均价·等站回 124.49</span>
+                <span class="chip chip-warn">破均价·等站回 232.42</span>
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
@@ -839,44 +785,17 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中已拉 +8.40%，不追高；等回踩 64.16 收回企稳后再半仓限价低吸</div>
+                <div class="small muted day-hint">盘中已拉 +8.16%，不追高；等回踩 64.01 收回企稳后再半仓限价低吸</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="COPX">63.52</span>
-                <span class="small up fw-600" data-live-chg="COPX">+8.40%</span>
+                <span class="fw-600" data-live-px="COPX">63.38</span>
+                <span class="small up fw-600" data-live-chg="COPX">+8.16%</span>
                 <span class="src-pill src-live" data-live-src="COPX">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="COPX">0.03%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="COPX">0.32%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">谨慎半仓·勿追高 · 等回踩 64.16</span>
-                <button type="button" class="code-btn" data-buy-copy="1" data-copy="COPX 盘中勿追｜等回踩64.16半仓限价低吸｜止损59.23">复制买单</button>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="no_chase" style="display:none">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="URA">URA</button>
-                  <span class="fw-600 truncate">铀矿与核能</span>
-                  
-                  <span class="src-pill temp-mild tnum">盘中站均价 29.91</span>
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">主线1x ETF</span>
-                  <span class="chip chip-muted">1x ETF</span>
-                  
-                  
-                </div>
-                <div class="small muted day-hint">盘中已拉 +1.57%，不追高；等回踩 30.29 收回企稳后再半仓限价低吸</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="URA">30.00</span>
-                <span class="small up fw-600" data-live-chg="URA">+1.57%</span>
-                <span class="src-pill src-live" data-live-src="URA">盘中</span>
-              </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="URA">0.03%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-warn">谨慎半仓·勿追高 · 等回踩 30.29</span>
-                <button type="button" class="code-btn" data-buy-copy="1" data-copy="URA 盘中勿追｜等回踩30.29半仓限价低吸｜止损28.2">复制买单</button>
+                <span class="chip chip-warn">谨慎半仓·勿追高 · 等回踩 64.01</span>
+                <button type="button" class="code-btn" data-buy-copy="1" data-copy="COPX 盘中勿追｜等回踩64.01半仓限价低吸｜止损59.23">复制买单</button>
               </div>
             </div></div>
         </section>
@@ -885,7 +804,7 @@ th.num, td.num { text-align: right; }
       <div class="panel-head">
         <div class="panel-title"><span>亚欧股市与美股期指实时温度</span><span class="small muted">夜盘/盘前方向参考</span></div>
       </div>
-      <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">日经225(EWJ)</span><span data-live-gchg="日经225(EWJ)" class="dn fw-600 tnum" style="flex-shrink:0">-0.07%</span></div><div data-live-gpx="日经225(EWJ)" class="small muted tnum">89.72</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">韩国KOSPI(EWY)</span><span data-live-gchg="韩国KOSPI(EWY)" class="up fw-600 tnum" style="flex-shrink:0">+0.81%</span></div><div data-live-gpx="韩国KOSPI(EWY)" class="small muted tnum">124.73</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">台湾加权(EWT)</span><span data-live-gchg="台湾加权(EWT)" class="up fw-600 tnum" style="flex-shrink:0">+0.93%</span></div><div data-live-gpx="台湾加权(EWT)" class="small muted tnum">76.36</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">恒生科技</span><span data-live-gchg="恒生科技" class="up fw-600 tnum" style="flex-shrink:0">+0.09%</span></div><div data-live-gpx="恒生科技" class="small muted tnum">3528.55</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">上证指数</span><span data-live-gchg="上证指数" class="up fw-600 tnum" style="flex-shrink:0">+0.76%</span></div><div data-live-gpx="上证指数" class="small muted tnum">3610.97</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">德国DAX(EWG)</span><span data-live-gchg="德国DAX(EWG)" class="dn fw-600 tnum" style="flex-shrink:0">-0.52%</span></div><div data-live-gpx="德国DAX(EWG)" class="small muted tnum">40.48</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">欧洲50(VGK)</span><span data-live-gchg="欧洲50(VGK)" class="dn fw-600 tnum" style="flex-shrink:0">-0.30%</span></div><div data-live-gpx="欧洲50(VGK)" class="small muted tnum">84.00</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">美原油(USO)</span><span data-live-gchg="美原油(USO)" class="up fw-600 tnum" style="flex-shrink:0">+5.46%</span></div><div data-live-gpx="美原油(USO)" class="small muted tnum">137.42</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">COMEX黄金(GLD)</span><span data-live-gchg="COMEX黄金(GLD)" class="up fw-600 tnum" style="flex-shrink:0">+1.90%</span></div><div data-live-gpx="COMEX黄金(GLD)" class="small muted tnum">328.35</div></div></div></div>
+      <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">日经225(EWJ)</span><span data-live-gchg="日经225(EWJ)" class="dn fw-600 tnum" style="flex-shrink:0">-0.25%</span></div><div data-live-gpx="日经225(EWJ)" class="small muted tnum">89.56</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">韩国KOSPI(EWY)</span><span data-live-gchg="韩国KOSPI(EWY)" class="up fw-600 tnum" style="flex-shrink:0">+0.50%</span></div><div data-live-gpx="韩国KOSPI(EWY)" class="small muted tnum">124.35</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">台湾加权(EWT)</span><span data-live-gchg="台湾加权(EWT)" class="up fw-600 tnum" style="flex-shrink:0">+0.59%</span></div><div data-live-gpx="台湾加权(EWT)" class="small muted tnum">76.09</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">恒生科技</span><span data-live-gchg="恒生科技" class="up fw-600 tnum" style="flex-shrink:0">+0.09%</span></div><div data-live-gpx="恒生科技" class="small muted tnum">3528.55</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">上证指数</span><span data-live-gchg="上证指数" class="up fw-600 tnum" style="flex-shrink:0">+0.76%</span></div><div data-live-gpx="上证指数" class="small muted tnum">3610.97</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">德国DAX(EWG)</span><span data-live-gchg="德国DAX(EWG)" class="dn fw-600 tnum" style="flex-shrink:0">-0.59%</span></div><div data-live-gpx="德国DAX(EWG)" class="small muted tnum">40.45</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">欧洲50(VGK)</span><span data-live-gchg="欧洲50(VGK)" class="dn fw-600 tnum" style="flex-shrink:0">-0.33%</span></div><div data-live-gpx="欧洲50(VGK)" class="small muted tnum">83.98</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">美原油(USO)</span><span data-live-gchg="美原油(USO)" class="up fw-600 tnum" style="flex-shrink:0">+5.39%</span></div><div data-live-gpx="美原油(USO)" class="small muted tnum">137.33</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">COMEX黄金(GLD)</span><span data-live-gchg="COMEX黄金(GLD)" class="up fw-600 tnum" style="flex-shrink:0">+1.85%</span></div><div data-live-gpx="COMEX黄金(GLD)" class="small muted tnum">328.19</div></div></div></div>
     </section>
 
     <section class="panel">
@@ -942,7 +861,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2026-12-31T23:37:54+08:00");
+window.__valveValidUntilMs = Date.parse("2026-12-31T23:43:27+08:00");
 window.__valveAllowBuy = true;
 window.__valveBlockReason = true ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
