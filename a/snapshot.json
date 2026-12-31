@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T09:43:43+08:00",
+  "generated_at": "2026-12-31T09:47:57+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -70,7 +70,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 09:39:00",
+    "at": "2026-12-31 09:44:04",
     "p0_count": 2,
     "other_count": 54
   },
@@ -152,7 +152,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-31 09:41",
+        "asof": "2026-12-31 09:46",
         "note": null
       },
       "a_activity": {
@@ -177,38 +177,38 @@
     "hot_sectors": [
       {
         "name": "软件开发",
-        "change_pct": 3.65,
-        "heat": 100.0,
-        "driver": "上涨活跃"
+        "change_pct": 2.98,
+        "heat": 99.6,
+        "driver": "成交活跃"
       },
       {
         "name": "IT服务Ⅱ",
-        "change_pct": 3.5,
-        "heat": 98.9,
+        "change_pct": 3.02,
+        "heat": 99.3,
         "driver": "上涨活跃"
       },
       {
         "name": "计算机设备",
-        "change_pct": 2.02,
-        "heat": 95.5,
+        "change_pct": 1.9,
+        "heat": 95.0,
         "driver": "上涨活跃"
       },
       {
         "name": "光学光电子",
-        "change_pct": 1.55,
-        "heat": 91.8,
-        "driver": "上涨活跃"
-      },
-      {
-        "name": "军工电子Ⅱ",
-        "change_pct": 1.3,
-        "heat": 89.7,
-        "driver": "上涨活跃"
+        "change_pct": 1.17,
+        "heat": 88.0,
+        "driver": "成交活跃"
       },
       {
         "name": "消费电子",
-        "change_pct": 0.98,
-        "heat": 87.5,
+        "change_pct": 0.86,
+        "heat": 86.7,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "元件",
+        "change_pct": -0.77,
+        "heat": 84.3,
         "driver": "成交活跃"
       }
     ],
@@ -272,7 +272,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "09:43",
+      "updated_hm": "09:47",
       "next_update": "14:36 尾盘抢筹首扫",
       "strategies": {
         "scoop": {
@@ -867,7 +867,292 @@
       "observation_watch_count": 0
     }
   },
-  "live_signals": [],
+  "live_signals": [
+    {
+      "stamp": "2026-12-30T14:33:07.189012+08:00",
+      "code": "SZ.002104",
+      "name": "恒宝股份",
+      "concepts": [
+        "电子身份证",
+        "国产操作系统"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 11.73,
+      "level": 11.8,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T14:20:14+08:00",
+      "code": "SH.603219",
+      "name": "富佳股份",
+      "concepts": [],
+      "side": "买点",
+      "source": "Pivot 突破",
+      "price": 11.3,
+      "level": 11.3,
+      "raw_status": "filtered",
+      "display_state": "已过滤(未发提醒)"
+    },
+    {
+      "stamp": "2026-12-30T14:00:35.842791+08:00",
+      "code": "SZ.301260",
+      "name": "格力博",
+      "concepts": [],
+      "side": "买点",
+      "source": "缠论信号",
+      "price": 9.31,
+      "level": 9.26,
+      "raw_status": "filtered",
+      "display_state": "已过滤(未发提醒)"
+    },
+    {
+      "stamp": "2026-12-30T13:58:54+08:00",
+      "code": "SZ.002268",
+      "name": "电科网安",
+      "concepts": [
+        "财税改革",
+        "交换机"
+      ],
+      "side": "买点",
+      "source": "Pivot 突破",
+      "price": 31.35,
+      "level": 31.33,
+      "raw_status": "filtered",
+      "display_state": "已过滤(未发提醒)"
+    },
+    {
+      "stamp": "2026-12-30T13:42:07.871183+08:00",
+      "code": "SH.603232",
+      "name": "格尔软件",
+      "concepts": [
+        "军工信息化",
+        "量子计算"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 26.04,
+      "level": 26.26,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T13:40:30+08:00",
+      "code": "SZ.002212",
+      "name": "天融信",
+      "concepts": [
+        "财税改革",
+        "华为昇腾"
+      ],
+      "side": "买点",
+      "source": "Pivot 突破",
+      "price": 10.35,
+      "level": 10.79,
+      "raw_status": "invalid",
+      "display_state": "已失效"
+    },
+    {
+      "stamp": "2026-12-30T13:30:18+08:00",
+      "code": "SZ.301260",
+      "name": "格力博",
+      "concepts": [],
+      "side": "买点",
+      "source": "Pivot 突破",
+      "price": 9.49,
+      "level": 9.49,
+      "raw_status": "baseline",
+      "display_state": "盘中基线"
+    },
+    {
+      "stamp": "2026-12-30T13:07:05+08:00",
+      "code": "SH.603296",
+      "name": "华勤技术",
+      "concepts": [
+        "超节点",
+        "腾讯云概念"
+      ],
+      "side": "买点",
+      "source": "Pivot 突破",
+      "price": 64.99,
+      "level": 64.95,
+      "raw_status": "filtered",
+      "display_state": "已过滤(未发提醒)"
+    },
+    {
+      "stamp": "2026-12-30T11:03:07.849660+08:00",
+      "code": "SH.603296",
+      "name": "华勤技术",
+      "concepts": [
+        "超节点",
+        "腾讯云概念"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 63.91,
+      "level": 64.0,
+      "raw_status": "unknown",
+      "display_state": "未知"
+    },
+    {
+      "stamp": "2026-12-30T11:00:42.521794+08:00",
+      "code": "SZ.002520",
+      "name": "日发精机",
+      "concepts": [
+        "减速器",
+        "人形机器人"
+      ],
+      "side": "卖点",
+      "source": "缠论信号",
+      "price": 8.77,
+      "level": 9.07,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T11:00:41.745629+08:00",
+      "code": "SH.603232",
+      "name": "格尔软件",
+      "concepts": [
+        "军工信息化",
+        "量子计算"
+      ],
+      "side": "卖点",
+      "source": "缠论信号",
+      "price": 27.14,
+      "level": 27.83,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T11:00:39.918155+08:00",
+      "code": "SH.688169",
+      "name": "石头科技",
+      "concepts": [
+        "顺周期"
+      ],
+      "side": "卖点",
+      "source": "缠论信号",
+      "price": 163.01,
+      "level": 166.3,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T10:46:14.040258+08:00",
+      "code": "SH.600839",
+      "name": "四川长虹",
+      "concepts": [
+        "军工信息化",
+        "华为欧拉"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 5.52,
+      "level": 5.53,
+      "raw_status": "unknown",
+      "display_state": "未知"
+    },
+    {
+      "stamp": "2026-12-30T10:28:07.752719+08:00",
+      "code": "SZ.000635",
+      "name": "英力特",
+      "concepts": [
+        "电力改革",
+        "PVC"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 6.39,
+      "level": 6.4,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T10:25:07.151926+08:00",
+      "code": "SH.603296",
+      "name": "华勤技术",
+      "concepts": [
+        "超节点",
+        "腾讯云概念"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 64.57,
+      "level": 64.6,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T10:12:07.861676+08:00",
+      "code": "SH.600967",
+      "name": "内蒙一机",
+      "concepts": [
+        "印巴冲突概念",
+        "减速器"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 10.98,
+      "level": 10.99,
+      "raw_status": "unknown",
+      "display_state": "未知"
+    },
+    {
+      "stamp": "2026-12-30T10:04:08.200750+08:00",
+      "code": "SH.603657",
+      "name": "春光科技",
+      "concepts": [],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 21.47,
+      "level": 21.54,
+      "raw_status": "merged",
+      "display_state": "状态:merged"
+    },
+    {
+      "stamp": "2026-12-30T10:04:07.333402+08:00",
+      "code": "SH.603657",
+      "name": "春光科技",
+      "concepts": [],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 21.47,
+      "level": 21.54,
+      "raw_status": "accepted",
+      "display_state": "受理(仅服务回执，非手机送达)"
+    },
+    {
+      "stamp": "2026-12-30T09:53:08.382109+08:00",
+      "code": "SZ.003021",
+      "name": "兆威机电",
+      "concepts": [
+        "减速器",
+        "华为汽车"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 98.47,
+      "level": 98.61,
+      "raw_status": "unknown",
+      "display_state": "未知"
+    },
+    {
+      "stamp": "2026-12-30T09:52:06.663477+08:00",
+      "code": "SZ.002298",
+      "name": "中电鑫龙",
+      "concepts": [
+        "军工信息化",
+        "华为算力"
+      ],
+      "side": "卖点",
+      "source": "分时回踩",
+      "price": 7.0,
+      "level": 7.04,
+      "raw_status": "unknown",
+      "display_state": "未知"
+    }
+  ],
   "mainline_echelons": {
     "status": "ok",
     "trade_date": "2026-12-31",
@@ -2881,15 +3166,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-31 09:42:00",
-      "updated": "2026-12-31T09:42:36+08:00",
+      "asof": "2026-12-31 09:46:00",
+      "updated": "2026-12-31T09:46:41+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 95507.21,
+      "sim_nav": 95378.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -4.49,
+      "sim_return_pct": -4.62,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -4492.79,
+      "sim_floating": -4621.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.5,
       "sim_curve": [
@@ -2925,7 +3210,7 @@
         },
         {
           "day": "2026-12-31",
-          "sim_nav": 95507.21,
+          "sim_nav": 95378.21,
           "sim_exposure_pct": 91.5
         }
       ],
@@ -2947,7 +3232,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -4492.79,
+          "sim_floating": -4621.79,
           "open_count": 5
         },
         {
@@ -2968,10 +3253,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 33.29,
-          "market_val": 16645.0,
-          "sim_pnl": -882.51,
-          "sim_ret_pct": -5.03,
+          "mark_px": 33.25,
+          "market_val": 16625.0,
+          "sim_pnl": -902.51,
+          "sim_ret_pct": -5.15,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -2994,10 +3279,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.09,
-          "market_val": 12927.0,
-          "sim_pnl": -2148.06,
-          "sim_ret_pct": -14.25,
+          "mark_px": 42.62,
+          "market_val": 12786.0,
+          "sim_pnl": -2289.06,
+          "sim_ret_pct": -15.18,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3007,10 +3292,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.63,
-          "market_val": 18608.0,
-          "sim_pnl": -899.49,
-          "sim_ret_pct": -4.61,
+          "mark_px": 11.65,
+          "market_val": 18640.0,
+          "sim_pnl": -867.49,
+          "sim_ret_pct": -4.45,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3366,8 +3651,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 09:43",
-      "updated": "2026-12-31T09:43:43+08:00",
+      "asof": "2026-12-31 09:47",
+      "updated": "2026-12-31T09:47:55+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
