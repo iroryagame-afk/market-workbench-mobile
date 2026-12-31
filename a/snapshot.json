@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T10:24:13+08:00",
+  "generated_at": "2026-12-31T10:24:47+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -70,7 +70,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 10:19:29",
+    "at": "2026-12-31 10:24:33",
     "p0_count": 2,
     "other_count": 59
   },
@@ -152,7 +152,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-31 10:19",
+        "asof": "2026-12-31 10:24",
         "note": null
       },
       "a_activity": {
@@ -177,38 +177,38 @@
     "hot_sectors": [
       {
         "name": "软件开发",
-        "change_pct": 5.43,
+        "change_pct": 5.13,
         "heat": 100.0,
         "driver": "上涨活跃"
       },
       {
         "name": "IT服务Ⅱ",
-        "change_pct": 5.03,
+        "change_pct": 4.79,
         "heat": 98.9,
         "driver": "上涨活跃"
       },
       {
         "name": "计算机设备",
-        "change_pct": 2.45,
-        "heat": 95.5,
-        "driver": "上涨活跃"
-      },
-      {
-        "name": "消费电子",
-        "change_pct": 2.41,
-        "heat": 94.7,
-        "driver": "上涨活跃"
-      },
-      {
-        "name": "自动化设备",
-        "change_pct": 2.2,
-        "heat": 93.1,
+        "change_pct": 2.37,
+        "heat": 94.6,
         "driver": "上涨活跃"
       },
       {
         "name": "汽车零部件",
-        "change_pct": 1.9,
-        "heat": 91.5,
+        "change_pct": 2.15,
+        "heat": 94.0,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "自动化设备",
+        "change_pct": 2.35,
+        "heat": 93.5,
+        "driver": "上涨活跃"
+      },
+      {
+        "name": "消费电子",
+        "change_pct": 2.25,
+        "heat": 93.4,
         "driver": "成交活跃"
       }
     ],
@@ -3568,7 +3568,7 @@
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
       "asof": "2026-12-31 10:24",
-      "updated": "2026-12-31T10:24:12+08:00",
+      "updated": "2026-12-31T10:24:46+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
