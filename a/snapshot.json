@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T10:12:50+08:00",
+  "generated_at": "2026-12-31T10:15:45+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -22,11 +22,11 @@
     "updated_at": "2026-12-31T10:12:30+08:00"
   },
   "session_stage": {
-    "code": "open_auction",
-    "label": "早盘承接",
-    "time_hint": "09:25–10:15",
-    "focus": "观察开盘承接与早盘前排，过滤高开 >+3% 与破防守位标的",
-    "auto_adjust_note": "当前处于早盘自动重刷窗口（09:40 / 09:55 / 10:10），龙头带后排与异动雷达触发即推送。",
+    "code": "midday",
+    "label": "盘中跟踪",
+    "time_hint": "10:15–14:30",
+    "focus": "按既定买点区间分批低吸 / 触及高抛区果断减机动仓，避免盘中追高",
+    "auto_adjust_note": "盘中保持静默控噪，14:36 起自动启动尾盘抢筹稳定版引擎并推送变化提醒。",
     "next_trigger": "14:36 尾盘抢筹首扫",
     "is_trading_day": true,
     "steps": [
@@ -40,13 +40,13 @@
         "code": "open_auction",
         "label": "早盘承接",
         "time": "09:25–10:15",
-        "state": "active"
+        "state": "done"
       },
       {
         "code": "midday",
         "label": "盘中跟踪",
         "time": "10:15–14:30",
-        "state": "pending"
+        "state": "active"
       },
       {
         "code": "tail_rush",
@@ -70,9 +70,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 10:09:22",
+    "at": "2026-12-31 10:14:26",
     "p0_count": 2,
-    "other_count": 58
+    "other_count": 59
   },
   "market_temp": {
     "status": "ok",
@@ -152,7 +152,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-31 10:08",
+        "asof": "2026-12-31 10:14",
         "note": null
       },
       "a_activity": {
@@ -177,38 +177,38 @@
     "hot_sectors": [
       {
         "name": "软件开发",
-        "change_pct": 4.81,
+        "change_pct": 5.0,
         "heat": 100.0,
         "driver": "上涨活跃"
       },
       {
         "name": "IT服务Ⅱ",
-        "change_pct": 4.59,
+        "change_pct": 4.71,
         "heat": 98.9,
         "driver": "上涨活跃"
       },
       {
         "name": "计算机设备",
         "change_pct": 2.27,
-        "heat": 95.0,
+        "heat": 95.5,
         "driver": "上涨活跃"
       },
       {
         "name": "消费电子",
-        "change_pct": 1.9,
-        "heat": 93.0,
-        "driver": "成交活跃"
+        "change_pct": 2.27,
+        "heat": 95.5,
+        "driver": "上涨活跃"
       },
       {
         "name": "自动化设备",
-        "change_pct": 1.87,
-        "heat": 92.2,
+        "change_pct": 1.94,
+        "heat": 92.7,
         "driver": "成交活跃"
       },
       {
         "name": "汽车零部件",
-        "change_pct": 1.63,
-        "heat": 90.2,
+        "change_pct": 1.7,
+        "heat": 91.1,
         "driver": "成交活跃"
       }
     ],
@@ -272,7 +272,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "10:12",
+      "updated_hm": "10:15",
       "next_update": "14:36 尾盘抢筹首扫",
       "strategies": {
         "scoop": {
@@ -439,7 +439,7 @@
         "evidences": [
           "政策/新闻催化(AI算力与国产芯片)：机构：2026年中国折叠屏手机销量预计达1044万台 同比下滑2%：据CIN",
           "缠论day 笔一买（已确认）",
-          "缠论30m 笔盘背一买（已确认）"
+          "缠论30m 笔盘背一买（已确认） · 与前一收盘日线同向"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
@@ -474,62 +474,6 @@
           "struct": 30,
           "mainline": 15,
           "risk": 8,
-          "cap_note": "弱市封顶85"
-        }
-      },
-      {
-        "code": "SZ.002436",
-        "name": "兴森科技",
-        "sector": "CPU概念",
-        "concepts": [
-          "CPU概念",
-          "光通信",
-          "共封装光模块(CPO)"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 76.3,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：机构：2026年中国折叠屏手机销量预计达1044万台 同比下滑2%：据CIN",
-          "缠论day 笔二买（已确认）",
-          "缠论30m 笔二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-25",
-        "close_px": 26.31,
-        "live_px": 25.97,
-        "live_pct": -1.29,
-        "live_time": "10:10",
-        "intraday_flag": "watch_intraday",
-        "intraday_note": "盘中承接观察",
-        "defense_px": 24.65,
-        "target_px": 27.31,
-        "tp1_px": 27.23,
-        "buy_low": null,
-        "buy_high": null,
-        "buy_rule_hint": "临近目标位 · 不追高",
-        "upside_pct": 3.8,
-        "risk_pct": 6.3,
-        "activity_mult": 1.03,
-        "swing_status": "临近目标",
-        "defense_note": "守 24.65 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.73倍 · 涨/跌量比 1.22倍",
-        "score_100": 63,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
-        "score_breakdown": {
-          "vol": 14,
-          "struct": 30,
-          "mainline": 15,
-          "risk": 4,
           "cap_note": "弱市封顶85"
         }
       },
@@ -574,6 +518,61 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 0.84倍 · 涨/跌量比 0.73倍",
+        "score_100": 61,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 15,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.002843",
+        "name": "泰嘉股份",
+        "sector": "军工",
+        "concepts": [
+          "军工",
+          "快充概念",
+          "商业航天"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 59.5,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(商业航天与卫星)：特斯拉和SpaceX访问Claude受限传闻：媒体称模型访问受限",
+          "缠论day 笔类二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 13.5,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 13.05,
+        "target_px": 14.91,
+        "tp1_px": 14.21,
+        "buy_low": 13.16,
+        "buy_high": 13.54,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 10.4,
+        "risk_pct": 3.3,
+        "activity_mult": 1.09,
+        "swing_status": "回踩买区",
+        "defense_note": "守 13.05 结构位",
+        "policy_tag": "商业航天与卫星",
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.35倍 · 涨/跌量比 1.19倍",
         "score_100": 61,
         "grade": "B",
         "pos_pct": "0% 仅观察",
@@ -654,7 +653,7 @@
         "shadow_only_reason": null,
         "evidences": [
           "缠论day 笔二买（已确认）",
-          "缠论30m 笔二买（已确认）"
+          "缠论30m 笔二买（已确认） · 与前一收盘日线同向"
         ],
         "horizon_code": "swing",
         "horizon_label": "波段 · 数天–数周",
@@ -2273,11 +2272,6 @@
             "bucket": "备选池"
           },
           {
-            "code": "SZ.002436",
-            "name": "兴森科技",
-            "bucket": "备选池"
-          },
-          {
             "code": "SZ.300308",
             "name": "中际旭创",
             "bucket": "备选池"
@@ -2286,6 +2280,11 @@
             "code": "SH.688709",
             "name": "成都华微",
             "bucket": "备选池"
+          },
+          {
+            "code": "SZ.002065",
+            "name": "东华软件",
+            "bucket": "缠论量价"
           }
         ]
       },
@@ -3011,15 +3010,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-31 10:11:00",
-      "updated": "2026-12-31T10:11:08+08:00",
+      "asof": "2026-12-31 10:15:00",
+      "updated": "2026-12-31T10:15:12+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 96665.21,
+      "sim_nav": 96637.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -3.33,
+      "sim_return_pct": -3.36,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -3334.79,
+      "sim_floating": -3362.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.6,
       "sim_curve": [
@@ -3055,7 +3054,7 @@
         },
         {
           "day": "2026-12-31",
-          "sim_nav": 96665.21,
+          "sim_nav": 96637.21,
           "sim_exposure_pct": 91.6
         }
       ],
@@ -3077,7 +3076,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -3334.79,
+          "sim_floating": -3362.79,
           "open_count": 5
         },
         {
@@ -3098,10 +3097,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 34.12,
-          "market_val": 17060.0,
-          "sim_pnl": -467.51,
-          "sim_ret_pct": -2.67,
+          "mark_px": 34.06,
+          "market_val": 17030.0,
+          "sim_pnl": -497.51,
+          "sim_ret_pct": -2.84,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3111,10 +3110,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 9.33,
-          "market_val": 19593.0,
-          "sim_pnl": -187.76,
-          "sim_ret_pct": -0.95,
+          "mark_px": 9.31,
+          "market_val": 19551.0,
+          "sim_pnl": -229.76,
+          "sim_ret_pct": -1.16,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3124,10 +3123,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.88,
-          "market_val": 13164.0,
-          "sim_pnl": -1911.06,
-          "sim_ret_pct": -12.68,
+          "mark_px": 43.92,
+          "market_val": 13176.0,
+          "sim_pnl": -1899.06,
+          "sim_ret_pct": -12.6,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3137,10 +3136,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.69,
-          "market_val": 18704.0,
-          "sim_pnl": -803.49,
-          "sim_ret_pct": -4.12,
+          "mark_px": 11.71,
+          "market_val": 18736.0,
+          "sim_pnl": -771.49,
+          "sim_ret_pct": -3.95,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3496,8 +3495,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 10:12",
-      "updated": "2026-12-31T10:12:48+08:00",
+      "asof": "2026-12-31 10:15",
+      "updated": "2026-12-31T10:15:44+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
