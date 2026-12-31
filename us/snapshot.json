@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-31T13:26:47+08:00",
-  "ny_time": "2026-12-31 00:26 ET",
+  "generated_at": "2026-12-31T13:32:10+08:00",
+  "ny_time": "2026-12-31 00:32 ET",
   "trade_date": "2026-12-30",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2894,7 +2894,7 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.09,
+        "price": 271.07,
         "change_pct": -0.28,
         "src": "夜盘",
         "bid": 270.97,
@@ -2905,7 +2905,7 @@
         "pre_vol_pct": null,
         "spread_pct": 0.103,
         "pre_vol": 191269,
-        "ov_vol": 33037,
+        "ov_vol": 33072,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -3052,8 +3052,8 @@
         "name": "Samsara",
         "sector_name": "AI应用软件股",
         "source_tag": "VCP缩量突破",
-        "price": 44.44,
-        "change_pct": -0.25,
+        "price": 44.68,
+        "change_pct": 0.29,
         "src": "夜盘",
         "bid": null,
         "ask": null,
@@ -3063,7 +3063,7 @@
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 31165,
-        "ov_vol": 6,
+        "ov_vol": 7,
         "entry_px": 43.9,
         "stop_px": 41.52,
         "tp1_px": 46.53,
@@ -3089,7 +3089,7 @@
       }
     ],
     "jinmei_sync": {
-      "checked_at": "2026-12-31 13:26",
+      "checked_at": "2026-12-31 13:32",
       "current_tickers": [
         "AMZN",
         "IOT",
@@ -3120,7 +3120,7 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.09,
+        "price": 271.07,
         "change_pct": -0.28,
         "src": "夜盘",
         "bid": 270.97,
@@ -3131,7 +3131,7 @@
         "pre_vol_pct": null,
         "spread_pct": 0.103,
         "pre_vol": 191269,
-        "ov_vol": 33037,
+        "ov_vol": 33072,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -3275,8 +3275,8 @@
         "name": "Samsara",
         "sector_name": "AI应用软件股",
         "source_tag": "VCP缩量突破",
-        "price": 44.44,
-        "change_pct": -0.25,
+        "price": 44.68,
+        "change_pct": 0.29,
         "src": "夜盘",
         "bid": null,
         "ask": null,
@@ -3286,7 +3286,7 @@
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 31165,
-        "ov_vol": 6,
+        "ov_vol": 7,
         "entry_px": 43.9,
         "stop_px": 41.52,
         "tp1_px": 46.53,
@@ -3410,7 +3410,7 @@
         "pre_vol_pct": null,
         "spread_pct": 1.412,
         "pre_vol": 27333,
-        "ov_vol": 1945,
+        "ov_vol": 1948,
         "entry_px": 509.68,
         "stop_px": 442.69,
         "tp1_px": 540.26,
@@ -3666,8 +3666,8 @@
       },
       {
         "label": "上证指数",
-        "price": 3592.73,
-        "change_pct": 0.26
+        "price": 3591.48,
+        "change_pct": 0.22
       },
       {
         "label": "德国DAX(EWG)",
@@ -3695,26 +3695,26 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -2.15,
+        "avg_change_pct": -2.45,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 360.62,
-            "change_pct": -2.07
+            "price": 359.78,
+            "change_pct": -2.3
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 152.38,
-            "change_pct": -1.95
+            "price": 151.6,
+            "change_pct": -2.45
           },
           {
             "code": "SZ.300394",
             "name": "天孚通信",
-            "price": 125.08,
-            "change_pct": -2.43
+            "price": 124.87,
+            "change_pct": -2.6
           }
         ],
         "us_targets": [
@@ -3856,7 +3856,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-31T13:25:55.676459+08:00",
+    "health_at": "2026-12-31T13:31:17.207943+08:00",
     "faults": 1,
     "slot_faults": 1,
     "start_day": "2026-12-29",
@@ -3898,7 +3898,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-31T13:26:51+08:00",
+    "updated_at": "2026-12-31T13:32:17+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
