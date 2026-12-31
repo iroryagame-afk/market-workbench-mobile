@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T10:33:41+08:00",
+  "generated_at": "2026-12-31T10:36:37+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-30 21:30 ET",
-    "updated_at": "2026-12-31T10:30:00+08:00"
+    "ny_time": "2026-12-30 21:36 ET",
+    "updated_at": "2026-12-31T10:36:25+08:00"
   },
   "session_stage": {
     "code": "midday",
@@ -330,9 +330,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 10:29:37",
-    "p0_count": 2,
-    "other_count": 60
+    "at": "2026-12-31 10:34:40",
+    "p0_count": 3,
+    "other_count": 59
   },
   "market_temp": {
     "status": "ok",
@@ -412,7 +412,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-31 10:29",
+        "asof": "2026-12-31 10:35",
         "note": null
       },
       "a_activity": {
@@ -437,38 +437,38 @@
     "hot_sectors": [
       {
         "name": "软件开发",
-        "change_pct": 5.52,
+        "change_pct": 5.32,
         "heat": 100.0,
         "driver": "上涨活跃"
       },
       {
         "name": "IT服务Ⅱ",
-        "change_pct": 5.11,
-        "heat": 98.9,
+        "change_pct": 4.95,
+        "heat": 98.5,
         "driver": "上涨活跃"
       },
       {
         "name": "计算机设备",
-        "change_pct": 2.48,
+        "change_pct": 2.4,
         "heat": 95.0,
         "driver": "上涨活跃"
       },
       {
-        "name": "自动化设备",
-        "change_pct": 2.25,
-        "heat": 93.1,
-        "driver": "上涨活跃"
-      },
-      {
-        "name": "消费电子",
-        "change_pct": 2.1,
-        "heat": 93.0,
+        "name": "汽车零部件",
+        "change_pct": 1.92,
+        "heat": 93.2,
         "driver": "成交活跃"
       },
       {
-        "name": "汽车零部件",
-        "change_pct": 1.88,
-        "heat": 91.9,
+        "name": "自动化设备",
+        "change_pct": 2.09,
+        "heat": 92.7,
+        "driver": "成交活跃"
+      },
+      {
+        "name": "消费电子",
+        "change_pct": 1.95,
+        "heat": 92.6,
         "driver": "成交活跃"
       }
     ],
@@ -532,7 +532,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "10:33",
+      "updated_hm": "10:36",
       "next_update": "14:36 尾盘抢筹首扫",
       "strategies": {
         "scoop": {
@@ -563,64 +563,7 @@
       "ma20": 3610.25,
       "label": "沪指 3583.57 < MA20 3610.25 · 弱市观察控仓"
     },
-    "mainline_scoops": [
-      {
-        "code": "SH.600571",
-        "name": "信雅达",
-        "sector": "数字水印",
-        "concepts": [
-          "数字水印",
-          "CIPS概念",
-          "征信"
-        ],
-        "legs": [
-          "主线中军回踩"
-        ],
-        "score": 92.1,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(量子与网络安全)：Rigetti印度量子计算机验收线索：补核C-DAC验收及全年指引不变",
-          "数字水印前排 · 近20日+28.2% · 贴近MA10(11.46)",
-          "成交2.6亿 · 次日触发守10.93(含T+1跳空风险) · 弱市观察控仓"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-30",
-        "close_px": 11.63,
-        "live_px": 12.79,
-        "live_pct": 9.97,
-        "live_time": "10:10",
-        "intraday_flag": "chase_high",
-        "intraday_note": "盘中拉高·勿追高",
-        "defense_px": 10.93,
-        "target_px": 12.79,
-        "tp1_px": 12.21,
-        "buy_low": 11.34,
-        "buy_high": 11.66,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 10.0,
-        "risk_pct": null,
-        "activity_mult": 1.45,
-        "swing_status": "回踩买区",
-        "defense_note": "次日触发守 MA10 下沿 10.93",
-        "policy_tag": "量子与网络安全",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 1.26倍 · 涨/跌量比 1.07倍",
-        "score_100": 68,
-        "grade": "B+",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
-        "score_breakdown": {
-          "vol": 14,
-          "struct": 26,
-          "mainline": 20,
-          "risk": 8,
-          "cap_note": "弱市封顶85"
-        }
-      }
-    ],
+    "mainline_scoops": [],
     "low_breakouts": [],
     "core_top3": [
       {
@@ -1181,36 +1124,338 @@
     "status": "ok",
     "trade_date": "2026-12-31",
     "source_db": "quant_intraday",
-    "updated_at": "2026-12-31T09:57:12+08:00",
+    "updated_at": "2026-12-31T10:35:04+08:00",
     "max_board_height": 3,
-    "total_limit_up": 14,
+    "total_limit_up": 20,
     "themes": [
       {
-        "sector": "电子身份证",
+        "sector": "数据安全",
         "aliases": [
-          "量子计算"
+          "数字水印",
+          "网络安全",
+          "华为鲲鹏"
         ],
-        "pct_chg": 5.21,
-        "limit_up_count": 5,
-        "constituent_count": 44,
+        "pct_chg": 6.32,
+        "limit_up_count": 19,
+        "constituent_count": 75,
         "dragons": [
           {
             "code": "SZ.003029",
             "name": "吉大正元",
             "pct": 10.01,
-            "amount_yi": 8.75,
+            "amount_yi": 9.11,
             "boards": 3,
             "seal_time": "09:32",
             "role_tag": "3连板高标",
             "live_quote": true
           },
           {
+            "code": "SZ.002912",
+            "name": "中新赛克",
+            "pct": 9.99,
+            "amount_yi": 1.29,
+            "boards": 3,
+            "seal_time": "09:25",
+            "role_tag": "3连板高标",
+            "live_quote": true
+          }
+        ],
+        "cores": [
+          {
+            "code": "SH.600839",
+            "name": "四川长虹",
+            "pct": null,
+            "amount_yi": 89.6,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          },
+          {
+            "code": "SH.600487",
+            "name": "亨通光电",
+            "pct": null,
+            "amount_yi": 87.2,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          }
+        ],
+        "followers": [
+          {
+            "code": "SZ.000066",
+            "name": "中国长城",
+            "pct": null,
+            "amount_yi": 85.5,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.002281",
+            "name": "光迅科技",
+            "pct": null,
+            "amount_yi": 76.1,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.002439",
+            "name": "启明星辰",
+            "pct": null,
+            "amount_yi": 57.3,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.000988",
+            "name": "华工科技",
+            "pct": null,
+            "amount_yi": 55.0,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          }
+        ],
+        "other_limit_ups": [
+          {
+            "code": "SH.600850",
+            "name": "电科数字",
+            "pct": 10.03,
+            "amount_yi": null,
+            "boards": 2,
+            "seal_time": "09:30",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SH.688435",
+            "name": "英方软件",
+            "pct": 20.0,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "09:30",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SH.600571",
+            "name": "信雅达",
+            "pct": 9.97,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "09:30",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.002197",
+            "name": "证通电子",
+            "pct": 10.06,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "09:30",
+            "role_tag": "",
+            "live_quote": false
+          }
+        ],
+        "policy_catalysts": [
+          {
+            "theme": "AI算力与国产芯片",
+            "headline": "机构：2026年中国折叠屏手机销量预计达1044万台 同比下滑2%：据CINNO Research最新报告，2026年前三季度，中国折叠屏手机市",
+            "time": "2026-12-31T08:17:53+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968759767.html"
+          },
+          {
+            "theme": "AI算力与国产芯片",
+            "headline": "Sharon AI出口管制后算力转签与融资：转签10.6MW及融资3.3亿美元组合TCV降至89亿美元",
+            "time": "2026-12-30T20:00:00+08:00",
+            "url": "https://sharonai.com/press-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years/"
+          }
+        ]
+      },
+      {
+        "sector": "国产软件",
+        "aliases": [
+          "互联网服务"
+        ],
+        "pct_chg": 4.38,
+        "limit_up_count": 11,
+        "constituent_count": 100,
+        "dragons": [
+          {
+            "code": "SZ.002912",
+            "name": "中新赛克",
+            "pct": 9.99,
+            "amount_yi": 1.29,
+            "boards": 3,
+            "seal_time": "09:25",
+            "role_tag": "3连板高标",
+            "live_quote": true
+          },
+          {
+            "code": "SH.600850",
+            "name": "电科数字",
+            "pct": 10.03,
+            "amount_yi": 5.89,
+            "boards": 2,
+            "seal_time": "09:30",
+            "role_tag": "2连板高标",
+            "live_quote": true
+          }
+        ],
+        "cores": [
+          {
+            "code": "SH.601360",
+            "name": "三六零",
+            "pct": 9.96,
+            "amount_yi": 38.49,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "大成交涨停中军",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.000938",
+            "name": "紫光股份",
+            "pct": 10.02,
+            "amount_yi": 37.93,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "大成交涨停中军",
+            "live_quote": true
+          }
+        ],
+        "followers": [
+          {
+            "code": "SZ.300369",
+            "name": "绿盟科技",
+            "pct": null,
+            "amount_yi": 25.8,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SH.688561",
+            "name": "奇安信-U",
+            "pct": null,
+            "amount_yi": 23.9,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.300674",
+            "name": "宇信科技",
+            "pct": null,
+            "amount_yi": 12.9,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SH.603887",
+            "name": "城地香江",
+            "pct": null,
+            "amount_yi": 11.5,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          }
+        ],
+        "other_limit_ups": [
+          {
+            "code": "SH.600571",
+            "name": "信雅达",
+            "pct": 9.97,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "09:30",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.002197",
+            "name": "证通电子",
+            "pct": 10.06,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "09:30",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
             "code": "SZ.000948",
             "name": "南天信息",
             "pct": 10.0,
-            "amount_yi": 2.49,
+            "amount_yi": null,
             "boards": 1,
             "seal_time": "09:34",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.000158",
+            "name": "常山北明",
+            "pct": 9.97,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "09:53",
+            "role_tag": "",
+            "live_quote": false
+          }
+        ],
+        "policy_catalysts": [
+          {
+            "theme": "中字头与央企政策",
+            "headline": "已累积增持超千亿 中国国新、中国诚通将更大力度支持科技类央企：记者从中国国新控股有限责任公司获悉，中国国新坚定看好中国资本市场发展前景，坚决当好",
+            "time": "2026-12-31T08:11:29+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968716584.html"
+          },
+          {
+            "theme": "中字头与央企政策",
+            "headline": "中字头概念延续强势 中铝国际2连板",
+            "time": "2026-12-31T09:35:05+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968979318.html"
+          }
+        ]
+      },
+      {
+        "sector": "华为昇腾",
+        "aliases": [],
+        "pct_chg": 4.7,
+        "limit_up_count": 3,
+        "constituent_count": 82,
+        "dragons": [
+          {
+            "code": "SH.600850",
+            "name": "电科数字",
+            "pct": 10.03,
+            "amount_yi": 5.89,
+            "boards": 2,
+            "seal_time": "09:30",
+            "role_tag": "2连板高标",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.000158",
+            "name": "常山北明",
+            "pct": 9.97,
+            "amount_yi": 27.24,
+            "boards": 1,
+            "seal_time": "09:53",
             "role_tag": "日内首封前排",
             "live_quote": true
           }
@@ -1227,273 +1472,22 @@
             "live_quote": false
           },
           {
-            "code": "SZ.002017",
-            "name": "东信和平",
-            "pct": null,
-            "amount_yi": 22.1,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          }
-        ],
-        "followers": [
-          {
-            "code": "SH.688195",
-            "name": "腾景科技",
-            "pct": null,
-            "amount_yi": 21.3,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SZ.300229",
-            "name": "拓尔思",
-            "pct": null,
-            "amount_yi": 11.9,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SZ.300608",
-            "name": "思特奇",
-            "pct": null,
-            "amount_yi": 10.0,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SH.600536",
-            "name": "中国软件",
-            "pct": null,
-            "amount_yi": 7.1,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          }
-        ],
-        "other_limit_ups": [
-          {
-            "code": "SZ.003040",
-            "name": "楚天龙",
-            "pct": 10.01,
-            "amount_yi": null,
-            "boards": 1,
-            "seal_time": "09:48",
-            "role_tag": "",
-            "live_quote": false
-          },
-          {
-            "code": "SH.688262",
-            "name": "国芯科技",
-            "pct": 19.99,
-            "amount_yi": null,
-            "boards": 1,
-            "seal_time": "09:53",
-            "role_tag": "",
-            "live_quote": false
-          },
-          {
-            "code": "SZ.002987",
-            "name": "京北方",
-            "pct": 9.98,
-            "amount_yi": null,
-            "boards": 1,
-            "seal_time": "09:25",
-            "role_tag": "",
-            "live_quote": false
-          }
-        ],
-        "policy_catalysts": [
-          {
-            "theme": "量子与网络安全",
-            "headline": "Rigetti印度量子计算机验收线索：补核C-DAC验收及全年指引不变",
-            "time": "2026-12-29T21:00:00+08:00",
-            "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
-          },
-          {
-            "theme": "量子与网络安全",
-            "headline": "“银企直联”遭黑客AI辅助攻击后 360与金蝶集团组建专项联合工作组：在“银企直联”系统近期遭遇大范围AI辅助攻击的背景下，12月30日，金蝶集",
-            "time": "2026-12-31T07:48:06+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303968385670.html"
-          }
-        ]
-      },
-      {
-        "sector": "数字水印",
-        "aliases": [],
-        "pct_chg": 5.04,
-        "limit_up_count": 3,
-        "constituent_count": 31,
-        "dragons": [
-          {
-            "code": "SZ.003029",
-            "name": "吉大正元",
-            "pct": 10.01,
-            "amount_yi": 8.75,
-            "boards": 3,
-            "seal_time": "09:32",
-            "role_tag": "3连板高标",
-            "live_quote": true
-          },
-          {
-            "code": "SH.600571",
-            "name": "信雅达",
-            "pct": 9.97,
-            "amount_yi": 2.6,
-            "boards": 1,
-            "seal_time": "09:30",
-            "role_tag": "日内首封前排",
-            "live_quote": true
-          }
-        ],
-        "cores": [
-          {
-            "code": "SZ.300369",
-            "name": "绿盟科技",
-            "pct": null,
-            "amount_yi": 25.8,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          },
-          {
-            "code": "SZ.002197",
-            "name": "证通电子",
-            "pct": 10.06,
-            "amount_yi": 3.14,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "大成交涨停中军",
-            "live_quote": true
-          }
-        ],
-        "followers": [
-          {
-            "code": "SZ.002491",
-            "name": "通鼎互联",
-            "pct": null,
-            "amount_yi": 18.2,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SZ.002235",
-            "name": "安妮股份",
-            "pct": null,
-            "amount_yi": 9.1,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SH.688787",
-            "name": "海天瑞声",
-            "pct": null,
-            "amount_yi": 6.5,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SH.688489",
-            "name": "三未信安",
-            "pct": null,
-            "amount_yi": 4.7,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          }
-        ],
-        "other_limit_ups": [],
-        "policy_catalysts": [
-          {
-            "theme": "量子与网络安全",
-            "headline": "Rigetti印度量子计算机验收线索：补核C-DAC验收及全年指引不变",
-            "time": "2026-12-29T21:00:00+08:00",
-            "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
-          },
-          {
-            "theme": "量子与网络安全",
-            "headline": "“银企直联”遭黑客AI辅助攻击后 360与金蝶集团组建专项联合工作组：在“银企直联”系统近期遭遇大范围AI辅助攻击的背景下，12月30日，金蝶集",
-            "time": "2026-12-31T07:48:06+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303968385670.html"
-          }
-        ]
-      },
-      {
-        "sector": "IT服务概念",
-        "aliases": [
-          "华为昇腾",
-          "IPV6",
-          "远程办公"
-        ],
-        "pct_chg": 4.07,
-        "limit_up_count": 5,
-        "constituent_count": 118,
-        "dragons": [
-          {
-            "code": "SH.600850",
-            "name": "电科数字",
-            "pct": 10.03,
-            "amount_yi": 5.73,
-            "boards": 2,
-            "seal_time": "09:30",
-            "role_tag": "2连板高标",
-            "live_quote": true
-          },
-          {
-            "code": "SH.600571",
-            "name": "信雅达",
-            "pct": 9.97,
-            "amount_yi": 2.6,
-            "boards": 1,
-            "seal_time": "09:30",
-            "role_tag": "日内首封前排",
-            "live_quote": true
-          }
-        ],
-        "cores": [
-          {
-            "code": "SZ.000938",
-            "name": "紫光股份",
-            "pct": 10.02,
-            "amount_yi": 34.92,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "大成交涨停中军",
-            "live_quote": true
-          },
-          {
-            "code": "SH.603083",
-            "name": "剑桥科技",
-            "pct": null,
-            "amount_yi": 55.2,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          }
-        ],
-        "followers": [
-          {
             "code": "SZ.300339",
             "name": "润和软件",
             "pct": null,
             "amount_yi": 52.8,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          }
+        ],
+        "followers": [
+          {
+            "code": "SH.688629",
+            "name": "华丰科技",
+            "pct": null,
+            "amount_yi": 50.3,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
@@ -1532,22 +1526,12 @@
         ],
         "other_limit_ups": [
           {
-            "code": "SZ.000158",
-            "name": "常山北明",
+            "code": "SZ.002212",
+            "name": "天融信",
             "pct": 9.97,
             "amount_yi": null,
             "boards": 1,
-            "seal_time": "09:53",
-            "role_tag": "",
-            "live_quote": false
-          },
-          {
-            "code": "SH.603138",
-            "name": "海量数据",
-            "pct": 9.98,
-            "amount_yi": null,
-            "boards": 1,
-            "seal_time": "09:25",
+            "seal_time": "09:55",
             "role_tag": "",
             "live_quote": false
           }
@@ -1568,51 +1552,52 @@
         ]
       },
       {
-        "sector": "华为欧拉",
+        "sector": "电子身份证",
         "aliases": [
-          "华为算力"
+          "财税数字化",
+          "智慧政务"
         ],
-        "pct_chg": 4.69,
-        "limit_up_count": 4,
-        "constituent_count": 46,
+        "pct_chg": 6.36,
+        "limit_up_count": 7,
+        "constituent_count": 38,
         "dragons": [
           {
-            "code": "SH.688435",
-            "name": "英方软件",
-            "pct": 20.0,
-            "amount_yi": 2.87,
+            "code": "SZ.000948",
+            "name": "南天信息",
+            "pct": 10.0,
+            "amount_yi": 2.8,
             "boards": 1,
-            "seal_time": "09:30",
-            "role_tag": "20cm领封",
+            "seal_time": "09:34",
+            "role_tag": "日内首封前排",
             "live_quote": true
           },
           {
-            "code": "SZ.000547",
-            "name": "航天发展",
+            "code": "SZ.003040",
+            "name": "楚天龙",
             "pct": 10.01,
-            "amount_yi": 8.73,
+            "amount_yi": 5.95,
             "boards": 1,
-            "seal_time": "09:43",
+            "seal_time": "09:48",
             "role_tag": "日内首封前排",
             "live_quote": true
           }
         ],
         "cores": [
           {
-            "code": "SH.600839",
-            "name": "四川长虹",
+            "code": "SZ.000888",
+            "name": "峨眉山Ａ",
             "pct": null,
-            "amount_yi": 89.6,
+            "amount_yi": 31.4,
             "boards": null,
             "seal_time": "",
             "role_tag": "容量中军(近期峰值)",
             "live_quote": false
           },
           {
-            "code": "SZ.300339",
-            "name": "润和软件",
+            "code": "SZ.002065",
+            "name": "东华软件",
             "pct": null,
-            "amount_yi": 52.8,
+            "amount_yi": 30.5,
             "boards": null,
             "seal_time": "",
             "role_tag": "容量中军(近期峰值)",
@@ -1621,40 +1606,40 @@
         ],
         "followers": [
           {
-            "code": "SZ.002396",
-            "name": "星网锐捷",
+            "code": "SH.688343",
+            "name": "云天励飞-U",
             "pct": null,
-            "amount_yi": 26.7,
+            "amount_yi": 16.6,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
             "live_quote": false
           },
           {
-            "code": "SH.688561",
-            "name": "奇安信-U",
+            "code": "SZ.300229",
+            "name": "拓尔思",
             "pct": null,
-            "amount_yi": 23.9,
+            "amount_yi": 11.9,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
             "live_quote": false
           },
           {
-            "code": "SH.600588",
-            "name": "用友网络",
+            "code": "SZ.000032",
+            "name": "深桑达Ａ",
             "pct": null,
-            "amount_yi": 17.1,
+            "amount_yi": 10.5,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
             "live_quote": false
           },
           {
-            "code": "SZ.000628",
-            "name": "高新发展",
+            "code": "SZ.002474",
+            "name": "榕基软件",
             "pct": null,
-            "amount_yi": 15.6,
+            "amount_yi": 10.2,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
@@ -1663,9 +1648,9 @@
         ],
         "other_limit_ups": [
           {
-            "code": "SZ.000158",
-            "name": "常山北明",
-            "pct": 9.97,
+            "code": "SH.688262",
+            "name": "国芯科技",
+            "pct": 19.99,
             "amount_yi": null,
             "boards": 1,
             "seal_time": "09:53",
@@ -1673,16 +1658,134 @@
             "live_quote": false
           },
           {
-            "code": "SH.603138",
-            "name": "海量数据",
-            "pct": 9.98,
+            "code": "SZ.002212",
+            "name": "天融信",
+            "pct": 9.97,
             "amount_yi": null,
             "boards": 1,
-            "seal_time": "09:25",
+            "seal_time": "09:55",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SH.603373",
+            "name": "安邦护卫",
+            "pct": 9.99,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "10:08",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SH.600588",
+            "name": "用友网络",
+            "pct": 10.02,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "10:17",
             "role_tag": "",
             "live_quote": false
           }
         ],
+        "policy_catalysts": [
+          {
+            "theme": "量子与网络安全",
+            "headline": "Rigetti印度量子计算机验收线索：补核C-DAC验收及全年指引不变",
+            "time": "2026-12-29T21:00:00+08:00",
+            "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "“银企直联”遭黑客AI辅助攻击后 360与金蝶集团组建专项联合工作组：在“银企直联”系统近期遭遇大范围AI辅助攻击的背景下，12月30日，金蝶集",
+            "time": "2026-12-31T07:48:06+08:00",
+            "url": "https://finance.eastmoney.com/a/202612303968385670.html"
+          }
+        ]
+      },
+      {
+        "sector": "IPv6",
+        "aliases": [],
+        "pct_chg": 4.91,
+        "limit_up_count": 2,
+        "constituent_count": 18,
+        "dragons": [
+          {
+            "code": "SZ.000938",
+            "name": "紫光股份",
+            "pct": 10.02,
+            "amount_yi": 37.93,
+            "boards": 1,
+            "seal_time": "09:42",
+            "role_tag": "日内首封前排",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.002212",
+            "name": "天融信",
+            "pct": 9.97,
+            "amount_yi": 43.09,
+            "boards": 1,
+            "seal_time": "09:55",
+            "role_tag": "日内首封前排",
+            "live_quote": true
+          }
+        ],
+        "cores": [
+          {
+            "code": "SH.600498",
+            "name": "烽火通信",
+            "pct": null,
+            "amount_yi": 27.7,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.002396",
+            "name": "星网锐捷",
+            "pct": null,
+            "amount_yi": 26.7,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          }
+        ],
+        "followers": [
+          {
+            "code": "SH.600198",
+            "name": "大唐电信",
+            "pct": null,
+            "amount_yi": 19.4,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.300608",
+            "name": "思特奇",
+            "pct": null,
+            "amount_yi": 10.0,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.300921",
+            "name": "南凌科技",
+            "pct": null,
+            "amount_yi": 6.0,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          }
+        ],
+        "other_limit_ups": [],
         "policy_catalysts": [
           {
             "theme": "AI算力与国产芯片",
@@ -1699,93 +1802,91 @@
         ]
       },
       {
-        "sector": "微信小程序",
-        "aliases": [
-          "征信"
-        ],
-        "pct_chg": 3.43,
-        "limit_up_count": 2,
-        "constituent_count": 14,
+        "sector": "腾讯概念",
+        "aliases": [],
+        "pct_chg": 4.33,
+        "limit_up_count": 3,
+        "constituent_count": 36,
         "dragons": [
           {
-            "code": "SH.600571",
-            "name": "信雅达",
+            "code": "SZ.000158",
+            "name": "常山北明",
             "pct": 9.97,
-            "amount_yi": 2.6,
+            "amount_yi": 27.24,
             "boards": 1,
-            "seal_time": "09:30",
+            "seal_time": "09:53",
             "role_tag": "日内首封前排",
             "live_quote": true
           },
           {
-            "code": "SZ.002197",
-            "name": "证通电子",
-            "pct": 10.06,
-            "amount_yi": 3.14,
+            "code": "SZ.002212",
+            "name": "天融信",
+            "pct": 9.97,
+            "amount_yi": 43.09,
             "boards": 1,
-            "seal_time": "09:30",
+            "seal_time": "09:55",
             "role_tag": "日内首封前排",
             "live_quote": true
           }
         ],
         "cores": [
           {
-            "code": "SZ.002065",
-            "name": "东华软件",
+            "code": "SZ.000034",
+            "name": "神州数码",
             "pct": null,
-            "amount_yi": 30.5,
+            "amount_yi": 44.6,
             "boards": null,
             "seal_time": "",
             "role_tag": "容量中军(近期峰值)",
             "live_quote": false
           },
           {
-            "code": "SZ.002131",
-            "name": "利欧股份",
-            "pct": null,
-            "amount_yi": 21.2,
+            "code": "SH.600588",
+            "name": "用友网络",
+            "pct": 10.02,
+            "amount_yi": 11.73,
             "boards": null,
             "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
+            "role_tag": "大成交涨停中军",
+            "live_quote": true
           }
         ],
         "followers": [
           {
-            "code": "SZ.300465",
-            "name": "高伟达",
+            "code": "SZ.002837",
+            "name": "英维克",
             "pct": null,
-            "amount_yi": 5.7,
+            "amount_yi": 22.3,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
             "live_quote": false
           },
           {
-            "code": "SH.600271",
-            "name": "航天信息",
+            "code": "SH.600633",
+            "name": "浙数文化",
             "pct": null,
-            "amount_yi": 5.7,
+            "amount_yi": 7.5,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
             "live_quote": false
           },
           {
-            "code": "SZ.002657",
-            "name": "中科金财",
+            "code": "SH.603039",
+            "name": "泛微网络",
             "pct": null,
-            "amount_yi": 5.0,
+            "amount_yi": 7.2,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
             "live_quote": false
           },
           {
-            "code": "SH.600130",
-            "name": "波导股份",
+            "code": "SZ.002599",
+            "name": "盛通股份",
             "pct": null,
-            "amount_yi": 3.0,
+            "amount_yi": 4.7,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
@@ -1809,124 +1910,49 @@
         ]
       },
       {
-        "sector": "AI营销",
+        "sector": "移动支付",
         "aliases": [],
-        "pct_chg": 4.6,
-        "limit_up_count": 1,
-        "constituent_count": 36,
+        "pct_chg": 3.84,
+        "limit_up_count": 5,
+        "constituent_count": 72,
         "dragons": [
           {
-            "code": "SZ.301231",
-            "name": "荣信文化",
-            "pct": 20.02,
-            "amount_yi": 2.26,
-            "boards": 1,
-            "seal_time": "09:42",
-            "role_tag": "20cm领封",
-            "live_quote": true
-          }
-        ],
-        "cores": [
-          {
-            "code": "SZ.000676",
-            "name": "智度股份",
-            "pct": null,
-            "amount_yi": 9.6,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          },
-          {
-            "code": "SH.601360",
-            "name": "三六零",
-            "pct": null,
-            "amount_yi": 9.2,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          }
-        ],
-        "followers": [
-          {
-            "code": "SZ.002354",
-            "name": "天娱数科",
-            "pct": null,
-            "amount_yi": 26.9,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SH.600986",
-            "name": "浙文互联",
-            "pct": null,
-            "amount_yi": 8.4,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SH.603000",
-            "name": "人民网",
-            "pct": null,
-            "amount_yi": 8.1,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          },
-          {
-            "code": "SH.603496",
-            "name": "恒为科技",
-            "pct": null,
-            "amount_yi": 7.6,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          }
-        ],
-        "other_limit_ups": [],
-        "policy_catalysts": []
-      },
-      {
-        "sector": "ERP概念",
-        "aliases": [],
-        "pct_chg": 3.89,
-        "limit_up_count": 1,
-        "constituent_count": 35,
-        "dragons": [
-          {
-            "code": "SZ.000158",
-            "name": "常山北明",
+            "code": "SH.600571",
+            "name": "信雅达",
             "pct": 9.97,
-            "amount_yi": 14.75,
+            "amount_yi": 2.88,
             "boards": 1,
-            "seal_time": "09:53",
+            "seal_time": "09:30",
+            "role_tag": "日内首封前排",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.002197",
+            "name": "证通电子",
+            "pct": 10.06,
+            "amount_yi": 3.45,
+            "boards": 1,
+            "seal_time": "09:30",
             "role_tag": "日内首封前排",
             "live_quote": true
           }
         ],
         "cores": [
           {
-            "code": "SH.600588",
-            "name": "用友网络",
+            "code": "SZ.002156",
+            "name": "通富微电",
             "pct": null,
-            "amount_yi": 17.1,
+            "amount_yi": 60.8,
             "boards": null,
             "seal_time": "",
             "role_tag": "容量中军(近期峰值)",
             "live_quote": false
           },
           {
-            "code": "SZ.300339",
-            "name": "润和软件",
+            "code": "SZ.000988",
+            "name": "华工科技",
             "pct": null,
-            "amount_yi": 52.8,
+            "amount_yi": 55.0,
             "boards": null,
             "seal_time": "",
             "role_tag": "容量中军(近期峰值)",
@@ -1935,15 +1961,121 @@
         ],
         "followers": [
           {
-            "code": "SZ.000409",
-            "name": "云鼎科技",
+            "code": "SZ.002119",
+            "name": "康强电子",
             "pct": null,
-            "amount_yi": 9.8,
+            "amount_yi": 32.3,
             "boards": null,
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
             "live_quote": false
           },
+          {
+            "code": "SH.603236",
+            "name": "移远通信",
+            "pct": null,
+            "amount_yi": 24.8,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.300638",
+            "name": "广和通",
+            "pct": null,
+            "amount_yi": 22.9,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.002017",
+            "name": "东信和平",
+            "pct": null,
+            "amount_yi": 22.1,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "同题材未封·看盘口",
+            "live_quote": false
+          }
+        ],
+        "other_limit_ups": [
+          {
+            "code": "SZ.000948",
+            "name": "南天信息",
+            "pct": 10.0,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "09:34",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SH.688262",
+            "name": "国芯科技",
+            "pct": 19.99,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "09:53",
+            "role_tag": "",
+            "live_quote": false
+          },
+          {
+            "code": "SH.600588",
+            "name": "用友网络",
+            "pct": 10.02,
+            "amount_yi": null,
+            "boards": 1,
+            "seal_time": "10:17",
+            "role_tag": "",
+            "live_quote": false
+          }
+        ],
+        "policy_catalysts": []
+      },
+      {
+        "sector": "MLOps概念",
+        "aliases": [],
+        "pct_chg": 6.28,
+        "limit_up_count": 1,
+        "constituent_count": 10,
+        "dragons": [
+          {
+            "code": "SH.688031",
+            "name": "星环科技-U",
+            "pct": 20.0,
+            "amount_yi": 9.91,
+            "boards": 1,
+            "seal_time": "09:40",
+            "role_tag": "20cm领封",
+            "live_quote": true
+          }
+        ],
+        "cores": [
+          {
+            "code": "SZ.300369",
+            "name": "绿盟科技",
+            "pct": null,
+            "amount_yi": 25.8,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          },
+          {
+            "code": "SZ.300674",
+            "name": "宇信科技",
+            "pct": null,
+            "amount_yi": 12.9,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "容量中军(近期峰值)",
+            "live_quote": false
+          }
+        ],
+        "followers": [
           {
             "code": "SZ.002232",
             "name": "启明信息",
@@ -1953,91 +2085,10 @@
             "seal_time": "",
             "role_tag": "同题材未封·看盘口",
             "live_quote": false
-          },
-          {
-            "code": "SZ.300996",
-            "name": "普联软件",
-            "pct": null,
-            "amount_yi": 3.6,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
           }
         ],
         "other_limit_ups": [],
-        "policy_catalysts": [
-          {
-            "theme": "量子与网络安全",
-            "headline": "Rigetti印度量子计算机验收线索：补核C-DAC验收及全年指引不变",
-            "time": "2026-12-29T21:00:00+08:00",
-            "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
-          },
-          {
-            "theme": "量子与网络安全",
-            "headline": "“银企直联”遭黑客AI辅助攻击后 360与金蝶集团组建专项联合工作组：在“银企直联”系统近期遭遇大范围AI辅助攻击的背景下，12月30日，金蝶集",
-            "time": "2026-12-31T07:48:06+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303968385670.html"
-          }
-        ]
-      },
-      {
-        "sector": "无人银行",
-        "aliases": [],
-        "pct_chg": 3.67,
-        "limit_up_count": 1,
-        "constituent_count": 16,
-        "dragons": [
-          {
-            "code": "SZ.002197",
-            "name": "证通电子",
-            "pct": 10.06,
-            "amount_yi": 3.14,
-            "boards": 1,
-            "seal_time": "09:30",
-            "role_tag": "日内首封前排",
-            "live_quote": true
-          }
-        ],
-        "cores": [
-          {
-            "code": "SZ.300339",
-            "name": "润和软件",
-            "pct": null,
-            "amount_yi": 52.8,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "容量中军(近期峰值)",
-            "live_quote": false
-          }
-        ],
-        "followers": [
-          {
-            "code": "SH.603106",
-            "name": "恒银科技",
-            "pct": null,
-            "amount_yi": 4.0,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "同题材未封·看盘口",
-            "live_quote": false
-          }
-        ],
-        "other_limit_ups": [],
-        "policy_catalysts": [
-          {
-            "theme": "量子与网络安全",
-            "headline": "Rigetti印度量子计算机验收线索：补核C-DAC验收及全年指引不变",
-            "time": "2026-12-29T21:00:00+08:00",
-            "url": "https://www.globenewswire.com/news-release/2026/12/29/3428004/0/en/rigetti-deploys-india-s-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac.html"
-          },
-          {
-            "theme": "量子与网络安全",
-            "headline": "“银企直联”遭黑客AI辅助攻击后 360与金蝶集团组建专项联合工作组：在“银企直联”系统近期遭遇大范围AI辅助攻击的背景下，12月30日，金蝶集",
-            "time": "2026-12-31T07:48:06+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303968385670.html"
-          }
-        ]
+        "policy_catalysts": []
       }
     ]
   },
@@ -2782,8 +2833,8 @@
       "trade_date": "2026-12-31",
       "state_code": "MAIN_RISE",
       "state_label": "主升期",
-      "prev_zt_premium_pct": 9.12,
-      "break_rate_pct": 21.2,
+      "prev_zt_premium_pct": 8.65,
+      "break_rate_pct": 22.7,
       "max_board_height": 3,
       "max_board_broken": false,
       "top_sector_premium_pct": 1.5,
@@ -2798,18 +2849,18 @@
         "grade": "S",
         "channel": "STAR",
         "score": 88.5,
-        "sector": "IT服务概念",
+        "sector": "网络安全",
         "theme": "华为昇腾",
         "concepts": [
-          "IT服务概念",
+          "网络安全",
           "华为昇腾",
           "远程办公"
         ],
         "close_px": 18.65,
         "pct_chg": 10.03,
-        "amount_yi": 5.73,
-        "turnover_pct": 3.8,
-        "dim_sector": 31.0,
+        "amount_yi": 5.89,
+        "turnover_pct": 3.9,
+        "dim_sector": 31.5,
         "dim_volume": 26.5,
         "dim_hot": 8.0,
         "dim_lhb": 0.0,
@@ -2826,20 +2877,20 @@
         "grade": "S",
         "channel": "STAR",
         "score": 85.8,
-        "sector": "IT服务概念",
+        "sector": "网络安全",
         "theme": "CPO概念",
         "concepts": [
-          "IT服务概念",
+          "网络安全",
           "超节点",
           "算力一体机"
         ],
         "close_px": 27.9,
         "pct_chg": 10.02,
-        "amount_yi": 34.92,
-        "turnover_pct": 4.5,
-        "dim_sector": 29.5,
+        "amount_yi": 37.93,
+        "turnover_pct": 4.8,
+        "dim_sector": 31.5,
         "dim_volume": 26.5,
-        "dim_hot": 8.5,
+        "dim_hot": 8.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -2854,17 +2905,45 @@
         "grade": "A",
         "channel": "STAR",
         "score": 84.7,
-        "sector": "IT服务概念",
+        "sector": "网络安全",
         "theme": "",
         "concepts": [
-          "IT服务概念",
+          "网络安全",
           "华为昇腾",
           "华为算力"
         ],
         "close_px": 16.1,
         "pct_chg": 9.97,
-        "amount_yi": 14.75,
-        "turnover_pct": 6.0,
+        "amount_yi": 27.24,
+        "turnover_pct": 10.9,
+        "dim_sector": 30.0,
+        "dim_volume": 28.5,
+        "dim_hot": 10.5,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "单维卓越 flow=100 触发保底",
+          "交叉加成 flow|structure+2.0,leader|sector+2.83"
+        ],
+        "conflicts": []
+      },
+      {
+        "code": "SH.601360",
+        "name": "三六零",
+        "grade": "A",
+        "channel": "STAR",
+        "score": 84.7,
+        "sector": "网络安全",
+        "theme": "",
+        "concepts": [
+          "网络安全",
+          "EDR概念",
+          "远程办公"
+        ],
+        "close_px": 11.04,
+        "pct_chg": 9.96,
+        "amount_yi": 38.49,
+        "turnover_pct": 5.1,
         "dim_sector": 30.0,
         "dim_volume": 30.0,
         "dim_hot": 6.0,
@@ -2882,20 +2961,20 @@
         "grade": "A",
         "channel": "STAR",
         "score": 84.7,
-        "sector": "IT服务概念",
+        "sector": "数据安全",
         "theme": "量子科技",
         "concepts": [
-          "IT服务概念",
+          "数据安全",
           "数字水印",
           "CIPS概念"
         ],
         "close_px": 12.79,
         "pct_chg": 9.97,
-        "amount_yi": 2.6,
-        "turnover_pct": 4.5,
+        "amount_yi": 2.88,
+        "turnover_pct": 5.0,
         "dim_sector": 31.5,
         "dim_volume": 26.5,
-        "dim_hot": 3.5,
+        "dim_hot": 13.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -2910,20 +2989,20 @@
         "grade": "A",
         "channel": "STAR",
         "score": 83.2,
-        "sector": "数字水印",
+        "sector": "网络安全",
         "theme": "算力租赁",
         "concepts": [
+          "网络安全",
           "钠离子电池",
-          "数字水印",
-          "无人银行"
+          "数字水印"
         ],
         "close_px": 8.64,
         "pct_chg": 10.06,
-        "amount_yi": 3.14,
-        "turnover_pct": 6.9,
-        "dim_sector": 24.0,
+        "amount_yi": 3.45,
+        "turnover_pct": 7.6,
+        "dim_sector": 31.5,
         "dim_volume": 26.5,
-        "dim_hot": 6.0,
+        "dim_hot": 10.5,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -2938,20 +3017,20 @@
         "grade": "A",
         "channel": "STAR",
         "score": 83.0,
-        "sector": "电子身份证",
+        "sector": "数字货币",
         "theme": "量子加密",
         "concepts": [
+          "数字货币",
           "电子身份证",
-          "国产操作系统",
-          "eSIM"
+          "国产操作系统"
         ],
         "close_px": 14.72,
         "pct_chg": 10.01,
-        "amount_yi": 5.34,
-        "turnover_pct": 8.3,
-        "dim_sector": 27.5,
+        "amount_yi": 5.95,
+        "turnover_pct": 9.2,
+        "dim_sector": 22.0,
         "dim_volume": 30.0,
-        "dim_hot": 2.0,
+        "dim_hot": 13.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -2966,20 +3045,20 @@
         "grade": "A",
         "channel": "STAR",
         "score": 82.5,
-        "sector": "IT服务概念",
+        "sector": "信创",
         "theme": "软件服务",
         "concepts": [
-          "IT服务概念",
+          "信创",
           "华为算力",
           "软件服务"
         ],
         "close_px": 17.41,
         "pct_chg": 9.98,
-        "amount_yi": 1.86,
-        "turnover_pct": 3.6,
+        "amount_yi": 2.05,
+        "turnover_pct": 4.0,
         "dim_sector": 31.5,
         "dim_volume": 21.0,
-        "dim_hot": 6.0,
+        "dim_hot": 13.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -2994,19 +3073,19 @@
         "grade": "A",
         "channel": "STAR",
         "score": 81.9,
-        "sector": "数字水印",
+        "sector": "数据安全",
         "theme": "",
         "concepts": [
+          "数据安全",
           "华为昇腾",
-          "数字水印",
-          "MLOps概念"
+          "数字水印"
         ],
-        "close_px": 65.72,
-        "pct_chg": 18.2,
-        "amount_yi": 6.85,
-        "turnover_pct": 8.9,
-        "dim_sector": 24.0,
-        "dim_volume": 19.5,
+        "close_px": 66.72,
+        "pct_chg": 20.0,
+        "amount_yi": 9.91,
+        "turnover_pct": 12.7,
+        "dim_sector": 31.5,
+        "dim_volume": 26.5,
         "dim_hot": 2.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
@@ -3022,19 +3101,20 @@
         "grade": "A",
         "channel": "STAR",
         "score": 81.5,
-        "sector": "华为算力",
+        "sector": "数据安全",
         "theme": "",
         "concepts": [
+          "数据安全",
           "华为欧拉",
           "华为算力"
         ],
         "close_px": 45.6,
         "pct_chg": 20.0,
-        "amount_yi": 2.87,
-        "turnover_pct": 11.2,
-        "dim_sector": 22.0,
+        "amount_yi": 3.23,
+        "turnover_pct": 12.6,
+        "dim_sector": 31.5,
         "dim_volume": 30.0,
-        "dim_hot": 2.0,
+        "dim_hot": 6.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -3049,20 +3129,20 @@
         "grade": "A",
         "channel": "STAR",
         "score": 81.4,
-        "sector": "电子身份证",
+        "sector": "网络安全",
         "theme": "",
         "concepts": [
+          "网络安全",
           "军工信息化",
-          "电子身份证",
-          "CIPS概念"
+          "电子身份证"
         ],
         "close_px": 16.83,
         "pct_chg": 10.0,
-        "amount_yi": 2.49,
-        "turnover_pct": 3.9,
-        "dim_sector": 29.0,
+        "amount_yi": 2.8,
+        "turnover_pct": 4.4,
+        "dim_sector": 31.5,
         "dim_volume": 26.5,
-        "dim_hot": 3.5,
+        "dim_hot": 13.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -3077,19 +3157,19 @@
         "grade": "A",
         "channel": "FUSION",
         "score": 80.7,
-        "sector": "电子身份证",
+        "sector": "网络安全",
         "theme": "",
         "concepts": [
+          "网络安全",
           "CPU概念",
-          "线控底盘",
-          "量子计算"
+          "线控底盘"
         ],
         "close_px": 37.88,
         "pct_chg": 19.99,
-        "amount_yi": 9.25,
-        "turnover_pct": 7.8,
-        "dim_sector": 27.5,
-        "dim_volume": 26.5,
+        "amount_yi": 12.45,
+        "turnover_pct": 10.3,
+        "dim_sector": 30.0,
+        "dim_volume": 28.5,
         "dim_hot": 2.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
@@ -3104,20 +3184,20 @@
         "grade": "A",
         "channel": "STAR",
         "score": 79.8,
-        "sector": "电子身份证",
+        "sector": "信创",
         "theme": "",
         "concepts": [
+          "信创",
           "电子身份证",
-          "国产操作系统",
-          "CIPS概念"
+          "国产操作系统"
         ],
         "close_px": 13.99,
         "pct_chg": 9.98,
-        "amount_yi": 1.85,
-        "turnover_pct": 1.3,
-        "dim_sector": 29.0,
+        "amount_yi": 2.09,
+        "turnover_pct": 1.5,
+        "dim_sector": 31.5,
         "dim_volume": 21.0,
-        "dim_hot": 13.0,
+        "dim_hot": 11.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -3127,25 +3207,52 @@
         "conflicts": []
       },
       {
+        "code": "SZ.002212",
+        "name": "天融信",
+        "grade": "A",
+        "channel": "FUSION",
+        "score": 77.2,
+        "sector": "网络安全",
+        "theme": "无人驾驶",
+        "concepts": [
+          "网络安全",
+          "财税改革",
+          "华为昇腾"
+        ],
+        "close_px": 11.47,
+        "pct_chg": 9.97,
+        "amount_yi": 43.09,
+        "turnover_pct": 33.1,
+        "dim_sector": 30.0,
+        "dim_volume": 24.0,
+        "dim_hot": 6.0,
+        "dim_lhb": 0.0,
+        "dim_safety": 2.0,
+        "highlights": [
+          "交叉加成 flow|structure+1.65,leader|sector+2.62"
+        ],
+        "conflicts": []
+      },
+      {
         "code": "SZ.000547",
         "name": "航天发展",
         "grade": "A",
         "channel": "STAR",
         "score": 76.5,
-        "sector": "华为欧拉",
+        "sector": "网络安全",
         "theme": "",
         "concepts": [
+          "网络安全",
           "军工信息化",
-          "华为欧拉",
-          "HALO"
+          "华为欧拉"
         ],
         "close_px": 10.66,
         "pct_chg": 10.01,
-        "amount_yi": 8.73,
-        "turnover_pct": 5.3,
-        "dim_sector": 19.5,
+        "amount_yi": 9.73,
+        "turnover_pct": 5.9,
+        "dim_sector": 31.5,
         "dim_volume": 28.5,
-        "dim_hot": 2.0,
+        "dim_hot": 13.0,
         "dim_lhb": 0.0,
         "dim_safety": 2.0,
         "highlights": [
@@ -3153,113 +3260,58 @@
           "交叉加成 flow|structure+2.06,leader|sector+2.62"
         ],
         "conflicts": []
-      },
-      {
-        "code": "SZ.002912",
-        "name": "中新赛克",
-        "grade": "B",
-        "channel": "STAR",
-        "score": 74.4,
-        "sector": "国产操作系统",
-        "theme": "AI安全",
-        "concepts": [
-          "国产操作系统",
-          "AI安全",
-          "数据安全"
-        ],
-        "close_px": 31.28,
-        "pct_chg": 9.99,
-        "amount_yi": 1.16,
-        "turnover_pct": 2.3,
-        "dim_sector": 6.0,
-        "dim_volume": 21.0,
-        "dim_hot": 8.0,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 entry=100 触发保底",
-          "交叉加成 flow|structure+2.21,leader|sector+0.85"
-        ],
-        "conflicts": []
-      },
-      {
-        "code": "SZ.000020",
-        "name": "深华发Ａ",
-        "grade": "B",
-        "channel": "STAR",
-        "score": 70.9,
-        "sector": "光学光电",
-        "theme": "光学光电",
-        "concepts": [
-          "光学光电",
-          "物业租赁"
-        ],
-        "close_px": 10.62,
-        "pct_chg": 10.05,
-        "amount_yi": 1.59,
-        "turnover_pct": 8.3,
-        "dim_sector": 6.0,
-        "dim_volume": 25.0,
-        "dim_hot": 13.0,
-        "dim_lhb": 0.0,
-        "dim_safety": 2.0,
-        "highlights": [
-          "单维卓越 entry=98 触发保底",
-          "交叉加成 flow|structure+2.46,leader|sector+0.85"
-        ],
-        "conflicts": []
       }
     ],
     "sectors": [
       {
         "name": "电子身份证",
-        "pct_chg": 5.21,
-        "count": 44
+        "pct_chg": 6.36,
+        "count": 38
       },
       {
-        "name": "词元概念",
-        "pct_chg": 5.06,
-        "count": 14
+        "name": "数据安全",
+        "pct_chg": 6.32,
+        "count": 75
       },
       {
-        "name": "数字水印",
-        "pct_chg": 5.04,
-        "count": 31
-      },
-      {
-        "name": "华为欧拉",
-        "pct_chg": 4.69,
-        "count": 46
-      },
-      {
-        "name": "AI营销",
-        "pct_chg": 4.6,
-        "count": 36
-      },
-      {
-        "name": "量子计算",
-        "pct_chg": 4.56,
-        "count": 19
-      },
-      {
-        "name": "远程办公",
-        "pct_chg": 4.54,
-        "count": 61
-      },
-      {
-        "name": "华为盘古",
-        "pct_chg": 4.39,
+        "name": "MLOps概念",
+        "pct_chg": 6.28,
         "count": 10
       },
       {
-        "name": "腾讯云概念",
-        "pct_chg": 4.36,
-        "count": 28
+        "name": "华为欧拉",
+        "pct_chg": 6.27,
+        "count": 20
       },
       {
-        "name": "华为算力",
-        "pct_chg": 4.33,
-        "count": 99
+        "name": "VPN",
+        "pct_chg": 5.72,
+        "count": 19
+      },
+      {
+        "name": "数字水印",
+        "pct_chg": 5.7,
+        "count": 32
+      },
+      {
+        "name": "网络安全",
+        "pct_chg": 5.52,
+        "count": 100
+      },
+      {
+        "name": "华为鲲鹏",
+        "pct_chg": 5.28,
+        "count": 100
+      },
+      {
+        "name": "数字货币",
+        "pct_chg": 5.17,
+        "count": 83
+      },
+      {
+        "name": "财税数字化",
+        "pct_chg": 5.1,
+        "count": 42
       }
     ],
     "lhb": [
@@ -3342,15 +3394,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-31 10:33:00",
-      "updated": "2026-12-31T10:33:34+08:00",
+      "asof": "2026-12-31 10:35:00",
+      "updated": "2026-12-31T10:35:36+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 96591.21,
+      "sim_nav": 96398.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -3.41,
+      "sim_return_pct": -3.6,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -3408.79,
+      "sim_floating": -3601.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.6,
       "sim_curve": [
@@ -3386,7 +3438,7 @@
         },
         {
           "day": "2026-12-31",
-          "sim_nav": 96591.21,
+          "sim_nav": 96398.21,
           "sim_exposure_pct": 91.6
         }
       ],
@@ -3408,7 +3460,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -3408.79,
+          "sim_floating": -3601.79,
           "open_count": 5
         },
         {
@@ -3429,10 +3481,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 34.1,
-          "market_val": 17050.0,
-          "sim_pnl": -477.51,
-          "sim_ret_pct": -2.72,
+          "mark_px": 33.92,
+          "market_val": 16960.0,
+          "sim_pnl": -567.51,
+          "sim_ret_pct": -3.24,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3442,10 +3494,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 9.33,
-          "market_val": 19593.0,
-          "sim_pnl": -187.76,
-          "sim_ret_pct": -0.95,
+          "mark_px": 9.29,
+          "market_val": 19509.0,
+          "sim_pnl": -271.76,
+          "sim_ret_pct": -1.37,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3455,10 +3507,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.56,
-          "market_val": 13068.0,
-          "sim_pnl": -2007.06,
-          "sim_ret_pct": -13.31,
+          "mark_px": 43.55,
+          "market_val": 13065.0,
+          "sim_pnl": -2010.06,
+          "sim_ret_pct": -13.33,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3468,10 +3520,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.71,
-          "market_val": 18736.0,
-          "sim_pnl": -771.49,
-          "sim_ret_pct": -3.95,
+          "mark_px": 11.7,
+          "market_val": 18720.0,
+          "sim_pnl": -787.49,
+          "sim_ret_pct": -4.04,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3827,8 +3879,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 10:33",
-      "updated": "2026-12-31T10:33:40+08:00",
+      "asof": "2026-12-31 10:36",
+      "updated": "2026-12-31T10:36:35+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
