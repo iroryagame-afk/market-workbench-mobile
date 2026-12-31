@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-31T13:47:42+08:00",
-  "ny_time": "2026-12-31 00:47 ET",
+  "generated_at": "2026-12-31T13:52:51+08:00",
+  "ny_time": "2026-12-31 00:52 ET",
   "trade_date": "2026-12-30",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2899,13 +2899,13 @@
         "src": "夜盘",
         "bid": 270.95,
         "ask": 271.25,
-        "bid_vol": 19,
-        "ask_vol": 1,
+        "bid_vol": 26,
+        "ask_vol": 21,
         "thin_book": true,
         "pre_vol_pct": null,
         "spread_pct": 0.111,
         "pre_vol": 191269,
-        "ov_vol": 33933,
+        "ov_vol": 34428,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -3089,7 +3089,7 @@
       }
     ],
     "jinmei_sync": {
-      "checked_at": "2026-12-31 13:47",
+      "checked_at": "2026-12-31 13:52",
       "current_tickers": [
         "AMZN",
         "IOT",
@@ -3125,13 +3125,13 @@
         "src": "夜盘",
         "bid": 270.95,
         "ask": 271.25,
-        "bid_vol": 19,
-        "ask_vol": 1,
+        "bid_vol": 26,
+        "ask_vol": 21,
         "thin_book": true,
         "pre_vol_pct": null,
         "spread_pct": 0.111,
         "pre_vol": 191269,
-        "ov_vol": 33933,
+        "ov_vol": 34428,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -3155,7 +3155,7 @@
         "src": "夜盘",
         "bid": 180.22,
         "ask": 180.4,
-        "bid_vol": 550,
+        "bid_vol": 250,
         "ask_vol": 11,
         "thin_book": true,
         "pre_vol_pct": null,
@@ -3173,36 +3173,6 @@
         "action_lbl": "限价 180.28 买半仓",
         "order_hint": "买卖价差 0.10% 极窄 · 未涨透（夜盘 -0.17%）· 盘前/夜盘限价先买50%，止损 169.86",
         "copy_order": "XLV 盘前/夜盘限价买180.28(半仓)｜止损169.86｜盘前+2.5%/波段+6%(191.1)分批止盈",
-        "is_strong_dragon": false
-      },
-      {
-        "ticker": "XLE",
-        "name": "传统能源",
-        "sector_name": "传统能源",
-        "source_tag": "主线1x ETF",
-        "price": 63.04,
-        "change_pct": 0.59,
-        "src": "夜盘",
-        "bid": 62.92,
-        "ask": 63.09,
-        "bid_vol": 100,
-        "ask_vol": 600,
-        "thin_book": false,
-        "pre_vol_pct": null,
-        "spread_pct": 0.27,
-        "pre_vol": 280618,
-        "ov_vol": 11529,
-        "entry_px": 63.81,
-        "stop_px": 58.91,
-        "tp1_px": 67.64,
-        "rs20": 0.96,
-        "is_etf": true,
-        "in_jinmei": false,
-        "bucket": "buy_now",
-        "limit_px": 62.98,
-        "action_lbl": "限价 62.98 买半仓",
-        "order_hint": "买卖价差 0.27% 极窄 · 未涨透（夜盘 +0.59%）· 盘前/夜盘限价先买50%，止损 58.91",
-        "copy_order": "XLE 盘前/夜盘限价买62.98(半仓)｜止损58.91｜盘前+2.5%/波段+6%(66.76)分批止盈",
         "is_strong_dragon": false
       }
     ],
@@ -3336,8 +3306,8 @@
         "name": "BRK.B",
         "sector_name": "金融/伯克希尔",
         "source_tag": "缠论多头二买+VCP缩量突破",
-        "price": 590.65,
-        "change_pct": -0.12,
+        "price": 590.31,
+        "change_pct": -0.18,
         "src": "夜盘",
         "bid": 590.3,
         "ask": 593.0,
@@ -3347,7 +3317,7 @@
         "pre_vol_pct": null,
         "spread_pct": 0.456,
         "pre_vol": 15498,
-        "ov_vol": 916,
+        "ov_vol": 1003,
         "entry_px": 591.36,
         "stop_px": 576.09,
         "tp1_px": 626.84,
@@ -3460,18 +3430,18 @@
         "name": "IBM",
         "sector_name": "云计算/AI",
         "source_tag": "VCP缩量突破",
-        "price": 285.21,
-        "change_pct": -0.13,
+        "price": 285.27,
+        "change_pct": -0.11,
         "src": "夜盘",
         "bid": null,
-        "ask": null,
+        "ask": 285.25,
         "bid_vol": 0,
-        "ask_vol": 0,
-        "thin_book": false,
+        "ask_vol": 3,
+        "thin_book": true,
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 17426,
-        "ov_vol": 2706,
+        "ov_vol": 2797,
         "entry_px": 285.78,
         "stop_px": 274.35,
         "tp1_px": 302.93,
@@ -3582,8 +3552,8 @@
     ],
     "no_chase": [],
     "counts": {
-      "buy_now": 3,
-      "cond_order": 21,
+      "buy_now": 2,
+      "cond_order": 22,
       "no_chase": 0
     },
     "rules": "北京时间 09:00–22:20（冬令时）（美股夜盘+盘前）：仅对买卖价差≤0.35%、盘外有成交且未涨透(-2.5%~+1.5%)的标的限价买半仓；价差偏宽或休市改挂富途正盘条件单（免熬夜）；已涨>1.5%勿追高。"
@@ -3696,8 +3666,8 @@
       },
       {
         "label": "上证指数",
-        "price": 3597.01,
-        "change_pct": 0.38
+        "price": 3600.24,
+        "change_pct": 0.47
       },
       {
         "label": "德国DAX(EWG)",
@@ -3725,26 +3695,26 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -2.02,
+        "avg_change_pct": -1.77,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 361.33,
-            "change_pct": -1.88
+            "price": 362.0,
+            "change_pct": -1.7
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 152.11,
-            "change_pct": -2.12
+            "price": 152.55,
+            "change_pct": -1.84
           },
           {
             "code": "SZ.300394",
             "name": "天孚通信",
-            "price": 125.56,
-            "change_pct": -2.06
+            "price": 125.95,
+            "change_pct": -1.76
           }
         ],
         "us_targets": [
@@ -3886,7 +3856,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-31T13:47:21.894798+08:00",
+    "health_at": "2026-12-31T13:52:43.457324+08:00",
     "faults": 1,
     "slot_faults": 1,
     "start_day": "2026-12-29",
@@ -3928,7 +3898,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-31T13:47:47+08:00",
+    "updated_at": "2026-12-31T13:52:54+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
