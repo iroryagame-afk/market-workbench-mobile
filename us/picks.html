@@ -299,11 +299,11 @@ th.num, td.num { text-align: right; }
 .sk-ref { font-size: 11px; color: var(--text-muted); margin-top: auto; padding-top: 2px; }
 
 .pick-toolbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.strat-section { --st-col: var(--accent); padding: 4px 0 20px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 18px; }
+.strat-section { padding: 4px 0 20px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 18px; }
 .strat-section:last-of-type { border-bottom: none; margin-bottom: 4px; padding-bottom: 4px; }
 .strat-sec-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 14px; }
 .strat-sec-left { display: flex; align-items: stretch; gap: 10px; min-width: 0; }
-.strat-bar { width: 3px; border-radius: 2px; background: var(--st-col); flex-shrink: 0; }
+.strat-bar { width: 3px; border-radius: 2px; background: var(--st-col, var(--accent)); flex-shrink: 0; }
 .strat-sec-title { display: flex; align-items: center; gap: 8px; font-size: var(--text-base); font-weight: 700; letter-spacing: -0.015em; margin-bottom: 2px; }
 .strat-empty-bar { margin-top: 12px; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--bg-elevated); border: 1px dashed var(--border-subtle); }
 
@@ -537,7 +537,7 @@ th.num, td.num { text-align: right; }
             
             <span class="src-pill temp-mild tnum">站均价 172.03</span>
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20 <strong class="up">+10.29%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.29%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.30x</span>
             
@@ -606,7 +606,7 @@ th.num, td.num { text-align: right; }
             
             <span class="src-pill temp-hot tnum">破均价 231.11</span>
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20 <strong class="up">+14.91%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+14.91%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.39x</span>
             
@@ -660,7 +660,7 @@ th.num, td.num { text-align: right; }
             
             <span class="src-pill temp-hot tnum">破均价 235.61</span>
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20 <strong class="up">+7.07%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+7.07%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.26x</span>
             
@@ -729,7 +729,7 @@ th.num, td.num { text-align: right; }
             
             <span class="src-pill temp-mild tnum">站均价 486.39</span>
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20 <strong class="up">+16.08%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+16.08%</strong></span>
             <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span>
             <span class="src-pill temp-cool tnum">U/D 2.92x</span>
             
@@ -788,7 +788,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-warn">PEAD财报/催化漂移</span>
             <span class="src-pill temp-mild tnum">站均价 486.39</span>
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20 <strong class="up">+16.08%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+16.08%</strong></span>
             <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span>
             <span class="src-pill temp-cool tnum">U/D 2.92x</span>
             
@@ -842,7 +842,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok">回踩21日线低吸</span>
             <span class="src-pill temp-mild tnum">站均价 172.03</span>
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20 <strong class="up">+10.29%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.29%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.30x</span>
             
@@ -896,7 +896,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-blue">VCP缩量突破</span>
             <span class="src-pill temp-hot tnum">破均价 231.11</span>
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20 <strong class="up">+14.91%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+14.91%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.39x</span>
             
@@ -950,7 +950,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-blue">VCP缩量突破</span>
             <span class="src-pill temp-hot tnum">破均价 235.61</span>
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20 <strong class="up">+7.07%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+7.07%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.26x</span>
             
