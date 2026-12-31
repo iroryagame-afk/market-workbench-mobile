@@ -1,23 +1,23 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T22:34:49+08:00",
+  "generated_at": "2026-12-31T22:41:04+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
     "level": "neutral",
     "headline": "隔夜美股平稳 · 按 A 股自身节奏执行",
-    "metrics_line": "SPY -0.30% · QQQ -0.31% · 罗素IWM -0.38% · 韩国综合 +0.97% · 台湾加权 +1.55% · 原油 +4.75%",
-    "spy_chg": -0.3,
-    "qqq_chg": -0.31,
-    "iwm_chg": -0.38,
+    "metrics_line": "SPY -0.50% · QQQ -0.54% · 罗素IWM -0.67% · 韩国综合 +0.55% · 台湾加权 +1.07% · 原油 +4.80%",
+    "spy_chg": -0.5,
+    "qqq_chg": -0.54,
+    "iwm_chg": -0.67,
     "weak_links": [],
     "adjustments": [
       "外盘无显著冲击，严格按 A 股买点区间、止损位与量能门控执行"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 09:34 ET",
-    "updated_at": "2026-12-31T22:34:18+08:00"
+    "ny_time": "2026-12-31 09:40 ET",
+    "updated_at": "2026-12-31T22:40:28+08:00"
   },
   "session_stage": {
     "code": "evening_final",
@@ -275,9 +275,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 22:30:21",
+    "at": "2026-12-31 22:40:30",
     "p0_count": 7,
-    "other_count": 66
+    "other_count": 67
   },
   "market_temp": {
     "status": "ok",
@@ -477,7 +477,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "22:34",
+      "updated_hm": "22:41",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -771,13 +771,13 @@
         "buy_rule_hint": "贴近防守位分批低吸",
         "upside_pct": 17.1,
         "risk_pct": 1.6,
-        "activity_mult": 1.3,
+        "activity_mult": 1.25,
         "swing_status": "回踩买区",
         "defense_note": "守 359.00 结构位",
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.67倍 · 涨/跌量比 0.65倍",
+        "vol_note": "近5日量 0.81倍 · 涨/跌量比 1.06倍",
         "score_100": 65,
         "grade": "B+",
         "pos_pct": "单票 5%",
@@ -4363,8 +4363,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 22:34",
-      "updated": "2026-12-31T22:34:47+08:00",
+      "asof": "2026-12-31 22:41",
+      "updated": "2026-12-31T22:41:02+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
