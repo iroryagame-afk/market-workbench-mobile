@@ -764,7 +764,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-31</span>
           <span>·</span>
-          <span>更新 10:24</span>
+          <span>更新 10:29</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -776,7 +776,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="panel-head">
           <div class="panel-title">
             <span>盘中异动与梯队雷达</span>
-            <span class="muted micro tnum">2026-12-31 · 有效异动 3 条（对照反例 0 条不计入导航数字）· 含盘中实时信号</span>
+            <span class="muted micro tnum">2026-12-31 · 有效异动 3 条（对照反例 0 条不计入导航数字）· 历史实时记录</span>
           </div>
           <div class="seg-group" id="radarSeg">
             <button type="button" class="seg-btn active" onclick="filterRadar('all',this)">全部 (3)</button>
@@ -794,7 +794,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="ticker-title">
           <span class="chip chip-warn">板块共振</span>
           <span class="muted micro">华为欧拉</span>
-          <span class="chip chip-ok">盘中实时</span>
+          <span class="muted micro">历史实时 2026-12-31</span>
         </div>
         <span class="muted micro tnum">行情 09:57</span>
       </div>
@@ -814,7 +814,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="ticker-title">
           <span class="chip chip-warn">板块共振</span>
           <span class="muted micro">数字水印</span>
-          <span class="chip chip-ok">盘中实时</span>
+          <span class="muted micro">历史实时 2026-12-31</span>
         </div>
         <span class="muted micro tnum">行情 09:57</span>
       </div>
@@ -834,7 +834,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="ticker-title">
           <span class="chip chip-warn">板块共振</span>
           <span class="muted micro">电子身份证</span>
-          <span class="chip chip-ok">盘中实时</span>
+          <span class="muted micro">历史实时 2026-12-31</span>
         </div>
         <span class="muted micro tnum">行情 09:57</span>
       </div>
@@ -1055,13 +1055,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-31T10:24:47+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-31T10:29:00+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-31T10:24:47+08:00');
+    const ts = Date.parse('2026-12-31T10:29:00+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-31T10:24:47+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-31T10:29:00+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');

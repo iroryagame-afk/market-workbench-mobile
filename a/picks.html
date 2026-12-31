@@ -764,7 +764,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2026-12-31</span>
           <span>·</span>
-          <span>更新 10:24</span>
+          <span>更新 10:29</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -776,14 +776,14 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="panel-head">
           <div class="panel-title">
             <span>31日策略精选池</span>
-            <span class="muted micro tnum">适用 2026-12-31 · 2026-12-30 收盘 · 正式四路 10 只（主线回踩 1 · 低位突破 0 · 缠论量价 1 · 红利长仓 8）· 备选 8 · 全部 18</span>
+            <span class="muted micro tnum">适用 2026-12-31 · 2026-12-30 收盘 · 正式四路 10 只（主线回踩 1 · 低位突破 0 · 缠论量价 1 · 红利长仓 8）· 影子大中军 0 · 备选 8 · 全部 18</span>
           </div>
           <div class="search-box">
             <svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
             <input id="poolSearch" type="search" placeholder="筛选代码/名称/板块 (/)" oninput="filterPool()">
           </div>
         </div>
-        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-warn">部分已更至 12-30 · 低位突破/缠论量价待补日线</span><span class="muted micro tnum">核验 10:24 · 下次 14:36 尾盘抢筹首扫</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-warn">待补 12-30 日线</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-warn">缠论已更·1只量能待补</span></span></div></div>
+        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-warn">部分已更至 12-30 · 低位突破/缠论量价待补日线</span><span class="muted micro tnum">核验 10:29 · 下次 14:36 尾盘抢筹首扫</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-warn">待补 12-30 日线</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-warn">缠论已更·1只量能待补</span></span></div></div>
         <div class="panel-body">
           <div class="pool-controls">
             <div class="seg-group" id="poolSeg">
@@ -792,6 +792,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
               <button type="button" class="seg-btn" onclick="setPoolCat('breakout',this)">策略二 · 低位突破 (0)</button>
               <button type="button" class="seg-btn" onclick="setPoolCat('core',this)">策略三 · 缠论量价 (1)</button>
               <button type="button" class="seg-btn" onclick="setPoolCat('dividend',this)">策略四 · 红利长仓波段 (8)</button>
+              <button type="button" class="seg-btn" onclick="setPoolCat('megacap',this)">策略五 · 大中军影子 (0)</button>
               <button type="button" class="seg-btn" onclick="setPoolCat('swing',this)">波段持有 · 数天–数周 (18)</button>
               <button type="button" class="seg-btn" onclick="setPoolCat('reserve',this)">备选观察池 (8)</button>
               <button type="button" class="seg-btn" onclick="setPoolCat('pending',this)">待收盘确认 (0)</button>
@@ -1026,6 +1027,10 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             </div>
           </div>
         </article></div>
+          </div>
+          <div class="pool-block" id="megacap" data-block="megacap">
+            <div class="pool-section-lbl"><span>策略五 · 全市场大中军放量启动 <span class="chip chip-muted">影子观察 · 0%仓位</span>（沪深 0 只扫描 · 北交所暂未覆盖 · 仅样本外跟踪，不入正式买入与模拟盘）</span><span class="tnum">0 只</span></div>
+            <div class="ticker-list"><div class="empty-box">当前暂无满足全市场大中军放量启动条件的标的</div></div>
           </div>
           <div class="pool-block" data-block="reserve">
             <div class="pool-section-lbl"><span>备选观察池（有缠论买点但量能不足/缩量阴跌/缓存未对齐/或688科创板 · 暂不推荐）</span><span class="tnum">8 只</span></div>
@@ -1322,13 +1327,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-31T10:24:47+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2026-12-31T10:29:00+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2026-12-31T10:24:47+08:00');
+    const ts = Date.parse('2026-12-31T10:29:00+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2026-12-31T10:24:47+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2026-12-31T10:29:00+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
