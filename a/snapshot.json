@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T03:15:04+08:00",
+  "generated_at": "2027-01-01T03:17:18+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 03:10:43",
+    "at": "2027-01-01 03:15:49",
     "p0_count": 5,
     "other_count": 56
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "03:15",
+      "updated_hm": "03:17",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2931,7 +2931,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T02:10:55+08:00",
+    "published": "2027-01-01T03:15:13+08:00",
     "count": 8,
     "items": [
       {
@@ -3147,8 +3147,17 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T02:10:55+08:00",
+    "global_news_published": "2027-01-01T03:15:13+08:00",
     "global_news": [
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：北京时间1月1日01:55:07 Axios发布，02:03:19采集中文快讯",
+        "detail": "此前消息人士称美方开会讨论，特朗普本人称尚未决定是否再度大规模打击伊朗；采访称伊方警告扩大反制，部分美国议员拟限制军事行动，均非已执行措施",
+        "step": "特朗普回应尚未决定恢复大规模打击",
+        "time": "2027-01-01T01:55:07+08:00",
+        "major": false,
+        "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+      },
       {
         "topic": "Datadog合作伙伴数据安全事件",
         "headline": "Datadog合作伙伴数据安全事件：北京时间1月1日01:36:49快讯，01:38:15采集，实际事发及通知时间早于报道",
@@ -3247,15 +3256,6 @@
         "time": "2026-12-31T21:10:20+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzuqy4692317.d.html"
-      },
-      {
-        "topic": "海油工程天津基地码头开放",
-        "headline": "海油工程天津基地码头开放：泰国邦德莱德及加拿大LNG二期在建项目交付约束或缓解，未见新增合同，若装船周期未缩短则收益有限",
-        "detail": "，原件或独立验证不足",
-        "step": "口岸开放资质获批报道",
-        "time": "2026-12-31T21:33:00+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202612313969428872.html"
       }
     ]
   },
@@ -4383,8 +4383,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 03:15",
-      "updated": "2027-01-01T03:15:02+08:00",
+      "asof": "2027-01-01 03:17",
+      "updated": "2027-01-01T03:17:17+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
