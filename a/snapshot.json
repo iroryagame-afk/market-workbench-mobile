@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T17:56:53+08:00",
+  "generated_at": "2026-12-31T18:03:09+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-31 04:56 ET",
-    "updated_at": "2026-12-31T17:56:45+08:00"
+    "ny_time": "2026-12-31 05:01 ET",
+    "updated_at": "2026-12-31T18:01:55+08:00"
   },
   "session_stage": {
     "code": "evening_final",
@@ -277,9 +277,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 17:55:34",
+    "at": "2026-12-31 18:00:39",
     "p0_count": 5,
-    "other_count": 64
+    "other_count": 66
   },
   "market_temp": {
     "status": "ok",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-31 · 低位突破/缠论量价待补日线",
-      "updated_hm": "17:56",
+      "updated_hm": "18:03",
       "next_update": "21:55 晚间公告终核",
       "strategies": {
         "scoop": {
@@ -2892,7 +2892,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T16:58:06+08:00",
+    "published": "2026-12-31T18:01:28+08:00",
     "count": 9,
     "items": [
       {
@@ -2925,6 +2925,30 @@
         "headline": "中国诚通：科学谋划高质量发展实践路径：近日，中国诚通召开董事会战略研讨会和领导班子务虚研讨会，深入贯彻党的二十届五中全会和中央经济工作会议精神，认真落实中央企业负责人会议工作部署，聚焦充分发挥",
         "time": "2026-12-31T14:20:41+08:00",
         "url": "https://finance.eastmoney.com/a/202612313969126047.html",
+        "sectors": [
+          "中字头",
+          "中特估",
+          "央企改革"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SH.600536",
+            "name": "中国软件",
+            "bucket": "主线中军"
+          },
+          {
+            "code": "SH.600850",
+            "name": "电科数字",
+            "bucket": "主线龙头"
+          }
+        ]
+      },
+      {
+        "theme": "中字头与央企政策",
+        "polarity": "bullish",
+        "headline": "开普云央企运营商推理一体机销售：开普云央企运营商两份一体机合同含税41832万元",
+        "time": "2026-12-31T16:54:03+08:00",
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833514761_1.pdf",
         "sectors": [
           "中字头",
           "中特估",
@@ -3070,40 +3094,6 @@
         ]
       },
       {
-        "theme": "AI算力与国产芯片",
-        "polarity": "bullish",
-        "headline": "三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径(High-NA)极紫外(EUV)光刻设备——该设备",
-        "time": "2026-12-31T14:30:25+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313969129670.html",
-        "sectors": [
-          "AI算力",
-          "半导体芯片",
-          "通信设备"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.300166",
-            "name": "东方国信",
-            "bucket": "主线回踩"
-          },
-          {
-            "code": "SZ.000988",
-            "name": "华工科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300308",
-            "name": "中际旭创",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300720",
-            "name": "海川智能",
-            "bucket": "备选池"
-          }
-        ]
-      },
-      {
         "theme": "公告风险避雷",
         "polarity": "risk",
         "headline": "陆金所控股盈利预警与业务调整：20261229董事会批准收缩零售信贷及第四季度预亏148至175亿元",
@@ -3129,8 +3119,26 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2026-12-31T16:58:06+08:00",
+    "global_news_published": "2026-12-31T18:01:28+08:00",
     "global_news": [
+      {
+        "topic": "第三次全国污染源普查",
+        "headline": "第三次全国污染源普查：工业、农业、生活、集中治理设施、移动源等纳入普查，调查排放和治理设施",
+        "detail": "监测及数据服务可能增需，排污主体承担填报成本；未见指定采购或转单",
+        "step": "国务院决定2027年开展第三次全国污染源普查",
+        "time": "2026-12-31T17:02:13+08:00",
+        "major": false,
+        "url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm"
+      },
+      {
+        "topic": "开普云央企运营商推理一体机销售",
+        "headline": "开普云央企运营商推理一体机销售：# 全球重大资讯监控｜2026-12-31 17时 北京时间 17:57:40 启动补位，延迟57分40秒",
+        "detail": "上轮完成于16:58:06，本轮回查重叠窗口；**开普云新增央企运营商客户，推理一体机订单显著提高收入可见度",
+        "step": "开普云央企运营商两份一体机合同含税41832万元",
+        "time": "2026-12-31T16:54:03+08:00",
+        "major": true,
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833514761_1.pdf"
+      },
       {
         "topic": "恒瑞医药HRS-8427上市申请",
         "headline": "恒瑞医药HRS-8427上市申请：12月31日北京时间16:48:55报道，16:52:30采集同题快讯，16:54:34采集公告列表",
@@ -3220,24 +3228,6 @@
         "time": "2026-12-31T12:30:42+08:00",
         "major": true,
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm"
-      },
-      {
-        "topic": "煤矿智能化建设指南",
-        "headline": "煤矿智能化建设指南：北京时间12月31日11:31:01快讯，11:31:52采集",
-        "detail": "两部门指南提出2030年智能化煤矿产能占比75%以上；能源局既有披露2025年底为65.5%",
-        "step": "2026版指南2030智能化产能目标75%以上",
-        "time": "2026-12-31T11:31:01+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyxmh8925596.d.html"
-      },
-      {
-        "topic": "美国非洲增长与机遇法受惠资格调整",
-        "headline": "美国非洲增长与机遇法受惠资格调整：北京时间12月31日11:16:33白宫发布，11:18:32采集",
-        "detail": "此前国会通知已预告取消资格，现正式确认；2027年1月1日南非、卢旺达退出，其他合资格地区免税及服装、第三国面料安排延至2028年底",
-        "step": "20270101终止南非及卢旺达受惠资格",
-        "time": "2026-12-31T11:16:33+08:00",
-        "major": false,
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
       }
     ]
   },
@@ -4365,8 +4355,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 17:56",
-      "updated": "2026-12-31T17:56:52+08:00",
+      "asof": "2026-12-31 18:03",
+      "updated": "2026-12-31T18:03:08+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
