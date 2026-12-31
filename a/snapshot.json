@@ -1,23 +1,23 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T23:32:48+08:00",
+  "generated_at": "2026-12-31T23:34:25+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
     "level": "neutral",
     "headline": "隔夜美股平稳 · 按 A 股自身节奏执行",
-    "metrics_line": "SPY -0.66% · QQQ -0.90% · 罗素IWM -0.86% · 韩国综合 +0.39% · 台湾加权 +0.49% · 原油 +5.17%",
-    "spy_chg": -0.66,
-    "qqq_chg": -0.9,
-    "iwm_chg": -0.86,
+    "metrics_line": "SPY -0.70% · QQQ -0.99% · 罗素IWM -0.88% · 韩国综合 +0.28% · 台湾加权 +0.45% · 原油 +5.44%",
+    "spy_chg": -0.7,
+    "qqq_chg": -0.99,
+    "iwm_chg": -0.88,
     "weak_links": [],
     "adjustments": [
       "外盘无显著冲击，严格按 A 股买点区间、止损位与量能门控执行"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 10:32 ET",
-    "updated_at": "2026-12-31T23:32:29+08:00"
+    "ny_time": "2026-12-31 10:34 ET",
+    "updated_at": "2026-12-31T23:34:15+08:00"
   },
   "session_stage": {
     "code": "evening_final",
@@ -477,7 +477,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "23:32",
+      "updated_hm": "23:34",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4363,8 +4363,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 23:32",
-      "updated": "2026-12-31T23:32:46+08:00",
+      "asof": "2026-12-31 23:34",
+      "updated": "2026-12-31T23:34:24+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
