@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T09:39:21+08:00",
+  "generated_at": "2026-12-31T09:41:57+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
     "level": "caution",
     "headline": "隔夜美股偏弱 · 严禁追高开，回踩低吸为主",
-    "metrics_line": "SPY -0.90% · QQQ -0.75% · 罗素IWM -1.55% · 韩国综合 -1.16% · 台湾加权 -0.77% · 原油 +2.83%",
+    "metrics_line": "SPY -0.90% · QQQ -0.75% · 罗素IWM -1.55% · 韩国综合 -0.91% · 台湾加权 -1.23% · 原油 -2.12%",
     "spy_chg": -0.9,
     "qqq_chg": -0.75,
     "iwm_chg": -1.55,
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-30 20:34 ET",
-    "updated_at": "2026-12-31T09:34:41+08:00"
+    "ny_time": "2026-12-30 20:41 ET",
+    "updated_at": "2026-12-31T09:41:51+08:00"
   },
   "session_stage": {
     "code": "open_auction",
@@ -27,7 +27,7 @@
     "time_hint": "09:25–10:15",
     "focus": "观察开盘承接与早盘前排，过滤高开 >+3% 与破防守位标的",
     "auto_adjust_note": "当前处于早盘自动重刷窗口（09:40 / 09:55 / 10:10），龙头带后排与异动雷达触发即推送。",
-    "next_trigger": "09:40 早盘承接首扫",
+    "next_trigger": "09:55 早盘复核",
     "is_trading_day": true,
     "steps": [
       {
@@ -152,7 +152,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-31 09:35",
+        "asof": "2026-12-31 09:41",
         "note": null
       },
       "a_activity": {
@@ -177,39 +177,39 @@
     "hot_sectors": [
       {
         "name": "软件开发",
-        "change_pct": 2.59,
+        "change_pct": 3.65,
         "heat": 100.0,
         "driver": "上涨活跃"
       },
       {
         "name": "IT服务Ⅱ",
-        "change_pct": 2.39,
-        "heat": 98.5,
+        "change_pct": 3.5,
+        "heat": 98.9,
         "driver": "上涨活跃"
       },
       {
         "name": "计算机设备",
-        "change_pct": 1.37,
-        "heat": 95.0,
-        "driver": "成交活跃"
-      },
-      {
-        "name": "小金属",
-        "change_pct": -1.09,
-        "heat": 93.0,
-        "driver": "成交活跃"
-      },
-      {
-        "name": "光学光电子",
-        "change_pct": 1.06,
-        "heat": 90.5,
+        "change_pct": 2.02,
+        "heat": 95.5,
         "driver": "上涨活跃"
       },
       {
-        "name": "金属新材料",
-        "change_pct": -0.95,
-        "heat": 87.2,
-        "driver": "回落活跃"
+        "name": "光学光电子",
+        "change_pct": 1.55,
+        "heat": 91.8,
+        "driver": "上涨活跃"
+      },
+      {
+        "name": "军工电子Ⅱ",
+        "change_pct": 1.3,
+        "heat": 89.7,
+        "driver": "上涨活跃"
+      },
+      {
+        "name": "消费电子",
+        "change_pct": 0.98,
+        "heat": 87.5,
+        "driver": "成交活跃"
       }
     ],
     "strong_retention": {
@@ -271,15 +271,15 @@
       "close_day_short": "30日",
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
-      "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "09:39",
-      "next_update": "09:40 早盘刷新",
+      "overall_label": "部分已更至 12-30 · 主线回踩/低位突破/缠论量价待补日线",
+      "updated_hm": "09:41",
+      "next_update": "14:36 尾盘抢筹首扫",
       "strategies": {
         "scoop": {
           "label": "策略一 · 主线回踩",
           "day": "2026-12-30",
-          "state": "ready",
-          "badge": "已更 12-30"
+          "state": "stale",
+          "badge": "旧版(12-30)"
         },
         "breakout": {
           "label": "策略二 · 低位突破",
@@ -424,7 +424,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：华为：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设",
+          "政策/新闻催化(AI算力与国产芯片)：DUV光刻技术路线获新探索 华为公布密集布线芯片工艺专利：12月29日，华为",
           "缠论day 笔二买（已确认）"
         ],
         "horizon_code": "swing",
@@ -476,7 +476,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：华为：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设",
+          "政策/新闻催化(AI算力与国产芯片)：DUV光刻技术路线获新探索 华为公布密集布线芯片工艺专利：12月29日，华为",
           "缠论day 笔一买（已确认）",
           "缠论30m 笔盘背一买（已确认）"
         ],
@@ -527,7 +527,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：华为：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设",
+          "政策/新闻催化(AI算力与国产芯片)：DUV光刻技术路线获新探索 华为公布密集布线芯片工艺专利：12月29日，华为",
           "缠论day 笔二买（已确认）",
           "缠论30m 笔二买（已确认）"
         ],
@@ -626,7 +626,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：华为：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设",
+          "政策/新闻催化(AI算力与国产芯片)：DUV光刻技术路线获新探索 华为公布密集布线芯片工艺专利：12月29日，华为",
           "缠论day 笔一买（已确认）"
         ],
         "horizon_code": "swing",
@@ -1006,10 +1006,10 @@
             "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html"
           },
           {
-            "theme": "锂电与新能源链",
-            "headline": "宁德时代在深圳投资成立科技公司 含AI业务：企查查APP显示，近日，时代骐骥瑞驰一号（深圳）科技有限公司成立，经营范围包含：电动汽车充电基础设施",
-            "time": "2026-12-30T10:17:55+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303967784791.html"
+            "theme": "电车与消费补贴",
+            "headline": "2027年手机将不再享国补，华为Mate 90系列率先开启新年优惠活动：华为Mate 90系列今日推出新年礼遇活动，至高可享1000元限时优惠，",
+            "time": "2026-12-31T09:16:35+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968928216.html"
           }
         ]
       },
@@ -1104,10 +1104,10 @@
             "url": "https://finance.eastmoney.com/a/202612313968716584.html"
           },
           {
-            "theme": "锂电与新能源链",
-            "headline": "宁德时代在深圳投资成立科技公司 含AI业务：企查查APP显示，近日，时代骐骥瑞驰一号（深圳）科技有限公司成立，经营范围包含：电动汽车充电基础设施",
-            "time": "2026-12-30T10:17:55+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303967784791.html"
+            "theme": "中字头与央企政策",
+            "headline": "中字头概念延续强势 中铝国际2连板",
+            "time": "2026-12-31T09:35:05+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968979318.html"
           }
         ]
       },
@@ -1305,10 +1305,10 @@
             "url": "https://finance.eastmoney.com/a/202612313968716584.html"
           },
           {
-            "theme": "锂电与新能源链",
-            "headline": "宁德时代在深圳投资成立科技公司 含AI业务：企查查APP显示，近日，时代骐骥瑞驰一号（深圳）科技有限公司成立，经营范围包含：电动汽车充电基础设施",
-            "time": "2026-12-30T10:17:55+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303967784791.html"
+            "theme": "中字头与央企政策",
+            "headline": "中字头概念延续强势 中铝国际2连板",
+            "time": "2026-12-31T09:35:05+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968979318.html"
           }
         ]
       },
@@ -1461,10 +1461,10 @@
             "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html"
           },
           {
-            "theme": "AI算力与国产芯片",
-            "headline": "华为：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来：华为轮值董事长在新年致辞中表示，2027年是迈向发展的关",
-            "time": "2026-12-30T10:12:43+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303967782089.html"
+            "theme": "电车与消费补贴",
+            "headline": "2027年手机将不再享国补，华为Mate 90系列率先开启新年优惠活动：华为Mate 90系列今日推出新年礼遇活动，至高可享1000元限时优惠，",
+            "time": "2026-12-31T09:16:35+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968928216.html"
           }
         ]
       },
@@ -1562,9 +1562,9 @@
           },
           {
             "theme": "电车与消费补贴",
-            "headline": "首次！江汽集团荣膺全国技术市场最高荣誉：近日，第十三届中国技术市场协会金桥奖表彰奖励大会在北京召开。江汽集团《智能电车底盘技术创新及高效柔性产业",
-            "time": "2026-12-30T13:37:21+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303967868759.html"
+            "headline": "2027年手机将不再享国补，华为Mate 90系列率先开启新年优惠活动：华为Mate 90系列今日推出新年礼遇活动，至高可享1000元限时优惠，",
+            "time": "2026-12-31T09:16:35+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968928216.html"
           }
         ]
       },
@@ -1629,9 +1629,9 @@
           },
           {
             "theme": "中字头与央企政策",
-            "headline": "万科尝试“打包求解”：130亿境内债 能否跳出逐笔博弈困局？：境内债化债，万科不再一笔一笔谈了。12月28日，万科公告称，正积极研究境内7只公司",
-            "time": "2026-12-31T07:53:14+08:00",
-            "url": "https://finance.eastmoney.com/a/202612303968362484.html"
+            "headline": "中字头概念延续强势 中铝国际2连板",
+            "time": "2026-12-31T09:35:05+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968979318.html"
           }
         ]
       }
@@ -2108,11 +2108,69 @@
         ]
       },
       {
+        "theme": "电车与消费补贴",
+        "polarity": "bullish",
+        "headline": "2027年手机将不再享国补，华为Mate 90系列率先开启新年优惠活动：华为Mate 90系列今日推出新年礼遇活动，至高可享1000元限时优惠，还可享受至高12期分期免息，以旧换新至高补贴80",
+        "time": "2026-12-31T09:16:35+08:00",
+        "url": "https://finance.eastmoney.com/a/202612313968928216.html",
+        "sectors": [
+          "新能源汽车",
+          "固态电池",
+          "家电消费"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SZ.002139",
+            "name": "拓邦股份",
+            "bucket": "主线回踩"
+          },
+          {
+            "code": "SH.688709",
+            "name": "成都华微",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SZ.002176",
+            "name": "江特电机",
+            "bucket": "备选池"
+          }
+        ]
+      },
+      {
+        "theme": "中字头与央企政策",
+        "polarity": "bullish",
+        "headline": "中字头概念延续强势 中铝国际2连板",
+        "time": "2026-12-31T09:35:05+08:00",
+        "url": "https://finance.eastmoney.com/a/202612313968979318.html",
+        "sectors": [
+          "中字头",
+          "中特估",
+          "央企改革"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SH.600444",
+            "name": "国机通用",
+            "bucket": "主线回踩"
+          },
+          {
+            "code": "SZ.002116",
+            "name": "中国海诚",
+            "bucket": "主线龙头"
+          },
+          {
+            "code": "SZ.000066",
+            "name": "中国长城",
+            "bucket": "主线中军"
+          }
+        ]
+      },
+      {
         "theme": "AI算力与国产芯片",
         "polarity": "bullish",
-        "headline": "华为：把有限资源投入到构筑AI工厂竞争力、解决供应瓶颈、抓住算力基础设施建设的机会上来：华为轮值董事长在新年致辞中表示，2027年是迈向发展的关键一年，我们要进一步战略聚焦，稳步前进，持续激活",
-        "time": "2026-12-30T10:12:43+08:00",
-        "url": "https://finance.eastmoney.com/a/202612303967782089.html",
+        "headline": "DUV光刻技术路线获新探索 华为公布密集布线芯片工艺专利：12月29日，华为公开了一项涉及芯片金属互连制造方法，提出在深紫外光刻（DUV）条件下形成更密布线的可能。该专利申请于2022年6月提",
+        "time": "2026-12-30T14:29:00+08:00",
+        "url": "https://finance.eastmoney.com/a/202612303967899833.html",
         "sectors": [
           "AI算力",
           "半导体芯片",
@@ -2144,9 +2202,9 @@
       {
         "theme": "AI算力与国产芯片",
         "polarity": "bullish",
-        "headline": "华为轮值董事长徐直军：鸿蒙手机及平板/PC设备数超过1亿台：华为轮值董事长徐直军表示，公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成60万个5G-A站点，为1.8亿用户带",
-        "time": "2026-12-30T10:12:54+08:00",
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqes1425611.d.html",
+        "headline": "华为哈勃等入股超球面科技：天眼查App显示，近日，深圳市超球面科技有限公司发生工商变更，新增华为旗下深圳哈勃科技投资合伙企业（有限合伙）、深圳市天使二号创业投资合伙企业（有限合伙）等为股",
+        "time": "2026-12-30T14:31:59+08:00",
+        "url": "https://finance.eastmoney.com/a/202612303967902442.html",
         "sectors": [
           "AI算力",
           "半导体芯片",
@@ -2176,104 +2234,31 @@
         ]
       },
       {
-        "theme": "AI算力与国产芯片",
+        "theme": "锂电与新能源链",
         "polarity": "bullish",
-        "headline": "华为轮值董事长徐直军：2026年销售收入预计超过1万亿元人民币 创历史新高：华为轮值董事长徐直军在2027年新年致辞中表示，2026年销售收入预计超过1万亿元人民币，创历史新高。公司通过战略聚",
-        "time": "2026-12-30T10:13:35+08:00",
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqek9372465.d.html",
+        "headline": "阿维塔T09开启盲订：搭载昆仑3.0智能混动技术，全系标配华为乾崑ADS 5：阿维塔科技举行阿维塔T09技术发布会，正式公布阿维塔T09核心技术。新车基于原生旗舰平台打造，搭载太行架构 3.0",
+        "time": "2026-12-30T14:49:05+08:00",
+        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5158713.d.html",
         "sectors": [
-          "AI算力",
-          "半导体芯片",
-          "通信设备"
+          "固态电池",
+          "磷酸铁锂",
+          "新能源车链"
         ],
         "matched_stocks": [
           {
-            "code": "SZ.300720",
-            "name": "海川智能",
-            "bucket": "备选池"
+            "code": "SZ.002139",
+            "name": "拓邦股份",
+            "bucket": "主线回踩"
           },
           {
-            "code": "SZ.002436",
-            "name": "兴森科技",
-            "bucket": "备选池"
+            "code": "SH.600444",
+            "name": "国机通用",
+            "bucket": "主线回踩"
           },
           {
-            "code": "SZ.300308",
-            "name": "中际旭创",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SH.688709",
-            "name": "成都华微",
-            "bucket": "备选池"
-          }
-        ]
-      },
-      {
-        "theme": "AI算力与国产芯片",
-        "polarity": "bullish",
-        "headline": "华为轮值董事长徐直军：坚持硬件战略，以客户需求与技术进步为导向研发硬件产品，以销售硬件产品及服务来商业变现：华为轮值董事长徐直军发表2027年新年致辞其中提到，坚持硬件战略，以客户需求与技术进",
-        "time": "2026-12-30T10:16:38+08:00",
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5222845.d.html",
-        "sectors": [
-          "AI算力",
-          "半导体芯片",
-          "通信设备"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.300720",
-            "name": "海川智能",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002436",
-            "name": "兴森科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300308",
-            "name": "中际旭创",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SH.688709",
-            "name": "成都华微",
-            "bucket": "备选池"
-          }
-        ]
-      },
-      {
-        "theme": "AI算力与国产芯片",
-        "polarity": "bullish",
-        "headline": "华为轮值董事长徐直军：与供应商共建高质量、有竞争力的健康产业链：12月30日，华为轮值董事长徐直军发表2027年新年致辞，其中提到，供应决定格局，我们要与供应商共建高质量、有竞争力的健康产业链",
-        "time": "2026-12-30T10:17:19+08:00",
-        "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqen5223406.d.html",
-        "sectors": [
-          "AI算力",
-          "半导体芯片",
-          "通信设备"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.300720",
-            "name": "海川智能",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002436",
-            "name": "兴森科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300308",
-            "name": "中际旭创",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SH.688709",
-            "name": "成都华微",
-            "bucket": "备选池"
+            "code": "SH.603906",
+            "name": "龙蟠科技",
+            "bucket": "主线龙头"
           }
         ]
       },
@@ -3044,15 +3029,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-31 09:38:00",
-      "updated": "2026-12-31T09:38:31+08:00",
+      "asof": "2026-12-31 09:40:00",
+      "updated": "2026-12-31T09:40:34+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 95599.21,
+      "sim_nav": 95545.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -4.4,
+      "sim_return_pct": -4.45,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -4400.79,
+      "sim_floating": -4454.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.5,
       "sim_curve": [
@@ -3088,7 +3073,7 @@
         },
         {
           "day": "2026-12-31",
-          "sim_nav": 95599.21,
+          "sim_nav": 95545.21,
           "sim_exposure_pct": 91.5
         }
       ],
@@ -3110,7 +3095,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -4400.79,
+          "sim_floating": -4454.79,
           "open_count": 5
         },
         {
@@ -3131,10 +3116,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 33.31,
-          "market_val": 16655.0,
-          "sim_pnl": -872.51,
-          "sim_ret_pct": -4.98,
+          "mark_px": 33.33,
+          "market_val": 16665.0,
+          "sim_pnl": -862.51,
+          "sim_ret_pct": -4.92,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3144,10 +3129,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 9.0,
-          "market_val": 18900.0,
-          "sim_pnl": -880.76,
-          "sim_ret_pct": -4.45,
+          "mark_px": 9.01,
+          "market_val": 18921.0,
+          "sim_pnl": -859.76,
+          "sim_ret_pct": -4.35,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3157,10 +3142,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 42.78,
-          "market_val": 12834.0,
-          "sim_pnl": -2241.06,
-          "sim_ret_pct": -14.87,
+          "mark_px": 42.84,
+          "market_val": 12852.0,
+          "sim_pnl": -2223.06,
+          "sim_ret_pct": -14.75,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3170,10 +3155,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.71,
-          "market_val": 18736.0,
-          "sim_pnl": -771.49,
-          "sim_ret_pct": -3.95,
+          "mark_px": 11.68,
+          "market_val": 18688.0,
+          "sim_pnl": -819.49,
+          "sim_ret_pct": -4.2,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3183,10 +3168,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 5500,
           "entry_px": 3.63,
-          "mark_px": 3.7,
-          "market_val": 20350.0,
-          "sim_pnl": 365.03,
-          "sim_ret_pct": 1.83,
+          "mark_px": 3.69,
+          "market_val": 20295.0,
+          "sim_pnl": 310.03,
+          "sim_ret_pct": 1.55,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         }
@@ -3529,8 +3514,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 09:39",
-      "updated": "2026-12-31T09:39:20+08:00",
+      "asof": "2026-12-31 09:41",
+      "updated": "2026-12-31T09:41:55+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
