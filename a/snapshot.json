@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T21:52:12+08:00",
+  "generated_at": "2026-12-31T21:56:29+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -27,7 +27,7 @@
     "time_hint": "17:55–22:00",
     "focus": "已对齐收盘定版 · 核对下个交易日买卖点位、防守位与红利波段价位",
     "auto_adjust_note": "17:55 / 21:55 已同步富途「今日」分组；次晨 08:50 将结合隔夜美股自动刷新盘前提示。",
-    "next_trigger": "21:55 晚间终核",
+    "next_trigger": "下个交易日 08:50 盘前更新",
     "is_trading_day": true,
     "steps": [
       {
@@ -277,9 +277,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 21:49:36",
+    "at": "2026-12-31 21:54:42",
     "p0_count": 7,
-    "other_count": 65
+    "other_count": 64
   },
   "market_temp": {
     "status": "ok",
@@ -479,8 +479,8 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "21:52",
-      "next_update": "21:55 晚间公告终核",
+      "updated_hm": "21:56",
+      "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
           "label": "策略一 · 主线回踩",
@@ -1115,7 +1115,7 @@
   "active_pool_summary": {
     "effective_date": "2026-12-31",
     "stage": "new_rules",
-    "count": 2,
+    "count": 3,
     "rows": [
       {
         "code": "SZ.300130",
@@ -1131,6 +1131,15 @@
         "name": "东方国信",
         "concepts": [
           "IT服务概念",
+          "华为欧拉"
+        ],
+        "lane": "龙头带后排·政策催化"
+      },
+      {
+        "code": "SZ.300608",
+        "name": "思特奇",
+        "concepts": [
+          "AI智能体",
           "华为欧拉"
         ],
         "lane": "龙头带后排·政策催化"
@@ -4356,8 +4365,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 21:52",
-      "updated": "2026-12-31T21:52:10+08:00",
+      "asof": "2026-12-31 21:56",
+      "updated": "2026-12-31T21:56:27+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
