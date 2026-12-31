@@ -268,6 +268,16 @@ th.num, td.num { text-align: right; }
 .toast { position: fixed; top: 20px; right: 24px; z-index: 90; background: var(--accent); color: var(--accent-contrast); padding: 9px 16px; border-radius: var(--radius-sm); font-size: var(--text-xs); font-weight: 500; box-shadow: var(--shadow-md); opacity: 0; transform: translateY(-6px); transition: all var(--duration-fast) var(--ease-out); pointer-events: none; }
 .toast.show { opacity: 1; transform: translateY(0); }
 
+.vault-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; padding: 12px 20px; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); }
+.vault-form { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; }
+.vault-input { height: 32px; width: 150px; padding: 0 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-primary); font-size: var(--text-sm); outline: none; }
+.vault-input:focus { border-color: var(--blue); }
+.vault-btn { height: 32px; padding: 0 14px; border: none; border-radius: var(--radius-sm); background: var(--accent); color: var(--accent-contrast); font-size: var(--text-xs); font-weight: 600; cursor: pointer; white-space: nowrap; }
+.g-hold { grid-template-columns: minmax(0, 1.5fr) 110px 175px minmax(140px, 1.2fr); gap: 12px; align-items: center; }
+.hold-lvl-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; font-size: 12px; }
+.hold-act-cell { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
+.hold-mob-lvl { display: none; }
+
 @media (min-width: 1024px) {
   body { padding-bottom: 0; }
   .sidebar { display: flex; }
@@ -305,6 +315,12 @@ th.num, td.num { text-align: right; }
   .m-val .src-pill { font-size: 9.5px; padding: 1px 4px; }
   .g-focus, .g-day { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; align-items: start; }
   .g-focus .day-act-cell, .g-day .day-act-cell { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; align-items: center; padding-top: 7px; border-top: 1px dashed var(--border-subtle); }
+  .tbl-hdr.g-hold, .col-lvl { display: none; }
+  .g-hold { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; align-items: start; }
+  .g-hold .hold-act-cell { grid-column: 1 / -1; align-items: flex-start; text-align: left; padding-top: 7px; border-top: 1px dashed var(--border-subtle); }
+  .hold-mob-lvl { display: block; font-size: 11.5px; color: var(--text-secondary); margin-top: 3px; }
+  .vault-bar { padding: 12px 16px; }
+  .vault-input { width: 132px; }
   .g-disc { grid-template-columns: minmax(0, 1fr) 64px 74px; gap: 6px; }
   .g-etf { grid-template-columns: minmax(0, 1fr) 60px 72px 58px; gap: 6px; }
   .g-jm { grid-template-columns: minmax(0, 1fr) 56px 70px 56px; gap: 6px; }
@@ -356,31 +372,61 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 22:51</span>
+          <span id="hdrUpdated">北京时间 23:02</span>
         </div>
       </div>
       
     <section class="metric-strip metric-4">
         <div class="metric-cell">
           <div class="m-top"><span>标普500 (SPY)</span><span class="chip chip-ok">站上 MA20</span></div>
-          <div class="m-val tnum"><span data-live-px="SPY">725.43</span> <span data-live-chg="SPY" class="dn" style="font-size:var(--text-base)">-0.57%</span> <span class="src-pill src-close" data-live-src="SPY">昨收</span></div>
-          <div class="m-sub tnum">MA20 722.00 · 20日 <span class="dn">-1.52%</span></div>
+          <div class="m-val tnum"><span data-live-px="SPY">726.83</span> <span data-live-chg="SPY" class="dn" style="font-size:var(--text-base)">-0.38%</span> <span class="src-pill src-close" data-live-src="SPY">昨收</span></div>
+          <div class="m-sub tnum">MA20 722.00 · 20日 <span class="dn">-1.33%</span></div>
         </div>
         <div class="metric-cell">
           <div class="m-top"><span>纳指100 (QQQ)</span><span class="chip chip-ok">站上 MA20</span></div>
-          <div class="m-val tnum"><span data-live-px="QQQ">665.11</span> <span data-live-chg="QQQ" class="dn" style="font-size:var(--text-base)">-0.68%</span> <span class="src-pill src-close" data-live-src="QQQ">昨收</span></div>
-          <div class="m-sub tnum">MA20 658.98 · 20日 <span class="dn">-0.56%</span></div>
+          <div class="m-val tnum"><span data-live-px="QQQ">666.48</span> <span data-live-chg="QQQ" class="dn" style="font-size:var(--text-base)">-0.47%</span> <span class="src-pill src-close" data-live-src="QQQ">昨收</span></div>
+          <div class="m-sub tnum">MA20 658.98 · 20日 <span class="dn">-0.35%</span></div>
         </div>
         <div class="metric-cell">
           <div class="m-top"><span>罗素2000 (IWM)</span><span class="chip chip-warn">跌破 MA20</span></div>
-          <div class="m-val tnum"><span data-live-px="IWM">260.03</span> <span data-live-chg="IWM" class="dn" style="font-size:var(--text-base)">-0.92%</span> <span class="src-pill src-close" data-live-src="IWM">昨收</span></div>
-          <div class="m-sub tnum">MA20 267.04 · 20日 <span class="dn">-5.24%</span></div>
+          <div class="m-val tnum"><span data-live-px="IWM">260.43</span> <span data-live-chg="IWM" class="dn" style="font-size:var(--text-base)">-0.77%</span> <span class="src-pill src-close" data-live-src="IWM">昨收</span></div>
+          <div class="m-sub tnum">MA20 267.04 · 20日 <span class="dn">-5.09%</span></div>
         </div>
     <div class="metric-cell">
       <div class="m-top"><span>大盘安全阀 & 板块宽度</span><span class="chip chip-ok">允许进攻</span></div>
       <div class="m-val tnum">16 <span class="unit">/ 42 强ETF</span></div>
       <div class="m-sub">富途概念强主线 17/34 · 弱势回避 20</div>
     </div></section>
+    
+    <section class="panel" id="usHoldingsPanel" style="margin-bottom:22px">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span>我的美股实盘持仓体检</span>
+          <span class="chip chip-muted" id="usHoldSummaryChip">加载中</span>
+        </div>
+        <div class="flat-right">
+          <span class="small muted tnum" id="usHoldMeta">—</span>
+          <button type="button" class="code-btn" id="usVaultLockBtn" style="display:none" onclick="lockUsVault()">锁定</button>
+        </div>
+      </div>
+      <div id="usVaultBar" class="vault-bar" style="display:none">
+        <span class="small muted">手机端加密保护（AES-256），输入一次口令本机记住、下次自动解锁</span>
+        <form class="vault-form" onsubmit="event.preventDefault(); unlockUsVault();">
+          <input id="usVaultInput" type="password" inputmode="text" autocomplete="current-password" placeholder="输入解锁口令" class="vault-input">
+          <button type="submit" class="vault-btn">解锁查看</button>
+        </form>
+        <span class="small warn-txt" id="usVaultErr" style="display:none"></span>
+      </div>
+      <div class="tbl-hdr g-hold" id="usHoldHdr" style="display:none">
+        <span>持仓标的 / 股数成本</span>
+        <span class="num">现价 / 浮盈</span>
+        <span class="num col-lvl">减仓 / 硬止损 / 压力</span>
+        <span class="num">体检结论</span>
+      </div>
+      <div class="panel-body flush-y" id="usHoldBody">
+        <div class="empty-box">正在核对实盘体检数据…</div>
+      </div>
+    </section>
     
     <section class="panel focus-panel" style="margin-bottom:22px">
       <div class="panel-head">
@@ -390,7 +436,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-blue" title="上次同步：2026-12-31 13:00">富途「今美」每日 22:05–22:20 盘前定版（上次 13:00）</span>
         </div>
         <div class="flat-right">
-          <span class="small muted tnum">刷新 22:51</span>
+          <span class="small muted tnum">刷新 23:02</span>
           <a class="more-link" href="picks.html">策略全池 (9 只) →</a>
         </div>
       </div>
@@ -405,24 +451,24 @@ th.num, td.num { text-align: right; }
               <span class="src-pill temp-strong tnum" title="满分100 = 策略与缠论40 + 盘前/夜盘可执行28 + 主线/ETF18 + RS20强弱14">S级·94分</span>
             </div>
             <div class="chip-subrow">
-              <span class="chip chip-muted">多策略共振</span><span class="chip chip-muted">价差0.16%可现买</span>
+              <span class="chip chip-muted">多策略共振</span><span class="chip chip-muted">价差0.34%可现买</span>
               <span class="small muted tnum">止损 159.58 · +6%半仓 184.20</span>
             </div>
           </div>
-          <div class="num tnum fw-600 col-px" data-live-px="GH">171.07</div>
+          <div class="num tnum fw-600 col-px" data-live-px="GH">171.45</div>
           <div class="chg-stack tnum">
-            <span class="fw-600 mob-px" data-live-px="GH">171.07</span>
-            <span class="dn fw-600" data-live-chg="GH">-1.55%</span>
+            <span class="fw-600 mob-px" data-live-px="GH">171.45</span>
+            <span class="dn fw-600" data-live-chg="GH">-1.34%</span>
             <span class="src-pill src-live" data-live-src="GH">盘中</span>
           </div>
           <div class="chg-stack tnum col-rs">
-            <span class="up fw-600">+10.03%</span>
+            <span class="up fw-600">+9.84%</span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
           </div>
-          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="GH">0.16%</div>
+          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="GH">0.34%</div>
           <div class="day-act-cell">
-            <span class="chip chip-ok">限价 171.09 买半仓</span>
-            <button type="button" class="code-btn" data-copy="GH 盘中限价买171.09(半仓)｜止损159.58｜盘前+2.5%/波段+6%(181.36)分批止盈">复制买单</button>
+            <span class="chip chip-ok">谨慎·限价 171.39 买半仓</span>
+            <button type="button" class="code-btn" data-copy="GH 盘中限价买171.39(半仓(风险预算≤50%))｜止损159.58｜盘前+2.5%/波段+6%(181.67)分批止盈">复制买单</button>
           </div>
         </div>
         <div class="grid-row g-focus">
@@ -434,24 +480,24 @@ th.num, td.num { text-align: right; }
               <span class="src-pill temp-strong tnum" title="满分100 = 策略与缠论40 + 盘前/夜盘可执行28 + 主线/ETF18 + RS20强弱14">S级·90分</span>
             </div>
             <div class="chip-subrow">
-              <span class="chip chip-muted">VCP缩量突破</span><span class="chip chip-muted">主线强板块</span><span class="chip chip-muted">价差0.02%可现买</span>
+              <span class="chip chip-muted">VCP缩量突破</span><span class="chip chip-muted">主线强板块</span><span class="chip chip-muted">价差0.01%可现买</span>
               <span class="small muted tnum">止损 265.83 · +6%半仓 292.14</span>
             </div>
           </div>
-          <div class="num tnum fw-600 col-px" data-live-px="AMZN">269.15</div>
+          <div class="num tnum fw-600 col-px" data-live-px="AMZN">269.59</div>
           <div class="chg-stack tnum">
-            <span class="fw-600 mob-px" data-live-px="AMZN">269.15</span>
-            <span class="dn fw-600" data-live-chg="AMZN">-0.99%</span>
+            <span class="fw-600 mob-px" data-live-px="AMZN">269.59</span>
+            <span class="dn fw-600" data-live-chg="AMZN">-0.83%</span>
             <span class="src-pill src-live" data-live-src="AMZN">盘中</span>
           </div>
           <div class="chg-stack tnum col-rs">
-            <span class="up fw-600">+5.09%</span>
-            <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
+            <span class="up fw-600">+4.90%</span>
+            <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
           </div>
-          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.02%</div>
+          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.01%</div>
           <div class="day-act-cell">
-            <span class="chip chip-ok">限价 269.14 买半仓</span>
-            <button type="button" class="code-btn" data-copy="AMZN 盘中限价买269.14(半仓)｜止损265.83｜盘前+2.5%/波段+6%(285.29)分批止盈">复制买单</button>
+            <span class="chip chip-ok">谨慎·限价 269.59 买半仓</span>
+            <button type="button" class="code-btn" data-copy="AMZN 盘中限价买269.59(半仓(风险预算≤50%))｜止损265.83｜盘前+2.5%/波段+6%(285.77)分批止盈">复制买单</button>
           </div>
         </div>
         <div class="grid-row g-focus">
@@ -463,30 +509,59 @@ th.num, td.num { text-align: right; }
               <span class="src-pill temp-mild tnum" title="满分100 = 策略与缠论40 + 盘前/夜盘可执行28 + 主线/ETF18 + RS20强弱14">A+级·84分</span>
             </div>
             <div class="chip-subrow">
-              <span class="chip chip-muted">VCP缩量突破</span><span class="chip chip-muted">价差0.09%可现买</span>
+              <span class="chip chip-muted">VCP缩量突破</span><span class="chip chip-muted">价差0.07%可现买</span>
               <span class="small muted tnum">止损 232.09 · +6%半仓 254.53</span>
             </div>
           </div>
-          <div class="num tnum fw-600 col-px" data-live-px="DHR">236.00</div>
+          <div class="num tnum fw-600 col-px" data-live-px="DHR">236.03</div>
           <div class="chg-stack tnum">
-            <span class="fw-600 mob-px" data-live-px="DHR">236.00</span>
-            <span class="dn fw-600" data-live-chg="DHR">-0.52%</span>
+            <span class="fw-600 mob-px" data-live-px="DHR">236.03</span>
+            <span class="dn fw-600" data-live-chg="DHR">-0.51%</span>
             <span class="src-pill src-live" data-live-src="DHR">盘中</span>
           </div>
           <div class="chg-stack tnum col-rs">
-            <span class="up fw-600">+7.23%</span>
+            <span class="up fw-600">+7.04%</span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
           </div>
-          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="DHR">0.09%</div>
+          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="DHR">0.07%</div>
           <div class="day-act-cell">
-            <span class="chip chip-ok">限价 235.95 买半仓</span>
-            <button type="button" class="code-btn" data-copy="DHR 盘中限价买235.95(半仓)｜止损232.09｜盘前+2.5%/波段+6%(250.11)分批止盈">复制买单</button>
+            <span class="chip chip-ok">谨慎·限价 235.94 买半仓</span>
+            <button type="button" class="code-btn" data-copy="DHR 盘中限价买235.94(半仓(风险预算≤50%))｜止损232.09｜盘前+2.5%/波段+6%(250.1)分批止盈">复制买单</button>
           </div>
         </div>
         <div class="grid-row g-focus">
           <div class="cell-main">
             <div class="cell-top">
               <span class="focus-rk tnum">#4</span>
+              <button type="button" class="code-btn" data-copy="APP">APP</button>
+              <span class="fw-600 truncate">AI应用</span>
+              <span class="src-pill temp-mild tnum" title="满分100 = 策略与缠论40 + 盘前/夜盘可执行28 + 主线/ETF18 + RS20强弱14">A级·80分</span>
+            </div>
+            <div class="chip-subrow">
+              <span class="chip chip-muted">PEAD财报/催化漂移</span><span class="chip chip-muted">主线强板块</span><span class="chip chip-muted">短期偏热降权</span>
+              <span class="small muted tnum">止损 442.69 · +6%半仓 540.26</span>
+            </div>
+          </div>
+          <div class="num tnum fw-600 col-px" data-live-px="APP">487.50</div>
+          <div class="chg-stack tnum">
+            <span class="fw-600 mob-px" data-live-px="APP">487.50</span>
+            <span class="dn fw-600" data-live-chg="APP">-1.54%</span>
+            <span class="src-pill src-live" data-live-src="APP">盘中</span>
+          </div>
+          <div class="chg-stack tnum col-rs">
+            <span class="up fw-600">+17.07%</span>
+            <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span>
+          </div>
+          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="APP">0.11%</div>
+          <div class="day-act-cell">
+            <span class="chip chip-ok">谨慎·限价 487.7 买半仓</span>
+            <button type="button" class="code-btn" data-copy="APP 盘中限价买487.7(半仓(风险预算≤50%))｜止损442.69｜盘前+2.5%/波段+6%(516.96)分批止盈">复制买单</button>
+          </div>
+        </div>
+        <div class="grid-row g-focus">
+          <div class="cell-main">
+            <div class="cell-top">
+              <span class="focus-rk tnum">#5</span>
               <button type="button" class="code-btn" data-copy="IBM">IBM</button>
               <span class="fw-600 truncate">云计算/AI</span>
               <span class="src-pill temp-mild tnum" title="满分100 = 策略与缠论40 + 盘前/夜盘可执行28 + 主线/ETF18 + RS20强弱14">A级·80分</span>
@@ -496,49 +571,20 @@ th.num, td.num { text-align: right; }
               <span class="small muted tnum">止损 274.35 · +6%半仓 302.93</span>
             </div>
           </div>
-          <div class="num tnum fw-600 col-px" data-live-px="IBM">283.47</div>
+          <div class="num tnum fw-600 col-px" data-live-px="IBM">283.55</div>
           <div class="chg-stack tnum">
-            <span class="fw-600 mob-px" data-live-px="IBM">283.47</span>
-            <span class="dn fw-600" data-live-chg="IBM">-0.74%</span>
+            <span class="fw-600 mob-px" data-live-px="IBM">283.55</span>
+            <span class="dn fw-600" data-live-chg="IBM">-0.71%</span>
             <span class="src-pill src-live" data-live-src="IBM">盘中</span>
           </div>
           <div class="chg-stack tnum col-rs">
-            <span class="up fw-600">+17.36%</span>
+            <span class="up fw-600">+17.17%</span>
             <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span>
           </div>
-          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IBM">0.13%</div>
+          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IBM">0.10%</div>
           <div class="day-act-cell">
-            <span class="chip chip-ok">限价 283.41 买半仓</span>
-            <button type="button" class="code-btn" data-copy="IBM 盘中限价买283.41(半仓)｜止损274.35｜盘前+2.5%/波段+6%(300.41)分批止盈">复制买单</button>
-          </div>
-        </div>
-        <div class="grid-row g-focus">
-          <div class="cell-main">
-            <div class="cell-top">
-              <span class="focus-rk tnum">#5</span>
-              <button type="button" class="code-btn" data-copy="IGV">IGV</button>
-              <span class="fw-600 truncate">软件/SaaS</span>
-              <span class="src-pill temp-mild tnum" title="满分100 = 策略与缠论40 + 盘前/夜盘可执行28 + 主线/ETF18 + RS20强弱14">A级·74分</span>
-            </div>
-            <div class="chip-subrow">
-              <span class="chip chip-muted">主线1x ETF</span><span class="chip chip-muted">价差0.04%可现买</span>
-              <span class="small muted tnum">止损 99.30 · +6%半仓 113.92</span>
-            </div>
-          </div>
-          <div class="num tnum fw-600 col-px" data-live-px="IGV">105.76</div>
-          <div class="chg-stack tnum">
-            <span class="fw-600 mob-px" data-live-px="IGV">105.76</span>
-            <span class="up fw-600" data-live-chg="IGV">+0.16%</span>
-            <span class="src-pill src-live" data-live-src="IGV">盘中</span>
-          </div>
-          <div class="chg-stack tnum col-rs">
-            <span class="up fw-600">+7.48%</span>
-            <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
-          </div>
-          <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IGV">0.04%</div>
-          <div class="day-act-cell">
-            <span class="chip chip-ok">限价 105.76 买半仓</span>
-            <button type="button" class="code-btn" data-copy="IGV 盘中限价买105.76(半仓)｜止损99.3｜盘前+2.5%/波段+6%(112.11)分批止盈">复制买单</button>
+            <span class="chip chip-ok">谨慎·限价 283.5 买半仓</span>
+            <button type="button" class="code-btn" data-copy="IBM 盘中限价买283.5(半仓(风险预算≤50%))｜止损274.35｜盘前+2.5%/波段+6%(300.51)分批止盈">复制买单</button>
           </div>
         </div></div>
     </section>
@@ -573,17 +619,17 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">买卖价差 0.16% 极窄 · 未涨透（盘中 -1.55%）· 盘中限价先买50%，止损 159.58</div>
+                <div class="small muted day-hint">买卖价差 0.34% 极窄 · 未涨透（盘中 -1.34%）· 盘中限价先买半仓(风险预算≤50%)，止损 159.58</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="GH">171.07</span>
-                <span class="small dn fw-600" data-live-chg="GH">-1.55%</span>
+                <span class="fw-600" data-live-px="GH">171.45</span>
+                <span class="small dn fw-600" data-live-chg="GH">-1.34%</span>
                 <span class="src-pill src-live" data-live-src="GH">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="GH">0.16%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="GH">0.34%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">限价 171.09 买半仓</span>
-                <button type="button" class="code-btn" data-copy="GH 盘中限价买171.09(半仓)｜止损159.58｜盘前+2.5%/波段+6%(181.36)分批止盈">复制买单</button>
+                <span class="chip chip-ok">谨慎·限价 171.39 买半仓</span>
+                <button type="button" class="code-btn" data-copy="GH 盘中限价买171.39(半仓(风险预算≤50%))｜止损159.58｜盘前+2.5%/波段+6%(181.67)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
@@ -599,17 +645,17 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">买卖价差 0.02% 极窄 · 未涨透（盘中 -0.99%）· 盘中限价先买50%，止损 265.83</div>
+                <div class="small muted day-hint">买卖价差 0.01% 极窄 · 未涨透（盘中 -0.83%）· 盘中限价先买半仓(风险预算≤50%)，止损 265.83</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="AMZN">269.15</span>
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.99%</span>
+                <span class="fw-600" data-live-px="AMZN">269.59</span>
+                <span class="small dn fw-600" data-live-chg="AMZN">-0.83%</span>
                 <span class="src-pill src-live" data-live-src="AMZN">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.02%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.01%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">限价 269.14 买半仓</span>
-                <button type="button" class="code-btn" data-copy="AMZN 盘中限价买269.14(半仓)｜止损265.83｜盘前+2.5%/波段+6%(285.29)分批止盈">复制买单</button>
+                <span class="chip chip-ok">谨慎·限价 269.59 买半仓</span>
+                <button type="button" class="code-btn" data-copy="AMZN 盘中限价买269.59(半仓(风险预算≤50%))｜止损265.83｜盘前+2.5%/波段+6%(285.77)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
@@ -625,17 +671,43 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">买卖价差 0.09% 极窄 · 未涨透（盘中 -0.52%）· 盘中限价先买50%，止损 232.09</div>
+                <div class="small muted day-hint">买卖价差 0.07% 极窄 · 未涨透（盘中 -0.51%）· 盘中限价先买半仓(风险预算≤50%)，止损 232.09</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="DHR">236.00</span>
-                <span class="small dn fw-600" data-live-chg="DHR">-0.52%</span>
+                <span class="fw-600" data-live-px="DHR">236.03</span>
+                <span class="small dn fw-600" data-live-chg="DHR">-0.51%</span>
                 <span class="src-pill src-live" data-live-src="DHR">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="DHR">0.09%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="DHR">0.07%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">限价 235.95 买半仓</span>
-                <button type="button" class="code-btn" data-copy="DHR 盘中限价买235.95(半仓)｜止损232.09｜盘前+2.5%/波段+6%(250.11)分批止盈">复制买单</button>
+                <span class="chip chip-ok">谨慎·限价 235.94 买半仓</span>
+                <button type="button" class="code-btn" data-copy="DHR 盘中限价买235.94(半仓(风险预算≤50%))｜止损232.09｜盘前+2.5%/波段+6%(250.1)分批止盈">复制买单</button>
+              </div>
+            </div>
+            <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="APP">APP</button>
+                  <span class="fw-600 truncate">AI应用</span>
+                  
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">PEAD财报/催化漂移</span>
+                  
+                  
+                  
+                </div>
+                <div class="small muted day-hint">买卖价差 0.11% 极窄 · 未涨透（盘中 -1.54%）· 盘中限价先买半仓(风险预算≤50%)，止损 442.69</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="APP">487.50</span>
+                <span class="small dn fw-600" data-live-chg="APP">-1.54%</span>
+                <span class="src-pill src-live" data-live-src="APP">盘中</span>
+              </div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="APP">0.11%</div>
+              <div class="day-act-cell">
+                <span class="chip chip-ok">谨慎·限价 487.7 买半仓</span>
+                <button type="button" class="code-btn" data-copy="APP 盘中限价买487.7(半仓(风险预算≤50%))｜止损442.69｜盘前+2.5%/波段+6%(516.96)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
@@ -651,17 +723,17 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">买卖价差 0.13% 极窄 · 未涨透（盘中 -0.74%）· 盘中限价先买50%，止损 274.35</div>
+                <div class="small muted day-hint">买卖价差 0.10% 极窄 · 未涨透（盘中 -0.71%）· 盘中限价先买半仓(风险预算≤50%)，止损 274.35</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IBM">283.47</span>
-                <span class="small dn fw-600" data-live-chg="IBM">-0.74%</span>
+                <span class="fw-600" data-live-px="IBM">283.55</span>
+                <span class="small dn fw-600" data-live-chg="IBM">-0.71%</span>
                 <span class="src-pill src-live" data-live-src="IBM">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IBM">0.13%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IBM">0.10%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">限价 283.41 买半仓</span>
-                <button type="button" class="code-btn" data-copy="IBM 盘中限价买283.41(半仓)｜止损274.35｜盘前+2.5%/波段+6%(300.41)分批止盈">复制买单</button>
+                <span class="chip chip-ok">谨慎·限价 283.5 买半仓</span>
+                <button type="button" class="code-btn" data-copy="IBM 盘中限价买283.5(半仓(风险预算≤50%))｜止损274.35｜盘前+2.5%/波段+6%(300.51)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
@@ -677,69 +749,43 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">买卖价差 0.10% 极窄 · 未涨透（盘中 -0.76%）· 盘中限价先买50%，止损 652.11</div>
+                <div class="small muted day-hint">买卖价差 0.13% 极窄 · 未涨透（盘中 -0.74%）· 盘中限价先买半仓(风险预算≤50%)，止损 652.11</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="MA">671.35</span>
-                <span class="small dn fw-600" data-live-chg="MA">-0.76%</span>
+                <span class="fw-600" data-live-px="MA">671.53</span>
+                <span class="small dn fw-600" data-live-chg="MA">-0.74%</span>
                 <span class="src-pill src-live" data-live-src="MA">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="MA">0.10%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="MA">0.13%</div>
               <div class="day-act-cell">
-                <span class="chip chip-ok">限价 671.01 买半仓</span>
-                <button type="button" class="code-btn" data-copy="MA 盘中限价买671.01(半仓)｜止损652.11｜盘前+2.5%/波段+6%(711.27)分批止盈">复制买单</button>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="buy_now" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="IGV">IGV</button>
-                  <span class="fw-600 truncate">软件/SaaS</span>
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">主线1x ETF</span>
-                  <span class="chip chip-muted">1x ETF</span>
-                  
-                  
-                </div>
-                <div class="small muted day-hint">买卖价差 0.04% 极窄 · 未涨透（盘中 +0.16%）· 盘中限价先买50%，止损 99.3</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IGV">105.76</span>
-                <span class="small up fw-600" data-live-chg="IGV">+0.16%</span>
-                <span class="src-pill src-live" data-live-src="IGV">盘中</span>
-              </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="IGV">0.04%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-ok">限价 105.76 买半仓</span>
-                <button type="button" class="code-btn" data-copy="IGV 盘中限价买105.76(半仓)｜止损99.3｜盘前+2.5%/波段+6%(112.11)分批止盈">复制买单</button>
+                <span class="chip chip-ok">谨慎·限价 671.46 买半仓</span>
+                <button type="button" class="code-btn" data-copy="MA 盘中限价买671.46(半仓(风险预算≤50%))｜止损652.11｜盘前+2.5%/波段+6%(711.75)分批止盈">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="cond_order" style="display:none">
               <div class="cell-main">
                 <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="APP">APP</button>
-                  <span class="fw-600 truncate">AI应用</span>
+                  <button type="button" class="code-btn" data-copy="MOH">MOH</button>
+                  <span class="fw-600 truncate">美股核心池</span>
                   
                 </div>
                 <div class="chip-subrow">
-                  <span class="chip chip-muted">PEAD财报/催化漂移</span>
+                  <span class="chip chip-muted">VCP缩量突破</span>
                   
                   
                   
                 </div>
-                <div class="small muted day-hint">盘外买卖价差 0.39% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 509.68 限价≤512.23，止损 442.69</div>
+                <div class="small muted day-hint">盘外买卖价差 0.72% 偏宽，勿盘外直接买 → 挂富途正盘条件单：上穿 233.15 限价≤234.32（谨慎半仓·等放量确认），止损 212.47</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="APP">485.42</span>
-                <span class="small dn fw-600" data-live-chg="APP">-1.96%</span>
-                <span class="src-pill src-live" data-live-src="APP">盘中</span>
+                <span class="fw-600" data-live-px="MOH">232.30</span>
+                <span class="small dn fw-600" data-live-chg="MOH">-0.09%</span>
+                <span class="src-pill src-live" data-live-src="MOH">盘中</span>
               </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="APP">0.39%</div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="MOH">0.72%</div>
               <div class="day-act-cell">
-                <span class="chip chip-blue">挂条件单 破509.68买</span>
-                <button type="button" class="code-btn" data-copy="APP 富途正盘条件单：上穿509.68限价≤512.23买｜止损442.69｜+6%半仓止盈540.26">复制买单</button>
+                <span class="chip chip-blue">谨慎半仓·挂条件单 破233.15买</span>
+                <button type="button" class="code-btn" data-copy="MOH 富途正盘条件单：上穿233.15限价≤234.32半仓买｜止损212.47｜+6%半仓止盈247.14">复制买单</button>
               </div>
             </div>
             <div class="grid-row g-day day-row" data-dbucket="no_chase" style="display:none">
@@ -755,17 +801,17 @@ th.num, td.num { text-align: right; }
                   
                   
                 </div>
-                <div class="small muted day-hint">盘中已拉 +7.63%，不追高；等回踩 63.7 或盘前均价附近再限价买</div>
+                <div class="small muted day-hint">盘中已拉 +7.97%，不追高；等回踩 63.9 收回企稳后再半仓限价低吸</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="COPX">63.07</span>
-                <span class="small up fw-600" data-live-chg="COPX">+7.63%</span>
+                <span class="fw-600" data-live-px="COPX">63.27</span>
+                <span class="small up fw-600" data-live-chg="COPX">+7.97%</span>
                 <span class="src-pill src-live" data-live-src="COPX">盘中</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="COPX">0.22%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="COPX">0.05%</div>
               <div class="day-act-cell">
-                <span class="chip chip-warn">勿追高 · 等回踩 63.7</span>
-                <button type="button" class="code-btn" data-copy="COPX 盘中勿追｜等回踩63.7限价低吸｜止损59.23">复制买单</button>
+                <span class="chip chip-warn">谨慎半仓·勿追高 · 等回踩 63.9</span>
+                <button type="button" class="code-btn" data-copy="COPX 盘中勿追｜等回踩63.9半仓限价低吸｜止损59.23">复制买单</button>
               </div>
             </div></div>
         </section>
@@ -784,7 +830,7 @@ th.num, td.num { text-align: right; }
             <a class="dual-cell" href="paper.html">
               <div class="m-top"><span>B 盘 · 板块先行波段</span><span class="chip chip-ok">含 1x ETF</span></div>
               <div class="dual-nav tnum">$100,000</div>
-              <div class="small muted">3.2年回测 +290.9% · 允许开仓（SPY &gt; MA20）</div>
+              <div class="small muted">3.2年回测 +290.9% · 谨慎半仓（波动/事件降档·禁追高）</div>
             </a>
           </div>
         </section>
@@ -800,8 +846,8 @@ th.num, td.num { text-align: right; }
           <div class="panel-body">
             <div class="ev-clock-box"><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>24小时：北京时间22:30常规开盘，重点核对SK海力士采购原件。31日03:00美联储会议纪要若强化紧缩预期，高估值科技股承压。</span></div></div>
             <div class="ev-empty-formal"><span class="chip chip-muted">正式候选：暂无</span><span class="small muted">未获原件确认或净收益未量化，宁缺毋滥</span></div>
-            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="ASML">ASML</button><span class="fw-600 truncate">阿斯麦</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1354.66</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-0.95%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVGO">AVGO</button><span class="fw-600 truncate">博通</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">389.12</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-1.16%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="STLA">STLA</button><span class="fw-600 truncate">Stellantis NV</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">2.97</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="STLA">-1.98%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="RGTI">RGTI</button><span class="fw-600 truncate">Rigetti Computing</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">10.12</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="RGTI">-3.30%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div>
-            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="LU">LU</button><span class="fw-600 truncate">陆金所控股</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.42</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+2.70%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="ev-risk-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVXL">AVXL</button><span class="fw-600 truncate">Anavex Life Sciences</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.56</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVXL">-0.60%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="ev-risk-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="ASML">ASML</button><span class="fw-600 truncate">阿斯麦</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1355.01</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-0.93%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVGO">AVGO</button><span class="fw-600 truncate">博通</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">390.88</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-0.71%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="STLA">STLA</button><span class="fw-600 truncate">Stellantis NV</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">2.97</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="STLA">-1.98%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="RGTI">RGTI</button><span class="fw-600 truncate">Rigetti Computing</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">10.13</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="RGTI">-3.20%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="LU">LU</button><span class="fw-600 truncate">陆金所控股</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.41</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+2.63%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="ev-risk-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVXL">AVXL</button><span class="fw-600 truncate">Anavex Life Sciences</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.57</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="AVXL">+0.62%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="ev-risk-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
           </div>
         </section>
 
@@ -810,7 +856,7 @@ th.num, td.num { text-align: right; }
             <div class="panel-title"><span>亚欧先导与期指风向</span><span class="small muted">夜盘建仓参考</span></div>
             <a class="more-link" href="extended.html">联动映射 →</a>
           </div>
-          <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">日经225(EWJ)</span><span data-live-gchg="日经225(EWJ)" class="dn fw-600 tnum" style="flex-shrink:0">-0.17%</span></div><div data-live-gpx="日经225(EWJ)" class="small muted tnum">89.63</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">韩国KOSPI(EWY)</span><span data-live-gchg="韩国KOSPI(EWY)" class="up fw-600 tnum" style="flex-shrink:0">+0.37%</span></div><div data-live-gpx="韩国KOSPI(EWY)" class="small muted tnum">124.19</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">台湾加权(EWT)</span><span data-live-gchg="台湾加权(EWT)" class="up fw-600 tnum" style="flex-shrink:0">+0.59%</span></div><div data-live-gpx="台湾加权(EWT)" class="small muted tnum">76.10</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">恒生科技</span><span data-live-gchg="恒生科技" class="up fw-600 tnum" style="flex-shrink:0">+0.09%</span></div><div data-live-gpx="恒生科技" class="small muted tnum">3528.55</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">上证指数</span><span data-live-gchg="上证指数" class="up fw-600 tnum" style="flex-shrink:0">+0.76%</span></div><div data-live-gpx="上证指数" class="small muted tnum">3610.97</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">德国DAX(EWG)</span><span data-live-gchg="德国DAX(EWG)" class="dn fw-600 tnum" style="flex-shrink:0">-0.44%</span></div><div data-live-gpx="德国DAX(EWG)" class="small muted tnum">40.51</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">欧洲50(VGK)</span><span data-live-gchg="欧洲50(VGK)" class="dn fw-600 tnum" style="flex-shrink:0">-0.36%</span></div><div data-live-gpx="欧洲50(VGK)" class="small muted tnum">83.96</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">美原油(USO)</span><span data-live-gchg="美原油(USO)" class="up fw-600 tnum" style="flex-shrink:0">+4.81%</span></div><div data-live-gpx="美原油(USO)" class="small muted tnum">136.58</div></div></div></div>
+          <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">日经225(EWJ)</span><span data-live-gchg="日经225(EWJ)" class="up fw-600 tnum" style="flex-shrink:0">+0.02%</span></div><div data-live-gpx="日经225(EWJ)" class="small muted tnum">89.80</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">韩国KOSPI(EWY)</span><span data-live-gchg="韩国KOSPI(EWY)" class="up fw-600 tnum" style="flex-shrink:0">+0.92%</span></div><div data-live-gpx="韩国KOSPI(EWY)" class="small muted tnum">124.86</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">台湾加权(EWT)</span><span data-live-gchg="台湾加权(EWT)" class="up fw-600 tnum" style="flex-shrink:0">+0.95%</span></div><div data-live-gpx="台湾加权(EWT)" class="small muted tnum">76.37</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">恒生科技</span><span data-live-gchg="恒生科技" class="up fw-600 tnum" style="flex-shrink:0">+0.09%</span></div><div data-live-gpx="恒生科技" class="small muted tnum">3528.55</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">上证指数</span><span data-live-gchg="上证指数" class="up fw-600 tnum" style="flex-shrink:0">+0.76%</span></div><div data-live-gpx="上证指数" class="small muted tnum">3610.97</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">德国DAX(EWG)</span><span data-live-gchg="德国DAX(EWG)" class="dn fw-600 tnum" style="flex-shrink:0">-0.38%</span></div><div data-live-gpx="德国DAX(EWG)" class="small muted tnum">40.53</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">欧洲50(VGK)</span><span data-live-gchg="欧洲50(VGK)" class="dn fw-600 tnum" style="flex-shrink:0">-0.23%</span></div><div data-live-gpx="欧洲50(VGK)" class="small muted tnum">84.06</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">美原油(USO)</span><span data-live-gchg="美原油(USO)" class="up fw-600 tnum" style="flex-shrink:0">+5.32%</span></div><div data-live-gpx="美原油(USO)" class="small muted tnum">137.25</div></div></div></div>
         </section>
 
         <section class="panel" id="liveRadarPanel" style="display:none">
@@ -892,6 +938,160 @@ function setTheme(theme) {
   try { localStorage.setItem('mw_theme_v2', t); } catch (e) {}
 }
 const LIVE_TICK_URL = "https://storage.googleapis.com/ai-workspace-2026-market-mobile/market-workbench/us/live_tick.json";
+const VAULT_URL = "https://storage.googleapis.com/ai-workspace-2026-market-mobile/market-workbench/us/vault_us.json";
+const LOCAL_CHECKUP_URL = "";
+const VAULT_LS_KEY = "us_vault_pass_v1";
+
+function escHtml(s) {
+  return String(s === null || s === undefined ? '' : s)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function b64ToBytes(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+async function decryptUsVault(blob, pass) {
+  const enc = new TextEncoder();
+  const km = await crypto.subtle.importKey('raw', enc.encode(pass), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey(
+    { name: 'PBKDF2', salt: b64ToBytes(blob.salt), iterations: Number(blob.iter || 100000), hash: 'SHA-256' },
+    km, { name: 'AES-GCM', length: 256 }, false, ['decrypt']
+  );
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64ToBytes(blob.iv) }, key, b64ToBytes(blob.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+function renderUsHoldings(data, isLocalMode) {
+  const panel = document.getElementById('usHoldingsPanel');
+  if (!panel) return;
+  const chip = document.getElementById('usHoldSummaryChip');
+  const meta = document.getElementById('usHoldMeta');
+  const hdr = document.getElementById('usHoldHdr');
+  const body = document.getElementById('usHoldBody');
+  const vbar = document.getElementById('usVaultBar');
+  const lbtn = document.getElementById('usVaultLockBtn');
+  if (vbar) vbar.style.display = 'none';
+  if (lbtn) lbtn.style.display = isLocalMode ? 'none' : '';
+  window.__usHoldData = data;
+  if (!data || !data.available) {
+    if (chip) { chip.textContent = '待核验'; chip.className = 'chip chip-warn'; }
+    if (hdr) hdr.style.display = 'none';
+    if (body) body.innerHTML = '<div class="empty-box">' + escHtml((data && data.stale_reason) || '暂未读到美股实盘数据') + '</div>';
+    return;
+  }
+  const items = Array.isArray(data.items) ? data.items : [];
+  const s = data.summary || {};
+  const pnlPct = Number(s.pnl_pct || 0);
+  const pnlUsd = Number(s.pnl_usd || 0);
+  if (chip) {
+    chip.textContent = items.length ? (items.length + ' 只 · 总浮盈 ' + (pnlPct >= 0 ? '+' : '') + pnlPct.toFixed(2) + '% (' + (pnlUsd >= 0 ? '+' : '') + pnlUsd.toFixed(1) + '$)') : '当前空仓';
+    chip.className = (s.warn_count > 0 ? 'chip chip-warn' : (pnlPct >= 0 ? 'chip chip-ok' : 'chip chip-blue'));
+  }
+  if (meta) {
+    const hm = String(data.updated_bj || '').slice(11, 16) || '—';
+    meta.textContent = (data.stale ? '偏旧 · ' : '') + '更新 ' + hm;
+  }
+  if (!items.length) {
+    if (hdr) hdr.style.display = 'none';
+    if (body) body.innerHTML = '<div class="empty-box">当前无美股实盘持仓</div>';
+    return;
+  }
+  if (hdr) hdr.style.display = '';
+  const stClsMap = { danger: 'chip-warn', warn: 'chip-warn', verify: 'chip-muted', profit: 'chip-blue', watch: 'chip-muted', ok: 'chip-ok' };
+  body.innerHTML = items.map(x => {
+    const pPct = Number(x.pnl_pct || 0);
+    const pCls = pPct > 0 ? 'up' : (pPct < 0 ? 'dn' : 'neu');
+    const pTxt = (pPct > 0 ? '+' : '') + pPct.toFixed(2) + '%';
+    const dChg = fmtSignedPct(x.day_chg);
+    const sup = x.support ? Number(x.support).toFixed(2) : '—';
+    const stp = x.stop_flr ? Number(x.stop_flr).toFixed(2) : '—';
+    const res = x.resistance ? Number(x.resistance).toFixed(2) : '—';
+    const vwapTxt = x.vwap ? (' · 均价 ' + Number(x.vwap).toFixed(2)) : '';
+    const liveAttr = x.is_option ? '' : (' data-hold-px="' + escHtml(x.ticker) + '"');
+    const pnlAttr = x.is_option ? '' : (' data-hold-pnl="' + escHtml(x.ticker) + '" data-hold-cost="' + Number(x.cost || 0) + '" data-hold-side="' + escHtml(x.side) + '"');
+    return '<div class="grid-row g-hold">'
+      + '<div class="cell-main">'
+      +   '<div class="cell-top">'
+      +     '<button type="button" class="code-btn" data-copy="' + escHtml(x.ticker) + '">' + escHtml(x.ticker) + '</button>'
+      +     '<span class="fw-600 truncate">' + escHtml(x.name) + '</span>'
+      +     '<span class="chip chip-muted">' + escHtml(x.side) + ' ' + escHtml(x.qty) + '股</span>'
+      +   '</div>'
+      +   '<div class="small muted tnum">成本 ' + Number(x.cost || 0).toFixed(2) + vwapTxt + ' · 日线:' + escHtml(x.chan_day) + ' / 30分:' + escHtml(x.chan_m30) + '</div>'
+      +   '<div class="hold-mob-lvl tnum">减仓 ' + sup + ' ｜ 硬止损 ' + stp + ' ｜ 压力 ' + res + '</div>'
+      + '</div>'
+      + '<div class="chg-stack tnum">'
+      +   '<span class="fw-600"' + liveAttr + '>' + Number(x.price || 0).toFixed(2) + '</span>'
+      +   '<span class="small ' + pCls + ' fw-600"' + pnlAttr + '>' + pTxt + '</span>'
+      +   '<span class="small ' + dChg.cls + '" data-live-chg="' + escHtml(x.ticker) + '">' + dChg.txt + '</span>'
+      + '</div>'
+      + '<div class="hold-lvl-stack tnum col-lvl">'
+      +   '<span>减仓 <strong>' + sup + '</strong></span>'
+      +   '<span class="warn-txt">硬止损 <strong>' + stp + '</strong></span>'
+      +   '<span class="ok-txt">压力 <strong>' + res + '</strong></span>'
+      + '</div>'
+      + '<div class="hold-act-cell">'
+      +   '<span class="chip ' + (stClsMap[x.status_code] || 'chip-muted') + '">' + escHtml(x.status_lbl) + '</span>'
+      +   '<span class="small muted">' + escHtml(x.action_txt) + '</span>'
+      + '</div>'
+      + '</div>';
+  }).join('');
+}
+function showUsVaultLocked(errMsg) {
+  const chip = document.getElementById('usHoldSummaryChip');
+  const hdr = document.getElementById('usHoldHdr');
+  const body = document.getElementById('usHoldBody');
+  const vbar = document.getElementById('usVaultBar');
+  const lbtn = document.getElementById('usVaultLockBtn');
+  const errEl = document.getElementById('usVaultErr');
+  if (chip) { chip.textContent = '已加密锁定'; chip.className = 'chip chip-blue'; }
+  if (hdr) hdr.style.display = 'none';
+  if (vbar) vbar.style.display = '';
+  if (lbtn) lbtn.style.display = 'none';
+  if (body) body.innerHTML = '<div class="empty-box">实盘持仓已加密保护，请在上方输入口令解锁（本机记住一次，后续自动显示）</div>';
+  if (errEl) { errEl.textContent = errMsg || ''; errEl.style.display = errMsg ? '' : 'none'; }
+}
+async function loadUsHoldings() {
+  if (!document.getElementById('usHoldingsPanel')) return;
+  if (LOCAL_CHECKUP_URL) {
+    try {
+      const r = await fetch(LOCAL_CHECKUP_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+      if (r.ok) { renderUsHoldings(await r.json(), true); return; }
+    } catch (e) {}
+  }
+  let savedPass = '';
+  try { savedPass = localStorage.getItem(VAULT_LS_KEY) || ''; } catch (e) {}
+  if (!savedPass) { showUsVaultLocked(''); return; }
+  await _tryUnlockWithPass(savedPass, false);
+}
+async function _tryUnlockWithPass(pass, manual) {
+  if (!window.crypto || !crypto.subtle) { showUsVaultLocked('当前浏览器环境不支持解密（需 HTTPS 或本机）'); return; }
+  try {
+    const r = await fetch(VAULT_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) { showUsVaultLocked('暂未拉到加密体检包，请稍后刷新'); return; }
+    const blob = await r.json();
+    const data = await decryptUsVault(blob, pass);
+    try { localStorage.setItem(VAULT_LS_KEY, pass); } catch (e) {}
+    renderUsHoldings(data, false);
+    if (manual) showToast('美股实盘体检已解锁并记住口令');
+  } catch (e) {
+    if (!manual) { try { localStorage.removeItem(VAULT_LS_KEY); } catch (ex) {} }
+    showUsVaultLocked(manual ? '口令不正确，请重试' : '');
+  }
+}
+function unlockUsVault() {
+  const inp = document.getElementById('usVaultInput');
+  const pass = (inp && inp.value || '').trim();
+  if (!pass) { showUsVaultLocked('请输入口令'); return; }
+  _tryUnlockWithPass(pass, true);
+}
+function lockUsVault() {
+  try { localStorage.removeItem(VAULT_LS_KEY); } catch (e) {}
+  const inp = document.getElementById('usVaultInput');
+  if (inp) inp.value = '';
+  showUsVaultLocked('');
+  showToast('已锁定美股持仓体检');
+}
 function fmtSignedPct(v) {
   if (v === null || v === undefined || Number.isNaN(Number(v))) return { txt: '—', cls: 'neu' };
   const n = Number(v);
@@ -915,6 +1115,24 @@ function applyLiveTick(tick) {
   document.querySelectorAll('[data-live-px]').forEach(el => {
     const q = tick.quotes[el.getAttribute('data-live-px')];
     if (q && q.px !== undefined) el.textContent = Number(q.px).toFixed(2);
+  });
+  document.querySelectorAll('[data-hold-px]').forEach(el => {
+    const tk = el.getAttribute('data-hold-px');
+    const q = tick.quotes[tk];
+    if (q && q.px !== undefined) el.textContent = Number(q.px).toFixed(2);
+  });
+  document.querySelectorAll('[data-hold-pnl]').forEach(el => {
+    const tk = el.getAttribute('data-hold-pnl');
+    const cost = Number(el.getAttribute('data-hold-cost') || 0);
+    const side = el.getAttribute('data-hold-side') || '多';
+    const q = tick.quotes[tk];
+    if (q && q.px !== undefined && cost > 0) {
+      const sgn = side === '空' ? -1 : 1;
+      const pct = sgn * (Number(q.px) / cost - 1) * 100;
+      el.textContent = (pct > 0 ? '+' : '') + pct.toFixed(2) + '%';
+      el.classList.remove('up', 'dn', 'neu');
+      el.classList.add(pct > 0 ? 'up' : (pct < 0 ? 'dn' : 'neu'));
+    }
   });
   document.querySelectorAll('[data-live-chg]').forEach(el => {
     const q = tick.quotes[el.getAttribute('data-live-chg')];
@@ -1000,7 +1218,9 @@ async function fetchLiveTick(manual) {
 }
 function refreshApp() {
   fetchLiveTick(true);
+  loadUsHoldings();
 }
+loadUsHoldings();
 fetchLiveTick(false);
 setInterval(() => { if (!document.hidden) fetchLiveTick(false); }, 30000);
 (function() {
