@@ -430,7 +430,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 06:08</span>
+          <span id="hdrUpdated">北京时间 06:14</span>
         </div>
       </div>
       
@@ -493,7 +493,7 @@ th.num, td.num { text-align: right; }
               <span class="chip chip-muted tnum" title="正盘补建基线 23:32">有效 5 · 新增 0/3 · 弃看 0</span>
               <span class="chip chip-blue tnum" title="每日定版窗口：每日 22:05–22:20 盘前定版｜上次同步：2026-12-31 13:00">今美上次同步 13:00</span>
             </div>
-            <a class="more-link" href="picks.html">策略全池 (11 只) →</a>
+            <a class="more-link" href="picks.html">策略全池 (10 只) →</a>
           </div>
           <div class="tbl-hdr g-focus"><span>排位/来源 · 标的</span><span class="num col-px">现价</span><span class="num">涨跌</span><span class="num col-rs">20日强弱</span><span class="num col-sp">买卖价差</span><span class="num">盘中状态</span></div>
           <div class="panel-body flush-y">
@@ -666,7 +666,7 @@ th.num, td.num { text-align: right; }
           <div class="day-tab-bar">
             <div class="seg-group" id="daySeg">
               <button type="button" class="seg-btn " onclick="setDayTab('buy_now',this)">盘前/夜盘可现买 (0)</button>
-              <button type="button" class="seg-btn active" onclick="setDayTab('cond_order',this)">防守停开·仅观察 (21)</button>
+              <button type="button" class="seg-btn active" onclick="setDayTab('cond_order',this)">防守停开·仅观察 (20)</button>
               <button type="button" class="seg-btn " onclick="setDayTab('no_chase',this)">已涨透勿追 (0)</button>
             </div>
           </div>
@@ -743,11 +743,11 @@ th.num, td.num { text-align: right; }
                 <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 275.6 / 止损参考 265.83）</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="AMZN">269.83</span>
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.07%</span>
+                <span class="fw-600" data-live-px="AMZN">269.86</span>
+                <span class="small dn fw-600" data-live-chg="AMZN">-0.06%</span>
                 <span class="src-pill src-live" data-live-src="AMZN">盘后</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.01%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.07%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">防守停开·暂不开仓</span>
                 <span class="small muted">暂停开仓</span>
@@ -783,33 +783,6 @@ th.num, td.num { text-align: right; }
             <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
               <div class="cell-main">
                 <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="IBM">IBM</button>
-                  <span class="fw-600 truncate">云计算服务商</span>
-                  
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">VCP缩量突破</span>
-                  
-                  
-                  
-                </div>
-                <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 285.78 / 止损参考 274.35）</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IBM">278.90</span>
-                <span class="small dn fw-600" data-live-chg="IBM">-0.12%</span>
-                <span class="src-pill src-live" data-live-src="IBM">盘后</span>
-              </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="IBM">0.60%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">防守停开·暂不开仓</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
-              <div class="cell-main">
-                <div class="cell-top">
                   <button type="button" class="code-btn" data-copy="DHR">DHR</button>
                   <span class="fw-600 truncate">诊断与研究</span>
                   
@@ -833,12 +806,39 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-blue">防守停开·暂不开仓</span>
                 <span class="small muted">暂停开仓</span>
               </div>
+            </div>
+            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="GH">GH</button>
+                  <span class="fw-600 truncate">诊断与研究</span>
+                  
+                  
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">回踩21日线低吸+VCP缩量突破</span>
+                  <span class="tag-accent">已在今美</span>
+                  
+                  
+                </div>
+                <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 174.37 / 止损参考 159.58）</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="GH">174.37</span>
+                <span class="small neu fw-600" data-live-chg="GH">0.00%</span>
+                <span class="src-pill src-live" data-live-src="GH">盘后</span>
+              </div>
+              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="GH">7.86%</div>
+              <div class="day-act-cell">
+                <span class="chip chip-blue">防守停开·暂不开仓</span>
+                <span class="small muted">暂停开仓</span>
+              </div>
             </div></div>
         </section>
 
         <section class="panel">
           <div class="panel-head">
-            <div class="panel-title"><span>美股模拟双盘</span><span class="chip chip-ok" id="paperEvalChip">自动撮合中 · 06:08</span></div>
+            <div class="panel-title"><span>美股模拟双盘</span><span class="chip chip-ok" id="paperEvalChip">自动撮合中 · 06:14</span></div>
             <a class="more-link" href="paper.html">账本详情 →</a>
           </div>
           <div class="dual-split">
@@ -903,7 +903,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T07:08:02+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T07:14:20+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
