@@ -1,16 +1,16 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T01:46:59+08:00",
+  "generated_at": "2027-01-01T01:47:54+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
     "level": "caution",
     "headline": "隔夜美股偏弱 · 严禁追高开，回踩低吸为主",
-    "metrics_line": "SPY -1.41% · QQQ -1.82% · 罗素IWM -1.62% · 韩国综合 -0.85% · 台湾加权 -1.04% · 原油 +4.97%",
-    "spy_chg": -1.41,
-    "qqq_chg": -1.82,
-    "iwm_chg": -1.62,
+    "metrics_line": "SPY -1.39% · QQQ -1.78% · 罗素IWM -1.61% · 韩国综合 -0.82% · 台湾加权 -1.02% · 原油 +5.04%",
+    "spy_chg": -1.39,
+    "qqq_chg": -1.78,
+    "iwm_chg": -1.61,
     "weak_links": [],
     "adjustments": [
       "不追高开（>+2% 放弃），等 09:40 后回踩分时均价或买点区间再轻仓低吸",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 12:42 ET",
-    "updated_at": "2027-01-01T01:42:07+08:00"
+    "ny_time": "2026-12-31 12:47 ET",
+    "updated_at": "2027-01-01T01:47:43+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "01:46",
+      "updated_hm": "01:47",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4383,8 +4383,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 01:46",
-      "updated": "2027-01-01T01:46:57+08:00",
+      "asof": "2027-01-01 01:47",
+      "updated": "2027-01-01T01:47:53+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
