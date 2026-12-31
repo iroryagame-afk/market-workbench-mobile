@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-31T13:11:00+08:00",
-  "ny_time": "2026-12-31 00:11 ET",
+  "generated_at": "2026-12-31T13:16:16+08:00",
+  "ny_time": "2026-12-31 00:16 ET",
   "trade_date": "2026-12-30",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2894,18 +2894,18 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.06,
-        "change_pct": -0.29,
+        "price": 271.18,
+        "change_pct": -0.24,
         "src": "夜盘",
-        "bid": 271.0,
-        "ask": 271.12,
-        "bid_vol": 59,
-        "ask_vol": 10,
+        "bid": 270.96,
+        "ask": 271.25,
+        "bid_vol": 70,
+        "ask_vol": 1,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.044,
+        "spread_pct": 0.107,
         "pre_vol": 191269,
-        "ov_vol": 32293,
+        "ov_vol": 32706,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -2913,19 +2913,19 @@
         "is_etf": false,
         "in_jinmei": true,
         "bucket": "buy_now",
-        "limit_px": 271.04,
-        "action_lbl": "限价 271.04 买半仓",
-        "order_hint": "买卖价差 0.04% 极窄 · 未涨透（夜盘 -0.29%）· 盘前/夜盘限价先买50%，止损 265.83",
-        "copy_order": "AMZN 盘前/夜盘限价买271.04(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.3)分批止盈",
+        "limit_px": 271.06,
+        "action_lbl": "限价 271.06 买半仓",
+        "order_hint": "买卖价差 0.11% 极窄 · 未涨透（夜盘 -0.24%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买271.06(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.32)分批止盈",
         "is_strong_dragon": false,
         "focus_score": 90,
         "focus_grade": "S",
         "focus_tags": [
           "VCP缩量突破",
           "主线强板块",
-          "价差0.04%可现买"
+          "价差0.11%可现买"
         ],
-        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.04%可现买",
+        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.11%可现买",
         "focus_rank": 1
       },
       {
@@ -3089,7 +3089,7 @@
       }
     ],
     "jinmei_sync": {
-      "checked_at": "2026-12-31 13:11",
+      "checked_at": "2026-12-31 13:16",
       "current_tickers": [
         "AMZN",
         "IOT",
@@ -3120,18 +3120,18 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.06,
-        "change_pct": -0.29,
+        "price": 271.18,
+        "change_pct": -0.24,
         "src": "夜盘",
-        "bid": 271.0,
-        "ask": 271.12,
-        "bid_vol": 59,
-        "ask_vol": 10,
+        "bid": 270.96,
+        "ask": 271.25,
+        "bid_vol": 70,
+        "ask_vol": 1,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.044,
+        "spread_pct": 0.107,
         "pre_vol": 191269,
-        "ov_vol": 32293,
+        "ov_vol": 32706,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -3139,10 +3139,10 @@
         "is_etf": false,
         "in_jinmei": true,
         "bucket": "buy_now",
-        "limit_px": 271.04,
-        "action_lbl": "限价 271.04 买半仓",
-        "order_hint": "买卖价差 0.04% 极窄 · 未涨透（夜盘 -0.29%）· 盘前/夜盘限价先买50%，止损 265.83",
-        "copy_order": "AMZN 盘前/夜盘限价买271.04(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.3)分批止盈",
+        "limit_px": 271.06,
+        "action_lbl": "限价 271.06 买半仓",
+        "order_hint": "买卖价差 0.11% 极窄 · 未涨透（夜盘 -0.24%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买271.06(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.32)分批止盈",
         "is_strong_dragon": false
       },
       {
@@ -3150,8 +3150,8 @@
         "name": "传统能源",
         "sector_name": "传统能源",
         "source_tag": "主线1x ETF",
-        "price": 63.04,
-        "change_pct": 0.59,
+        "price": 63.03,
+        "change_pct": 0.57,
         "src": "夜盘",
         "bid": 62.92,
         "ask": 63.04,
@@ -3161,7 +3161,7 @@
         "pre_vol_pct": null,
         "spread_pct": 0.191,
         "pre_vol": 280618,
-        "ov_vol": 11504,
+        "ov_vol": 11508,
         "entry_px": 63.81,
         "stop_px": 58.91,
         "tp1_px": 67.64,
@@ -3171,7 +3171,7 @@
         "bucket": "buy_now",
         "limit_px": 62.96,
         "action_lbl": "限价 62.96 买半仓",
-        "order_hint": "买卖价差 0.19% 极窄 · 未涨透（夜盘 +0.59%）· 盘前/夜盘限价先买50%，止损 58.91",
+        "order_hint": "买卖价差 0.19% 极窄 · 未涨透（夜盘 +0.57%）· 盘前/夜盘限价先买50%，止损 58.91",
         "copy_order": "XLE 盘前/夜盘限价买62.96(半仓)｜止损58.91｜盘前+2.5%/波段+6%(66.74)分批止盈",
         "is_strong_dragon": false
       }
@@ -3399,18 +3399,18 @@
         "name": "Applovin",
         "sector_name": "AI应用软件股",
         "source_tag": "PEAD财报/催化漂移",
-        "price": 495.54,
-        "change_pct": 0.08,
+        "price": 494.31,
+        "change_pct": -0.17,
         "src": "夜盘",
-        "bid": null,
+        "bid": 491.0,
         "ask": 497.98,
-        "bid_vol": 0,
+        "bid_vol": 2,
         "ask_vol": 10,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": null,
+        "spread_pct": 1.412,
         "pre_vol": 27333,
-        "ov_vol": 1872,
+        "ov_vol": 1877,
         "entry_px": 509.68,
         "stop_px": 442.69,
         "tp1_px": 540.26,
@@ -3421,7 +3421,7 @@
         "trigger_px": 509.68,
         "limit_cap": 512.23,
         "action_lbl": "挂条件单 破509.68买",
-        "order_hint": "盘外暂无活跃成交，勿盘前直接买 → 挂富途正盘条件单：上穿 509.68 限价≤512.23，止损 442.69",
+        "order_hint": "盘外买卖价差 1.41% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 509.68 限价≤512.23，止损 442.69",
         "copy_order": "APP 富途正盘条件单：上穿509.68限价≤512.23买｜止损442.69｜+6%半仓止盈540.26",
         "is_strong_dragon": false
       },
@@ -3495,13 +3495,13 @@
         "price": 442.85,
         "change_pct": -0.06,
         "src": "夜盘",
-        "bid": 434.01,
+        "bid": 443.0,
         "ask": 448.0,
-        "bid_vol": 200,
+        "bid_vol": 1,
         "ask_vol": 20,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 3.172,
+        "spread_pct": 1.122,
         "pre_vol": 6415,
         "ov_vol": 3146,
         "entry_px": 448.63,
@@ -3514,7 +3514,7 @@
         "trigger_px": 448.63,
         "limit_cap": 450.87,
         "action_lbl": "挂条件单 破448.63买",
-        "order_hint": "盘外买卖价差 3.17% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 448.63 限价≤450.87，止损 428.97",
+        "order_hint": "盘外买卖价差 1.12% 偏宽，勿盘前直接买 → 挂富途正盘条件单：上穿 448.63 限价≤450.87，止损 428.97",
         "copy_order": "V 富途正盘条件单：上穿448.63限价≤450.87买｜止损428.97｜+6%半仓止盈475.55",
         "is_strong_dragon": false
       },
@@ -3666,7 +3666,7 @@
       },
       {
         "label": "上证指数",
-        "price": 3591.47,
+        "price": 3591.62,
         "change_pct": 0.22
       },
       {
@@ -3695,26 +3695,26 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -1.99,
+        "avg_change_pct": -1.88,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 361.18,
-            "change_pct": -1.92
+            "price": 361.36,
+            "change_pct": -1.87
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 152.62,
-            "change_pct": -1.8
+            "price": 152.71,
+            "change_pct": -1.74
           },
           {
             "code": "SZ.300394",
             "name": "天孚通信",
-            "price": 125.33,
-            "change_pct": -2.24
+            "price": 125.59,
+            "change_pct": -2.04
           }
         ],
         "us_targets": [
@@ -3856,7 +3856,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-31T13:09:50.958175+08:00",
+    "health_at": "2026-12-31T13:15:12.523695+08:00",
     "faults": 1,
     "slot_faults": 1,
     "start_day": "2026-12-29",
@@ -3898,7 +3898,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-31T13:11:04+08:00",
+    "updated_at": "2026-12-31T13:16:20+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
