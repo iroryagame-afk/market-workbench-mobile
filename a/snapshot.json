@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T05:49:08+08:00",
+  "generated_at": "2027-01-01T05:50:33+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "05:49",
+      "updated_hm": "05:50",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4394,8 +4394,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 05:49",
-      "updated": "2027-01-01T05:49:06+08:00",
+      "asof": "2027-01-01 05:50",
+      "updated": "2027-01-01T05:50:31+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
