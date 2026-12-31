@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-31T11:50:19+08:00",
-  "ny_time": "2026-12-30 22:50 ET",
+  "generated_at": "2026-12-31T11:55:55+08:00",
+  "ny_time": "2026-12-30 22:55 ET",
   "trade_date": "2026-12-30",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2936,18 +2936,18 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.25,
-        "change_pct": -0.22,
+        "price": 271.27,
+        "change_pct": -0.21,
         "src": "夜盘",
-        "bid": 271.15,
-        "ask": 271.61,
-        "bid_vol": 35,
-        "ask_vol": 3,
+        "bid": 271.22,
+        "ask": 271.83,
+        "bid_vol": 20,
+        "ask_vol": 24,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.17,
+        "spread_pct": 0.225,
         "pre_vol": 191269,
-        "ov_vol": 28466,
+        "ov_vol": 28875,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -2955,19 +2955,19 @@
         "is_etf": false,
         "in_jinmei": true,
         "bucket": "buy_now",
-        "limit_px": 271.31,
-        "action_lbl": "限价 271.31 买半仓",
-        "order_hint": "买卖价差 0.17% 极窄 · 未涨透（夜盘 -0.22%）· 盘前/夜盘限价先买50%，止损 265.83",
-        "copy_order": "AMZN 盘前/夜盘限价买271.31(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.59)分批止盈",
+        "limit_px": 271.43,
+        "action_lbl": "限价 271.43 买半仓",
+        "order_hint": "买卖价差 0.23% 极窄 · 未涨透（夜盘 -0.21%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买271.43(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.72)分批止盈",
         "is_strong_dragon": false,
         "focus_score": 90,
         "focus_grade": "S",
         "focus_tags": [
           "VCP缩量突破",
           "主线强板块",
-          "价差0.17%可现买"
+          "价差0.23%可现买"
         ],
-        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.17%可现买",
+        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.23%可现买",
         "focus_rank": 1
       },
       {
@@ -3131,7 +3131,7 @@
       }
     ],
     "jinmei_sync": {
-      "checked_at": "2026-12-31 11:50",
+      "checked_at": "2026-12-31 11:55",
       "current_tickers": [
         "ZS",
         "CRWD",
@@ -3164,18 +3164,18 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.25,
-        "change_pct": -0.22,
+        "price": 271.27,
+        "change_pct": -0.21,
         "src": "夜盘",
-        "bid": 271.15,
-        "ask": 271.61,
-        "bid_vol": 35,
-        "ask_vol": 3,
+        "bid": 271.22,
+        "ask": 271.83,
+        "bid_vol": 20,
+        "ask_vol": 24,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.17,
+        "spread_pct": 0.225,
         "pre_vol": 191269,
-        "ov_vol": 28466,
+        "ov_vol": 28875,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -3183,10 +3183,10 @@
         "is_etf": false,
         "in_jinmei": true,
         "bucket": "buy_now",
-        "limit_px": 271.31,
-        "action_lbl": "限价 271.31 买半仓",
-        "order_hint": "买卖价差 0.17% 极窄 · 未涨透（夜盘 -0.22%）· 盘前/夜盘限价先买50%，止损 265.83",
-        "copy_order": "AMZN 盘前/夜盘限价买271.31(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.59)分批止盈",
+        "limit_px": 271.43,
+        "action_lbl": "限价 271.43 买半仓",
+        "order_hint": "买卖价差 0.23% 极窄 · 未涨透（夜盘 -0.21%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买271.43(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.72)分批止盈",
         "is_strong_dragon": false
       }
     ],
@@ -3413,8 +3413,8 @@
         "name": "Applovin",
         "sector_name": "AI应用软件股",
         "source_tag": "PEAD财报/催化漂移",
-        "price": 495.62,
-        "change_pct": 0.1,
+        "price": 495.2,
+        "change_pct": 0.01,
         "src": "夜盘",
         "bid": null,
         "ask": 497.98,
@@ -3424,7 +3424,7 @@
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 27333,
-        "ov_vol": 1466,
+        "ov_vol": 1566,
         "entry_px": 509.68,
         "stop_px": 442.69,
         "tp1_px": 540.26,
@@ -3455,7 +3455,7 @@
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 17426,
-        "ov_vol": 2118,
+        "ov_vol": 2129,
         "entry_px": 285.78,
         "stop_px": 274.35,
         "tp1_px": 302.93,
@@ -3506,7 +3506,7 @@
         "name": "V",
         "sector_name": "美股核心池",
         "source_tag": "VCP缩量突破",
-        "price": 442.39,
+        "price": 442.41,
         "change_pct": -0.16,
         "src": "夜盘",
         "bid": 434.01,
@@ -3517,7 +3517,7 @@
         "pre_vol_pct": null,
         "spread_pct": 2.163,
         "pre_vol": 6415,
-        "ov_vol": 2219,
+        "ov_vol": 2227,
         "entry_px": 448.63,
         "stop_px": 428.97,
         "tp1_px": 475.55,
@@ -3537,8 +3537,8 @@
         "name": "Shopify",
         "sector_name": "AI应用软件股",
         "source_tag": "PEAD财报/催化漂移",
-        "price": 176.29,
-        "change_pct": 0.13,
+        "price": 176.28,
+        "change_pct": 0.12,
         "src": "夜盘",
         "bid": 176.12,
         "ask": 177.0,
@@ -3548,7 +3548,7 @@
         "pre_vol_pct": null,
         "spread_pct": 0.498,
         "pre_vol": 20534,
-        "ov_vol": 2409,
+        "ov_vol": 2410,
         "entry_px": 184.5,
         "stop_px": 145.08,
         "tp1_px": 195.57,
@@ -3675,8 +3675,8 @@
       },
       {
         "label": "恒生科技",
-        "price": 3509.66,
-        "change_pct": -0.45
+        "price": 3515.08,
+        "change_pct": -0.29
       },
       {
         "label": "上证指数",
@@ -3780,32 +3780,32 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": -1.21,
+        "avg_change_pct": -1.01,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3509.66,
-            "change_pct": -0.45
+            "price": 3515.08,
+            "change_pct": -0.29
           },
           {
             "code": "HK.09988",
             "name": "阿里巴巴-W",
-            "price": 80.95,
-            "change_pct": -0.8
+            "price": 81.1,
+            "change_pct": -0.61
           },
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 56.3,
-            "change_pct": -3.35
+            "price": 56.5,
+            "change_pct": -3.0
           },
           {
             "code": "HK.00981",
             "name": "中芯国际",
-            "price": 42.46,
-            "change_pct": -0.23
+            "price": 42.5,
+            "change_pct": -0.14
           }
         ],
         "us_targets": [
@@ -3870,7 +3870,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-31T11:50:14.169277+08:00",
+    "health_at": "2026-12-31T11:55:15.170119+08:00",
     "faults": 1,
     "slot_faults": 1,
     "start_day": "2026-12-29",
@@ -3912,7 +3912,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-31T11:50:23+08:00",
+    "updated_at": "2026-12-31T11:55:59+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
@@ -3953,6 +3953,20 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "2026-12-31T11:31",
+      "title": "煤矿智能化建设指南：2026版指南2030智能化产能目标75%以上",
+      "summary": "北京时间12月31日11:31:01快讯，11:31:52采集。两部门指南提出2030年智能化煤矿产能占比75%以上。",
+      "tag": "全球催化",
+      "is_formal": false
+    },
+    {
+      "time": "2026-12-31T11:16",
+      "title": "美国非洲增长与机遇法受惠资格调整：20270101终止南非及卢旺达受惠资格",
+      "summary": "北京时间12月31日11:16:33白宫发布，11:18:32采集。此前国会通知已预告取消资格，现正式确认。",
+      "tag": "全球催化",
+      "is_formal": false
+    },
     {
       "time": "2026-12-31T10:39",
       "title": "美国精炼铜进口关税：白宫确认2027年15%及2028年30%",
@@ -4042,20 +4056,6 @@
       "title": "霍尔木兹海峡油轮通航风险：伊方称24小时东部六艘起火未排重",
       "summary": "北京时间04:30:25报道，04:33:24采集。伊方称过去24小时东部共六艘起火。",
       "tag": "全球催化",
-      "is_formal": false
-    },
-    {
-      "time": "2026-12-31T04:26",
-      "title": "美国许可改革配套修正案遭否决：S5848否决保留原审批框架",
-      "summary": "北京时间白宫04:26:20发布，04:33:24采集快讯，本轮核原文。",
-      "tag": "全球催化",
-      "is_formal": false
-    },
-    {
-      "time": "2026-12-31T03:00",
-      "title": "美联储十二月纪要与加息幅度分歧：20261209会议纪要几乎全体预计继续加息少数讨论50基点",
-      "summary": "北京时间12月31日03:00 美联储发布，03:03:33采集到快讯，03:42:17登记官方订阅并核对纪要原文。少数与会者曾考虑50基点。",
-      "tag": "重点事件",
       "is_formal": false
     }
   ]

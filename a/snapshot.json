@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T11:50:41+08:00",
+  "generated_at": "2026-12-31T11:56:58+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-30 22:50 ET",
-    "updated_at": "2026-12-31T11:50:19+08:00"
+    "ny_time": "2026-12-30 22:55 ET",
+    "updated_at": "2026-12-31T11:55:55+08:00"
   },
   "session_stage": {
     "code": "midday",
@@ -330,7 +330,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 11:45:35",
+    "at": "2026-12-31 11:55:52",
     "p0_count": 2,
     "other_count": 58
   },
@@ -532,7 +532,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "11:50",
+      "updated_hm": "11:56",
       "next_update": "14:36 尾盘抢筹首扫",
       "strategies": {
         "scoop": {
@@ -2710,7 +2710,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T10:57:44+08:00",
+    "published": "2026-12-31T11:53:14+08:00",
     "count": 9,
     "items": [
       {
@@ -2917,8 +2917,26 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2026-12-31T10:57:44+08:00",
+    "global_news_published": "2026-12-31T11:53:14+08:00",
     "global_news": [
+      {
+        "topic": "煤矿智能化建设指南",
+        "headline": "煤矿智能化建设指南：北京时间12月31日11:31:01快讯，11:31:52采集",
+        "detail": "两部门指南提出2030年智能化煤矿产能占比75%以上；能源局既有披露2025年底为65.5%",
+        "step": "2026版指南2030智能化产能目标75%以上",
+        "time": "2026-12-31T11:31:01+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyxmh8925596.d.html"
+      },
+      {
+        "topic": "美国非洲增长与机遇法受惠资格调整",
+        "headline": "美国非洲增长与机遇法受惠资格调整：北京时间12月31日11:16:33白宫发布，11:18:32采集",
+        "detail": "此前国会通知已预告取消资格，现正式确认；2027年1月1日南非、卢旺达退出，其他合资格地区免税及服装、第三国面料安排延至2028年底",
+        "step": "20270101终止南非及卢旺达受惠资格",
+        "time": "2026-12-31T11:16:33+08:00",
+        "major": false,
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/to-take-certain-actions-under-the-african-growth-and-opportunity-act-and-for-other-purposes/"
+      },
       {
         "topic": "美国对索马里付款限制",
         "headline": "美国对索马里付款限制：北京时间12月31日10:36:36白宫行政令发布，10:36:39采集",
@@ -3008,24 +3026,6 @@
         "time": "2026-12-31T04:26:20+08:00",
         "major": false,
         "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
-      },
-      {
-        "topic": "俄乌假日停火与战俘交换",
-        "headline": "俄乌假日停火与战俘交换：北京时间05:03:27报道，05:44:48采集，按原计划进入48小时停火窗口",
-        "detail": "不代表全线履约；未见粮食采购调整，复战则运费下降逻辑失效",
-        "step": "第二次48小时停火进入约定窗口",
-        "time": "2026-12-31T05:03:27+08:00",
-        "major": false,
-        "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
-      },
-      {
-        "topic": "Taylor Devices财报订单转化",
-        "headline": "Taylor Devices财报订单转化：北京时间2026-12-31T05:46:07+08:00收盘后预研登记，非公告时间",
-        "detail": "Tickzen美东12月30日09:31更新，12月31日盘前无匹配报告；Kiplinger同样未列重要财报",
-        "step": "20261231盘前预研未核重要排期",
-        "time": "2026-12-31T05:46:07+08:00",
-        "major": false,
-        "url": "https://tickzen.app/stock-analysis/earnings-calendar/before-market-open"
       }
     ]
   },
@@ -4151,8 +4151,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 11:50",
-      "updated": "2026-12-31T11:50:40+08:00",
+      "asof": "2026-12-31 11:56",
+      "updated": "2026-12-31T11:56:57+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
