@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T10:00:45+08:00",
+  "generated_at": "2026-12-31T10:04:59+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -70,9 +70,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 09:59:14",
-    "p0_count": 2,
-    "other_count": 54
+    "at": "2026-12-31 10:04:18",
+    "p0_count": 3,
+    "other_count": 55
   },
   "market_temp": {
     "status": "ok",
@@ -152,7 +152,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-31 09:57",
+        "asof": "2026-12-31 10:02",
         "note": null
       },
       "a_activity": {
@@ -177,39 +177,39 @@
     "hot_sectors": [
       {
         "name": "软件开发",
-        "change_pct": 4.34,
-        "heat": 99.2,
-        "driver": "成交活跃"
+        "change_pct": 3.96,
+        "heat": 100.0,
+        "driver": "上涨活跃"
       },
       {
         "name": "IT服务Ⅱ",
-        "change_pct": 4.35,
+        "change_pct": 3.86,
         "heat": 98.9,
         "driver": "上涨活跃"
       },
       {
         "name": "计算机设备",
-        "change_pct": 2.15,
-        "heat": 95.5,
+        "change_pct": 1.98,
+        "heat": 94.6,
         "driver": "上涨活跃"
       },
       {
-        "name": "光学光电子",
-        "change_pct": 1.73,
-        "heat": 90.2,
-        "driver": "上涨活跃"
-      },
-      {
-        "name": "军工电子Ⅱ",
-        "change_pct": 1.59,
-        "heat": 89.7,
-        "driver": "上涨活跃"
+        "name": "汽车零部件",
+        "change_pct": 1.67,
+        "heat": 93.2,
+        "driver": "成交活跃"
       },
       {
         "name": "消费电子",
-        "change_pct": 1.43,
-        "heat": 89.2,
+        "change_pct": 1.72,
+        "heat": 93.0,
         "driver": "成交活跃"
+      },
+      {
+        "name": "光学光电子",
+        "change_pct": 1.7,
+        "heat": 90.2,
+        "driver": "上涨活跃"
       }
     ],
     "strong_retention": {
@@ -272,7 +272,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "10:00",
+      "updated_hm": "10:04",
       "next_update": "14:36 尾盘抢筹首扫",
       "strategies": {
         "scoop": {
@@ -3011,17 +3011,17 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-31 09:58:00",
-      "updated": "2026-12-31T09:58:54+08:00",
+      "asof": "2026-12-31 10:02:00",
+      "updated": "2026-12-31T10:02:59+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 96499.21,
+      "sim_nav": 96069.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -3.5,
+      "sim_return_pct": -3.93,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -3500.79,
+      "sim_floating": -3930.79,
       "sim_fees": 91.79,
-      "sim_exposure_pct": 91.6,
+      "sim_exposure_pct": 91.5,
       "sim_curve": [
         {
           "day": "2026-12-23",
@@ -3055,8 +3055,8 @@
         },
         {
           "day": "2026-12-31",
-          "sim_nav": 96499.21,
-          "sim_exposure_pct": 91.6
+          "sim_nav": 96069.21,
+          "sim_exposure_pct": 91.5
         }
       ],
       "sim_strategies": [
@@ -3077,7 +3077,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -3500.79,
+          "sim_floating": -3930.79,
           "open_count": 5
         },
         {
@@ -3098,10 +3098,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 34.11,
-          "market_val": 17055.0,
-          "sim_pnl": -472.51,
-          "sim_ret_pct": -2.7,
+          "mark_px": 33.94,
+          "market_val": 16970.0,
+          "sim_pnl": -557.51,
+          "sim_ret_pct": -3.18,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3111,10 +3111,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 2100,
           "entry_px": 9.41,
-          "mark_px": 9.2,
-          "market_val": 19320.0,
-          "sim_pnl": -460.76,
-          "sim_ret_pct": -2.33,
+          "mark_px": 9.14,
+          "market_val": 19194.0,
+          "sim_pnl": -586.76,
+          "sim_ret_pct": -2.97,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3124,10 +3124,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.68,
-          "market_val": 13104.0,
-          "sim_pnl": -1971.06,
-          "sim_ret_pct": -13.07,
+          "mark_px": 43.37,
+          "market_val": 13011.0,
+          "sim_pnl": -2064.06,
+          "sim_ret_pct": -13.69,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3137,10 +3137,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 11.66,
-          "market_val": 18656.0,
-          "sim_pnl": -851.49,
-          "sim_ret_pct": -4.36,
+          "mark_px": 11.65,
+          "market_val": 18640.0,
+          "sim_pnl": -867.49,
+          "sim_ret_pct": -4.45,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3150,10 +3150,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 5500,
           "entry_px": 3.63,
-          "mark_px": 3.68,
-          "market_val": 20240.0,
-          "sim_pnl": 255.03,
-          "sim_ret_pct": 1.28,
+          "mark_px": 3.66,
+          "market_val": 20130.0,
+          "sim_pnl": 145.03,
+          "sim_ret_pct": 0.73,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         }
@@ -3496,8 +3496,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 10:00",
-      "updated": "2026-12-31T10:00:44+08:00",
+      "asof": "2026-12-31 10:04",
+      "updated": "2026-12-31T10:04:58+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
