@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T08:04:10+08:00",
+  "generated_at": "2026-12-31T08:08:28+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -71,9 +71,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 08:02:14",
+    "at": "2026-12-31 08:07:22",
     "p0_count": 9,
-    "other_count": 53
+    "other_count": 54
   },
   "market_temp": {
     "status": "ok",
@@ -273,7 +273,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "08:04",
+      "updated_hm": "08:08",
       "next_update": "09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -345,6 +345,8 @@
         "vol_note": "近10日单日放量 5.7倍 · 涨时量是跌时 6.4倍",
         "score_100": 78,
         "grade": "A",
+        "pos_pct": "单票 10%",
+        "pos_split": "分2笔 5%+5%",
         "score_breakdown": {
           "vol": 30,
           "struct": 20,
@@ -394,6 +396,8 @@
         "vol_note": "涨时量是跌时 1.3倍 · 回调缩量",
         "score_100": 78,
         "grade": "A",
+        "pos_pct": "单票 10%",
+        "pos_split": "分2笔 5%+5%",
         "score_breakdown": {
           "vol": 24,
           "struct": 26,
@@ -445,6 +449,8 @@
         "vol_note": "涨时量是跌时 1.6倍 · 回调缩量",
         "score_100": 71,
         "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "1笔试仓",
         "score_breakdown": {
           "vol": 24,
           "struct": 24,
@@ -496,6 +502,8 @@
         "vol_note": "近5日量 1.18倍 · 涨/跌量比 1.29倍",
         "score_100": 67,
         "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "1笔试仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 30,
@@ -545,6 +553,8 @@
         "vol_note": "近5日量 0.73倍 · 涨/跌量比 1.22倍",
         "score_100": 63,
         "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 30,
@@ -591,6 +601,8 @@
         "vol_note": "近5日量 0.84倍 · 涨/跌量比 0.73倍",
         "score_100": 61,
         "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -639,6 +651,8 @@
         "vol_note": "近5日量 0.68倍 · 涨/跌量比 0.82倍",
         "score_100": 61,
         "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -683,6 +697,8 @@
         "vol_note": "近5日量 0.71倍 · 涨/跌量比 0.98倍",
         "score_100": 57,
         "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 30,
@@ -728,6 +744,8 @@
         "vol_note": "近5日量 0.68倍 · 涨/跌量比 0.94倍",
         "score_100": 51,
         "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -773,6 +791,8 @@
         "vol_note": "近5日量 0.88倍 · 涨/跌量比 1.18倍",
         "score_100": 51,
         "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -821,6 +841,8 @@
         "vol_note": "本地日线仅截至 2026-12-23（未同步至 2026-12-30）",
         "score_100": 50,
         "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
         "score_breakdown": {
           "vol": 8,
           "struct": 24,
@@ -1962,7 +1984,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T07:50:59+08:00",
+    "published": "2026-12-31T08:07:28+08:00",
     "count": 9,
     "items": [
       {
@@ -2219,7 +2241,7 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-31T07:50:59+08:00",
+    "global_news_published": "2026-12-31T08:07:28+08:00",
     "global_news": [
       {
         "topic": "OppFi收购BNCCORP",
@@ -3440,8 +3462,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 08:04",
-      "updated": "2026-12-31T08:04:08+08:00",
+      "asof": "2026-12-31 08:08",
+      "updated": "2026-12-31T08:08:28+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
