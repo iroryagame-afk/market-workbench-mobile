@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T19:33:01+08:00",
+  "generated_at": "2026-12-31T19:36:49+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -477,9 +477,9 @@
       "expected_close_day": "2026-12-31",
       "close_day_short": "31日",
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
-      "overall_state": "partial",
-      "overall_label": "部分已更至 12-31 · 低位突破/缠论量价待补日线",
-      "updated_hm": "19:33",
+      "overall_state": "ready",
+      "overall_label": "3项策略均已更新至 12-31 收盘",
+      "updated_hm": "19:36",
       "next_update": "21:55 晚间公告终核",
       "strategies": {
         "scoop": {
@@ -490,15 +490,15 @@
         },
         "breakout": {
           "label": "策略二 · 低位突破",
-          "day": "",
-          "state": "partial",
-          "badge": "待补 12-31 日线"
+          "day": "2026-12-31",
+          "state": "ready",
+          "badge": "已更 12-31(0只)"
         },
         "core": {
           "label": "策略三 · 缠论量价",
           "day": "2026-12-31",
-          "state": "partial",
-          "badge": "缠论已更·2只量能待补"
+          "state": "ready",
+          "badge": "已更 12-31"
         }
       }
     },
@@ -508,7 +508,7 @@
       "day": "2026-12-31",
       "close": 3610.97,
       "ma20": 3607.6,
-      "label": "沪指 3610.97 ≥ MA20 3607.60 · 顺势可做"
+      "label": "沪指 3610.97 ≥ MA20 3607.60 · 首日站上(轻仓低吸试探)"
     },
     "mainline_scoops": [
       {
@@ -534,92 +534,37 @@
         "horizon_code": "short",
         "horizon_label": "短线 · 1–3天",
         "signal_time": "2026-12-31",
-        "close_px": null,
+        "close_px": 9.99,
         "live_px": null,
         "live_pct": null,
         "live_time": "",
         "intraday_flag": "",
         "intraday_note": "",
-        "defense_px": null,
-        "target_px": null,
-        "tp1_px": null,
-        "buy_low": null,
-        "buy_high": null,
+        "defense_px": 9.39,
+        "target_px": 10.99,
+        "tp1_px": 10.49,
+        "buy_low": 9.79,
+        "buy_high": 10.04,
         "buy_rule_hint": "",
-        "upside_pct": null,
+        "upside_pct": 10.0,
         "risk_pct": null,
         "activity_mult": null,
-        "swing_status": null,
-        "defense_note": "看次日龙头溢价与承接",
+        "swing_status": "回踩买区",
+        "defense_note": "短线防守止损 9.39（破当日低点/回撤-6%止损）",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null,
-        "score_100": 56,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
+        "vol_state": "wash",
+        "vol_label": "当日放量跟随(2.3x)",
+        "vol_note": "成交 5.2亿 · 量比 2.26x · 换手 5.6%",
+        "score_100": 76,
+        "grade": "A",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
         "score_breakdown": {
-          "vol": 8,
+          "vol": 24,
           "struct": 20,
           "mainline": 20,
-          "risk": 8,
-          "cap_note": "量能待核封顶64"
-        }
-      },
-      {
-        "code": "SH.688787",
-        "name": "海天瑞声",
-        "sector": "数字水印",
-        "concepts": [
-          "IT服务概念",
-          "数字水印"
-        ],
-        "legs": [
-          "龙头带后排"
-        ],
-        "score": 70.5,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(量子与网络安全)：富士通计划在日本投资18亿美元建设量子计算能力",
-          "龙头 信雅达(日内首封前排) 封板带动 · 未封板 +3.25%",
-          "成交 3.4 亿 · 拒绝追高尾巴"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": "2026-12-31",
-        "close_px": null,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": null,
-        "target_px": null,
-        "tp1_px": null,
-        "buy_low": null,
-        "buy_high": null,
-        "buy_rule_hint": "",
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": null,
-        "swing_status": null,
-        "defense_note": "看次日龙头溢价与承接",
-        "policy_tag": "量子与网络安全",
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null,
-        "score_100": 51,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
-        "score_breakdown": {
-          "vol": 8,
-          "struct": 20,
-          "mainline": 20,
-          "risk": 8,
-          "cap_note": "量能待核封顶64"
+          "risk": 12,
+          "cap_note": "弱市封顶85"
         }
       },
       {
@@ -644,43 +589,154 @@
         "horizon_code": "short",
         "horizon_label": "短线 · 1–3天",
         "signal_time": "2026-12-31",
-        "close_px": null,
+        "close_px": 20.54,
         "live_px": null,
         "live_pct": null,
         "live_time": "",
         "intraday_flag": "",
         "intraday_note": "",
-        "defense_px": null,
-        "target_px": null,
-        "tp1_px": null,
-        "buy_low": null,
-        "buy_high": null,
+        "defense_px": 19.31,
+        "target_px": 22.59,
+        "tp1_px": 21.56,
+        "buy_low": 20.13,
+        "buy_high": 20.64,
         "buy_rule_hint": "",
-        "upside_pct": null,
+        "upside_pct": 10.0,
         "risk_pct": null,
         "activity_mult": null,
-        "swing_status": null,
-        "defense_note": "看次日龙头溢价与承接",
+        "swing_status": "回踩买区",
+        "defense_note": "短线防守止损 19.31（破当日低点/回撤-6%止损）",
         "policy_tag": null,
-        "vol_state": null,
-        "vol_label": null,
-        "vol_note": null,
-        "score_100": 51,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
+        "vol_state": "wash",
+        "vol_label": "当日放量跟随(2.2x)",
+        "vol_note": "成交 5.1亿 · 量比 2.17x · 换手 5.7%",
+        "score_100": 71,
+        "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
         "score_breakdown": {
-          "vol": 8,
+          "vol": 24,
           "struct": 20,
           "mainline": 15,
-          "risk": 8,
-          "cap_note": "量能待核封顶64"
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.300608",
+        "name": "思特奇",
+        "sector": "远程办公",
+        "concepts": [
+          "AI智能体",
+          "华为欧拉",
+          "电子身份证"
+        ],
+        "legs": [
+          "龙头带后排"
+        ],
+        "score": 77.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "龙头 电科数字(2连板高标) 封板带动 · 未封板 +6.48%",
+          "成交 4.2 亿 · 拒绝追高尾巴"
+        ],
+        "horizon_code": "short",
+        "horizon_label": "短线 · 1–3天",
+        "signal_time": "2026-12-31",
+        "close_px": 10.02,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 9.42,
+        "target_px": 11.02,
+        "tp1_px": 10.52,
+        "buy_low": 9.82,
+        "buy_high": 10.07,
+        "buy_rule_hint": "",
+        "upside_pct": 10.0,
+        "risk_pct": null,
+        "activity_mult": 2.88,
+        "swing_status": "回踩买区",
+        "defense_note": "短线防守止损 9.42（破当日低点/回撤-6%止损）",
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 2.33倍 · 涨/跌量比 1.01倍",
+        "score_100": 66,
+        "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 20,
+          "mainline": 20,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
         }
       }
     ],
     "low_breakouts": [],
     "core_top3": [],
     "reserve_pool": [
+      {
+        "code": "SZ.000988",
+        "name": "华工科技",
+        "sector": "超节点",
+        "concepts": [
+          "超节点",
+          "光芯片",
+          "光通信"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 62.1,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "缠论day 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-30",
+        "close_px": 59.58,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 57.53,
+        "target_px": 72.14,
+        "tp1_px": 65.86,
+        "buy_low": 58.09,
+        "buy_high": 59.76,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 21.1,
+        "risk_pct": 3.4,
+        "activity_mult": 1.05,
+        "swing_status": "回踩买区",
+        "defense_note": "守 57.53 结构位",
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.55倍 · 涨/跌量比 0.77倍",
+        "score_100": 65,
+        "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 15,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
+      },
       {
         "code": "SZ.300308",
         "name": "中际旭创",
@@ -724,15 +780,15 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 0.67倍 · 涨/跌量比 0.65倍",
-        "score_100": 61,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
+        "score_100": 65,
+        "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
           "mainline": 15,
-          "risk": 8,
+          "risk": 12,
           "cap_note": "弱市封顶85"
         }
       },
@@ -779,15 +835,15 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 0.75倍 · 涨/跌量比 0.76倍",
-        "score_100": 61,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
+        "score_100": 65,
+        "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
           "mainline": 15,
-          "risk": 8,
+          "risk": 12,
           "cap_note": "弱市封顶85"
         }
       },
@@ -834,71 +890,16 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 1.26倍 · 涨/跌量比 1.15倍",
-        "score_100": 61,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
+        "score_100": 65,
+        "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
           "mainline": 15,
-          "risk": 8,
+          "risk": 12,
           "cap_note": "弱市封顶85"
-        }
-      },
-      {
-        "code": "SZ.000988",
-        "name": "华工科技",
-        "sector": "超节点",
-        "concepts": [
-          "超节点",
-          "光芯片",
-          "光通信"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 58.1,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
-          "缠论day 笔二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-30",
-        "close_px": 59.58,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 57.53,
-        "target_px": 72.14,
-        "tp1_px": 65.86,
-        "buy_low": 58.09,
-        "buy_high": 59.76,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 21.1,
-        "risk_pct": 3.4,
-        "activity_mult": 0.0,
-        "swing_status": "回踩买区",
-        "defense_note": "守 57.53 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 55,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
-        "score_breakdown": {
-          "vol": 8,
-          "struct": 24,
-          "mainline": 15,
-          "risk": 8,
-          "cap_note": "量能待核封顶64"
         }
       },
       {
@@ -941,7 +942,7 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 0.76倍 · 涨/跌量比 0.90倍",
-        "score_100": 51,
+        "score_100": 55,
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
@@ -949,7 +950,7 @@
           "vol": 14,
           "struct": 24,
           "mainline": 5,
-          "risk": 8,
+          "risk": 12,
           "cap_note": "弱市封顶85"
         }
       },
@@ -991,7 +992,7 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 0.71倍 · 涨/跌量比 0.87倍",
-        "score_100": 51,
+        "score_100": 55,
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
@@ -999,7 +1000,59 @@
           "vol": 14,
           "struct": 24,
           "mainline": 5,
-          "risk": 8,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.300223",
+        "name": "君正股份",
+        "sector": "CPU概念",
+        "concepts": [
+          "CPU概念"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 55.9,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-30",
+        "close_px": 78.4,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 75.66,
+        "target_px": 94.45,
+        "tp1_px": 86.43,
+        "buy_low": 76.44,
+        "buy_high": 78.64,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 20.5,
+        "risk_pct": 3.5,
+        "activity_mult": 0.96,
+        "swing_status": "回踩买区",
+        "defense_note": "守 75.66 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.64倍 · 涨/跌量比 0.87倍",
+        "score_100": 55,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 12,
           "cap_note": "弱市封顶85"
         }
       },
@@ -1044,7 +1097,7 @@
         "vol_state": "neutral",
         "vol_label": "量能平稳",
         "vol_note": "近5日量 0.91倍 · 涨/跌量比 0.95倍",
-        "score_100": 51,
+        "score_100": 55,
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
@@ -1052,60 +1105,8 @@
           "vol": 14,
           "struct": 24,
           "mainline": 5,
-          "risk": 8,
+          "risk": 12,
           "cap_note": "弱市封顶85"
-        }
-      },
-      {
-        "code": "SZ.300223",
-        "name": "君正股份",
-        "sector": "CPU概念",
-        "concepts": [
-          "CPU概念"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 51.9,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-30",
-        "close_px": 78.4,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 75.66,
-        "target_px": 94.45,
-        "tp1_px": 86.43,
-        "buy_low": 76.44,
-        "buy_high": 78.64,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 20.5,
-        "risk_pct": 3.5,
-        "activity_mult": 0.0,
-        "swing_status": "回踩买区",
-        "defense_note": "守 75.66 结构位",
-        "policy_tag": null,
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 45,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
-        "score_breakdown": {
-          "vol": 8,
-          "struct": 24,
-          "mainline": 5,
-          "risk": 8,
-          "cap_note": "量能待核封顶64"
         }
       }
     ],
@@ -2985,6 +2986,11 @@
             "bucket": "主线回踩"
           },
           {
+            "code": "SZ.300608",
+            "name": "思特奇",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SZ.000988",
             "name": "华工科技",
             "bucket": "备选池"
@@ -2992,11 +2998,6 @@
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300720",
-            "name": "海川智能",
             "bucket": "备选池"
           }
         ]
@@ -3043,6 +3044,11 @@
             "bucket": "主线回踩"
           },
           {
+            "code": "SZ.300608",
+            "name": "思特奇",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SZ.000988",
             "name": "华工科技",
             "bucket": "备选池"
@@ -3050,11 +3056,6 @@
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300720",
-            "name": "海川智能",
             "bucket": "备选池"
           }
         ]
@@ -3077,6 +3078,11 @@
             "bucket": "主线回踩"
           },
           {
+            "code": "SZ.300608",
+            "name": "思特奇",
+            "bucket": "主线回踩"
+          },
+          {
             "code": "SZ.000988",
             "name": "华工科技",
             "bucket": "备选池"
@@ -3084,11 +3090,6 @@
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300720",
-            "name": "海川智能",
             "bucket": "备选池"
           }
         ]
@@ -4355,8 +4356,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 19:32",
-      "updated": "2026-12-31T19:32:58+08:00",
+      "asof": "2026-12-31 19:36",
+      "updated": "2026-12-31T19:36:48+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
