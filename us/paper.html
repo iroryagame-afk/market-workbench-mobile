@@ -284,6 +284,55 @@ th.num, td.num { text-align: right; }
 .g-drop { grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; align-items: center; padding: 8px 0; opacity: 0.85; }
 .drop-code { text-decoration: line-through; opacity: 0.75; }
 
+/* 5-Strategy Bento Matrix & Grouped Trade-Plan Cards (web-style-design Editorial Minimalism) */
+.strat-matrix { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.strat-kpi { --st-col: var(--accent); text-align: left; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-left: 3px solid var(--st-col); border-radius: var(--radius-sm); padding: 13px 14px; display: flex; flex-direction: column; gap: 5px; cursor: pointer; box-shadow: var(--shadow-sm); transition: border-color var(--duration-fast) var(--ease-out), background var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); min-width: 0; }
+.strat-kpi:hover { background: var(--bg-hover); border-color: var(--border-strong); border-left-color: var(--st-col); }
+.strat-kpi.active { border-color: var(--st-col); box-shadow: 0 0 0 1px var(--st-col), var(--shadow-sm); background: var(--bg-surface); }
+.strat-kpi.is-zero { opacity: 0.62; }
+.st-ok { --st-col: var(--ok); } .st-blue { --st-col: var(--blue); } .st-accent { --st-col: var(--accent); } .st-up { --st-col: var(--up); } .st-warn { --st-col: var(--warn); }
+.sk-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.sk-name { font-size: var(--text-sm); font-weight: 600; color: var(--text-primary); letter-spacing: -0.01em; }
+.sk-cnt { font-size: 1.15rem; font-weight: 700; color: var(--st-col); letter-spacing: -0.02em; flex-shrink: 0; }
+.sk-unit { font-size: 11px; font-weight: 500; color: var(--text-muted); margin-left: 2px; }
+.sk-rule { font-size: 11.5px; color: var(--text-secondary); line-height: 1.45; }
+.sk-ref { font-size: 11px; color: var(--text-muted); margin-top: auto; padding-top: 2px; }
+
+.pick-toolbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.strat-section { --st-col: var(--accent); padding: 4px 0 20px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 18px; }
+.strat-section:last-of-type { border-bottom: none; margin-bottom: 4px; padding-bottom: 4px; }
+.strat-sec-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 14px; }
+.strat-sec-left { display: flex; align-items: stretch; gap: 10px; min-width: 0; }
+.strat-bar { width: 3px; border-radius: 2px; background: var(--st-col); flex-shrink: 0; }
+.strat-sec-title { display: flex; align-items: center; gap: 8px; font-size: var(--text-base); font-weight: 700; letter-spacing: -0.015em; margin-bottom: 2px; }
+.strat-empty-bar { margin-top: 12px; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--bg-elevated); border: 1px dashed var(--border-subtle); }
+
+.pick-cards { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.pick-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 15px 16px; display: flex; flex-direction: column; gap: 11px; transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); min-width: 0; }
+.pick-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+.pick-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.pick-id { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.pick-title-row { display: flex; align-items: center; gap: 7px; min-width: 0; flex-wrap: wrap; }
+.pick-code { font-size: var(--text-sm); padding: 2px 8px; }
+.pick-meta { line-height: 1.4; }
+.pick-price-col { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; }
+.pick-px { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.pick-chg-row { display: inline-flex; align-items: center; gap: 5px; }
+.pick-badges { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.plan-boxes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); overflow: hidden; }
+.plan-cell { padding: 9px 10px; display: flex; flex-direction: column; gap: 2px; border-right: 1px solid var(--border-subtle); min-width: 0; }
+.plan-cell:last-child { border-right: none; }
+.plan-lbl { font-size: 11px; color: var(--text-muted); font-weight: 500; }
+.plan-val { font-size: var(--text-base); font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; }
+.plan-sub { font-size: 11px; line-height: 1.3; }
+.pick-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 2px; }
+.pick-reason { line-height: 1.45; flex: 1; min-width: 0; }
+
+@media (min-width: 900px) {
+  .pick-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .strat-matrix { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+}
+
 @media (min-width: 1024px) {
   body { padding-bottom: 0; }
   .sidebar { display: flex; }
@@ -378,7 +427,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 01:47</span>
+          <span id="hdrUpdated">北京时间 01:49</span>
         </div>
       </div>
       
@@ -416,7 +465,7 @@ th.num, td.num { text-align: right; }
         <div class="panel-body table-wrap">
           <table>
             <thead><tr><th>代码</th><th>名称</th><th>属性</th><th class="num">现价</th><th class="num">20日突破触发</th></tr></thead>
-            <tbody><tr><td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td><td class="fw-600">铜矿</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">62.80</td><td class="num tnum fw-600">63.97</td></tr><tr><td><button type="button" class="code-btn" data-copy="XLE">XLE</button></td><td class="fw-600">传统能源</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">62.54</td><td class="num tnum fw-600">63.81</td></tr><tr><td><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></td><td class="fw-600">亚马逊</td><td><span class="chip chip-blue">云计算/电商</span></td><td class="num tnum">267.79</td><td class="num tnum fw-600">275.60</td></tr></tbody>
+            <tbody><tr><td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td><td class="fw-600">铜矿</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">62.80</td><td class="num tnum fw-600">63.97</td></tr><tr><td><button type="button" class="code-btn" data-copy="XLE">XLE</button></td><td class="fw-600">传统能源</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">62.55</td><td class="num tnum fw-600">63.81</td></tr><tr><td><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></td><td class="fw-600">亚马逊</td><td><span class="chip chip-blue">云计算/电商</span></td><td class="num tnum">267.64</td><td class="num tnum fw-600">275.60</td></tr></tbody>
           </table>
         </div>
       </section>
@@ -452,7 +501,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T02:07:43+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T02:09:56+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
@@ -505,20 +554,45 @@ function filterThemes() {
   });
 }
 let discFilter = 'all';
+let discView = 'grouped';
+function setDiscView(mode, btn) {
+  discView = mode === 'ranked' ? 'ranked' : 'grouped';
+  document.querySelectorAll('#viewSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  const gEl = document.getElementById('discGroupedView');
+  const rEl = document.getElementById('discRankedView');
+  if (gEl) gEl.style.display = (discView === 'grouped') ? '' : 'none';
+  if (rEl) rEl.style.display = (discView === 'ranked') ? '' : 'none';
+  filterDisc();
+}
+function toggleStratCard(sk, btn) {
+  const next = (discFilter === sk) ? 'all' : sk;
+  discFilter = next;
+  document.querySelectorAll('#stratMatrix .strat-kpi').forEach(b => b.classList.toggle('active', b.getAttribute('data-sk') === next));
+  document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-fkey') === next));
+  filterDisc();
+}
 function setDiscFilter(key, btn) {
   discFilter = key;
   document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.remove('active'));
   if (btn) btn.classList.add('active');
+  document.querySelectorAll('#stratMatrix .strat-kpi').forEach(b => b.classList.toggle('active', b.getAttribute('data-sk') === key));
   filterDisc();
 }
 function filterDisc() {
   const q = ((document.getElementById('discSearch') || {}).value || '').trim().toLowerCase();
-  document.querySelectorAll('.disc-row').forEach(r => {
+  document.querySelectorAll('.disc-card').forEach(r => {
     const skeys = (r.getAttribute('data-skeys') || '').split(',');
     const isRes = r.getAttribute('data-res') === '1';
     const matchTab = discFilter === 'all' || (discFilter === 'resonance' ? isRes : skeys.includes(discFilter));
     const matchQ = !q || (r.getAttribute('data-dsearch') || '').includes(q);
     r.style.display = (matchTab && matchQ) ? '' : 'none';
+  });
+  document.querySelectorAll('.strat-section').forEach(sec => {
+    const sk = sec.getAttribute('data-section-sk');
+    const secOk = (discFilter === 'all' || discFilter === 'resonance' || discFilter === sk);
+    const hasVisible = Array.from(sec.querySelectorAll('.disc-card')).some(c => c.style.display !== 'none');
+    sec.style.display = (secOk && hasVisible) ? '' : 'none';
   });
 }
 function filterEtfs(tier, btn) {

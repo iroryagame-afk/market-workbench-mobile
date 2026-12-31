@@ -284,6 +284,55 @@ th.num, td.num { text-align: right; }
 .g-drop { grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; align-items: center; padding: 8px 0; opacity: 0.85; }
 .drop-code { text-decoration: line-through; opacity: 0.75; }
 
+/* 5-Strategy Bento Matrix & Grouped Trade-Plan Cards (web-style-design Editorial Minimalism) */
+.strat-matrix { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.strat-kpi { --st-col: var(--accent); text-align: left; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-left: 3px solid var(--st-col); border-radius: var(--radius-sm); padding: 13px 14px; display: flex; flex-direction: column; gap: 5px; cursor: pointer; box-shadow: var(--shadow-sm); transition: border-color var(--duration-fast) var(--ease-out), background var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); min-width: 0; }
+.strat-kpi:hover { background: var(--bg-hover); border-color: var(--border-strong); border-left-color: var(--st-col); }
+.strat-kpi.active { border-color: var(--st-col); box-shadow: 0 0 0 1px var(--st-col), var(--shadow-sm); background: var(--bg-surface); }
+.strat-kpi.is-zero { opacity: 0.62; }
+.st-ok { --st-col: var(--ok); } .st-blue { --st-col: var(--blue); } .st-accent { --st-col: var(--accent); } .st-up { --st-col: var(--up); } .st-warn { --st-col: var(--warn); }
+.sk-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.sk-name { font-size: var(--text-sm); font-weight: 600; color: var(--text-primary); letter-spacing: -0.01em; }
+.sk-cnt { font-size: 1.15rem; font-weight: 700; color: var(--st-col); letter-spacing: -0.02em; flex-shrink: 0; }
+.sk-unit { font-size: 11px; font-weight: 500; color: var(--text-muted); margin-left: 2px; }
+.sk-rule { font-size: 11.5px; color: var(--text-secondary); line-height: 1.45; }
+.sk-ref { font-size: 11px; color: var(--text-muted); margin-top: auto; padding-top: 2px; }
+
+.pick-toolbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.strat-section { --st-col: var(--accent); padding: 4px 0 20px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 18px; }
+.strat-section:last-of-type { border-bottom: none; margin-bottom: 4px; padding-bottom: 4px; }
+.strat-sec-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 14px; }
+.strat-sec-left { display: flex; align-items: stretch; gap: 10px; min-width: 0; }
+.strat-bar { width: 3px; border-radius: 2px; background: var(--st-col); flex-shrink: 0; }
+.strat-sec-title { display: flex; align-items: center; gap: 8px; font-size: var(--text-base); font-weight: 700; letter-spacing: -0.015em; margin-bottom: 2px; }
+.strat-empty-bar { margin-top: 12px; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--bg-elevated); border: 1px dashed var(--border-subtle); }
+
+.pick-cards { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.pick-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 15px 16px; display: flex; flex-direction: column; gap: 11px; transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); min-width: 0; }
+.pick-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+.pick-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.pick-id { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.pick-title-row { display: flex; align-items: center; gap: 7px; min-width: 0; flex-wrap: wrap; }
+.pick-code { font-size: var(--text-sm); padding: 2px 8px; }
+.pick-meta { line-height: 1.4; }
+.pick-price-col { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; }
+.pick-px { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.pick-chg-row { display: inline-flex; align-items: center; gap: 5px; }
+.pick-badges { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.plan-boxes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); overflow: hidden; }
+.plan-cell { padding: 9px 10px; display: flex; flex-direction: column; gap: 2px; border-right: 1px solid var(--border-subtle); min-width: 0; }
+.plan-cell:last-child { border-right: none; }
+.plan-lbl { font-size: 11px; color: var(--text-muted); font-weight: 500; }
+.plan-val { font-size: var(--text-base); font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; }
+.plan-sub { font-size: 11px; line-height: 1.3; }
+.pick-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 2px; }
+.pick-reason { line-height: 1.45; flex: 1; min-width: 0; }
+
+@media (min-width: 900px) {
+  .pick-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .strat-matrix { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+}
+
 @media (min-width: 1024px) {
   body { padding-bottom: 0; }
   .sidebar { display: flex; }
@@ -378,7 +427,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 01:47</span>
+          <span id="hdrUpdated">北京时间 01:49</span>
         </div>
       </div>
       
@@ -390,18 +439,18 @@ th.num, td.num { text-align: right; }
       <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="themeSearch" type="search" placeholder="搜概念、ETF 或股票代码 (/)" oninput="filterThemes()"></div>
     </div>
     <div class="col-stack" style="margin-bottom:24px">
-        <section class="panel theme-card" data-tsearch="网络安全概念 ai软件与安全 cibr rbrk ffiv panw crwd infy cvlt ftnt">
+        <section class="panel theme-card" data-tsearch="网络安全概念 ai软件与安全 cibr rbrk ffiv panw crwd infy cvlt">
           <div class="panel-head">
             <div class="panel-title">
               <span class="theme-name">网络安全概念</span>
               <span class="chip chip-ok">主线强板块</span>
               <span class="chip chip-muted">AI软件与安全</span>
-              <span class="tag-accent tnum">1x ETF CIBR 121.48 (-2.27%) · 20日突破 126.27</span>
+              <span class="tag-accent tnum">1x ETF CIBR 121.38 (-2.35%) · 20日突破 126.27</span>
             </div>
             <div class="flat-right tnum">
-              <span class="theme-pct dn">-2.35%</span>
-              <span class="small up">RS20 +22.31%</span>
-              <span class="small muted">上涨 1/23 · 成交 83.1亿</span>
+              <span class="theme-pct dn">-2.40%</span>
+              <span class="small up">RS20 +22.26%</span>
+              <span class="small muted">上涨 0/23 · 成交 83.6亿</span>
             </div>
           </div>
           <div class="ech-cols">
@@ -412,9 +461,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="RBRK">RBRK</button>
                       <span class="fw-600 truncate">Rubrik</span>
                     </div>
-                    <span class="ech-val up tnum">+0.09%</span>
+                    <span class="ech-val dn tnum">-0.01%</span>
                   </div>
-                  <div class="small muted tnum">现价 164.78 · 成交额 776.2M</div>
+                  <div class="small muted tnum">现价 164.61 · 成交额 778.4M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -422,9 +471,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="FFIV">FFIV</button>
                       <span class="fw-600 truncate">F5 Inc</span>
                     </div>
-                    <span class="ech-val dn tnum">-0.28%</span>
+                    <span class="ech-val dn tnum">-0.22%</span>
                   </div>
-                  <div class="small muted tnum">现价 464.54 · 成交额 176.8M</div>
+                  <div class="small muted tnum">现价 464.81 · 成交额 177.2M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-blue"></span>大成交中军</div>
                 <div class="ech-stock">
@@ -433,9 +482,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="PANW">PANW</button>
                       <span class="fw-600 truncate">Palo Alto Networks</span>
                     </div>
-                    <span class="ech-val dn tnum">-2.69%</span>
+                    <span class="ech-val dn tnum">-2.78%</span>
                   </div>
-                  <div class="small muted tnum">现价 508.88 · 成交额 1648.8M</div>
+                  <div class="small muted tnum">现价 508.38 · 成交额 1657.9M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -445,7 +494,7 @@ th.num, td.num { text-align: right; }
                     </div>
                     <span class="ech-val dn tnum">-1.77%</span>
                   </div>
-                  <div class="small muted tnum">现价 267.27 · 成交额 1247.0M</div>
+                  <div class="small muted tnum">现价 267.27 · 成交额 1257.4M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-dn"></span>同板块后排</div>
                 <div class="ech-stock">
@@ -454,9 +503,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="INFY">INFY</button>
                       <span class="fw-600 truncate">印孚瑟斯</span>
                     </div>
-                    <span class="ech-val dn tnum">-0.30%</span>
+                    <span class="ech-val dn tnum">-0.34%</span>
                   </div>
-                  <div class="small muted tnum">现价 11.80 · 成交额 41.4M</div>
+                  <div class="small muted tnum">现价 11.80 · 成交额 41.9M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -464,34 +513,24 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="CVLT">CVLT</button>
                       <span class="fw-600 truncate">康沃系统</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.01%</span>
+                    <span class="ech-val dn tnum">-0.90%</span>
                   </div>
-                  <div class="small muted tnum">现价 196.37 · 成交额 90.2M</div>
-                </div>
-                <div class="ech-stock">
-                  <div class="ech-s-top">
-                    <div class="flat-left">
-                      <button type="button" class="code-btn" data-copy="FTNT">FTNT</button>
-                      <span class="fw-600 truncate">飞塔信息</span>
-                    </div>
-                    <span class="ech-val dn tnum">-1.67%</span>
-                  </div>
-                  <div class="small muted tnum">现价 211.24 · 成交额 376.2M</div>
+                  <div class="small muted tnum">现价 196.56 · 成交额 90.8M</div>
                 </div></div>
           </div>
         </section>
-        <section class="panel theme-card" data-tsearch="云计算服务商 ai软件与安全 skyy baba riot meta amzn now crm bidu">
+        <section class="panel theme-card" data-tsearch="云计算服务商 ai软件与安全 skyy baba riot meta amzn crm now googl">
           <div class="panel-head">
             <div class="panel-title">
               <span class="theme-name">云计算服务商</span>
               <span class="chip chip-ok">主线强板块</span>
               <span class="chip chip-muted">AI软件与安全</span>
-              <span class="tag-accent tnum">1x ETF SKYY 160.54 (-2.20%) · 20日突破 166.49</span>
+              <span class="tag-accent tnum">1x ETF SKYY 160.55 (-2.20%) · 20日突破 166.49</span>
             </div>
             <div class="flat-right tnum">
-              <span class="theme-pct dn">-1.58%</span>
-              <span class="small up">RS20 +9.13%</span>
-              <span class="small muted">上涨 0/17 · 成交 136.8亿</span>
+              <span class="theme-pct dn">-1.61%</span>
+              <span class="small up">RS20 +9.19%</span>
+              <span class="small muted">上涨 0/17 · 成交 138.0亿</span>
             </div>
           </div>
           <div class="ech-cols">
@@ -504,7 +543,7 @@ th.num, td.num { text-align: right; }
                     </div>
                     <span class="ech-val dn tnum">-0.06%</span>
                   </div>
-                  <div class="small muted tnum">现价 81.53 · 成交额 350.2M</div>
+                  <div class="small muted tnum">现价 81.53 · 成交额 352.2M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -514,7 +553,7 @@ th.num, td.num { text-align: right; }
                     </div>
                     <span class="ech-val dn tnum">-0.12%</span>
                   </div>
-                  <div class="small muted tnum">现价 16.98 · 成交额 87.4M</div>
+                  <div class="small muted tnum">现价 16.98 · 成交额 87.9M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-blue"></span>大成交中军</div>
                 <div class="ech-stock">
@@ -523,9 +562,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="META">META</button>
                       <span class="fw-600 truncate">Meta Platforms</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.53%</span>
+                    <span class="ech-val dn tnum">-1.56%</span>
                   </div>
-                  <div class="small muted tnum">现价 694.39 · 成交额 2449.3M</div>
+                  <div class="small muted tnum">现价 694.21 · 成交额 2468.1M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -533,69 +572,59 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="AMZN">AMZN</button>
                       <span class="fw-600 truncate">亚马逊</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.49%</span>
+                    <span class="ech-val dn tnum">-1.54%</span>
                   </div>
-                  <div class="small muted tnum">现价 267.79 · 成交额 2309.7M</div>
+                  <div class="small muted tnum">现价 267.64 · 成交额 2342.0M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-dn"></span>同板块后排</div>
-                <div class="ech-stock">
-                  <div class="ech-s-top">
-                    <div class="flat-left">
-                      <button type="button" class="code-btn" data-copy="NOW">NOW</button>
-                      <span class="fw-600 truncate">ServiceNow</span>
-                    </div>
-                    <span class="ech-val dn tnum">-1.15%</span>
-                  </div>
-                  <div class="small muted tnum">现价 80.09 · 成交额 565.2M</div>
-                </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
                     <div class="flat-left">
                       <button type="button" class="code-btn" data-copy="CRM">CRM</button>
                       <span class="fw-600 truncate">赛富时</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.15%</span>
+                    <span class="ech-val dn tnum">-1.13%</span>
                   </div>
-                  <div class="small muted tnum">现价 151.19 · 成交额 338.6M</div>
+                  <div class="small muted tnum">现价 151.22 · 成交额 342.5M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
                     <div class="flat-left">
-                      <button type="button" class="code-btn" data-copy="BIDU">BIDU</button>
-                      <span class="fw-600 truncate">百度</span>
+                      <button type="button" class="code-btn" data-copy="NOW">NOW</button>
+                      <span class="fw-600 truncate">ServiceNow</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.24%</span>
+                    <span class="ech-val dn tnum">-1.22%</span>
                   </div>
-                  <div class="small muted tnum">现价 57.39 · 成交额 84.2M</div>
+                  <div class="small muted tnum">现价 80.03 · 成交额 568.2M</div>
+                </div>
+                <div class="ech-stock">
+                  <div class="ech-s-top">
+                    <div class="flat-left">
+                      <button type="button" class="code-btn" data-copy="GOOGL">GOOGL</button>
+                      <span class="fw-600 truncate">谷歌-A</span>
+                    </div>
+                    <span class="ech-val dn tnum">-1.29%</span>
+                  </div>
+                  <div class="small muted tnum">现价 278.40 · 成交额 2089.2M</div>
                 </div></div>
           </div>
         </section>
-        <section class="panel theme-card" data-tsearch="idc数据中心 ai算力与硬件 skyy eqix dlr nvda amd mchp intc irm">
+        <section class="panel theme-card" data-tsearch="idc数据中心 ai算力与硬件 skyy dlr eqix nvda amd mchp intc irm">
           <div class="panel-head">
             <div class="panel-title">
               <span class="theme-name">IDC数据中心</span>
               <span class="chip chip-ok">主线强板块</span>
               <span class="chip chip-muted">AI算力与硬件</span>
-              <span class="tag-accent tnum">1x ETF SKYY 160.54 (-2.20%) · 20日突破 166.49</span>
+              <span class="tag-accent tnum">1x ETF SKYY 160.55 (-2.20%) · 20日突破 166.49</span>
             </div>
             <div class="flat-right tnum">
-              <span class="theme-pct dn">-1.94%</span>
-              <span class="small up">RS20 +9.13%</span>
-              <span class="small muted">上涨 0/7 · 成交 133.8亿</span>
+              <span class="theme-pct dn">-1.99%</span>
+              <span class="small up">RS20 +9.19%</span>
+              <span class="small muted">上涨 0/7 · 成交 134.9亿</span>
             </div>
           </div>
           <div class="ech-cols">
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-up"></span>领涨龙头</div>
-                <div class="ech-stock">
-                  <div class="ech-s-top">
-                    <div class="flat-left">
-                      <button type="button" class="code-btn" data-copy="EQIX">EQIX</button>
-                      <span class="fw-600 truncate">易昆尼克斯</span>
-                    </div>
-                    <span class="ech-val dn tnum">-1.46%</span>
-                  </div>
-                  <div class="small muted tnum">现价 1049.31 · 成交额 74.0M</div>
-                </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
                     <div class="flat-left">
@@ -604,7 +633,17 @@ th.num, td.num { text-align: right; }
                     </div>
                     <span class="ech-val dn tnum">-1.48%</span>
                   </div>
-                  <div class="small muted tnum">现价 167.41 · 成交额 42.7M</div>
+                  <div class="small muted tnum">现价 167.40 · 成交额 43.3M</div>
+                </div>
+                <div class="ech-stock">
+                  <div class="ech-s-top">
+                    <div class="flat-left">
+                      <button type="button" class="code-btn" data-copy="EQIX">EQIX</button>
+                      <span class="fw-600 truncate">易昆尼克斯</span>
+                    </div>
+                    <span class="ech-val dn tnum">-1.51%</span>
+                  </div>
+                  <div class="small muted tnum">现价 1048.74 · 成交额 75.4M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-blue"></span>大成交中军</div>
                 <div class="ech-stock">
@@ -613,9 +652,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="NVDA">NVDA</button>
                       <span class="fw-600 truncate">英伟达</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.79%</span>
+                    <span class="ech-val dn tnum">-1.83%</span>
                   </div>
-                  <div class="small muted tnum">现价 134.22 · 成交额 8947.2M</div>
+                  <div class="small muted tnum">现价 134.17 · 成交额 9007.4M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -623,9 +662,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="AMD">AMD</button>
                       <span class="fw-600 truncate">美国超微公司</span>
                     </div>
-                    <span class="ech-val dn tnum">-2.70%</span>
+                    <span class="ech-val dn tnum">-2.67%</span>
                   </div>
-                  <div class="small muted tnum">现价 460.29 · 成交额 2968.5M</div>
+                  <div class="small muted tnum">现价 460.40 · 成交额 3012.2M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-dn"></span>同板块后排</div>
                 <div class="ech-stock">
@@ -634,9 +673,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="MCHP">MCHP</button>
                       <span class="fw-600 truncate">微芯科技</span>
                     </div>
-                    <span class="ech-val dn tnum">-2.14%</span>
+                    <span class="ech-val dn tnum">-2.19%</span>
                   </div>
-                  <div class="small muted tnum">现价 64.49 · 成交额 103.8M</div>
+                  <div class="small muted tnum">现价 64.45 · 成交额 104.7M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -644,9 +683,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="INTC">INTC</button>
                       <span class="fw-600 truncate">英特尔</span>
                     </div>
-                    <span class="ech-val dn tnum">-2.41%</span>
+                    <span class="ech-val dn tnum">-2.49%</span>
                   </div>
-                  <div class="small muted tnum">现价 55.20 · 成交额 1211.8M</div>
+                  <div class="small muted tnum">现价 55.16 · 成交额 1219.3M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -654,24 +693,24 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="IRM">IRM</button>
                       <span class="fw-600 truncate">铁山</span>
                     </div>
-                    <span class="ech-val dn tnum">-2.84%</span>
+                    <span class="ech-val dn tnum">-2.77%</span>
                   </div>
-                  <div class="small muted tnum">现价 111.69 · 成交额 34.4M</div>
+                  <div class="small muted tnum">现价 111.78 · 成交额 34.9M</div>
                 </div></div>
           </div>
         </section>
-        <section class="panel theme-card" data-tsearch="saas概念 ai软件与安全 igv ttd baba amzn googl adsk gddy adbe">
+        <section class="panel theme-card" data-tsearch="saas概念 ai软件与安全 igv ttd baba amzn googl adsk adbe gddy">
           <div class="panel-head">
             <div class="panel-title">
               <span class="theme-name">SaaS概念</span>
               <span class="chip chip-ok">主线强板块</span>
               <span class="chip chip-muted">AI软件与安全</span>
-              <span class="tag-accent tnum">1x ETF IGV 103.64 (-1.85%) · 20日突破 107.47</span>
+              <span class="tag-accent tnum">1x ETF IGV 103.61 (-1.88%) · 20日突破 107.47</span>
             </div>
             <div class="flat-right tnum">
-              <span class="theme-pct dn">-1.47%</span>
-              <span class="small up">RS20 +6.17%</span>
-              <span class="small muted">上涨 1/27 · 成交 139.1亿</span>
+              <span class="theme-pct dn">-1.51%</span>
+              <span class="small up">RS20 +6.19%</span>
+              <span class="small muted">上涨 1/27 · 成交 140.3亿</span>
             </div>
           </div>
           <div class="ech-cols">
@@ -682,9 +721,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="TTD">TTD</button>
                       <span class="fw-600 truncate">The Trade Desk</span>
                     </div>
-                    <span class="ech-val up tnum">+0.11%</span>
+                    <span class="ech-val up tnum">+0.04%</span>
                   </div>
-                  <div class="small muted tnum">现价 14.24 · 成交额 77.3M</div>
+                  <div class="small muted tnum">现价 14.23 · 成交额 77.8M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -694,7 +733,7 @@ th.num, td.num { text-align: right; }
                     </div>
                     <span class="ech-val dn tnum">-0.06%</span>
                   </div>
-                  <div class="small muted tnum">现价 81.53 · 成交额 350.2M</div>
+                  <div class="small muted tnum">现价 81.53 · 成交额 352.2M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-blue"></span>大成交中军</div>
                 <div class="ech-stock">
@@ -703,9 +742,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="AMZN">AMZN</button>
                       <span class="fw-600 truncate">亚马逊</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.49%</span>
+                    <span class="ech-val dn tnum">-1.54%</span>
                   </div>
-                  <div class="small muted tnum">现价 267.79 · 成交额 2309.7M</div>
+                  <div class="small muted tnum">现价 267.64 · 成交额 2342.0M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -713,9 +752,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="GOOGL">GOOGL</button>
                       <span class="fw-600 truncate">谷歌-A</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.25%</span>
+                    <span class="ech-val dn tnum">-1.29%</span>
                   </div>
-                  <div class="small muted tnum">现价 278.51 · 成交额 2073.6M</div>
+                  <div class="small muted tnum">现价 278.40 · 成交额 2089.2M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-dn"></span>同板块后排</div>
                 <div class="ech-stock">
@@ -724,19 +763,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="ADSK">ADSK</button>
                       <span class="fw-600 truncate">欧特克</span>
                     </div>
-                    <span class="ech-val dn tnum">-0.41%</span>
+                    <span class="ech-val dn tnum">-0.45%</span>
                   </div>
-                  <div class="small muted tnum">现价 215.31 · 成交额 60.6M</div>
-                </div>
-                <div class="ech-stock">
-                  <div class="ech-s-top">
-                    <div class="flat-left">
-                      <button type="button" class="code-btn" data-copy="GDDY">GDDY</button>
-                      <span class="fw-600 truncate">GoDaddy</span>
-                    </div>
-                    <span class="ech-val dn tnum">-0.48%</span>
-                  </div>
-                  <div class="small muted tnum">现价 104.97 · 成交额 45.0M</div>
+                  <div class="small muted tnum">现价 215.22 · 成交额 61.0M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -744,24 +773,34 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="ADBE">ADBE</button>
                       <span class="fw-600 truncate">Adobe</span>
                     </div>
+                    <span class="ech-val dn tnum">-0.48%</span>
+                  </div>
+                  <div class="small muted tnum">现价 200.82 · 成交额 289.0M</div>
+                </div>
+                <div class="ech-stock">
+                  <div class="ech-s-top">
+                    <div class="flat-left">
+                      <button type="button" class="code-btn" data-copy="GDDY">GDDY</button>
+                      <span class="fw-600 truncate">GoDaddy</span>
+                    </div>
                     <span class="ech-val dn tnum">-0.50%</span>
                   </div>
-                  <div class="small muted tnum">现价 200.78 · 成交额 287.0M</div>
+                  <div class="small muted tnum">现价 104.95 · 成交额 45.2M</div>
                 </div></div>
           </div>
         </section>
-        <section class="panel theme-card" data-tsearch="anthropic概念 ai软件与安全 igv snow goog mu nvda now crm zm">
+        <section class="panel theme-card" data-tsearch="anthropic概念 ai软件与安全 igv snow zm mu nvda crm goog tsm">
           <div class="panel-head">
             <div class="panel-title">
               <span class="theme-name">Anthropic概念</span>
               <span class="chip chip-ok">主线强板块</span>
               <span class="chip chip-muted">AI软件与安全</span>
-              <span class="tag-accent tnum">1x ETF IGV 103.64 (-1.85%) · 20日突破 107.47</span>
+              <span class="tag-accent tnum">1x ETF IGV 103.61 (-1.88%) · 20日突破 107.47</span>
             </div>
             <div class="flat-right tnum">
-              <span class="theme-pct dn">-1.59%</span>
-              <span class="small up">RS20 +6.17%</span>
-              <span class="small muted">上涨 1/16 · 成交 353.4亿</span>
+              <span class="theme-pct dn">-1.63%</span>
+              <span class="small up">RS20 +6.19%</span>
+              <span class="small muted">上涨 1/16 · 成交 356.0亿</span>
             </div>
           </div>
           <div class="ech-cols">
@@ -772,19 +811,19 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="SNOW">SNOW</button>
                       <span class="fw-600 truncate">Snowflake</span>
                     </div>
-                    <span class="ech-val up tnum">+0.25%</span>
+                    <span class="ech-val up tnum">+0.27%</span>
                   </div>
-                  <div class="small muted tnum">现价 307.67 · 成交额 577.8M</div>
+                  <div class="small muted tnum">现价 307.73 · 成交额 581.7M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
                     <div class="flat-left">
-                      <button type="button" class="code-btn" data-copy="GOOG">GOOG</button>
-                      <span class="fw-600 truncate">谷歌-C</span>
+                      <button type="button" class="code-btn" data-copy="ZM">ZM</button>
+                      <span class="fw-600 truncate">Zoom通讯</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.14%</span>
+                    <span class="ech-val dn tnum">-1.11%</span>
                   </div>
-                  <div class="small muted tnum">现价 275.23 · 成交额 1325.7M</div>
+                  <div class="small muted tnum">现价 87.20 · 成交额 38.4M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-blue"></span>大成交中军</div>
                 <div class="ech-stock">
@@ -793,9 +832,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="MU">MU</button>
                       <span class="fw-600 truncate">美光科技</span>
                     </div>
-                    <span class="ech-val dn tnum">-2.67%</span>
+                    <span class="ech-val dn tnum">-2.73%</span>
                   </div>
-                  <div class="small muted tnum">现价 679.59 · 成交额 9491.7M</div>
+                  <div class="small muted tnum">现价 679.16 · 成交额 9537.7M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -803,40 +842,40 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="NVDA">NVDA</button>
                       <span class="fw-600 truncate">英伟达</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.79%</span>
+                    <span class="ech-val dn tnum">-1.83%</span>
                   </div>
-                  <div class="small muted tnum">现价 134.22 · 成交额 8947.0M</div>
+                  <div class="small muted tnum">现价 134.17 · 成交额 9008.1M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-dn"></span>同板块后排</div>
-                <div class="ech-stock">
-                  <div class="ech-s-top">
-                    <div class="flat-left">
-                      <button type="button" class="code-btn" data-copy="NOW">NOW</button>
-                      <span class="fw-600 truncate">ServiceNow</span>
-                    </div>
-                    <span class="ech-val dn tnum">-1.15%</span>
-                  </div>
-                  <div class="small muted tnum">现价 80.09 · 成交额 565.2M</div>
-                </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
                     <div class="flat-left">
                       <button type="button" class="code-btn" data-copy="CRM">CRM</button>
                       <span class="fw-600 truncate">赛富时</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.15%</span>
+                    <span class="ech-val dn tnum">-1.13%</span>
                   </div>
-                  <div class="small muted tnum">现价 151.19 · 成交额 338.6M</div>
+                  <div class="small muted tnum">现价 151.22 · 成交额 342.5M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
                     <div class="flat-left">
-                      <button type="button" class="code-btn" data-copy="ZM">ZM</button>
-                      <span class="fw-600 truncate">Zoom通讯</span>
+                      <button type="button" class="code-btn" data-copy="GOOG">GOOG</button>
+                      <span class="fw-600 truncate">谷歌-C</span>
                     </div>
-                    <span class="ech-val dn tnum">-1.16%</span>
+                    <span class="ech-val dn tnum">-1.19%</span>
                   </div>
-                  <div class="small muted tnum">现价 87.16 · 成交额 38.0M</div>
+                  <div class="small muted tnum">现价 275.08 · 成交额 1335.0M</div>
+                </div>
+                <div class="ech-stock">
+                  <div class="ech-s-top">
+                    <div class="flat-left">
+                      <button type="button" class="code-btn" data-copy="TSM">TSM</button>
+                      <span class="fw-600 truncate">台积电</span>
+                    </div>
+                    <span class="ech-val dn tnum">-1.21%</span>
+                  </div>
+                  <div class="small muted tnum">现价 337.24 · 成交额 1324.7M</div>
                 </div></div>
           </div>
         </section>
@@ -846,12 +885,12 @@ th.num, td.num { text-align: right; }
               <span class="theme-name">AI应用软件股</span>
               <span class="chip chip-ok">主线强板块</span>
               <span class="chip chip-muted">AI软件与安全</span>
-              <span class="tag-accent tnum">1x ETF IGV 103.64 (-1.85%) · 20日突破 107.47</span>
+              <span class="tag-accent tnum">1x ETF IGV 103.61 (-1.88%) · 20日突破 107.47</span>
             </div>
             <div class="flat-right tnum">
-              <span class="theme-pct dn">-1.81%</span>
-              <span class="small up">RS20 +6.17%</span>
-              <span class="small muted">上涨 3/38 · 成交 82.4亿</span>
+              <span class="theme-pct dn">-1.85%</span>
+              <span class="small up">RS20 +6.19%</span>
+              <span class="small muted">上涨 2/38 · 成交 83.0亿</span>
             </div>
           </div>
           <div class="ech-cols">
@@ -862,9 +901,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="SNOW">SNOW</button>
                       <span class="fw-600 truncate">Snowflake</span>
                     </div>
-                    <span class="ech-val up tnum">+0.25%</span>
+                    <span class="ech-val up tnum">+0.27%</span>
                   </div>
-                  <div class="small muted tnum">现价 307.67 · 成交额 577.8M</div>
+                  <div class="small muted tnum">现价 307.73 · 成交额 581.7M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -872,9 +911,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="TTD">TTD</button>
                       <span class="fw-600 truncate">The Trade Desk</span>
                     </div>
-                    <span class="ech-val up tnum">+0.14%</span>
+                    <span class="ech-val up tnum">+0.04%</span>
                   </div>
-                  <div class="small muted tnum">现价 14.25 · 成交额 77.4M</div>
+                  <div class="small muted tnum">现价 14.23 · 成交额 77.8M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-blue"></span>大成交中军</div>
                 <div class="ech-stock">
@@ -883,9 +922,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="PLTR">PLTR</button>
                       <span class="fw-600 truncate">Palantir</span>
                     </div>
-                    <span class="ech-val dn tnum">-2.54%</span>
+                    <span class="ech-val dn tnum">-2.63%</span>
                   </div>
-                  <div class="small muted tnum">现价 207.51 · 成交额 1612.2M</div>
+                  <div class="small muted tnum">现价 207.33 · 成交额 1620.2M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -893,9 +932,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="RBRK">RBRK</button>
                       <span class="fw-600 truncate">Rubrik</span>
                     </div>
-                    <span class="ech-val up tnum">+0.09%</span>
+                    <span class="ech-val dn tnum">-0.01%</span>
                   </div>
-                  <div class="small muted tnum">现价 164.78 · 成交额 776.2M</div>
+                  <div class="small muted tnum">现价 164.61 · 成交额 778.4M</div>
                 </div></div>
             <div class="ech-col"><div class="ech-col-head"><span class="role-dot dot-dn"></span>同板块后排</div>
                 <div class="ech-stock">
@@ -914,9 +953,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="DUOL">DUOL</button>
                       <span class="fw-600 truncate">多邻国</span>
                     </div>
-                    <span class="ech-val dn tnum">-0.18%</span>
+                    <span class="ech-val dn tnum">-0.36%</span>
                   </div>
-                  <div class="small muted tnum">现价 170.77 · 成交额 23.5M</div>
+                  <div class="small muted tnum">现价 170.45 · 成交额 23.8M</div>
                 </div>
                 <div class="ech-stock">
                   <div class="ech-s-top">
@@ -924,9 +963,9 @@ th.num, td.num { text-align: right; }
                       <button type="button" class="code-btn" data-copy="ADBE">ADBE</button>
                       <span class="fw-600 truncate">Adobe</span>
                     </div>
-                    <span class="ech-val dn tnum">-0.50%</span>
+                    <span class="ech-val dn tnum">-0.48%</span>
                   </div>
-                  <div class="small muted tnum">现价 200.78 · 成交额 287.0M</div>
+                  <div class="small muted tnum">现价 200.82 · 成交额 289.0M</div>
                 </div></div>
           </div>
         </section></div>
@@ -950,14 +989,14 @@ th.num, td.num { text-align: right; }
           <td class="fw-600">网络安全</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
-          <td class="num tnum" data-live-px="CIBR">121.48</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="CIBR">-2.27%</span> <span class="src-pill src-close" data-live-src="CIBR">昨收</span></td>
-          <td class="num tnum up">+3.88%</td>
-          <td class="num tnum up">+19.98%</td>
-          <td class="num tnum"><span class="up fw-600">+22.31%</span> <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span></td>
+          <td class="num tnum" data-live-px="CIBR">121.38</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="CIBR">-2.35%</span> <span class="src-pill src-close" data-live-src="CIBR">昨收</span></td>
+          <td class="num tnum up">+3.79%</td>
+          <td class="num tnum up">+19.88%</td>
+          <td class="num tnum"><span class="up fw-600">+22.26%</span> <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">126.27</td>
-          <td class="num tnum muted">276.5M</td>
+          <td class="num tnum muted">277.5M</td>
         </tr>
         <tr class="etf-row" data-tier="strong" data-esearch="copx 铜矿 大宗商品 主线强板块">
           <td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td>
@@ -968,24 +1007,24 @@ th.num, td.num { text-align: right; }
           <td class="num tnum"><span class="up fw-600" data-live-chg="COPX">+7.18%</span> <span class="src-pill src-close" data-live-src="COPX">昨收</span></td>
           <td class="num tnum up">+5.87%</td>
           <td class="num tnum up">+0.79%</td>
-          <td class="num tnum"><span class="up fw-600">+3.12%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum"><span class="up fw-600">+3.17%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">63.97</td>
-          <td class="num tnum muted">264.3M</td>
+          <td class="num tnum muted">266.1M</td>
         </tr>
         <tr class="etf-row" data-tier="strong" data-esearch="skyy 云基建 细分主线 主线强板块">
           <td><button type="button" class="code-btn" data-copy="SKYY">SKYY</button></td>
           <td class="fw-600">云基建</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
-          <td class="num tnum" data-live-px="SKYY">160.54</td>
+          <td class="num tnum" data-live-px="SKYY">160.55</td>
           <td class="num tnum"><span class="dn fw-600" data-live-chg="SKYY">-2.20%</span> <span class="src-pill src-close" data-live-src="SKYY">昨收</span></td>
-          <td class="num tnum dn">-0.24%</td>
-          <td class="num tnum up">+6.80%</td>
-          <td class="num tnum"><span class="up fw-600">+9.13%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
+          <td class="num tnum dn">-0.23%</td>
+          <td class="num tnum up">+6.81%</td>
+          <td class="num tnum"><span class="up fw-600">+9.19%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">166.49</td>
-          <td class="num tnum muted">7.1M</td>
+          <td class="num tnum muted">7.3M</td>
         </tr>
         <tr class="etf-row" data-tier="strong" data-esearch="wcld 云计算 细分主线 主线强板块">
           <td><button type="button" class="code-btn" data-copy="WCLD">WCLD</button></td>
@@ -996,66 +1035,66 @@ th.num, td.num { text-align: right; }
           <td class="num tnum"><span class="dn fw-600" data-live-chg="WCLD">-2.12%</span> <span class="src-pill src-close" data-live-src="WCLD">昨收</span></td>
           <td class="num tnum up">+1.66%</td>
           <td class="num tnum up">+3.83%</td>
-          <td class="num tnum"><span class="up fw-600">+6.16%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
+          <td class="num tnum"><span class="up fw-600">+6.21%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">44.89</td>
-          <td class="num tnum muted">5.5M</td>
+          <td class="num tnum muted">5.6M</td>
         </tr>
         <tr class="etf-row" data-tier="strong" data-esearch="igv 软件/saas 细分主线 主线强板块">
           <td><button type="button" class="code-btn" data-copy="IGV">IGV</button></td>
           <td class="fw-600">软件/SaaS</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
-          <td class="num tnum" data-live-px="IGV">103.64</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="IGV">-1.85%</span> <span class="src-pill src-close" data-live-src="IGV">昨收</span></td>
-          <td class="num tnum up">+0.15%</td>
-          <td class="num tnum up">+3.84%</td>
-          <td class="num tnum"><span class="up fw-600">+6.17%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
+          <td class="num tnum" data-live-px="IGV">103.61</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="IGV">-1.88%</span> <span class="src-pill src-close" data-live-src="IGV">昨收</span></td>
+          <td class="num tnum up">+0.12%</td>
+          <td class="num tnum up">+3.81%</td>
+          <td class="num tnum"><span class="up fw-600">+6.19%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">107.47</td>
-          <td class="num tnum muted">206.9M</td>
+          <td class="num tnum muted">207.7M</td>
         </tr>
         <tr class="etf-row" data-tier="strong" data-esearch="xle 传统能源 一级行业 主线强板块">
           <td><button type="button" class="code-btn" data-copy="XLE">XLE</button></td>
           <td class="fw-600">传统能源</td>
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
-          <td class="num tnum" data-live-px="XLE">62.54</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLE">-0.21%</span> <span class="src-pill src-close" data-live-src="XLE">昨收</span></td>
-          <td class="num tnum up">+1.77%</td>
-          <td class="num tnum dn">-0.21%</td>
-          <td class="num tnum"><span class="up fw-600">+2.12%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="XLE">62.55</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLE">-0.19%</span> <span class="src-pill src-close" data-live-src="XLE">昨收</span></td>
+          <td class="num tnum up">+1.79%</td>
+          <td class="num tnum dn">-0.19%</td>
+          <td class="num tnum"><span class="up fw-600">+2.19%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">63.81</td>
-          <td class="num tnum muted">668.9M</td>
+          <td class="num tnum muted">670.1M</td>
         </tr>
         <tr class="etf-row" data-tier="strong" data-esearch="xlc 通信与互联网 一级行业 主线强板块">
           <td><button type="button" class="code-btn" data-copy="XLC">XLC</button></td>
           <td class="fw-600">通信与互联网</td>
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
-          <td class="num tnum" data-live-px="XLC">113.02</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLC">-1.29%</span> <span class="src-pill src-close" data-live-src="XLC">昨收</span></td>
-          <td class="num tnum dn">-2.76%</td>
-          <td class="num tnum up">+2.25%</td>
-          <td class="num tnum"><span class="up fw-600">+4.58%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="XLC">112.99</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLC">-1.32%</span> <span class="src-pill src-close" data-live-src="XLC">昨收</span></td>
+          <td class="num tnum dn">-2.79%</td>
+          <td class="num tnum up">+2.22%</td>
+          <td class="num tnum"><span class="up fw-600">+4.60%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">118.09</td>
-          <td class="num tnum muted">227.5M</td>
+          <td class="num tnum muted">228.8M</td>
         </tr>
         <tr class="etf-row" data-tier="watch" data-esearch="uso 原油现货 大宗商品 轮动观察">
           <td><button type="button" class="code-btn" data-copy="USO">USO</button></td>
           <td class="fw-600">原油现货</td>
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
-          <td class="num tnum" data-live-px="USO">136.88</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="USO">+5.04%</span> <span class="src-pill src-close" data-live-src="USO">昨收</span></td>
-          <td class="num tnum dn">-4.00%</td>
-          <td class="num tnum dn">-4.65%</td>
-          <td class="num tnum"><span class="dn fw-600">-2.32%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="USO">136.83</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="USO">+5.00%</span> <span class="src-pill src-close" data-live-src="USO">昨收</span></td>
+          <td class="num tnum dn">-4.04%</td>
+          <td class="num tnum dn">-4.68%</td>
+          <td class="num tnum"><span class="dn fw-600">-2.30%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">146.56</td>
-          <td class="num tnum muted">316.1M</td>
+          <td class="num tnum muted">316.6M</td>
         </tr>
         <tr class="etf-row" data-tier="strong" data-esearch="ewg 德国市场 跨境映射 主线强板块">
           <td><button type="button" class="code-btn" data-copy="EWG">EWG</button></td>
@@ -1066,108 +1105,108 @@ th.num, td.num { text-align: right; }
           <td class="num tnum"><span class="dn fw-600" data-live-chg="EWG">-1.19%</span> <span class="src-pill src-close" data-live-src="EWG">昨收</span></td>
           <td class="num tnum dn">-0.24%</td>
           <td class="num tnum dn">-0.53%</td>
-          <td class="num tnum"><span class="up fw-600">+1.80%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum"><span class="up fw-600">+1.85%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">41.28</td>
-          <td class="num tnum muted">20.5M</td>
+          <td class="num tnum muted">21.2M</td>
         </tr>
         <tr class="etf-row" data-tier="watch" data-esearch="xme 金属矿业 细分主线 轮动观察">
           <td><button type="button" class="code-btn" data-copy="XME">XME</button></td>
           <td class="fw-600">金属矿业</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
-          <td class="num tnum" data-live-px="XME">87.78</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="XME">+0.38%</span> <span class="src-pill src-close" data-live-src="XME">昨收</span></td>
-          <td class="num tnum dn">-0.15%</td>
-          <td class="num tnum dn">-3.14%</td>
-          <td class="num tnum"><span class="dn fw-600">-0.81%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="XME">87.82</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="XME">+0.42%</span> <span class="src-pill src-close" data-live-src="XME">昨收</span></td>
+          <td class="num tnum dn">-0.10%</td>
+          <td class="num tnum dn">-3.09%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.71%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">91.94</td>
-          <td class="num tnum muted">51.5M</td>
+          <td class="num tnum muted">51.6M</td>
         </tr>
         <tr class="etf-row" data-tier="watch" data-esearch="xop 油气开采 细分主线 轮动观察">
           <td><button type="button" class="code-btn" data-copy="XOP">XOP</button></td>
           <td class="fw-600">油气开采</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
-          <td class="num tnum" data-live-px="XOP">165.33</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="XOP">+0.29%</span> <span class="src-pill src-close" data-live-src="XOP">昨收</span></td>
-          <td class="num tnum up">+0.89%</td>
-          <td class="num tnum dn">-5.07%</td>
-          <td class="num tnum"><span class="dn fw-600">-2.74%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="XOP">165.45</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="XOP">+0.36%</span> <span class="src-pill src-close" data-live-src="XOP">昨收</span></td>
+          <td class="num tnum up">+0.96%</td>
+          <td class="num tnum dn">-5.00%</td>
+          <td class="num tnum"><span class="dn fw-600">-2.62%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">177.55</td>
-          <td class="num tnum muted">109.4M</td>
+          <td class="num tnum muted">109.6M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="slv 白银现货 大宗商品 弱势回避">
           <td><button type="button" class="code-btn" data-copy="SLV">SLV</button></td>
           <td class="fw-600">白银现货</td>
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="SLV">38.10</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="SLV">+4.63%</span> <span class="src-pill src-close" data-live-src="SLV">昨收</span></td>
-          <td class="num tnum up">+1.83%</td>
-          <td class="num tnum dn">-2.34%</td>
-          <td class="num tnum"><span class="dn fw-600">-0.01%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="SLV">38.07</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="SLV">+4.54%</span> <span class="src-pill src-close" data-live-src="SLV">昨收</span></td>
+          <td class="num tnum up">+1.75%</td>
+          <td class="num tnum dn">-2.43%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.05%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">42.55</td>
-          <td class="num tnum muted">667.6M</td>
+          <td class="num tnum muted">668.8M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="gld 黄金现货 大宗商品 弱势回避">
           <td><button type="button" class="code-btn" data-copy="GLD">GLD</button></td>
           <td class="fw-600">黄金现货</td>
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="GLD">327.15</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="GLD">+1.53%</span> <span class="src-pill src-close" data-live-src="GLD">昨收</span></td>
-          <td class="num tnum dn">-0.77%</td>
-          <td class="num tnum dn">-1.05%</td>
-          <td class="num tnum"><span class="up fw-600">+1.28%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="GLD">327.09</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="GLD">+1.51%</span> <span class="src-pill src-close" data-live-src="GLD">昨收</span></td>
+          <td class="num tnum dn">-0.79%</td>
+          <td class="num tnum dn">-1.07%</td>
+          <td class="num tnum"><span class="up fw-600">+1.31%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">352.91</td>
-          <td class="num tnum muted">1178.8M</td>
+          <td class="num tnum muted">1181.8M</td>
         </tr>
         <tr class="etf-row" data-tier="watch" data-esearch="ibit 比特币现货 大宗商品 轮动观察">
           <td><button type="button" class="code-btn" data-copy="IBIT">IBIT</button></td>
           <td class="fw-600">比特币现货</td>
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
-          <td class="num tnum" data-live-px="IBIT">27.80</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="IBIT">+1.81%</span> <span class="src-pill src-close" data-live-src="IBIT">昨收</span></td>
-          <td class="num tnum up">+4.53%</td>
-          <td class="num tnum dn">-18.70%</td>
-          <td class="num tnum"><span class="dn fw-600">-16.37%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum" data-live-px="IBIT">27.75</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="IBIT">+1.65%</span> <span class="src-pill src-close" data-live-src="IBIT">昨收</span></td>
+          <td class="num tnum up">+4.36%</td>
+          <td class="num tnum dn">-18.84%</td>
+          <td class="num tnum"><span class="dn fw-600">-16.46%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum">34.02</td>
-          <td class="num tnum muted">1153.4M</td>
+          <td class="num tnum muted">1158.1M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="xlre 房地产 一级行业 弱势回避">
           <td><button type="button" class="code-btn" data-copy="XLRE">XLRE</button></td>
           <td class="fw-600">房地产</td>
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLRE">43.73</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLRE">-1.26%</span> <span class="src-pill src-close" data-live-src="XLRE">昨收</span></td>
-          <td class="num tnum dn">-1.15%</td>
-          <td class="num tnum up">+1.37%</td>
-          <td class="num tnum"><span class="up fw-600">+3.70%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="XLRE">43.72</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLRE">-1.29%</span> <span class="src-pill src-close" data-live-src="XLRE">昨收</span></td>
+          <td class="num tnum dn">-1.18%</td>
+          <td class="num tnum up">+1.34%</td>
+          <td class="num tnum"><span class="up fw-600">+3.72%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">45.29</td>
-          <td class="num tnum muted">97.6M</td>
+          <td class="num tnum muted">98.8M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="sil 白银矿 大宗商品 弱势回避">
           <td><button type="button" class="code-btn" data-copy="SIL">SIL</button></td>
           <td class="fw-600">白银矿</td>
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="SIL">68.15</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="SIL">+2.36%</span> <span class="src-pill src-close" data-live-src="SIL">昨收</span></td>
-          <td class="num tnum dn">-1.14%</td>
-          <td class="num tnum dn">-2.72%</td>
-          <td class="num tnum"><span class="dn fw-600">-0.39%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="SIL">68.09</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="SIL">+2.27%</span> <span class="src-pill src-close" data-live-src="SIL">昨收</span></td>
+          <td class="num tnum dn">-1.23%</td>
+          <td class="num tnum dn">-2.80%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.42%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">75.94</td>
-          <td class="num tnum muted">67.4M</td>
+          <td class="num tnum muted">68.4M</td>
         </tr>
         <tr class="etf-row" data-tier="watch" data-esearch="kweb 中概互联 跨境映射 轮动观察">
           <td><button type="button" class="code-btn" data-copy="KWEB">KWEB</button></td>
@@ -1178,245 +1217,245 @@ th.num, td.num { text-align: right; }
           <td class="num tnum"><span class="up fw-600" data-live-chg="KWEB">+0.30%</span> <span class="src-pill src-close" data-live-src="KWEB">昨收</span></td>
           <td class="num tnum dn">-2.63%</td>
           <td class="num tnum dn">-0.34%</td>
-          <td class="num tnum"><span class="up fw-600">+1.99%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum"><span class="up fw-600">+2.04%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">22.67</td>
-          <td class="num tnum muted">152.5M</td>
+          <td class="num tnum muted">153.1M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="xlv 医疗健康 一级行业 弱势回避">
           <td><button type="button" class="code-btn" data-copy="XLV">XLV</button></td>
           <td class="fw-600">医疗健康</td>
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLV">179.13</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLV">-0.87%</span> <span class="src-pill src-close" data-live-src="XLV">昨收</span></td>
-          <td class="num tnum up">+0.33%</td>
-          <td class="num tnum dn">-0.52%</td>
-          <td class="num tnum"><span class="up fw-600">+1.81%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="XLV">179.00</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLV">-0.94%</span> <span class="src-pill src-close" data-live-src="XLV">昨收</span></td>
+          <td class="num tnum up">+0.26%</td>
+          <td class="num tnum dn">-0.59%</td>
+          <td class="num tnum"><span class="up fw-600">+1.79%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">185.79</td>
-          <td class="num tnum muted">507.5M</td>
+          <td class="num tnum muted">510.0M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="gdx 金矿股 大宗商品 弱势回避">
           <td><button type="button" class="code-btn" data-copy="GDX">GDX</button></td>
           <td class="fw-600">金矿股</td>
           <td><span class="chip chip-muted">大宗商品</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="GDX">75.11</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="GDX">+1.38%</span> <span class="src-pill src-close" data-live-src="GDX">昨收</span></td>
-          <td class="num tnum dn">-1.24%</td>
-          <td class="num tnum dn">-2.87%</td>
+          <td class="num tnum" data-live-px="GDX">75.06</td>
+          <td class="num tnum"><span class="up fw-600" data-live-chg="GDX">+1.32%</span> <span class="src-pill src-close" data-live-src="GDX">昨收</span></td>
+          <td class="num tnum dn">-1.30%</td>
+          <td class="num tnum dn">-2.92%</td>
           <td class="num tnum"><span class="dn fw-600">-0.54%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">83.47</td>
-          <td class="num tnum muted">592.4M</td>
+          <td class="num tnum muted">594.1M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="vgk 欧洲市场 跨境映射 弱势回避">
           <td><button type="button" class="code-btn" data-copy="VGK">VGK</button></td>
           <td class="fw-600">欧洲市场</td>
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="VGK">83.56</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="VGK">-0.84%</span> <span class="src-pill src-close" data-live-src="VGK">昨收</span></td>
-          <td class="num tnum dn">-0.55%</td>
-          <td class="num tnum dn">-1.32%</td>
-          <td class="num tnum"><span class="up fw-600">+1.01%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="VGK">83.53</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="VGK">-0.87%</span> <span class="src-pill src-close" data-live-src="VGK">昨收</span></td>
+          <td class="num tnum dn">-0.59%</td>
+          <td class="num tnum dn">-1.35%</td>
+          <td class="num tnum"><span class="up fw-600">+1.03%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">86.14</td>
-          <td class="num tnum muted">65.7M</td>
+          <td class="num tnum muted">66.1M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="ita 国防军工 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="ITA">ITA</button></td>
           <td class="fw-600">国防军工</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="ITA">72.86</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="ITA">-2.63%</span> <span class="src-pill src-close" data-live-src="ITA">昨收</span></td>
-          <td class="num tnum dn">-1.98%</td>
-          <td class="num tnum up">+1.15%</td>
-          <td class="num tnum"><span class="up fw-600">+3.48%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="ITA">72.87</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="ITA">-2.62%</span> <span class="src-pill src-close" data-live-src="ITA">昨收</span></td>
+          <td class="num tnum dn">-1.96%</td>
+          <td class="num tnum up">+1.17%</td>
+          <td class="num tnum"><span class="up fw-600">+3.55%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">76.12</td>
-          <td class="num tnum muted">43.5M</td>
+          <td class="num tnum muted">43.9M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="nlr 核电能源 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="NLR">NLR</button></td>
           <td class="fw-600">核电能源</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="NLR">82.31</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="NLR">-0.21%</span> <span class="src-pill src-close" data-live-src="NLR">昨收</span></td>
-          <td class="num tnum dn">-0.78%</td>
-          <td class="num tnum dn">-2.27%</td>
-          <td class="num tnum"><span class="up fw-600">+0.06%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="NLR">82.19</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="NLR">-0.35%</span> <span class="src-pill src-close" data-live-src="NLR">昨收</span></td>
+          <td class="num tnum dn">-0.92%</td>
+          <td class="num tnum dn">-2.41%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.03%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">86.98</td>
-          <td class="num tnum muted">18.6M</td>
+          <td class="num tnum muted">18.8M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="xlp 必需消费 一级行业 弱势回避">
           <td><button type="button" class="code-btn" data-copy="XLP">XLP</button></td>
           <td class="fw-600">必需消费</td>
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLP">87.53</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLP">-0.65%</span> <span class="src-pill src-close" data-live-src="XLP">昨收</span></td>
-          <td class="num tnum dn">-0.49%</td>
-          <td class="num tnum dn">-2.33%</td>
-          <td class="num tnum"><span class="neu fw-600">0.00%</span> <span class="src-pill temp-cool" title="20日相对SPY基本持平">持平</span></td>
+          <td class="num tnum" data-live-px="XLP">87.50</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLP">-0.69%</span> <span class="src-pill src-close" data-live-src="XLP">昨收</span></td>
+          <td class="num tnum dn">-0.53%</td>
+          <td class="num tnum dn">-2.37%</td>
+          <td class="num tnum"><span class="up fw-600">+0.01%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">92.81</td>
-          <td class="num tnum muted">250.4M</td>
+          <td class="num tnum muted">253.3M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="ewj 日本市场 跨境映射 弱势回避">
           <td><button type="button" class="code-btn" data-copy="EWJ">EWJ</button></td>
           <td class="fw-600">日本市场</td>
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="EWJ">88.86</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="EWJ">-1.02%</span> <span class="src-pill src-close" data-live-src="EWJ">昨收</span></td>
-          <td class="num tnum dn">-0.67%</td>
-          <td class="num tnum dn">-1.84%</td>
-          <td class="num tnum"><span class="up fw-600">+0.49%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="EWJ">88.83</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="EWJ">-1.06%</span> <span class="src-pill src-close" data-live-src="EWJ">昨收</span></td>
+          <td class="num tnum dn">-0.71%</td>
+          <td class="num tnum dn">-1.88%</td>
+          <td class="num tnum"><span class="up fw-600">+0.50%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">91.54</td>
-          <td class="num tnum muted">144.7M</td>
+          <td class="num tnum muted">145.6M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="ura 铀矿与核能 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="URA">URA</button></td>
           <td class="fw-600">铀矿与核能</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="URA">29.54</td>
-          <td class="num tnum"><span class="up fw-600" data-live-chg="URA">+0.03%</span> <span class="src-pill src-close" data-live-src="URA">昨收</span></td>
-          <td class="num tnum dn">-1.29%</td>
-          <td class="num tnum dn">-2.78%</td>
+          <td class="num tnum" data-live-px="URA">29.52</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="URA">-0.02%</span> <span class="src-pill src-close" data-live-src="URA">昨收</span></td>
+          <td class="num tnum dn">-1.34%</td>
+          <td class="num tnum dn">-2.83%</td>
           <td class="num tnum"><span class="dn fw-600">-0.45%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">31.52</td>
-          <td class="num tnum muted">40.9M</td>
+          <td class="num tnum muted">45.9M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="botz ai机器人 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="BOTZ">BOTZ</button></td>
           <td class="fw-600">AI机器人</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="BOTZ">30.63</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="BOTZ">-0.84%</span> <span class="src-pill src-close" data-live-src="BOTZ">昨收</span></td>
-          <td class="num tnum dn">-2.17%</td>
-          <td class="num tnum dn">-2.02%</td>
-          <td class="num tnum"><span class="up fw-600">+0.31%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="BOTZ">30.62</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="BOTZ">-0.87%</span> <span class="src-pill src-close" data-live-src="BOTZ">昨收</span></td>
+          <td class="num tnum dn">-2.20%</td>
+          <td class="num tnum dn">-2.05%</td>
+          <td class="num tnum"><span class="up fw-600">+0.33%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">31.98</td>
           <td class="num tnum muted">22.4M</td>
-        </tr>
-        <tr class="etf-row" data-tier="weak" data-esearch="xlu 公用事业 一级行业 弱势回避">
-          <td><button type="button" class="code-btn" data-copy="XLU">XLU</button></td>
-          <td class="fw-600">公用事业</td>
-          <td><span class="chip chip-muted">一级行业</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLU">42.53</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLU">-1.08%</span> <span class="src-pill src-close" data-live-src="XLU">昨收</span></td>
-          <td class="num tnum dn">-1.29%</td>
-          <td class="num tnum dn">-2.29%</td>
-          <td class="num tnum"><span class="up fw-600">+0.04%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum">44.54</td>
-          <td class="num tnum muted">205.7M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="arkx 太空探索 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="ARKX">ARKX</button></td>
           <td class="fw-600">太空探索</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="ARKX">28.08</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="ARKX">-1.89%</span> <span class="src-pill src-close" data-live-src="ARKX">昨收</span></td>
-          <td class="num tnum dn">-3.47%</td>
-          <td class="num tnum dn">-0.60%</td>
-          <td class="num tnum"><span class="up fw-600">+1.73%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="ARKX">28.10</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="ARKX">-1.82%</span> <span class="src-pill src-close" data-live-src="ARKX">昨收</span></td>
+          <td class="num tnum dn">-3.40%</td>
+          <td class="num tnum dn">-0.53%</td>
+          <td class="num tnum"><span class="up fw-600">+1.85%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">30.10</td>
           <td class="num tnum muted">4.3M</td>
+        </tr>
+        <tr class="etf-row" data-tier="weak" data-esearch="xlu 公用事业 一级行业 弱势回避">
+          <td><button type="button" class="code-btn" data-copy="XLU">XLU</button></td>
+          <td class="fw-600">公用事业</td>
+          <td><span class="chip chip-muted">一级行业</span></td>
+          <td><span class="chip chip-warn">弱势回避</span></td>
+          <td class="num tnum" data-live-px="XLU">42.52</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLU">-1.11%</span> <span class="src-pill src-close" data-live-src="XLU">昨收</span></td>
+          <td class="num tnum dn">-1.32%</td>
+          <td class="num tnum dn">-2.32%</td>
+          <td class="num tnum"><span class="up fw-600">+0.06%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td><span class="chip chip-warn">跌破</span></td>
+          <td class="num tnum">44.54</td>
+          <td class="num tnum muted">206.6M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="xlk 科技硬件/光通信 一级行业 弱势回避">
           <td><button type="button" class="code-btn" data-copy="XLK">XLK</button></td>
           <td class="fw-600">科技硬件/光通信</td>
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLK">161.96</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLK">-1.99%</span> <span class="src-pill src-close" data-live-src="XLK">昨收</span></td>
-          <td class="num tnum dn">-1.69%</td>
-          <td class="num tnum dn">-2.01%</td>
-          <td class="num tnum"><span class="up fw-600">+0.32%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="XLK">161.92</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLK">-2.02%</span> <span class="src-pill src-close" data-live-src="XLK">昨收</span></td>
+          <td class="num tnum dn">-1.71%</td>
+          <td class="num tnum dn">-2.04%</td>
+          <td class="num tnum"><span class="up fw-600">+0.34%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">169.67</td>
-          <td class="num tnum muted">464.8M</td>
+          <td class="num tnum muted">468.3M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="xlf 金融/券商 一级行业 弱势回避">
           <td><button type="button" class="code-btn" data-copy="XLF">XLF</button></td>
           <td class="fw-600">金融/券商</td>
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLF">54.77</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLF">-1.19%</span> <span class="src-pill src-close" data-live-src="XLF">昨收</span></td>
-          <td class="num tnum dn">-0.87%</td>
-          <td class="num tnum dn">-3.27%</td>
+          <td class="num tnum" data-live-px="XLF">54.74</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLF">-1.24%</span> <span class="src-pill src-close" data-live-src="XLF">昨收</span></td>
+          <td class="num tnum dn">-0.92%</td>
+          <td class="num tnum dn">-3.32%</td>
           <td class="num tnum"><span class="dn fw-600">-0.94%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">57.34</td>
-          <td class="num tnum muted">442.4M</td>
-        </tr>
-        <tr class="etf-row" data-tier="weak" data-esearch="xli 工业/电力设备 一级行业 弱势回避">
-          <td><button type="button" class="code-btn" data-copy="XLI">XLI</button></td>
-          <td class="fw-600">工业/电力设备</td>
-          <td><span class="chip chip-muted">一级行业</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLI">164.61</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLI">-1.95%</span> <span class="src-pill src-close" data-live-src="XLI">昨收</span></td>
-          <td class="num tnum dn">-1.10%</td>
-          <td class="num tnum dn">-2.86%</td>
-          <td class="num tnum"><span class="dn fw-600">-0.53%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum">172.47</td>
-          <td class="num tnum muted">436.8M</td>
-        </tr>
-        <tr class="etf-row" data-tier="weak" data-esearch="xlb 基础材料 一级行业 弱势回避">
-          <td><button type="button" class="code-btn" data-copy="XLB">XLB</button></td>
-          <td class="fw-600">基础材料</td>
-          <td><span class="chip chip-muted">一级行业</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLB">48.82</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLB">-0.63%</span> <span class="src-pill src-close" data-live-src="XLB">昨收</span></td>
-          <td class="num tnum dn">-0.14%</td>
-          <td class="num tnum dn">-4.79%</td>
-          <td class="num tnum"><span class="dn fw-600">-2.46%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum">52.53</td>
-          <td class="num tnum muted">245.3M</td>
+          <td class="num tnum muted">447.5M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="ufo 商业航天 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="UFO">UFO</button></td>
           <td class="fw-600">商业航天</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="UFO">39.61</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="UFO">-1.91%</span> <span class="src-pill src-close" data-live-src="UFO">昨收</span></td>
-          <td class="num tnum dn">-4.39%</td>
-          <td class="num tnum dn">-1.49%</td>
-          <td class="num tnum"><span class="up fw-600">+0.84%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum" data-live-px="UFO">39.64</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="UFO">-1.83%</span> <span class="src-pill src-close" data-live-src="UFO">昨收</span></td>
+          <td class="num tnum dn">-4.32%</td>
+          <td class="num tnum dn">-1.42%</td>
+          <td class="num tnum"><span class="up fw-600">+0.96%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">42.62</td>
-          <td class="num tnum muted">6.3M</td>
+          <td class="num tnum muted">6.4M</td>
+        </tr>
+        <tr class="etf-row" data-tier="weak" data-esearch="xli 工业/电力设备 一级行业 弱势回避">
+          <td><button type="button" class="code-btn" data-copy="XLI">XLI</button></td>
+          <td class="fw-600">工业/电力设备</td>
+          <td><span class="chip chip-muted">一级行业</span></td>
+          <td><span class="chip chip-warn">弱势回避</span></td>
+          <td class="num tnum" data-live-px="XLI">164.54</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLI">-1.99%</span> <span class="src-pill src-close" data-live-src="XLI">昨收</span></td>
+          <td class="num tnum dn">-1.14%</td>
+          <td class="num tnum dn">-2.90%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.52%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td><span class="chip chip-warn">跌破</span></td>
+          <td class="num tnum">172.47</td>
+          <td class="num tnum muted">439.3M</td>
+        </tr>
+        <tr class="etf-row" data-tier="weak" data-esearch="xlb 基础材料 一级行业 弱势回避">
+          <td><button type="button" class="code-btn" data-copy="XLB">XLB</button></td>
+          <td class="fw-600">基础材料</td>
+          <td><span class="chip chip-muted">一级行业</span></td>
+          <td><span class="chip chip-warn">弱势回避</span></td>
+          <td class="num tnum" data-live-px="XLB">48.80</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLB">-0.67%</span> <span class="src-pill src-close" data-live-src="XLB">昨收</span></td>
+          <td class="num tnum dn">-0.18%</td>
+          <td class="num tnum dn">-4.83%</td>
+          <td class="num tnum"><span class="dn fw-600">-2.45%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td><span class="chip chip-warn">跌破</span></td>
+          <td class="num tnum">52.53</td>
+          <td class="num tnum muted">246.2M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="tan 光伏太阳能 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="TAN">TAN</button></td>
           <td class="fw-600">光伏太阳能</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="TAN">37.40</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="TAN">-1.60%</span> <span class="src-pill src-close" data-live-src="TAN">昨收</span></td>
-          <td class="num tnum dn">-1.91%</td>
-          <td class="num tnum dn">-3.61%</td>
-          <td class="num tnum"><span class="dn fw-600">-1.28%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="TAN">37.39</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="TAN">-1.63%</span> <span class="src-pill src-close" data-live-src="TAN">昨收</span></td>
+          <td class="num tnum dn">-1.94%</td>
+          <td class="num tnum dn">-3.63%</td>
+          <td class="num tnum"><span class="dn fw-600">-1.25%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">39.79</td>
           <td class="num tnum muted">24.6M</td>
@@ -1426,112 +1465,112 @@ th.num, td.num { text-align: right; }
           <td class="fw-600">可选消费/电车</td>
           <td><span class="chip chip-muted">一级行业</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XLY">115.95</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLY">-1.47%</span> <span class="src-pill src-close" data-live-src="XLY">昨收</span></td>
-          <td class="num tnum dn">-1.80%</td>
-          <td class="num tnum dn">-4.28%</td>
-          <td class="num tnum"><span class="dn fw-600">-1.95%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="XLY">115.92</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XLY">-1.50%</span> <span class="src-pill src-close" data-live-src="XLY">昨收</span></td>
+          <td class="num tnum dn">-1.83%</td>
+          <td class="num tnum dn">-4.30%</td>
+          <td class="num tnum"><span class="dn fw-600">-1.92%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">121.54</td>
-          <td class="num tnum muted">193.2M</td>
+          <td class="num tnum muted">193.9M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="qtum 量子计算 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="QTUM">QTUM</button></td>
           <td class="fw-600">量子计算</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="QTUM">123.39</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="QTUM">-2.07%</span> <span class="src-pill src-close" data-live-src="QTUM">昨收</span></td>
-          <td class="num tnum dn">-3.70%</td>
-          <td class="num tnum dn">-3.02%</td>
-          <td class="num tnum"><span class="dn fw-600">-0.69%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="QTUM">123.40</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="QTUM">-2.06%</span> <span class="src-pill src-close" data-live-src="QTUM">昨收</span></td>
+          <td class="num tnum dn">-3.69%</td>
+          <td class="num tnum dn">-3.01%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.63%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">134.63</td>
-          <td class="num tnum muted">17.1M</td>
+          <td class="num tnum muted">17.2M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="ewy 韩国市场 跨境映射 弱势回避">
           <td><button type="button" class="code-btn" data-copy="EWY">EWY</button></td>
           <td class="fw-600">韩国市场</td>
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="EWY">122.72</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="EWY">-0.82%</span> <span class="src-pill src-close" data-live-src="EWY">昨收</span></td>
-          <td class="num tnum dn">-1.52%</td>
-          <td class="num tnum dn">-6.93%</td>
-          <td class="num tnum"><span class="dn fw-600">-4.60%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="EWY">122.64</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="EWY">-0.88%</span> <span class="src-pill src-close" data-live-src="EWY">昨收</span></td>
+          <td class="num tnum dn">-1.58%</td>
+          <td class="num tnum dn">-6.99%</td>
+          <td class="num tnum"><span class="dn fw-600">-4.61%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">137.88</td>
-          <td class="num tnum muted">447.7M</td>
+          <td class="num tnum muted">449.8M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="xbi 生物科技 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="XBI">XBI</button></td>
           <td class="fw-600">生物科技</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="XBI">150.83</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="XBI">-1.18%</span> <span class="src-pill src-close" data-live-src="XBI">昨收</span></td>
-          <td class="num tnum dn">-3.00%</td>
-          <td class="num tnum dn">-5.94%</td>
-          <td class="num tnum"><span class="dn fw-600">-3.61%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="XBI">150.77</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="XBI">-1.22%</span> <span class="src-pill src-close" data-live-src="XBI">昨收</span></td>
+          <td class="num tnum dn">-3.04%</td>
+          <td class="num tnum dn">-5.98%</td>
+          <td class="num tnum"><span class="dn fw-600">-3.60%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">166.62</td>
-          <td class="num tnum muted">428.8M</td>
+          <td class="num tnum muted">430.2M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="jets 航空 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="JETS">JETS</button></td>
           <td class="fw-600">航空</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="JETS">26.96</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="JETS">-4.04%</span> <span class="src-pill src-close" data-live-src="JETS">昨收</span></td>
-          <td class="num tnum dn">-2.40%</td>
-          <td class="num tnum dn">-5.37%</td>
-          <td class="num tnum"><span class="dn fw-600">-3.04%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum" data-live-px="JETS">26.95</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="JETS">-4.11%</span> <span class="src-pill src-close" data-live-src="JETS">昨收</span></td>
+          <td class="num tnum dn">-2.47%</td>
+          <td class="num tnum dn">-5.44%</td>
+          <td class="num tnum"><span class="dn fw-600">-3.06%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">29.49</td>
-          <td class="num tnum muted">44.8M</td>
-        </tr>
-        <tr class="etf-row" data-tier="weak" data-esearch="smh 半导体 细分主线 弱势回避">
-          <td><button type="button" class="code-btn" data-copy="SMH">SMH</button></td>
-          <td class="fw-600">半导体</td>
-          <td><span class="chip chip-muted">细分主线</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="SMH">428.26</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="SMH">-2.03%</span> <span class="src-pill src-close" data-live-src="SMH">昨收</span></td>
-          <td class="num tnum dn">-3.48%</td>
-          <td class="num tnum dn">-8.04%</td>
-          <td class="num tnum"><span class="dn fw-600">-5.71%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum">472.50</td>
-          <td class="num tnum muted">1277.1M</td>
+          <td class="num tnum muted">45.0M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="blok 区块链/算力 细分主线 弱势回避">
           <td><button type="button" class="code-btn" data-copy="BLOK">BLOK</button></td>
           <td class="fw-600">区块链/算力</td>
           <td><span class="chip chip-muted">细分主线</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="BLOK">42.80</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="BLOK">-1.04%</span> <span class="src-pill src-close" data-live-src="BLOK">昨收</span></td>
-          <td class="num tnum dn">-2.74%</td>
-          <td class="num tnum dn">-9.62%</td>
-          <td class="num tnum"><span class="dn fw-600">-7.29%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum" data-live-px="BLOK">42.82</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="BLOK">-0.99%</span> <span class="src-pill src-close" data-live-src="BLOK">昨收</span></td>
+          <td class="num tnum dn">-2.70%</td>
+          <td class="num tnum dn">-9.58%</td>
+          <td class="num tnum"><span class="dn fw-600">-7.20%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">48.00</td>
           <td class="num tnum muted">3.6M</td>
+        </tr>
+        <tr class="etf-row" data-tier="weak" data-esearch="smh 半导体 细分主线 弱势回避">
+          <td><button type="button" class="code-btn" data-copy="SMH">SMH</button></td>
+          <td class="fw-600">半导体</td>
+          <td><span class="chip chip-muted">细分主线</span></td>
+          <td><span class="chip chip-warn">弱势回避</span></td>
+          <td class="num tnum" data-live-px="SMH">428.08</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="SMH">-2.07%</span> <span class="src-pill src-close" data-live-src="SMH">昨收</span></td>
+          <td class="num tnum dn">-3.52%</td>
+          <td class="num tnum dn">-8.08%</td>
+          <td class="num tnum"><span class="dn fw-600">-5.70%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td><span class="chip chip-warn">跌破</span></td>
+          <td class="num tnum">472.50</td>
+          <td class="num tnum muted">1285.7M</td>
         </tr>
         <tr class="etf-row" data-tier="weak" data-esearch="ewt 台湾市场 跨境映射 弱势回避">
           <td><button type="button" class="code-btn" data-copy="EWT">EWT</button></td>
           <td class="fw-600">台湾市场</td>
           <td><span class="chip chip-muted">跨境映射</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
-          <td class="num tnum" data-live-px="EWT">74.88</td>
-          <td class="num tnum"><span class="dn fw-600" data-live-chg="EWT">-1.02%</span> <span class="src-pill src-close" data-live-src="EWT">昨收</span></td>
-          <td class="num tnum dn">-1.36%</td>
-          <td class="num tnum dn">-12.28%</td>
-          <td class="num tnum"><span class="dn fw-600">-9.95%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum" data-live-px="EWT">74.86</td>
+          <td class="num tnum"><span class="dn fw-600" data-live-chg="EWT">-1.05%</span> <span class="src-pill src-close" data-live-src="EWT">昨收</span></td>
+          <td class="num tnum dn">-1.39%</td>
+          <td class="num tnum dn">-12.31%</td>
+          <td class="num tnum"><span class="dn fw-600">-9.93%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum">85.44</td>
-          <td class="num tnum muted">183.1M</td>
+          <td class="num tnum muted">184.1M</td>
         </tr></tbody>
         </table>
       </div>
@@ -1550,20 +1589,20 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">AI软件与安全</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td><span class="tag-accent tnum">CIBR</span></td>
-          <td class="num tnum dn fw-600">-2.35%</td>
-          <td class="num tnum up">+19.98%</td>
-          <td class="num tnum"><span class="up fw-600">+22.31%</span> <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span></td>
+          <td class="num tnum dn fw-600">-2.40%</td>
+          <td class="num tnum up">+19.88%</td>
+          <td class="num tnum"><span class="up fw-600">+22.26%</span> <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">83.1亿</td>
+          <td class="num tnum muted">83.6亿</td>
         </tr>
         <tr>
           <td class="fw-600">铜概念</td>
           <td><span class="chip chip-muted">能源与资源</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td><span class="tag-accent tnum">COPX</span></td>
-          <td class="num tnum up fw-600">+4.39%</td>
+          <td class="num tnum up fw-600">+4.37%</td>
           <td class="num tnum up">+0.79%</td>
-          <td class="num tnum"><span class="up fw-600">+3.12%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum"><span class="up fw-600">+3.17%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-ok">站上</span></td>
           <td class="num tnum muted">23.0亿</td>
         </tr>
@@ -1572,22 +1611,22 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">AI软件与安全</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td><span class="tag-accent tnum">SKYY</span></td>
-          <td class="num tnum dn fw-600">-1.58%</td>
-          <td class="num tnum up">+6.80%</td>
-          <td class="num tnum"><span class="up fw-600">+9.13%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
+          <td class="num tnum dn fw-600">-1.61%</td>
+          <td class="num tnum up">+6.81%</td>
+          <td class="num tnum"><span class="up fw-600">+9.19%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">136.8亿</td>
+          <td class="num tnum muted">138.0亿</td>
         </tr>
         <tr>
           <td class="fw-600">IDC数据中心</td>
           <td><span class="chip chip-muted">AI算力与硬件</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td><span class="tag-accent tnum">SKYY</span></td>
-          <td class="num tnum dn fw-600">-1.94%</td>
-          <td class="num tnum up">+6.80%</td>
-          <td class="num tnum"><span class="up fw-600">+9.13%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
+          <td class="num tnum dn fw-600">-1.99%</td>
+          <td class="num tnum up">+6.81%</td>
+          <td class="num tnum"><span class="up fw-600">+9.19%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">133.8亿</td>
+          <td class="num tnum muted">134.9亿</td>
         </tr>
         <tr>
           <td class="fw-600">天然气</td>
@@ -1595,43 +1634,43 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td><span class="tag-accent tnum">XLE</span></td>
           <td class="num tnum dn fw-600">-0.07%</td>
-          <td class="num tnum dn">-0.21%</td>
-          <td class="num tnum"><span class="up fw-600">+2.12%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn">-0.19%</td>
+          <td class="num tnum"><span class="up fw-600">+2.19%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">20.5亿</td>
+          <td class="num tnum muted">20.6亿</td>
         </tr>
         <tr>
           <td class="fw-600">SaaS概念</td>
           <td><span class="chip chip-muted">AI软件与安全</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td><span class="tag-accent tnum">IGV</span></td>
-          <td class="num tnum dn fw-600">-1.47%</td>
-          <td class="num tnum up">+3.84%</td>
-          <td class="num tnum"><span class="up fw-600">+6.17%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
+          <td class="num tnum dn fw-600">-1.51%</td>
+          <td class="num tnum up">+3.81%</td>
+          <td class="num tnum"><span class="up fw-600">+6.19%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">139.1亿</td>
+          <td class="num tnum muted">140.3亿</td>
         </tr>
         <tr>
           <td class="fw-600">Anthropic概念</td>
           <td><span class="chip chip-muted">AI软件与安全</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td><span class="tag-accent tnum">IGV</span></td>
-          <td class="num tnum dn fw-600">-1.59%</td>
-          <td class="num tnum up">+3.84%</td>
-          <td class="num tnum"><span class="up fw-600">+6.17%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
+          <td class="num tnum dn fw-600">-1.63%</td>
+          <td class="num tnum up">+3.81%</td>
+          <td class="num tnum"><span class="up fw-600">+6.19%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">353.4亿</td>
+          <td class="num tnum muted">356.0亿</td>
         </tr>
         <tr>
           <td class="fw-600">AI应用软件股</td>
           <td><span class="chip chip-muted">AI软件与安全</span></td>
           <td><span class="chip chip-ok">主线强板块</span></td>
           <td><span class="tag-accent tnum">IGV</span></td>
-          <td class="num tnum dn fw-600">-1.81%</td>
-          <td class="num tnum up">+3.84%</td>
-          <td class="num tnum"><span class="up fw-600">+6.17%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
+          <td class="num tnum dn fw-600">-1.85%</td>
+          <td class="num tnum up">+3.81%</td>
+          <td class="num tnum"><span class="up fw-600">+6.19%</span> <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">82.4亿</td>
+          <td class="num tnum muted">83.0亿</td>
         </tr>
         <tr>
           <td class="fw-600">页岩油</td>
@@ -1639,43 +1678,43 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td><span class="tag-accent tnum">XOP</span></td>
           <td class="num tnum up fw-600">+0.29%</td>
-          <td class="num tnum dn">-5.07%</td>
-          <td class="num tnum"><span class="dn fw-600">-2.74%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum dn">-5.00%</td>
+          <td class="num tnum"><span class="dn fw-600">-2.62%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">18.7亿</td>
+          <td class="num tnum muted">18.8亿</td>
         </tr>
         <tr>
           <td class="fw-600">稀土概念</td>
           <td><span class="chip chip-muted">能源与资源</span></td>
           <td><span class="chip chip-blue">轮动观察</span></td>
           <td><span class="tag-accent tnum">XME</span></td>
-          <td class="num tnum dn fw-600">-2.25%</td>
-          <td class="num tnum dn">-3.14%</td>
-          <td class="num tnum"><span class="dn fw-600">-0.81%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum dn fw-600">-2.36%</td>
+          <td class="num tnum dn">-3.09%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.71%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-ok">站上</span></td>
-          <td class="num tnum muted">6.9亿</td>
+          <td class="num tnum muted">7.0亿</td>
         </tr>
         <tr>
           <td class="fw-600">减肥药概念</td>
           <td><span class="chip chip-muted">医药与消费</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">XLV</span></td>
-          <td class="num tnum dn fw-600">-0.99%</td>
-          <td class="num tnum dn">-0.52%</td>
-          <td class="num tnum"><span class="up fw-600">+1.81%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-1.03%</td>
+          <td class="num tnum dn">-0.59%</td>
+          <td class="num tnum"><span class="up fw-600">+1.79%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">11.7亿</td>
+          <td class="num tnum muted">11.8亿</td>
         </tr>
         <tr>
           <td class="fw-600">AI医疗概念股</td>
           <td><span class="chip chip-muted">医药与消费</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">XLV</span></td>
-          <td class="num tnum dn fw-600">-1.12%</td>
-          <td class="num tnum dn">-0.52%</td>
-          <td class="num tnum"><span class="up fw-600">+1.81%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-1.16%</td>
+          <td class="num tnum dn">-0.59%</td>
+          <td class="num tnum"><span class="up fw-600">+1.79%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">8.7亿</td>
+          <td class="num tnum muted">8.8亿</td>
         </tr>
         <tr>
           <td class="fw-600">热门中概股</td>
@@ -1684,18 +1723,18 @@ th.num, td.num { text-align: right; }
           <td><span class="tag-accent tnum">KWEB</span></td>
           <td class="num tnum dn fw-600">-0.93%</td>
           <td class="num tnum dn">-0.34%</td>
-          <td class="num tnum"><span class="up fw-600">+1.99%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum"><span class="up fw-600">+2.04%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">25.0亿</td>
+          <td class="num tnum muted">25.1亿</td>
         </tr>
         <tr>
           <td class="fw-600">无人机概念股</td>
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">ITA</span></td>
-          <td class="num tnum dn fw-600">-1.78%</td>
-          <td class="num tnum up">+1.15%</td>
-          <td class="num tnum"><span class="up fw-600">+3.48%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-1.75%</td>
+          <td class="num tnum up">+1.17%</td>
+          <td class="num tnum"><span class="up fw-600">+3.55%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum muted">3.4亿</td>
         </tr>
@@ -1704,119 +1743,119 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">ITA</span></td>
-          <td class="num tnum dn fw-600">-1.88%</td>
-          <td class="num tnum up">+1.15%</td>
-          <td class="num tnum"><span class="up fw-600">+3.48%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-1.85%</td>
+          <td class="num tnum up">+1.17%</td>
+          <td class="num tnum"><span class="up fw-600">+3.55%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">9.2亿</td>
+          <td class="num tnum muted">9.3亿</td>
         </tr>
         <tr>
           <td class="fw-600">太空概念</td>
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">UFO</span></td>
-          <td class="num tnum dn fw-600">-1.10%</td>
-          <td class="num tnum dn">-1.49%</td>
-          <td class="num tnum"><span class="up fw-600">+0.84%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-1.09%</td>
+          <td class="num tnum dn">-1.42%</td>
+          <td class="num tnum"><span class="up fw-600">+0.96%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">61.7亿</td>
+          <td class="num tnum muted">62.0亿</td>
         </tr>
         <tr>
           <td class="fw-600">SpaceX概念</td>
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">UFO</span></td>
-          <td class="num tnum dn fw-600">-1.16%</td>
-          <td class="num tnum dn">-1.49%</td>
-          <td class="num tnum"><span class="up fw-600">+0.84%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-1.20%</td>
+          <td class="num tnum dn">-1.42%</td>
+          <td class="num tnum"><span class="up fw-600">+0.96%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">108.0亿</td>
-        </tr>
-        <tr>
-          <td class="fw-600">核电</td>
-          <td><span class="chip chip-muted">能源与资源</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td><span class="tag-accent tnum">NLR</span></td>
-          <td class="num tnum dn fw-600">-1.60%</td>
-          <td class="num tnum dn">-2.27%</td>
-          <td class="num tnum"><span class="up fw-600">+0.06%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">21.7亿</td>
+          <td class="num tnum muted">108.8亿</td>
         </tr>
         <tr>
           <td class="fw-600">机器人概念股</td>
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">BOTZ</span></td>
-          <td class="num tnum dn fw-600">-1.46%</td>
-          <td class="num tnum dn">-2.02%</td>
-          <td class="num tnum"><span class="up fw-600">+0.31%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-1.49%</td>
+          <td class="num tnum dn">-2.05%</td>
+          <td class="num tnum"><span class="up fw-600">+0.33%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">188.7亿</td>
-        </tr>
-        <tr>
-          <td class="fw-600">物理AI</td>
-          <td><span class="chip chip-muted">硬科技与航天</span></td>
-          <td><span class="chip chip-warn">弱势回避</span></td>
-          <td><span class="tag-accent tnum">BOTZ</span></td>
-          <td class="num tnum dn fw-600">-1.47%</td>
-          <td class="num tnum dn">-2.02%</td>
-          <td class="num tnum"><span class="up fw-600">+0.31%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
-          <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">175.8亿</td>
+          <td class="num tnum muted">190.0亿</td>
         </tr>
         <tr>
           <td class="fw-600">AI眼镜概念股</td>
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">XLK</span></td>
-          <td class="num tnum dn fw-600">-1.57%</td>
-          <td class="num tnum dn">-2.01%</td>
-          <td class="num tnum"><span class="up fw-600">+0.32%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-1.61%</td>
+          <td class="num tnum dn">-2.04%</td>
+          <td class="num tnum"><span class="up fw-600">+0.34%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">222.6亿</td>
+          <td class="num tnum muted">224.4亿</td>
+        </tr>
+        <tr>
+          <td class="fw-600">物理AI</td>
+          <td><span class="chip chip-muted">硬科技与航天</span></td>
+          <td><span class="chip chip-warn">弱势回避</span></td>
+          <td><span class="tag-accent tnum">BOTZ</span></td>
+          <td class="num tnum dn fw-600">-1.52%</td>
+          <td class="num tnum dn">-2.05%</td>
+          <td class="num tnum"><span class="up fw-600">+0.33%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td><span class="chip chip-warn">跌破</span></td>
+          <td class="num tnum muted">177.2亿</td>
+        </tr>
+        <tr>
+          <td class="fw-600">核电</td>
+          <td><span class="chip chip-muted">能源与资源</span></td>
+          <td><span class="chip chip-warn">弱势回避</span></td>
+          <td><span class="tag-accent tnum">NLR</span></td>
+          <td class="num tnum dn fw-600">-1.61%</td>
+          <td class="num tnum dn">-2.41%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.03%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td><span class="chip chip-warn">跌破</span></td>
+          <td class="num tnum muted">21.9亿</td>
         </tr>
         <tr>
           <td class="fw-600">光通信</td>
           <td><span class="chip chip-muted">AI算力与硬件</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">XLK</span></td>
-          <td class="num tnum dn fw-600">-2.10%</td>
-          <td class="num tnum dn">-2.01%</td>
-          <td class="num tnum"><span class="up fw-600">+0.32%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
+          <td class="num tnum dn fw-600">-2.16%</td>
+          <td class="num tnum dn">-2.04%</td>
+          <td class="num tnum"><span class="up fw-600">+0.34%</span> <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">52.7亿</td>
+          <td class="num tnum muted">53.0亿</td>
         </tr>
         <tr>
           <td class="fw-600">无人驾驶</td>
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">XLY</span></td>
-          <td class="num tnum dn fw-600">-1.30%</td>
-          <td class="num tnum dn">-4.28%</td>
-          <td class="num tnum"><span class="dn fw-600">-1.95%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum dn fw-600">-1.34%</td>
+          <td class="num tnum dn">-4.30%</td>
+          <td class="num tnum"><span class="dn fw-600">-1.92%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">241.0亿</td>
+          <td class="num tnum muted">242.6亿</td>
         </tr>
         <tr>
           <td class="fw-600">量子计算概念</td>
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">QTUM</span></td>
-          <td class="num tnum dn fw-600">-1.70%</td>
-          <td class="num tnum dn">-3.02%</td>
-          <td class="num tnum"><span class="dn fw-600">-0.69%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum dn fw-600">-1.74%</td>
+          <td class="num tnum dn">-3.01%</td>
+          <td class="num tnum"><span class="dn fw-600">-0.63%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">78.5亿</td>
+          <td class="num tnum muted">79.1亿</td>
         </tr>
         <tr>
           <td class="fw-600">储能概念股</td>
           <td><span class="chip chip-muted">能源与资源</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">TAN</span></td>
-          <td class="num tnum dn fw-600">-2.10%</td>
-          <td class="num tnum dn">-3.61%</td>
-          <td class="num tnum"><span class="dn fw-600">-1.28%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum dn fw-600">-2.11%</td>
+          <td class="num tnum dn">-3.63%</td>
+          <td class="num tnum"><span class="dn fw-600">-1.25%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
           <td class="num tnum muted">8.0亿</td>
         </tr>
@@ -1825,88 +1864,88 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-muted">能源与资源</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">TAN</span></td>
-          <td class="num tnum dn fw-600">-2.53%</td>
-          <td class="num tnum dn">-3.61%</td>
-          <td class="num tnum"><span class="dn fw-600">-1.28%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum dn fw-600">-2.63%</td>
+          <td class="num tnum dn">-3.63%</td>
+          <td class="num tnum"><span class="dn fw-600">-1.25%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">8.7亿</td>
+          <td class="num tnum muted">8.8亿</td>
         </tr>
         <tr>
           <td class="fw-600">脑机接口</td>
           <td><span class="chip chip-muted">硬科技与航天</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">XBI</span></td>
-          <td class="num tnum dn fw-600">-1.46%</td>
-          <td class="num tnum dn">-5.94%</td>
-          <td class="num tnum"><span class="dn fw-600">-3.61%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
+          <td class="num tnum dn fw-600">-1.52%</td>
+          <td class="num tnum dn">-5.98%</td>
+          <td class="num tnum"><span class="dn fw-600">-3.60%</span> <span class="src-pill temp-cool" title="20日相对SPY落后0~5个百分点，偏凉观望">偏凉</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">191.8亿</td>
+          <td class="num tnum muted">193.2亿</td>
         </tr>
         <tr>
           <td class="fw-600">加密货币概念股</td>
           <td><span class="chip chip-muted">加密与中概</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">BLOK</span></td>
-          <td class="num tnum dn fw-600">-0.34%</td>
-          <td class="num tnum dn">-9.62%</td>
-          <td class="num tnum"><span class="dn fw-600">-7.29%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum dn fw-600">-0.47%</td>
+          <td class="num tnum dn">-9.58%</td>
+          <td class="num tnum"><span class="dn fw-600">-7.20%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">45.2亿</td>
+          <td class="num tnum muted">45.5亿</td>
         </tr>
         <tr>
           <td class="fw-600">AI芯片</td>
           <td><span class="chip chip-muted">AI算力与硬件</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">SMH</span></td>
-          <td class="num tnum dn fw-600">-1.52%</td>
-          <td class="num tnum dn">-8.04%</td>
-          <td class="num tnum"><span class="dn fw-600">-5.71%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum dn fw-600">-1.57%</td>
+          <td class="num tnum dn">-8.08%</td>
+          <td class="num tnum"><span class="dn fw-600">-5.70%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">303.7亿</td>
+          <td class="num tnum muted">306.0亿</td>
         </tr>
         <tr>
           <td class="fw-600">半导体精选</td>
           <td><span class="chip chip-muted">AI算力与硬件</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">SMH</span></td>
-          <td class="num tnum dn fw-600">-1.91%</td>
-          <td class="num tnum dn">-8.04%</td>
-          <td class="num tnum"><span class="dn fw-600">-5.71%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum dn fw-600">-1.96%</td>
+          <td class="num tnum dn">-8.08%</td>
+          <td class="num tnum"><span class="dn fw-600">-5.70%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">288.1亿</td>
+          <td class="num tnum muted">290.1亿</td>
         </tr>
         <tr>
           <td class="fw-600">CPU概念</td>
           <td><span class="chip chip-muted">AI算力与硬件</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">SMH</span></td>
-          <td class="num tnum dn fw-600">-1.99%</td>
-          <td class="num tnum dn">-8.04%</td>
-          <td class="num tnum"><span class="dn fw-600">-5.71%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum dn fw-600">-2.05%</td>
+          <td class="num tnum dn">-8.08%</td>
+          <td class="num tnum"><span class="dn fw-600">-5.70%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">136.0亿</td>
+          <td class="num tnum muted">137.1亿</td>
         </tr>
         <tr>
           <td class="fw-600">存储概念</td>
           <td><span class="chip chip-muted">AI算力与硬件</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">SMH</span></td>
-          <td class="num tnum dn fw-600">-2.00%</td>
-          <td class="num tnum dn">-8.04%</td>
-          <td class="num tnum"><span class="dn fw-600">-5.71%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum dn fw-600">-2.06%</td>
+          <td class="num tnum dn">-8.08%</td>
+          <td class="num tnum"><span class="dn fw-600">-5.70%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">146.2亿</td>
+          <td class="num tnum muted">146.9亿</td>
         </tr>
         <tr>
           <td class="fw-600">稳定币概念</td>
           <td><span class="chip chip-muted">加密与中概</span></td>
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">BLOK</span></td>
-          <td class="num tnum dn fw-600">-1.67%</td>
-          <td class="num tnum dn">-9.62%</td>
-          <td class="num tnum"><span class="dn fw-600">-7.29%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum dn fw-600">-1.69%</td>
+          <td class="num tnum dn">-9.58%</td>
+          <td class="num tnum"><span class="dn fw-600">-7.20%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">30.2亿</td>
+          <td class="num tnum muted">30.4亿</td>
         </tr>
         <tr>
           <td class="fw-600">功率半导体</td>
@@ -1914,10 +1953,10 @@ th.num, td.num { text-align: right; }
           <td><span class="chip chip-warn">弱势回避</span></td>
           <td><span class="tag-accent tnum">SMH</span></td>
           <td class="num tnum dn fw-600">-2.27%</td>
-          <td class="num tnum dn">-8.04%</td>
-          <td class="num tnum"><span class="dn fw-600">-5.71%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
+          <td class="num tnum dn">-8.08%</td>
+          <td class="num tnum"><span class="dn fw-600">-5.70%</span> <span class="src-pill temp-cold" title="20日相对SPY落后超5个百分点，明显转冷回避">转冷</span></td>
           <td><span class="chip chip-warn">跌破</span></td>
-          <td class="num tnum muted">21.2亿</td>
+          <td class="num tnum muted">21.4亿</td>
         </tr></tbody>
         </table>
       </div>
@@ -1925,7 +1964,7 @@ th.num, td.num { text-align: right; }
 
     <section class="panel">
       <div class="panel-head"><div class="panel-title"><span>聪明钱 / 资金风向参考（次级观察）</span><span class="small muted">独立展示，不混入核心产业主线评分</span></div></div>
-      <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600">英伟达持仓概念</span><span class="dn fw-600 tnum">-1.06%</span></div><div class="small muted tnum">成交 77.5亿</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">佩洛西持仓</span><span class="dn fw-600 tnum">-1.51%</span></div><div class="small muted tnum">成交 305.1亿</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">ARK持仓</span><span class="dn fw-600 tnum">-1.56%</span></div><div class="small muted tnum">成交 522.1亿</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">WSB热门概念</span><span class="dn fw-600 tnum">-2.39%</span></div><div class="small muted tnum">成交 31.9亿</div></div></div></div>
+      <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600">英伟达持仓概念</span><span class="dn fw-600 tnum">-1.08%</span></div><div class="small muted tnum">成交 77.9亿</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">佩洛西持仓</span><span class="dn fw-600 tnum">-1.54%</span></div><div class="small muted tnum">成交 307.3亿</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">ARK持仓</span><span class="dn fw-600 tnum">-1.59%</span></div><div class="small muted tnum">成交 526.4亿</div></div><div class="act-chip"><div class="act-top"><span class="fw-600">WSB热门概念</span><span class="dn fw-600 tnum">-2.49%</span></div><div class="small muted tnum">成交 32.1亿</div></div></div></div>
     </section>
     </main>
   </div>
@@ -1942,7 +1981,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T02:07:43+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T02:09:56+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
@@ -1995,20 +2034,45 @@ function filterThemes() {
   });
 }
 let discFilter = 'all';
+let discView = 'grouped';
+function setDiscView(mode, btn) {
+  discView = mode === 'ranked' ? 'ranked' : 'grouped';
+  document.querySelectorAll('#viewSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  const gEl = document.getElementById('discGroupedView');
+  const rEl = document.getElementById('discRankedView');
+  if (gEl) gEl.style.display = (discView === 'grouped') ? '' : 'none';
+  if (rEl) rEl.style.display = (discView === 'ranked') ? '' : 'none';
+  filterDisc();
+}
+function toggleStratCard(sk, btn) {
+  const next = (discFilter === sk) ? 'all' : sk;
+  discFilter = next;
+  document.querySelectorAll('#stratMatrix .strat-kpi').forEach(b => b.classList.toggle('active', b.getAttribute('data-sk') === next));
+  document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-fkey') === next));
+  filterDisc();
+}
 function setDiscFilter(key, btn) {
   discFilter = key;
   document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.remove('active'));
   if (btn) btn.classList.add('active');
+  document.querySelectorAll('#stratMatrix .strat-kpi').forEach(b => b.classList.toggle('active', b.getAttribute('data-sk') === key));
   filterDisc();
 }
 function filterDisc() {
   const q = ((document.getElementById('discSearch') || {}).value || '').trim().toLowerCase();
-  document.querySelectorAll('.disc-row').forEach(r => {
+  document.querySelectorAll('.disc-card').forEach(r => {
     const skeys = (r.getAttribute('data-skeys') || '').split(',');
     const isRes = r.getAttribute('data-res') === '1';
     const matchTab = discFilter === 'all' || (discFilter === 'resonance' ? isRes : skeys.includes(discFilter));
     const matchQ = !q || (r.getAttribute('data-dsearch') || '').includes(q);
     r.style.display = (matchTab && matchQ) ? '' : 'none';
+  });
+  document.querySelectorAll('.strat-section').forEach(sec => {
+    const sk = sec.getAttribute('data-section-sk');
+    const secOk = (discFilter === 'all' || discFilter === 'resonance' || discFilter === sk);
+    const hasVisible = Array.from(sec.querySelectorAll('.disc-card')).some(c => c.style.display !== 'none');
+    sec.style.display = (secOk && hasVisible) ? '' : 'none';
   });
 }
 function filterEtfs(tier, btn) {

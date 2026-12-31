@@ -284,6 +284,55 @@ th.num, td.num { text-align: right; }
 .g-drop { grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; align-items: center; padding: 8px 0; opacity: 0.85; }
 .drop-code { text-decoration: line-through; opacity: 0.75; }
 
+/* 5-Strategy Bento Matrix & Grouped Trade-Plan Cards (web-style-design Editorial Minimalism) */
+.strat-matrix { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.strat-kpi { --st-col: var(--accent); text-align: left; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-left: 3px solid var(--st-col); border-radius: var(--radius-sm); padding: 13px 14px; display: flex; flex-direction: column; gap: 5px; cursor: pointer; box-shadow: var(--shadow-sm); transition: border-color var(--duration-fast) var(--ease-out), background var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); min-width: 0; }
+.strat-kpi:hover { background: var(--bg-hover); border-color: var(--border-strong); border-left-color: var(--st-col); }
+.strat-kpi.active { border-color: var(--st-col); box-shadow: 0 0 0 1px var(--st-col), var(--shadow-sm); background: var(--bg-surface); }
+.strat-kpi.is-zero { opacity: 0.62; }
+.st-ok { --st-col: var(--ok); } .st-blue { --st-col: var(--blue); } .st-accent { --st-col: var(--accent); } .st-up { --st-col: var(--up); } .st-warn { --st-col: var(--warn); }
+.sk-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.sk-name { font-size: var(--text-sm); font-weight: 600; color: var(--text-primary); letter-spacing: -0.01em; }
+.sk-cnt { font-size: 1.15rem; font-weight: 700; color: var(--st-col); letter-spacing: -0.02em; flex-shrink: 0; }
+.sk-unit { font-size: 11px; font-weight: 500; color: var(--text-muted); margin-left: 2px; }
+.sk-rule { font-size: 11.5px; color: var(--text-secondary); line-height: 1.45; }
+.sk-ref { font-size: 11px; color: var(--text-muted); margin-top: auto; padding-top: 2px; }
+
+.pick-toolbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.strat-section { --st-col: var(--accent); padding: 4px 0 20px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 18px; }
+.strat-section:last-of-type { border-bottom: none; margin-bottom: 4px; padding-bottom: 4px; }
+.strat-sec-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 14px; }
+.strat-sec-left { display: flex; align-items: stretch; gap: 10px; min-width: 0; }
+.strat-bar { width: 3px; border-radius: 2px; background: var(--st-col); flex-shrink: 0; }
+.strat-sec-title { display: flex; align-items: center; gap: 8px; font-size: var(--text-base); font-weight: 700; letter-spacing: -0.015em; margin-bottom: 2px; }
+.strat-empty-bar { margin-top: 12px; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--bg-elevated); border: 1px dashed var(--border-subtle); }
+
+.pick-cards { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.pick-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 15px 16px; display: flex; flex-direction: column; gap: 11px; transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); min-width: 0; }
+.pick-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+.pick-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.pick-id { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.pick-title-row { display: flex; align-items: center; gap: 7px; min-width: 0; flex-wrap: wrap; }
+.pick-code { font-size: var(--text-sm); padding: 2px 8px; }
+.pick-meta { line-height: 1.4; }
+.pick-price-col { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; }
+.pick-px { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+.pick-chg-row { display: inline-flex; align-items: center; gap: 5px; }
+.pick-badges { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.plan-boxes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); overflow: hidden; }
+.plan-cell { padding: 9px 10px; display: flex; flex-direction: column; gap: 2px; border-right: 1px solid var(--border-subtle); min-width: 0; }
+.plan-cell:last-child { border-right: none; }
+.plan-lbl { font-size: 11px; color: var(--text-muted); font-weight: 500; }
+.plan-val { font-size: var(--text-base); font-weight: 700; letter-spacing: -0.015em; line-height: 1.25; }
+.plan-sub { font-size: 11px; line-height: 1.3; }
+.pick-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 2px; }
+.pick-reason { line-height: 1.45; flex: 1; min-width: 0; }
+
+@media (min-width: 900px) {
+  .pick-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .strat-matrix { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+}
+
 @media (min-width: 1024px) {
   body { padding-bottom: 0; }
   .sidebar { display: flex; }
@@ -378,7 +427,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 01:47</span>
+          <span id="hdrUpdated">北京时间 01:49</span>
         </div>
       </div>
       
@@ -391,8 +440,8 @@ th.num, td.num { text-align: right; }
           <div class="panel-body">
             <div class="ev-clock-box"><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>24小时：北京时间22:30常规开盘，重点核对SK海力士采购原件。31日03:00美联储会议纪要若强化紧缩预期，高估值科技股承压。</span></div><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>7天：追踪设备交付期及电池交易条款。1月6日Cal-Maine及Conagra财报分别关注蛋价与食品销量。</span></div></div>
             <div class="ev-empty-formal"><span class="chip chip-muted">正式候选：暂无</span><span class="small muted">未获原件确认或净收益未量化，宁缺毋滥</span></div>
-            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="ASML">ASML</button><span class="fw-600 truncate">阿斯麦</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1345.14</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-1.65%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVGO">AVGO</button><span class="fw-600 truncate">博通</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">386.18</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-1.91%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="STLA">STLA</button><span class="fw-600 truncate">Stellantis NV</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">2.95</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="STLA">-2.58%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="RGTI">RGTI</button><span class="fw-600 truncate">Rigetti Computing</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">9.86</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="RGTI">-5.87%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="MRNA">MRNA</button><span class="fw-600 truncate">Moderna</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="MRNA">250.07</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="MRNA">-3.77%</span><span class="src-pill src-close" data-live-src="MRNA">昨收</span></div></div><div class="ev-lead-desc">莫德纳专利案降低额外付款风险，MRNA常规盘已涨6.89%，盘后基本持平。权利方称仍未终局</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="TAYD">TAYD</button><span class="fw-600 truncate">Taylor Devices</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="TAYD">56.45</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="TAYD">-3.59%</span><span class="src-pill src-close" data-live-src="TAYD">昨收</span></div></div><div class="ev-lead-desc">TAYD日历与另一来源分别预估EPS 0.88和0.92美元，后者估营收1400万美元。时点、口径和公司指引未确认，重点看上季5520万美元在手订单能否转化</div></div>
-            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="LU">LU</button><span class="fw-600 truncate">陆金所控股</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.36</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+1.87%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="ev-risk-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVXL">AVXL</button><span class="fw-600 truncate">Anavex Life Sciences</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.54</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVXL">-4.24%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="ev-risk-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="ASML">ASML</button><span class="fw-600 truncate">阿斯麦</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1344.90</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-1.66%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVGO">AVGO</button><span class="fw-600 truncate">博通</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">385.98</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-1.96%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="STLA">STLA</button><span class="fw-600 truncate">Stellantis NV</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">2.95</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="STLA">-2.64%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="RGTI">RGTI</button><span class="fw-600 truncate">Rigetti Computing</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">9.87</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="RGTI">-5.78%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="MRNA">MRNA</button><span class="fw-600 truncate">Moderna</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="MRNA">249.84</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="MRNA">-3.86%</span><span class="src-pill src-close" data-live-src="MRNA">昨收</span></div></div><div class="ev-lead-desc">莫德纳专利案降低额外付款风险，MRNA常规盘已涨6.89%，盘后基本持平。权利方称仍未终局</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="TAYD">TAYD</button><span class="fw-600 truncate">Taylor Devices</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="TAYD">56.45</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="TAYD">-3.59%</span><span class="src-pill src-close" data-live-src="TAYD">昨收</span></div></div><div class="ev-lead-desc">TAYD日历与另一来源分别预估EPS 0.88和0.92美元，后者估营收1400万美元。时点、口径和公司指引未确认，重点看上季5520万美元在手订单能否转化</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="LU">LU</button><span class="fw-600 truncate">陆金所控股</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.42</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+2.84%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="ev-risk-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVXL">AVXL</button><span class="fw-600 truncate">Anavex Life Sciences</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.55</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVXL">-4.05%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="ev-risk-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
           </div>
         </section>
     <section class="panel">
@@ -428,7 +477,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T02:07:43+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T02:09:56+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
@@ -481,20 +530,45 @@ function filterThemes() {
   });
 }
 let discFilter = 'all';
+let discView = 'grouped';
+function setDiscView(mode, btn) {
+  discView = mode === 'ranked' ? 'ranked' : 'grouped';
+  document.querySelectorAll('#viewSeg .seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  const gEl = document.getElementById('discGroupedView');
+  const rEl = document.getElementById('discRankedView');
+  if (gEl) gEl.style.display = (discView === 'grouped') ? '' : 'none';
+  if (rEl) rEl.style.display = (discView === 'ranked') ? '' : 'none';
+  filterDisc();
+}
+function toggleStratCard(sk, btn) {
+  const next = (discFilter === sk) ? 'all' : sk;
+  discFilter = next;
+  document.querySelectorAll('#stratMatrix .strat-kpi').forEach(b => b.classList.toggle('active', b.getAttribute('data-sk') === next));
+  document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.toggle('active', b.getAttribute('data-fkey') === next));
+  filterDisc();
+}
 function setDiscFilter(key, btn) {
   discFilter = key;
   document.querySelectorAll('#discSeg .seg-btn').forEach(b => b.classList.remove('active'));
   if (btn) btn.classList.add('active');
+  document.querySelectorAll('#stratMatrix .strat-kpi').forEach(b => b.classList.toggle('active', b.getAttribute('data-sk') === key));
   filterDisc();
 }
 function filterDisc() {
   const q = ((document.getElementById('discSearch') || {}).value || '').trim().toLowerCase();
-  document.querySelectorAll('.disc-row').forEach(r => {
+  document.querySelectorAll('.disc-card').forEach(r => {
     const skeys = (r.getAttribute('data-skeys') || '').split(',');
     const isRes = r.getAttribute('data-res') === '1';
     const matchTab = discFilter === 'all' || (discFilter === 'resonance' ? isRes : skeys.includes(discFilter));
     const matchQ = !q || (r.getAttribute('data-dsearch') || '').includes(q);
     r.style.display = (matchTab && matchQ) ? '' : 'none';
+  });
+  document.querySelectorAll('.strat-section').forEach(sec => {
+    const sk = sec.getAttribute('data-section-sk');
+    const secOk = (discFilter === 'all' || discFilter === 'resonance' || discFilter === sk);
+    const hasVisible = Array.from(sec.querySelectorAll('.disc-card')).some(c => c.style.display !== 'none');
+    sec.style.display = (secOk && hasVisible) ? '' : 'none';
   });
 }
 function filterEtfs(tier, btn) {

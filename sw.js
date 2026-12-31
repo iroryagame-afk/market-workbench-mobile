@@ -1,6 +1,6 @@
 // Lightweight network-first service worker for iOS standalone PWA
 const CACHE_PREFIX = "mw-pwa-";
-const CACHE_NAME = CACHE_PREFIX + "202701010148";
+const CACHE_NAME = CACHE_PREFIX + "202701010150";
 const SHELL_URLS = ["./", "./index.html", "./a/index.html", "./us/index.html", "./manifest.webmanifest"];
 
 function canonicalRequest(req) {
