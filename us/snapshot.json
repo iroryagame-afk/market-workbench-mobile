@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-31T11:24:03+08:00",
-  "ny_time": "2026-12-30 22:24 ET",
+  "generated_at": "2026-12-31T11:29:13+08:00",
+  "ny_time": "2026-12-30 22:29 ET",
   "trade_date": "2026-12-30",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2936,18 +2936,18 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.71,
-        "change_pct": -0.05,
+        "price": 271.59,
+        "change_pct": -0.09,
         "src": "夜盘",
-        "bid": 271.4,
+        "bid": 271.56,
         "ask": 272.0,
-        "bid_vol": 5,
-        "ask_vol": 10,
+        "bid_vol": 40,
+        "ask_vol": 13,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.221,
+        "spread_pct": 0.162,
         "pre_vol": 191269,
-        "ov_vol": 23507,
+        "ov_vol": 23557,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -2955,19 +2955,19 @@
         "is_etf": false,
         "in_jinmei": true,
         "bucket": "buy_now",
-        "limit_px": 271.61,
-        "action_lbl": "限价 271.61 买半仓",
-        "order_hint": "买卖价差 0.22% 极窄 · 未涨透（夜盘 -0.05%）· 盘前/夜盘限价先买50%，止损 265.83",
-        "copy_order": "AMZN 盘前/夜盘限价买271.61(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.91)分批止盈",
+        "limit_px": 271.71,
+        "action_lbl": "限价 271.71 买半仓",
+        "order_hint": "买卖价差 0.16% 极窄 · 未涨透（夜盘 -0.09%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买271.71(半仓)｜止损265.83｜盘前+2.5%/波段+6%(288.01)分批止盈",
         "is_strong_dragon": false,
         "focus_score": 90,
         "focus_grade": "S",
         "focus_tags": [
           "VCP缩量突破",
           "主线强板块",
-          "价差0.22%可现买"
+          "价差0.16%可现买"
         ],
-        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.22%可现买",
+        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.16%可现买",
         "focus_rank": 1
       },
       {
@@ -3131,7 +3131,7 @@
       }
     ],
     "jinmei_sync": {
-      "checked_at": "2026-12-31 11:24",
+      "checked_at": "2026-12-31 11:29",
       "current_tickers": [
         "ZS",
         "CRWD",
@@ -3164,18 +3164,18 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 271.71,
-        "change_pct": -0.05,
+        "price": 271.59,
+        "change_pct": -0.09,
         "src": "夜盘",
-        "bid": 271.4,
+        "bid": 271.56,
         "ask": 272.0,
-        "bid_vol": 5,
-        "ask_vol": 10,
+        "bid_vol": 40,
+        "ask_vol": 13,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.221,
+        "spread_pct": 0.162,
         "pre_vol": 191269,
-        "ov_vol": 23507,
+        "ov_vol": 23557,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -3183,10 +3183,10 @@
         "is_etf": false,
         "in_jinmei": true,
         "bucket": "buy_now",
-        "limit_px": 271.61,
-        "action_lbl": "限价 271.61 买半仓",
-        "order_hint": "买卖价差 0.22% 极窄 · 未涨透（夜盘 -0.05%）· 盘前/夜盘限价先买50%，止损 265.83",
-        "copy_order": "AMZN 盘前/夜盘限价买271.61(半仓)｜止损265.83｜盘前+2.5%/波段+6%(287.91)分批止盈",
+        "limit_px": 271.71,
+        "action_lbl": "限价 271.71 买半仓",
+        "order_hint": "买卖价差 0.16% 极窄 · 未涨透（夜盘 -0.09%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买271.71(半仓)｜止损265.83｜盘前+2.5%/波段+6%(288.01)分批止盈",
         "is_strong_dragon": false
       },
       {
@@ -3194,18 +3194,18 @@
         "name": "网络安全",
         "sector_name": "网络安全",
         "source_tag": "主线1x ETF",
-        "price": 125.99,
-        "change_pct": 1.36,
+        "price": 125.79,
+        "change_pct": 1.2,
         "src": "夜盘",
-        "bid": 125.6,
+        "bid": 125.66,
         "ask": 125.99,
-        "bid_vol": 50,
+        "bid_vol": 13,
         "ask_vol": 4,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.31,
+        "spread_pct": 0.262,
         "pre_vol": 188571,
-        "ov_vol": 22511,
+        "ov_vol": 22528,
         "entry_px": 121.42,
         "stop_px": 108.67,
         "tp1_px": 128.71,
@@ -3213,10 +3213,10 @@
         "is_etf": true,
         "in_jinmei": false,
         "bucket": "buy_now",
-        "limit_px": 125.74,
-        "action_lbl": "限价 125.74 买半仓",
-        "order_hint": "买卖价差 0.31% 极窄 · 未涨透（夜盘 +1.36%）· 盘前/夜盘限价先买50%，止损 108.67",
-        "copy_order": "CIBR 盘前/夜盘限价买125.74(半仓)｜止损108.67｜盘前+2.5%/波段+6%(133.28)分批止盈",
+        "limit_px": 125.78,
+        "action_lbl": "限价 125.78 买半仓",
+        "order_hint": "买卖价差 0.26% 极窄 · 未涨透（夜盘 +1.20%）· 盘前/夜盘限价先买50%，止损 108.67",
+        "copy_order": "CIBR 盘前/夜盘限价买125.78(半仓)｜止损108.67｜盘前+2.5%/波段+6%(133.33)分批止盈",
         "is_strong_dragon": false
       }
     ],
@@ -3350,7 +3350,7 @@
         "name": "BRK.B",
         "sector_name": "金融/伯克希尔",
         "source_tag": "缠论多头二买+VCP缩量突破",
-        "price": 590.88,
+        "price": 590.89,
         "change_pct": -0.08,
         "src": "夜盘",
         "bid": null,
@@ -3361,7 +3361,7 @@
         "pre_vol_pct": null,
         "spread_pct": null,
         "pre_vol": 15498,
-        "ov_vol": 759,
+        "ov_vol": 782,
         "entry_px": 591.36,
         "stop_px": 576.09,
         "tp1_px": 626.84,
@@ -3705,13 +3705,13 @@
       },
       {
         "label": "恒生科技",
-        "price": 3511.48,
-        "change_pct": -0.39
+        "price": 3512.14,
+        "change_pct": -0.38
       },
       {
         "label": "上证指数",
-        "price": 3590.54,
-        "change_pct": 0.19
+        "price": 3591.51,
+        "change_pct": 0.22
       },
       {
         "label": "德国DAX(EWG)",
@@ -3739,20 +3739,20 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -1.47,
+        "avg_change_pct": -1.45,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 362.2,
-            "change_pct": -1.64
+            "price": 362.72,
+            "change_pct": -1.5
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 153.67,
-            "change_pct": -1.12
+            "price": 153.54,
+            "change_pct": -1.2
           },
           {
             "code": "SZ.300394",
@@ -3810,26 +3810,26 @@
         "id": "china_tech",
         "title": "港股恒生科技 / 中概映射",
         "region": "亚洲 · 港股",
-        "avg_change_pct": -0.83,
+        "avg_change_pct": -0.96,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "HK.800700",
             "name": "恒生科技",
-            "price": 3511.48,
-            "change_pct": -0.39
+            "price": 3512.14,
+            "change_pct": -0.38
           },
           {
             "code": "HK.09988",
             "name": "阿里巴巴-W",
-            "price": 80.9,
-            "change_pct": -0.86
+            "price": 80.85,
+            "change_pct": -0.92
           },
           {
             "code": "HK.09888",
             "name": "百度集团-SW",
-            "price": 56.65,
-            "change_pct": -2.75
+            "price": 56.4,
+            "change_pct": -3.18
           },
           {
             "code": "HK.00981",
@@ -3900,7 +3900,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-31T11:23:08.513112+08:00",
+    "health_at": "2026-12-31T11:29:09.809141+08:00",
     "faults": 1,
     "slot_faults": 1,
     "start_day": "2026-12-29",
@@ -3942,7 +3942,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-31T11:24:06+08:00",
+    "updated_at": "2026-12-31T11:29:17+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
