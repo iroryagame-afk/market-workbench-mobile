@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T11:01:14+08:00",
+  "generated_at": "2026-12-31T11:03:47+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-30 21:55 ET",
-    "updated_at": "2026-12-31T10:55:13+08:00"
+    "ny_time": "2026-12-30 22:01 ET",
+    "updated_at": "2026-12-31T11:01:25+08:00"
   },
   "session_stage": {
     "code": "midday",
@@ -412,7 +412,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-31 10:56",
+        "asof": "2026-12-31 11:02",
         "note": null
       },
       "a_activity": {
@@ -437,38 +437,38 @@
     "hot_sectors": [
       {
         "name": "软件开发",
-        "change_pct": 6.43,
+        "change_pct": 6.45,
         "heat": 99.7,
         "driver": "上涨活跃"
       },
       {
         "name": "IT服务Ⅱ",
-        "change_pct": 6.04,
+        "change_pct": 6.1,
         "heat": 98.9,
         "driver": "上涨活跃"
       },
       {
         "name": "工业金属",
-        "change_pct": 5.16,
-        "heat": 95.3,
+        "change_pct": 5.12,
+        "heat": 96.0,
         "driver": "上涨活跃"
       },
       {
         "name": "计算机设备",
-        "change_pct": 3.12,
+        "change_pct": 3.14,
         "heat": 95.0,
         "driver": "上涨活跃"
       },
       {
-        "name": "自动化设备",
-        "change_pct": 2.74,
-        "heat": 92.7,
+        "name": "汽车零部件",
+        "change_pct": 2.53,
+        "heat": 91.9,
         "driver": "成交活跃"
       },
       {
-        "name": "消费电子",
-        "change_pct": 2.59,
-        "heat": 92.2,
+        "name": "自动化设备",
+        "change_pct": 2.75,
+        "heat": 91.9,
         "driver": "成交活跃"
       }
     ],
@@ -532,7 +532,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "11:01",
+      "updated_hm": "11:03",
       "next_update": "14:36 尾盘抢筹首扫",
       "strategies": {
         "scoop": {
@@ -3569,15 +3569,15 @@
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
-      "asof": "2026-12-31 10:59:00",
-      "updated": "2026-12-31T11:00:03+08:00",
+      "asof": "2026-12-31 11:01:00",
+      "updated": "2026-12-31T11:02:06+08:00",
       "sim_initial": 100000.0,
-      "sim_nav": 97625.21,
+      "sim_nav": 97483.21,
       "sim_cash": 8124.21,
-      "sim_return_pct": -2.37,
+      "sim_return_pct": -2.52,
       "sim_max_dd_pct": -5.41,
       "sim_realized": 0.0,
-      "sim_floating": -2374.79,
+      "sim_floating": -2516.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.7,
       "sim_curve": [
@@ -3613,7 +3613,7 @@
         },
         {
           "day": "2026-12-31",
-          "sim_nav": 97625.21,
+          "sim_nav": 97483.21,
           "sim_exposure_pct": 91.7
         }
       ],
@@ -3635,7 +3635,7 @@
           "closed": 0,
           "won": 0,
           "sim_realized": 0.0,
-          "sim_floating": -2374.79,
+          "sim_floating": -2516.79,
           "open_count": 5
         },
         {
@@ -3656,10 +3656,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 500,
           "entry_px": 35.02,
-          "mark_px": 34.29,
-          "market_val": 17145.0,
-          "sim_pnl": -382.51,
-          "sim_ret_pct": -2.18,
+          "mark_px": 34.28,
+          "market_val": 17140.0,
+          "sim_pnl": -387.51,
+          "sim_ret_pct": -2.21,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3682,10 +3682,10 @@
           "entry_day": "2026-12-23",
           "lot_units": 300,
           "entry_px": 50.2,
-          "mark_px": 43.95,
-          "market_val": 13185.0,
-          "sim_pnl": -1890.06,
-          "sim_ret_pct": -12.54,
+          "mark_px": 43.89,
+          "market_val": 13167.0,
+          "sim_pnl": -1908.06,
+          "sim_ret_pct": -12.66,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3695,10 +3695,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 1600,
           "entry_px": 12.18,
-          "mark_px": 12.05,
-          "market_val": 19280.0,
-          "sim_pnl": -227.49,
-          "sim_ret_pct": -1.17,
+          "mark_px": 12.01,
+          "market_val": 19216.0,
+          "sim_pnl": -291.49,
+          "sim_ret_pct": -1.49,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         },
@@ -3708,10 +3708,10 @@
           "entry_day": "2026-12-24",
           "lot_units": 5500,
           "entry_px": 3.63,
-          "mark_px": 3.66,
-          "market_val": 20130.0,
-          "sim_pnl": 145.03,
-          "sim_ret_pct": 0.73,
+          "mark_px": 3.65,
+          "market_val": 20075.0,
+          "sim_pnl": 90.03,
+          "sim_ret_pct": 0.45,
           "source": "Pivot",
           "stop_rule": "信号触发止盈止损"
         }
@@ -4054,8 +4054,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 11:01",
-      "updated": "2026-12-31T11:01:14+08:00",
+      "asof": "2026-12-31 11:03",
+      "updated": "2026-12-31T11:03:46+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
