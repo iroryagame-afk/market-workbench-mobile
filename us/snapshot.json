@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2026-12-31T14:57:59+08:00",
-  "ny_time": "2026-12-31 01:57 ET",
+  "generated_at": "2026-12-31T15:03:18+08:00",
+  "ny_time": "2026-12-31 02:03 ET",
   "trade_date": "2026-12-30",
   "safety_valve": {
     "spy_above_ma20": true,
@@ -2894,18 +2894,18 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 270.61,
-        "change_pct": -0.45,
+        "price": 270.54,
+        "change_pct": -0.48,
         "src": "夜盘",
-        "bid": 270.56,
-        "ask": 270.62,
-        "bid_vol": 43,
-        "ask_vol": 11,
+        "bid": 270.47,
+        "ask": 270.7,
+        "bid_vol": 40,
+        "ask_vol": 1,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.022,
+        "spread_pct": 0.085,
         "pre_vol": 191269,
-        "ov_vol": 38578,
+        "ov_vol": 38826,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -2913,19 +2913,19 @@
         "is_etf": false,
         "in_jinmei": true,
         "bucket": "buy_now",
-        "limit_px": 270.58,
-        "action_lbl": "限价 270.58 买半仓",
-        "order_hint": "买卖价差 0.02% 极窄 · 未涨透（夜盘 -0.45%）· 盘前/夜盘限价先买50%，止损 265.83",
-        "copy_order": "AMZN 盘前/夜盘限价买270.58(半仓)｜止损265.83｜盘前+2.5%/波段+6%(286.81)分批止盈",
+        "limit_px": 270.55,
+        "action_lbl": "限价 270.55 买半仓",
+        "order_hint": "买卖价差 0.09% 极窄 · 未涨透（夜盘 -0.48%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买270.55(半仓)｜止损265.83｜盘前+2.5%/波段+6%(286.78)分批止盈",
         "is_strong_dragon": false,
         "focus_score": 90,
         "focus_grade": "S",
         "focus_tags": [
           "VCP缩量突破",
           "主线强板块",
-          "价差0.02%可现买"
+          "价差0.09%可现买"
         ],
-        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.02%可现买",
+        "focus_verdict": "VCP缩量突破 · 主线强板块 · 价差0.09%可现买",
         "focus_rank": 1
       },
       {
@@ -3013,8 +3013,8 @@
         "name": "BRK.B",
         "sector_name": "金融/伯克希尔",
         "source_tag": "缠论多头二买+VCP缩量突破",
-        "price": 590.54,
-        "change_pct": -0.14,
+        "price": 590.6,
+        "change_pct": -0.13,
         "src": "夜盘",
         "bid": 590.3,
         "ask": 592.0,
@@ -3024,7 +3024,7 @@
         "pre_vol_pct": null,
         "spread_pct": 0.288,
         "pre_vol": 15498,
-        "ov_vol": 1204,
+        "ov_vol": 1242,
         "entry_px": 591.36,
         "stop_px": 576.09,
         "tp1_px": 626.84,
@@ -3034,7 +3034,7 @@
         "bucket": "buy_now",
         "limit_px": 590.89,
         "action_lbl": "限价 590.89 买半仓",
-        "order_hint": "买卖价差 0.29% 极窄 · 未涨透（夜盘 -0.14%）· 盘前/夜盘限价先买50%，止损 576.09",
+        "order_hint": "买卖价差 0.29% 极窄 · 未涨透（夜盘 -0.13%）· 盘前/夜盘限价先买50%，止损 576.09",
         "copy_order": "BRK.B 盘前/夜盘限价买590.89(半仓)｜止损576.09｜盘前+2.5%/波段+6%(626.34)分批止盈",
         "is_strong_dragon": false,
         "focus_score": 86,
@@ -3087,7 +3087,7 @@
       }
     ],
     "jinmei_sync": {
-      "checked_at": "2026-12-31 14:57",
+      "checked_at": "2026-12-31 15:03",
       "current_tickers": [
         "AMZN",
         "IOT",
@@ -3118,18 +3118,18 @@
         "name": "AMZN",
         "sector_name": "云计算/电商",
         "source_tag": "VCP缩量突破",
-        "price": 270.61,
-        "change_pct": -0.45,
+        "price": 270.54,
+        "change_pct": -0.48,
         "src": "夜盘",
-        "bid": 270.56,
-        "ask": 270.62,
-        "bid_vol": 43,
-        "ask_vol": 11,
+        "bid": 270.47,
+        "ask": 270.7,
+        "bid_vol": 40,
+        "ask_vol": 1,
         "thin_book": true,
         "pre_vol_pct": null,
-        "spread_pct": 0.022,
+        "spread_pct": 0.085,
         "pre_vol": 191269,
-        "ov_vol": 38578,
+        "ov_vol": 38826,
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
@@ -3137,10 +3137,10 @@
         "is_etf": false,
         "in_jinmei": true,
         "bucket": "buy_now",
-        "limit_px": 270.58,
-        "action_lbl": "限价 270.58 买半仓",
-        "order_hint": "买卖价差 0.02% 极窄 · 未涨透（夜盘 -0.45%）· 盘前/夜盘限价先买50%，止损 265.83",
-        "copy_order": "AMZN 盘前/夜盘限价买270.58(半仓)｜止损265.83｜盘前+2.5%/波段+6%(286.81)分批止盈",
+        "limit_px": 270.55,
+        "action_lbl": "限价 270.55 买半仓",
+        "order_hint": "买卖价差 0.09% 极窄 · 未涨透（夜盘 -0.48%）· 盘前/夜盘限价先买50%，止损 265.83",
+        "copy_order": "AMZN 盘前/夜盘限价买270.55(半仓)｜止损265.83｜盘前+2.5%/波段+6%(286.78)分批止盈",
         "is_strong_dragon": false
       },
       {
@@ -3148,8 +3148,8 @@
         "name": "BRK.B",
         "sector_name": "金融/伯克希尔",
         "source_tag": "缠论多头二买+VCP缩量突破",
-        "price": 590.54,
-        "change_pct": -0.14,
+        "price": 590.6,
+        "change_pct": -0.13,
         "src": "夜盘",
         "bid": 590.3,
         "ask": 592.0,
@@ -3159,7 +3159,7 @@
         "pre_vol_pct": null,
         "spread_pct": 0.288,
         "pre_vol": 15498,
-        "ov_vol": 1204,
+        "ov_vol": 1242,
         "entry_px": 591.36,
         "stop_px": 576.09,
         "tp1_px": 626.84,
@@ -3169,7 +3169,7 @@
         "bucket": "buy_now",
         "limit_px": 590.89,
         "action_lbl": "限价 590.89 买半仓",
-        "order_hint": "买卖价差 0.29% 极窄 · 未涨透（夜盘 -0.14%）· 盘前/夜盘限价先买50%，止损 576.09",
+        "order_hint": "买卖价差 0.29% 极窄 · 未涨透（夜盘 -0.13%）· 盘前/夜盘限价先买50%，止损 576.09",
         "copy_order": "BRK.B 盘前/夜盘限价买590.89(半仓)｜止损576.09｜盘前+2.5%/波段+6%(626.34)分批止盈",
         "is_strong_dragon": false
       },
@@ -3208,18 +3208,18 @@
         "name": "医疗健康",
         "sector_name": "医疗健康",
         "source_tag": "主线1x ETF",
-        "price": 180.29,
-        "change_pct": -0.23,
+        "price": 180.23,
+        "change_pct": -0.26,
         "src": "夜盘",
         "bid": 180.22,
         "ask": 180.29,
-        "bid_vol": 1,
+        "bid_vol": 5,
         "ask_vol": 1,
         "thin_book": true,
         "pre_vol_pct": null,
         "spread_pct": 0.039,
         "pre_vol": 14841,
-        "ov_vol": 1025,
+        "ov_vol": 1033,
         "entry_px": 185.79,
         "stop_px": 169.86,
         "tp1_px": 196.94,
@@ -3229,7 +3229,7 @@
         "bucket": "buy_now",
         "limit_px": 180.24,
         "action_lbl": "限价 180.24 买半仓",
-        "order_hint": "买卖价差 0.04% 极窄 · 未涨透（夜盘 -0.23%）· 盘前/夜盘限价先买50%，止损 169.86",
+        "order_hint": "买卖价差 0.04% 极窄 · 未涨透（夜盘 -0.26%）· 盘前/夜盘限价先买50%，止损 169.86",
         "copy_order": "XLV 盘前/夜盘限价买180.24(半仓)｜止损169.86｜盘前+2.5%/波段+6%(191.05)分批止盈",
         "is_strong_dragon": false
       }
@@ -3426,8 +3426,8 @@
         "name": "Applovin",
         "sector_name": "AI应用软件股",
         "source_tag": "PEAD财报/催化漂移",
-        "price": 494.28,
-        "change_pct": -0.17,
+        "price": 493.29,
+        "change_pct": -0.37,
         "src": "夜盘",
         "bid": 491.0,
         "ask": 497.98,
@@ -3437,7 +3437,7 @@
         "pre_vol_pct": null,
         "spread_pct": 1.412,
         "pre_vol": 27333,
-        "ov_vol": 2000,
+        "ov_vol": 2016,
         "entry_px": 509.68,
         "stop_px": 442.69,
         "tp1_px": 540.26,
@@ -3608,11 +3608,41 @@
         "is_strong_dragon": false
       }
     ],
-    "no_chase": [],
+    "no_chase": [
+      {
+        "ticker": "CIBR",
+        "name": "网络安全",
+        "sector_name": "网络安全",
+        "source_tag": "主线1x ETF",
+        "price": 126.25,
+        "change_pct": 1.57,
+        "src": "夜盘",
+        "bid": 126.0,
+        "ask": 127.0,
+        "bid_vol": 10,
+        "ask_vol": 11,
+        "thin_book": true,
+        "pre_vol_pct": null,
+        "spread_pct": 0.791,
+        "pre_vol": 188571,
+        "ov_vol": 39290,
+        "entry_px": 126.27,
+        "stop_px": 109.75,
+        "tp1_px": 133.85,
+        "rs20": 23.72,
+        "is_etf": true,
+        "in_jinmei": false,
+        "bucket": "no_chase",
+        "action_lbl": "勿追高 · 等回踩 125.54",
+        "order_hint": "夜盘已拉 +1.57%，不追高；等回踩 125.54 或盘前均价附近再限价买",
+        "copy_order": "CIBR 夜盘勿追｜等回踩125.54限价低吸｜止损109.75",
+        "is_strong_dragon": false
+      }
+    ],
     "counts": {
       "buy_now": 4,
-      "cond_order": 20,
-      "no_chase": 0
+      "cond_order": 19,
+      "no_chase": 1
     },
     "rules": "北京时间 09:00–22:20（冬令时）（美股夜盘+盘前）：仅对买卖价差≤0.35%、盘外有成交且未涨透(-2.5%~+1.5%)的标的限价买半仓；价差偏宽或休市改挂富途正盘条件单（免熬夜）；已涨>1.5%勿追高。"
   },
@@ -3724,8 +3754,8 @@
       },
       {
         "label": "上证指数",
-        "price": 3611.04,
-        "change_pct": 0.77
+        "price": 3610.97,
+        "change_pct": 0.76
       },
       {
         "label": "德国DAX(EWG)",
@@ -3753,26 +3783,26 @@
         "id": "cpo",
         "title": "A 股光模块 / CPO 链",
         "region": "亚洲 · A股",
-        "avg_change_pct": -1.09,
+        "avg_change_pct": -1.1,
         "signal": "偏弱承压·回避追涨",
         "drivers": [
           {
             "code": "SZ.300308",
             "name": "中际旭创",
-            "price": 364.89,
-            "change_pct": -0.91
+            "price": 364.79,
+            "change_pct": -0.94
           },
           {
             "code": "SZ.300502",
             "name": "新易盛",
-            "price": 153.74,
-            "change_pct": -1.07
+            "price": 153.7,
+            "change_pct": -1.1
           },
           {
             "code": "SZ.300394",
             "name": "天孚通信",
-            "price": 126.56,
-            "change_pct": -1.28
+            "price": 126.57,
+            "change_pct": -1.27
           }
         ],
         "us_targets": [
@@ -3914,7 +3944,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2026-12-31T14:57:02.347898+08:00",
+    "health_at": "2026-12-31T15:02:23.865486+08:00",
     "faults": 1,
     "slot_faults": 1,
     "start_day": "2026-12-29",
@@ -3956,7 +3986,7 @@
       "return_pct": 0.0,
       "sim_slots": []
     },
-    "updated_at": "2026-12-31T14:58:03+08:00",
+    "updated_at": "2026-12-31T15:03:22+08:00",
     "spy_gate": "允许开仓（SPY > MA20）",
     "b_candidates_next": [
       {
@@ -3990,6 +4020,20 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "2026-12-31T14:32",
+      "title": "阿斯利康莎伏乐中国准入：媒体转述在华获批",
+      "summary": "北京时间12月31日14:32:00报道，14:34:17采集。媒体称莎伏乐近日获批联合常规治疗中重度活动性自身抗体阳性系统性红斑狼疮成人，实际批件时间待核。",
+      "tag": "全球催化",
+      "is_formal": false
+    },
+    {
+      "time": "2026-12-31T14:10",
+      "title": "信达生物IBI354卵巢癌上市申请：受理并纳入优先审评",
+      "summary": "北京时间12月31日14:10:33公告列表，14:12:57采集。此前三期结果积极，本次HER2表达铂耐药卵巢癌等适应症上市申请获受理并纳入优先审评。",
+      "tag": "全球催化",
+      "is_formal": false
+    },
     {
       "time": "2026-12-31T13:18",
       "title": "连连数字支付许可证换领：恢复审查申请预期延后至2027上半年",
@@ -4078,20 +4122,6 @@
       "time": "2026-12-31T06:41",
       "title": "加州青少年社交媒体法司法审查：媒体称法院驳回平台暂缓实施请求",
       "summary": "北京时间12月31日06:41:31报道，06:43:17采集。快讯称谷歌、Meta及TikTok申请阻止加州新法实施遭驳回。",
-      "tag": "全球催化",
-      "is_formal": false
-    },
-    {
-      "time": "2026-12-31T06:10",
-      "title": "理想汽车马赫心科技股权融资：杭州经韬行权两亿元剩余三亿元失效",
-      "summary": "北京时间12月31日06:10:14公告列表，06:14:40采集。10月16日披露额外认购权上限5亿元，12月30日通知行权2亿元，余3亿元失效。",
-      "tag": "全球催化",
-      "is_formal": false
-    },
-    {
-      "time": "2026-12-31T05:46",
-      "title": "Taylor Devices财报订单转化：20261231盘前预研未核重要排期",
-      "summary": "北京时间2026-12-31T05:46:07+08:00收盘后预研登记，非公告时间。Tickzen美东12月30日09:31更新，12月31日盘前无匹配报告。",
       "tag": "全球催化",
       "is_formal": false
     }

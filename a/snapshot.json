@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T15:00:34+08:00",
+  "generated_at": "2026-12-31T15:04:49+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-31 01:57 ET",
-    "updated_at": "2026-12-31T14:57:59+08:00"
+    "ny_time": "2026-12-31 02:03 ET",
+    "updated_at": "2026-12-31T15:03:18+08:00"
   },
   "session_stage": {
     "code": "tail_rush",
@@ -330,9 +330,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 14:58:10",
-    "p0_count": 4,
-    "other_count": 60
+    "at": "2026-12-31 15:03:15",
+    "p0_count": 5,
+    "other_count": 57
   },
   "market_temp": {
     "status": "ok",
@@ -412,7 +412,7 @@
       "sector_hot": {
         "status": "ok",
         "day": null,
-        "asof": "2026-12-31 14:55",
+        "asof": "2026-12-31 15:00",
         "note": null
       },
       "a_activity": {
@@ -430,14 +430,14 @@
       "picks_low2": {
         "status": "unverified",
         "day": null,
-        "asof": "2026-12-30 15:00",
+        "asof": "2026-12-31 15:00",
         "note": null
       }
     },
     "hot_sectors": [
       {
         "name": "软件开发",
-        "change_pct": 7.05,
+        "change_pct": 7.06,
         "heat": 99.7,
         "driver": "上涨活跃"
       },
@@ -449,25 +449,25 @@
       },
       {
         "name": "工业金属",
-        "change_pct": 6.33,
+        "change_pct": 6.28,
         "heat": 96.7,
         "driver": "上涨活跃"
       },
       {
         "name": "计算机设备",
-        "change_pct": 3.73,
-        "heat": 94.7,
+        "change_pct": 3.71,
+        "heat": 94.3,
         "driver": "上涨活跃"
       },
       {
         "name": "汽车零部件",
-        "change_pct": 3.18,
+        "change_pct": 3.16,
         "heat": 94.0,
         "driver": "成交活跃"
       },
       {
         "name": "医疗服务",
-        "change_pct": 3.41,
+        "change_pct": 3.35,
         "heat": 90.7,
         "driver": "上涨活跃"
       }
@@ -532,7 +532,7 @@
       "headline": "31日收盘对齐中 · 等待15:05收盘汇总",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "15:00",
+      "updated_hm": "15:04",
       "next_update": "15:20 盘后收盘初版",
       "strategies": {
         "scoop": {
@@ -590,7 +590,7 @@
         "close_px": 11.63,
         "live_px": 12.79,
         "live_pct": 9.97,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": 10.93,
@@ -646,7 +646,7 @@
         "close_px": 21.3,
         "live_px": 22.82,
         "live_pct": 7.14,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": 20.02,
@@ -702,7 +702,7 @@
         "close_px": null,
         "live_px": 7.71,
         "live_pct": 6.34,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": null,
@@ -758,7 +758,7 @@
         "close_px": null,
         "live_px": 73.68,
         "live_pct": 16.05,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": null,
@@ -816,7 +816,7 @@
         "close_px": 6.03,
         "live_px": 6.45,
         "live_pct": 6.97,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": 5.91,
@@ -871,7 +871,7 @@
         "close_px": 6.41,
         "live_px": 6.62,
         "live_pct": 3.28,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 6.27,
@@ -926,7 +926,7 @@
         "close_px": 368.25,
         "live_px": 364.79,
         "live_pct": -0.94,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "in_buy_zone",
         "intraday_note": "盘中已入买区",
         "defense_px": 359.0,
@@ -981,7 +981,7 @@
         "close_px": 32.64,
         "live_px": 33.04,
         "live_pct": 1.23,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 32.05,
@@ -1032,7 +1032,7 @@
         "close_px": 182.82,
         "live_px": 180.83,
         "live_pct": -1.09,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "in_buy_zone",
         "intraday_note": "盘中已入买区",
         "defense_px": 174.95,
@@ -1084,7 +1084,7 @@
         "close_px": 25.85,
         "live_px": 26.38,
         "live_pct": 2.05,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 25.3,
@@ -1136,7 +1136,7 @@
         "close_px": 2.06,
         "live_px": 2.11,
         "live_pct": 2.43,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 1.99,
@@ -1186,7 +1186,7 @@
         "close_px": 38.81,
         "live_px": 39.71,
         "live_pct": 2.32,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "above_buy_zone",
         "intraday_note": "略高于买区·等回踩",
         "defense_px": 37.58,
@@ -1241,7 +1241,7 @@
         "close_px": 18.96,
         "live_px": 20.38,
         "live_pct": 7.49,
-        "live_time": "15:00",
+        "live_time": "15:04",
         "intraday_flag": "chase_high",
         "intraday_note": "盘中拉高·勿追高",
         "defense_px": 18.59,
@@ -4031,7 +4031,7 @@
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
       "asof": "2026-12-31 15:00:00",
-      "updated": "2026-12-31T15:00:26+08:00",
+      "updated": "2026-12-31T15:04:31+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 97319.21,
       "sim_cash": 8124.21,
@@ -4515,8 +4515,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 15:00",
-      "updated": "2026-12-31T15:00:33+08:00",
+      "asof": "2026-12-31 15:04",
+      "updated": "2026-12-31T15:04:47+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
