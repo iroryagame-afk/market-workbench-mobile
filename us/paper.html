@@ -278,6 +278,11 @@ th.num, td.num { text-align: right; }
 .hold-lvl-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; font-size: 12px; }
 .hold-act-cell { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
 .hold-mob-lvl { display: none; }
+.drop-zone { border-top: 1px dashed var(--border-strong); background: color-mix(in srgb, var(--bg-elevated) 65%, transparent); padding: 8px 20px 10px; }
+.drop-zone-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; font-weight: 600; color: var(--text-secondary); padding: 4px 0 6px; }
+.drop-zone-empty { border-top: 1px dashed var(--border-subtle); background: color-mix(in srgb, var(--bg-elevated) 40%, transparent); padding: 9px 20px; }
+.g-drop { grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; align-items: center; padding: 8px 0; opacity: 0.85; }
+.drop-code { text-decoration: line-through; opacity: 0.75; }
 
 @media (min-width: 1024px) {
   body { padding-bottom: 0; }
@@ -373,7 +378,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 23:29</span>
+          <span id="hdrUpdated">北京时间 23:32</span>
         </div>
       </div>
       
@@ -411,7 +416,7 @@ th.num, td.num { text-align: right; }
         <div class="panel-body table-wrap">
           <table>
             <thead><tr><th>代码</th><th>名称</th><th>属性</th><th class="num">现价</th><th class="num">20日突破触发</th></tr></thead>
-            <tbody><tr><td><button type="button" class="code-btn" data-copy="CIBR">CIBR</button></td><td class="fw-600">网络安全</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">123.53</td><td class="num tnum fw-600">126.27</td></tr><tr><td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td><td class="fw-600">铜矿</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">63.41</td><td class="num tnum fw-600">63.97</td></tr><tr><td><button type="button" class="code-btn" data-copy="SKYY">SKYY</button></td><td class="fw-600">云基建</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">162.63</td><td class="num tnum fw-600">166.49</td></tr><tr><td><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></td><td class="fw-600">亚马逊</td><td><span class="chip chip-blue">云计算/电商</span></td><td class="num tnum">269.68</td><td class="num tnum fw-600">275.60</td></tr></tbody>
+            <tbody><tr><td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td><td class="fw-600">铜矿</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">63.35</td><td class="num tnum fw-600">63.97</td></tr><tr><td><button type="button" class="code-btn" data-copy="IGV">IGV</button></td><td class="fw-600">软件/SaaS</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">104.84</td><td class="num tnum fw-600">107.47</td></tr><tr><td><button type="button" class="code-btn" data-copy="WCLD">WCLD</button></td><td class="fw-600">云计算</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">43.83</td><td class="num tnum fw-600">44.89</td></tr><tr><td><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></td><td class="fw-600">亚马逊</td><td><span class="chip chip-blue">云计算/电商</span></td><td class="num tnum">269.65</td><td class="num tnum fw-600">275.60</td></tr></tbody>
           </table>
         </div>
       </section>
@@ -452,7 +457,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2026-12-31T23:49:03+08:00");
+window.__valveValidUntilMs = Date.parse("2026-12-31T23:52:29+08:00");
 window.__valveAllowBuy = true;
 window.__valveBlockReason = true ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {

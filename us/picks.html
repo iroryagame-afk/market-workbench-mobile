@@ -278,6 +278,11 @@ th.num, td.num { text-align: right; }
 .hold-lvl-stack { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; font-size: 12px; }
 .hold-act-cell { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
 .hold-mob-lvl { display: none; }
+.drop-zone { border-top: 1px dashed var(--border-strong); background: color-mix(in srgb, var(--bg-elevated) 65%, transparent); padding: 8px 20px 10px; }
+.drop-zone-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; font-weight: 600; color: var(--text-secondary); padding: 4px 0 6px; }
+.drop-zone-empty { border-top: 1px dashed var(--border-subtle); background: color-mix(in srgb, var(--bg-elevated) 40%, transparent); padding: 9px 20px; }
+.g-drop { grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; align-items: center; padding: 8px 0; opacity: 0.85; }
+.drop-code { text-decoration: line-through; opacity: 0.75; }
 
 @media (min-width: 1024px) {
   body { padding-bottom: 0; }
@@ -373,7 +378,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 23:29</span>
+          <span id="hdrUpdated">北京时间 23:32</span>
         </div>
       </div>
       
@@ -387,15 +392,15 @@ th.num, td.num { text-align: right; }
           <div class="panel-body">
             <div class="ev-clock-box"><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>24小时：北京时间22:30常规开盘，重点核对SK海力士采购原件。31日03:00美联储会议纪要若强化紧缩预期，高估值科技股承压。</span></div><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>7天：追踪设备交付期及电池交易条款。1月6日Cal-Maine及Conagra财报分别关注蛋价与食品销量。</span></div></div>
             <div class="ev-empty-formal"><span class="chip chip-muted">正式候选：暂无</span><span class="small muted">未获原件确认或净收益未量化，宁缺毋滥</span></div>
-            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="ASML">ASML</button><span class="fw-600 truncate">阿斯麦</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1355.75</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-0.87%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVGO">AVGO</button><span class="fw-600 truncate">博通</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">387.90</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-1.47%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="STLA">STLA</button><span class="fw-600 truncate">Stellantis NV</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">2.97</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="STLA">-1.98%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="RGTI">RGTI</button><span class="fw-600 truncate">Rigetti Computing</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">10.02</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="RGTI">-4.35%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="MRNA">MRNA</button><span class="fw-600 truncate">Moderna</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="MRNA">258.06</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="MRNA">-0.70%</span><span class="src-pill src-close" data-live-src="MRNA">昨收</span></div></div><div class="ev-lead-desc">莫德纳专利案降低额外付款风险，MRNA常规盘已涨6.89%，盘后基本持平。权利方称仍未终局</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="TAYD">TAYD</button><span class="fw-600 truncate">Taylor Devices</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="TAYD">56.00</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="TAYD">-4.36%</span><span class="src-pill src-close" data-live-src="TAYD">昨收</span></div></div><div class="ev-lead-desc">TAYD日历与另一来源分别预估EPS 0.88和0.92美元，后者估营收1400万美元。时点、口径和公司指引未确认，重点看上季5520万美元在手订单能否转化</div></div>
-            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="LU">LU</button><span class="fw-600 truncate">陆金所控股</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.34</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+1.66%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="ev-risk-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVXL">AVXL</button><span class="fw-600 truncate">Anavex Life Sciences</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.59</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="AVXL">+3.48%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="ev-risk-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="ASML">ASML</button><span class="fw-600 truncate">阿斯麦</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1356.17</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-0.84%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVGO">AVGO</button><span class="fw-600 truncate">博通</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">387.77</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-1.50%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="STLA">STLA</button><span class="fw-600 truncate">Stellantis NV</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">2.98</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="STLA">-1.65%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="RGTI">RGTI</button><span class="fw-600 truncate">Rigetti Computing</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">9.97</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="RGTI">-4.80%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="MRNA">MRNA</button><span class="fw-600 truncate">Moderna</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="MRNA">258.38</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="MRNA">-0.58%</span><span class="src-pill src-close" data-live-src="MRNA">昨收</span></div></div><div class="ev-lead-desc">莫德纳专利案降低额外付款风险，MRNA常规盘已涨6.89%，盘后基本持平。权利方称仍未终局</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="TAYD">TAYD</button><span class="fw-600 truncate">Taylor Devices</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="TAYD">56.00</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="TAYD">-4.36%</span><span class="src-pill src-close" data-live-src="TAYD">昨收</span></div></div><div class="ev-lead-desc">TAYD日历与另一来源分别预估EPS 0.88和0.92美元，后者估营收1400万美元。时点、口径和公司指引未确认，重点看上季5520万美元在手订单能否转化</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="LU">LU</button><span class="fw-600 truncate">陆金所控股</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.34</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+1.66%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="ev-risk-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVXL">AVXL</button><span class="fw-600 truncate">Anavex Life Sciences</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.58</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="AVXL">+1.53%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="ev-risk-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
           </div>
         </section>
     <section class="panel" style="margin-bottom:22px">
       <div class="panel-head">
         <div class="panel-title">
           <span>系统主动捞股 · 5 大策略精选池</span>
-          <span class="small muted">主动扫描 Top 主线概念 + 1x ETF + 流动性池共 181 只 · 命中 9 只（自动拦截利空避雷股）</span>
+          <span class="small muted">主动扫描 Top 主线概念 + 1x ETF + 流动性池共 179 只 · 命中 9 只（自动拦截利空避雷股）</span>
         </div>
         <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="discSearch" type="search" placeholder="搜代码、板块或策略…" oninput="filterDisc()"></div>
       </div>
@@ -692,14 +697,14 @@ th.num, td.num { text-align: right; }
       <section class="panel span-6">
         <div class="panel-head">
           <div class="panel-title"><span>富途「今美」同步回执</span><span class="chip chip-blue">待下次盘前/夜盘自动换新</span></div>
-          <span class="small muted tnum">核对 2026-12-31 23:29</span>
+          <span class="small muted tnum">核对 2026-12-31 23:32</span>
         </div>
         <div class="panel-body">
           <div class="small muted" style="margin-bottom:12px">「今美」仅作单向输出镜像（不反过来影响选股评分），自动纳入今日综合 Top 5 + 盘前涨透但高分的 S 级强龙（最多 3 只，写回踩提醒防遗漏）。</div>
           <div class="sub-lbl">富途「今美」当前实际名单（5 只）</div>
           <div class="inline-stock-list" style="margin:6px 0 12px"><button type="button" class="code-btn" data-copy="AMZN">AMZN</button><button type="button" class="code-btn" data-copy="IOT">IOT</button><button type="button" class="code-btn" data-copy="LDOS">LDOS</button><button type="button" class="code-btn" data-copy="GH">GH</button><button type="button" class="code-btn" data-copy="ADP">ADP</button></div>
           <div class="sub-lbl">综合策略 Top 5（直接操作，5 只）</div>
-          <div class="inline-stock-list" style="margin:6px 0 12px"><button type="button" class="code-btn" data-copy="GH">GH</button><button type="button" class="code-btn" data-copy="AMZN">AMZN</button><button type="button" class="code-btn" data-copy="DHR">DHR</button><button type="button" class="code-btn" data-copy="APP">APP</button><button type="button" class="code-btn" data-copy="XLE">XLE</button></div>
+          <div class="inline-stock-list" style="margin:6px 0 12px"><button type="button" class="code-btn" data-copy="GH">GH</button><button type="button" class="code-btn" data-copy="DHR">DHR</button><button type="button" class="code-btn" data-copy="APP">APP</button><button type="button" class="code-btn" data-copy="XLE">XLE</button><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></div>
           <div class="sub-lbl">S 级强龙·等回踩（自动并入防遗漏，0 只）</div>
           <div class="inline-stock-list" style="margin:6px 0 0"><span class="small muted">今日无盘前涨透强龙</span></div>
         </div>
@@ -707,7 +712,7 @@ th.num, td.num { text-align: right; }
 
       <section class="panel span-6">
         <div class="panel-head">
-          <div class="panel-title"><span>主线 1x 美股 ETF 精选（15 只达标）</span><span class="small muted">直接吃主线红利 · 零单股财报雷</span></div>
+          <div class="panel-title"><span>主线 1x 美股 ETF 精选（14 只达标）</span><span class="small muted">直接吃主线红利 · 零单股财报雷</span></div>
         </div>
         <div class="tbl-hdr g-pick-hdr"><span>ETF 标的 / 趋势</span><span class="num">现价/涨跌</span><span class="num">突破买点</span></div>
         <div class="panel-body">
@@ -718,11 +723,11 @@ th.num, td.num { text-align: right; }
               <div class="ticker-title">
                 <span class="t-name">CIBR</span>
                 <span class="fw-600">网络安全</span>
-                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-blue">主线趋势</span>
                 <span class="chip chip-muted">细分主线</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 +22.00% · 相对SPY <span class="up">+23.53%</span> · MA20 111.99 · 距20日高 -2.17%
+                20日 +21.36% · 相对SPY <span class="up">+22.96%</span> · MA20 111.99 · 距20日高 -2.68%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="网络安全 CIBR｜突破126.27买">网络安全 CIBR｜突破126.27买</button>
@@ -731,8 +736,8 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="CIBR">123.53</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="CIBR">-0.62%</span><span class="src-pill src-close" data-live-src="CIBR">昨收</span></span>
+              <span class="score-num" data-live-px="CIBR">122.88</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="CIBR">-1.14%</span><span class="src-pill src-close" data-live-src="CIBR">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">126.27</span>
@@ -750,7 +755,7 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-muted">大宗商品</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 +1.76% · 相对SPY <span class="up">+3.29%</span> · MA20 60.44 · 距20日高 -0.87%
+                20日 +1.66% · 相对SPY <span class="up">+3.26%</span> · MA20 60.44 · 距20日高 -0.96%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="铜矿 COPX｜突破63.97买">铜矿 COPX｜突破63.97买</button>
@@ -759,8 +764,8 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="COPX">63.41</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="COPX">+8.21%</span><span class="src-pill src-close" data-live-src="COPX">昨收</span></span>
+              <span class="score-num" data-live-px="COPX">63.35</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="COPX">+8.11%</span><span class="src-pill src-close" data-live-src="COPX">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">63.97</span>
@@ -774,11 +779,11 @@ th.num, td.num { text-align: right; }
               <div class="ticker-title">
                 <span class="t-name">SKYY</span>
                 <span class="fw-600">云基建</span>
-                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-blue">主线趋势</span>
                 <span class="chip chip-muted">细分主线</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 +8.19% · 相对SPY <span class="up">+9.72%</span> · MA20 155.18 · 距20日高 -2.32%
+                20日 +7.74% · 相对SPY <span class="up">+9.34%</span> · MA20 155.18 · 距20日高 -2.73%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="云基建 SKYY｜突破166.49买">云基建 SKYY｜突破166.49买</button>
@@ -787,39 +792,11 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="SKYY">162.63</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="SKYY">-0.93%</span><span class="src-pill src-close" data-live-src="SKYY">昨收</span></span>
+              <span class="score-num" data-live-px="SKYY">161.95</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="SKYY">-1.35%</span><span class="src-pill src-close" data-live-src="SKYY">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">166.49</span>
-              <span class="small muted">突破买</span>
-            </div>
-          </div>
-        </div>
-        <div class="ticker-row">
-          <div class="ticker-main">
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">WCLD</span>
-                <span class="fw-600">云计算</span>
-                <span class="chip chip-ok">临近突破</span>
-                <span class="chip chip-muted">细分主线</span>
-              </div>
-              <div class="row-sub muted tnum">
-                20日 +5.31% · 相对SPY <span class="up">+6.84%</span> · MA20 42.27 · 距20日高 -1.94%
-              </div>
-              <div class="swing-plan">
-                点击复制：<button type="button" class="code-btn" data-copy="云计算 WCLD｜突破44.89买">云计算 WCLD｜突破44.89买</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="WCLD">44.02</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="WCLD">-0.72%</span><span class="src-pill src-close" data-live-src="WCLD">昨收</span></span>
-            </div>
-            <div class="row-metric">
-              <span class="fw-600">44.89</span>
               <span class="small muted">突破买</span>
             </div>
           </div>
@@ -834,7 +811,7 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-muted">细分主线</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 +5.43% · 相对SPY <span class="up">+6.96%</span> · MA20 101.33 · 距20日高 -2.09%
+                20日 +5.04% · 相对SPY <span class="up">+6.64%</span> · MA20 101.33 · 距20日高 -2.45%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="软件/SaaS IGV｜突破107.47买">软件/SaaS IGV｜突破107.47买</button>
@@ -843,11 +820,39 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="IGV">105.23</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="IGV">-0.34%</span><span class="src-pill src-close" data-live-src="IGV">昨收</span></span>
+              <span class="score-num" data-live-px="IGV">104.84</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="IGV">-0.71%</span><span class="src-pill src-close" data-live-src="IGV">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">107.47</span>
+              <span class="small muted">突破买</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">WCLD</span>
+                <span class="fw-600">云计算</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">细分主线</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 +4.86% · 相对SPY <span class="up">+6.46%</span> · MA20 42.27 · 距20日高 -2.36%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="云计算 WCLD｜突破44.89买">云计算 WCLD｜突破44.89买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num" data-live-px="WCLD">43.83</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="WCLD">-1.15%</span><span class="src-pill src-close" data-live-src="WCLD">昨收</span></span>
+            </div>
+            <div class="row-metric">
+              <span class="fw-600">44.89</span>
               <span class="small muted">突破买</span>
             </div>
           </div>
@@ -862,7 +867,7 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-muted">一级行业</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 +0.56% · 相对SPY <span class="up">+2.09%</span> · MA20 60.97 · 距20日高 -1.23%
+                20日 +0.49% · 相对SPY <span class="up">+2.09%</span> · MA20 60.97 · 距20日高 -1.30%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="传统能源 XLE｜突破63.81买">传统能源 XLE｜突破63.81买</button>
@@ -871,8 +876,8 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="XLE">63.02</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="XLE">+0.57%</span><span class="src-pill src-close" data-live-src="XLE">昨收</span></span>
+              <span class="score-num" data-live-px="XLE">62.98</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="XLE">+0.49%</span><span class="src-pill src-close" data-live-src="XLE">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">63.81</span>
@@ -890,7 +895,7 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-muted">一级行业</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 +2.86% · 相对SPY <span class="up">+4.39%</span> · MA20 111.96 · 距20日高 -3.73%
+                20日 +2.83% · 相对SPY <span class="up">+4.43%</span> · MA20 111.96 · 距20日高 -3.75%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="通信与互联网 XLC｜突破118.09买">通信与互联网 XLC｜突破118.09买</button>
@@ -899,8 +904,8 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="XLC">113.69</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XLC">-0.71%</span><span class="src-pill src-close" data-live-src="XLC">昨收</span></span>
+              <span class="score-num" data-live-px="XLC">113.66</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XLC">-0.73%</span><span class="src-pill src-close" data-live-src="XLC">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">118.09</span>
@@ -918,7 +923,7 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-muted">一级行业</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 +1.95% · 相对SPY <span class="up">+3.48%</span> · MA20 43.84 · 距20日高 -2.89%
+                20日 +1.94% · 相对SPY <span class="up">+3.54%</span> · MA20 43.84 · 距20日高 -2.90%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="房地产 XLRE｜突破45.29买">房地产 XLRE｜突破45.29买</button>
@@ -928,7 +933,7 @@ th.num, td.num { text-align: right; }
           <div class="ticker-right tnum">
             <div class="row-metric">
               <span class="score-num" data-live-px="XLRE">43.98</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XLRE">-0.70%</span><span class="src-pill src-close" data-live-src="XLRE">昨收</span></span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="XLRE">-0.71%</span><span class="src-pill src-close" data-live-src="XLRE">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">45.29</span>
@@ -946,7 +951,7 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-muted">细分主线</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 +2.39% · 相对SPY <span class="up">+3.92%</span> · MA20 73.30 · 距20日高 -3.11%
+                20日 +2.30% · 相对SPY <span class="up">+3.90%</span> · MA20 73.30 · 距20日高 -3.19%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="国防军工 ITA｜突破76.12买">国防军工 ITA｜突破76.12买</button>
@@ -955,39 +960,11 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="ITA">73.75</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="ITA">-1.44%</span><span class="src-pill src-close" data-live-src="ITA">昨收</span></span>
+              <span class="score-num" data-live-px="ITA">73.69</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="ITA">-1.52%</span><span class="src-pill src-close" data-live-src="ITA">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">76.12</span>
-              <span class="small muted">突破买</span>
-            </div>
-          </div>
-        </div>
-        <div class="ticker-row">
-          <div class="ticker-main">
-            <div class="ticker-id">
-              <div class="ticker-title">
-                <span class="t-name">EWG</span>
-                <span class="fw-600">德国市场</span>
-                <span class="chip chip-ok">临近突破</span>
-                <span class="chip chip-muted">跨境映射</span>
-              </div>
-              <div class="row-sub muted tnum">
-                20日 +0.11% · 相对SPY <span class="up">+1.64%</span> · MA20 40.17 · 距20日高 -1.97%
-              </div>
-              <div class="swing-plan">
-                点击复制：<button type="button" class="code-btn" data-copy="德国市场 EWG｜突破41.28买">德国市场 EWG｜突破41.28买</button>
-              </div>
-            </div>
-          </div>
-          <div class="ticker-right tnum">
-            <div class="row-metric">
-              <span class="score-num" data-live-px="EWG">40.47</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="EWG">-0.55%</span><span class="src-pill src-close" data-live-src="EWG">昨收</span></span>
-            </div>
-            <div class="row-metric">
-              <span class="fw-600">41.28</span>
               <span class="small muted">突破买</span>
             </div>
           </div>
@@ -1002,7 +979,7 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-muted">细分主线</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 -1.30% · 相对SPY <span class="up">+0.23%</span> · MA20 82.38 · 距20日高 -4.43%
+                20日 -1.41% · 相对SPY <span class="up">+0.19%</span> · MA20 82.38 · 距20日高 -4.54%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="核电能源 NLR｜突破86.98买">核电能源 NLR｜突破86.98买</button>
@@ -1011,11 +988,39 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="NLR">83.13</span>
-              <span class="chg-inline"><span class="small up fw-600" data-live-chg="NLR">+0.79%</span><span class="src-pill src-close" data-live-src="NLR">昨收</span></span>
+              <span class="score-num" data-live-px="NLR">83.03</span>
+              <span class="chg-inline"><span class="small up fw-600" data-live-chg="NLR">+0.67%</span><span class="src-pill src-close" data-live-src="NLR">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">86.98</span>
+              <span class="small muted">突破买</span>
+            </div>
+          </div>
+        </div>
+        <div class="ticker-row">
+          <div class="ticker-main">
+            <div class="ticker-id">
+              <div class="ticker-title">
+                <span class="t-name">EWG</span>
+                <span class="fw-600">德国市场</span>
+                <span class="chip chip-ok">临近突破</span>
+                <span class="chip chip-muted">跨境映射</span>
+              </div>
+              <div class="row-sub muted tnum">
+                20日 -0.02% · 相对SPY <span class="up">+1.58%</span> · MA20 40.17 · 距20日高 -2.11%
+              </div>
+              <div class="swing-plan">
+                点击复制：<button type="button" class="code-btn" data-copy="德国市场 EWG｜突破41.28买">德国市场 EWG｜突破41.28买</button>
+              </div>
+            </div>
+          </div>
+          <div class="ticker-right tnum">
+            <div class="row-metric">
+              <span class="score-num" data-live-px="EWG">40.41</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="EWG">-0.69%</span><span class="src-pill src-close" data-live-src="EWG">昨收</span></span>
+            </div>
+            <div class="row-metric">
+              <span class="fw-600">41.28</span>
               <span class="small muted">突破买</span>
             </div>
           </div>
@@ -1030,7 +1035,7 @@ th.num, td.num { text-align: right; }
                 <span class="chip chip-muted">跨境映射</span>
               </div>
               <div class="row-sub muted tnum">
-                20日 -1.04% · 相对SPY <span class="up">+0.49%</span> · MA20 88.86 · 距20日高 -2.14%
+                20日 -1.12% · 相对SPY <span class="up">+0.48%</span> · MA20 88.86 · 距20日高 -2.22%
               </div>
               <div class="swing-plan">
                 点击复制：<button type="button" class="code-btn" data-copy="日本市场 EWJ｜突破91.54买">日本市场 EWJ｜突破91.54买</button>
@@ -1039,8 +1044,8 @@ th.num, td.num { text-align: right; }
           </div>
           <div class="ticker-right tnum">
             <div class="row-metric">
-              <span class="score-num" data-live-px="EWJ">89.58</span>
-              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="EWJ">-0.22%</span><span class="src-pill src-close" data-live-src="EWJ">昨收</span></span>
+              <span class="score-num" data-live-px="EWJ">89.51</span>
+              <span class="chg-inline"><span class="small dn fw-600" data-live-chg="EWJ">-0.30%</span><span class="src-pill src-close" data-live-src="EWJ">昨收</span></span>
             </div>
             <div class="row-metric">
               <span class="fw-600">91.54</span>
@@ -1066,7 +1071,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2026-12-31T23:49:03+08:00");
+window.__valveValidUntilMs = Date.parse("2026-12-31T23:52:29+08:00");
 window.__valveAllowBuy = true;
 window.__valveBlockReason = true ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
