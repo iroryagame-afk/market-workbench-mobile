@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T05:19:03+08:00",
+  "generated_at": "2027-01-01T05:23:48+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 16:17 ET",
-    "updated_at": "2027-01-01T05:17:17+08:00"
+    "ny_time": "2026-12-31 16:23 ET",
+    "updated_at": "2027-01-01T05:23:36+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 05:18:10",
+    "at": "2027-01-01 05:23:18",
     "p0_count": 6,
     "other_count": 53
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "05:19",
+      "updated_hm": "05:23",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2931,7 +2931,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T04:18:29+08:00",
+    "published": "2027-01-01T05:23:39+08:00",
     "count": 9,
     "items": [
       {
@@ -3158,8 +3158,26 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T04:18:29+08:00",
+    "global_news_published": "2027-01-01T05:23:39+08:00",
     "global_news": [
+      {
+        "topic": "Taylor Devices财报订单转化",
+        "headline": "Taylor Devices财报订单转化：北京时间12月31日21:17公司披露，21:22:39采集，本轮补核，不重置时效",
+        "detail": "财报及交叉核对：FY27Q2销售943.95万美元、EPS 0.20美元，上年同期1160.35万美元、0.64美元；较原第三方1400万美元、0.88或0.92美元分别低456.05万美元、0.68或0.72美元，非同口径一致预期差",
+        "step": "FY27Q2营收943.95万美元及1月4日盘前排期复核",
+        "time": "2026-12-31T21:17:00+08:00",
+        "major": false,
+        "url": "https://www.prnewswire.com/news-releases/taylor-devices-announces-fiscal-year-2027-second-quarter-and-first-half-results-302977005.html"
+      },
+      {
+        "topic": "Oculis干眼症PREDICT-1注册试验",
+        "headline": "Oculis干眼症PREDICT-1注册试验：全球重大资讯监控｜2027年1月1日05时（北京时间） Oculis（美股 OCS）干眼症药物关键试验失败，盘后跌约16.5%",
+        "detail": "公司将研发资源转向神经眼科；本轮为风险预警，无可靠受益候选",
+        "step": "Licaminlimab主要与关键次要终点均未达到",
+        "time": "2027-01-01T05:05:00+08:00",
+        "major": true,
+        "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html"
+      },
       {
         "topic": "Datadog合作伙伴数据安全事件",
         "headline": "Datadog合作伙伴数据安全事件：北京时间1月1日04:04:05报道，04:05:58采集",
@@ -3249,24 +3267,6 @@
         "time": "2026-12-31T22:45:01+08:00",
         "major": true,
         "url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy"
-      },
-      {
-        "topic": "长电先进B2厂火情与复产",
-        "headline": "长电先进B2厂火情与复产：江阴应急管理部门有条件同意复产，据https://finance.eastmoney.com/a/202612313969436321.ht…",
-        "detail": "停产拖延风险下降，未确认满产、损失、保险赔付及客户转单；，原件或独立验证不足",
-        "step": "获准有序复产拟元旦起逐步恢复",
-        "time": "2026-12-31T21:31:58+08:00",
-        "major": false,
-        "url": "https://data.eastmoney.com/notices/detail/600584/AN202612311833530284.html"
-      },
-      {
-        "topic": "蓝箭航天与垣信卫星发射服务",
-        "headline": "蓝箭航天与垣信卫星发射服务：朱雀三号拟执行千帆发射，星网需求表述不能算新增合同",
-        "detail": "未核金额、排期及供应商份额，延期或型号变更可削弱传导；，原件或独立验证不足",
-        "step": "11月签约一箭18星披露报道",
-        "time": "2026-12-31T21:10:20+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzuqy4692317.d.html"
       }
     ]
   },
@@ -4394,8 +4394,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 05:19",
-      "updated": "2027-01-01T05:19:02+08:00",
+      "asof": "2027-01-01 05:23",
+      "updated": "2027-01-01T05:23:46+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
