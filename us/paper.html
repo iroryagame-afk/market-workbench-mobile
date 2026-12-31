@@ -373,7 +373,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 23:09</span>
+          <span id="hdrUpdated">北京时间 23:15</span>
         </div>
       </div>
       
@@ -411,7 +411,7 @@ th.num, td.num { text-align: right; }
         <div class="panel-body table-wrap">
           <table>
             <thead><tr><th>代码</th><th>名称</th><th>属性</th><th class="num">现价</th><th class="num">20日突破触发</th></tr></thead>
-            <tbody><tr><td><button type="button" class="code-btn" data-copy="CIBR">CIBR</button></td><td class="fw-600">网络安全</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">124.06</td><td class="num tnum fw-600">126.27</td></tr><tr><td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td><td class="fw-600">铜矿</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">63.45</td><td class="num tnum fw-600">63.97</td></tr><tr><td><button type="button" class="code-btn" data-copy="SKYY">SKYY</button></td><td class="fw-600">云基建</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">163.21</td><td class="num tnum fw-600">166.49</td></tr><tr><td><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></td><td class="fw-600">亚马逊</td><td><span class="chip chip-blue">云计算/电商</span></td><td class="num tnum">270.00</td><td class="num tnum fw-600">275.60</td></tr></tbody>
+            <tbody><tr><td><button type="button" class="code-btn" data-copy="CIBR">CIBR</button></td><td class="fw-600">网络安全</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">124.12</td><td class="num tnum fw-600">126.27</td></tr><tr><td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td><td class="fw-600">铜矿</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">63.35</td><td class="num tnum fw-600">63.97</td></tr><tr><td><button type="button" class="code-btn" data-copy="SKYY">SKYY</button></td><td class="fw-600">云基建</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">163.03</td><td class="num tnum fw-600">166.49</td></tr><tr><td><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></td><td class="fw-600">亚马逊</td><td><span class="chip chip-blue">云计算/电商</span></td><td class="num tnum">269.95</td><td class="num tnum fw-600">275.60</td></tr></tbody>
           </table>
         </div>
       </section>
@@ -452,9 +452,46 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
+window.__valveValidUntilMs = Date.parse("2026-12-31T23:35:06+08:00");
+window.__valveAllowBuy = true;
+window.__valveBlockReason = true ? '' : '当前安全阀未允许新开仓';
+function syncBuyCopyButtons(blocked, reason) {
+  window.__valveBlockReason = blocked ? (reason || '当前安全阀暂停开仓') : '';
+  document.querySelectorAll('[data-buy-copy]').forEach(btn => {
+    if (!btn.getAttribute('data-orig-label')) btn.setAttribute('data-orig-label', btn.textContent || '复制买单');
+    btn.disabled = !!blocked;
+    btn.style.opacity = blocked ? '0.45' : '';
+    btn.style.cursor = blocked ? 'not-allowed' : '';
+    btn.textContent = blocked ? '暂停开仓' : btn.getAttribute('data-orig-label');
+    btn.title = blocked ? window.__valveBlockReason : '';
+  });
+}
+function enforceValveFreshness() {
+  const nowMs = Date.now();
+  const validMs = window.__valveValidUntilMs;
+  const expired = !Number.isFinite(validMs) || (nowMs > validMs);
+  const staleTick = Number.isFinite(window.__lastTickMs) && (nowMs - window.__lastTickMs > 5 * 60 * 1000);
+  if (expired || staleTick || !window.__valveAllowBuy) {
+    const why = expired ? '安全阀已过期，暂停复制买单' : (staleTick ? '实时心跳偏旧，暂停复制买单' : (window.__valveBlockReason || '安全阀防守/暂停'));
+    if (expired || staleTick) {
+      const vChip = document.getElementById('valveChip');
+      if (vChip) { vChip.textContent = '状态偏旧·暂停开仓'; vChip.className = 'chip chip-warn'; }
+      const sFoot = document.getElementById('sideValveText');
+      if (sFoot) sFoot.textContent = '安全阀 · 状态偏旧';
+    }
+    syncBuyCopyButtons(true, why);
+  }
+}
 document.addEventListener('click', (e) => {
   const btn = e.target.closest('[data-copy]');
   if (!btn) return;
+  if (btn.hasAttribute('data-buy-copy')) {
+    enforceValveFreshness();
+    if (btn.disabled || !window.__valveAllowBuy) {
+      showToast(window.__valveBlockReason || '当前暂停新开仓，已拦截买单复制');
+      return;
+    }
+  }
   const txt = btn.getAttribute('data-copy');
   if (navigator.clipboard && txt) navigator.clipboard.writeText(txt).then(() => showToast('已复制 ' + txt)).catch(() => {});
 });
@@ -681,14 +718,25 @@ function applyLiveTick(tick) {
   }
   const hdrU = document.getElementById('hdrUpdated');
   if (hdrU && tick.bj_hms) hdrU.textContent = (isStale ? '偏旧 ' : '实时 ') + tick.bj_hms;
-  if (tick.safety_valve) {
+  if (!tick.safety_valve || typeof tick.safety_valve !== 'object' || !tick.safety_valve.state) {
+    window.__valveAllowBuy = false;
+    window.__valveValidUntilMs = NaN;
+    const vChip = document.getElementById('valveChip');
+    if (vChip) { vChip.textContent = '安全阀缺失·暂停'; vChip.className = 'chip chip-warn'; }
+    const sFoot = document.getElementById('sideValveText');
+    if (sFoot) sFoot.textContent = '安全阀 · 缺失核验';
+    syncBuyCopyButtons(true, '实时tick缺少新版安全阀，已暂停买单复制');
+  } else {
     const sv = tick.safety_valve;
     const validMs = sv.valid_until ? Date.parse(sv.valid_until) : NaN;
-    const svExpired = isStale || (Number.isFinite(validMs) && Date.now() > validMs);
+    window.__valveValidUntilMs = validMs;
+    const svExpired = isStale || !Number.isFinite(validMs) || (Date.now() > validMs);
+    const svAllow = !svExpired && (sv.state === 'ATTACK' || sv.state === 'CAUTIOUS') && (sv.allow_plan_cond_order === true || sv.allow_new_buy === true);
+    window.__valveAllowBuy = svAllow;
     const vChip = document.getElementById('valveChip');
     const vSub = document.getElementById('valveReasons');
     const sFoot = document.getElementById('sideValveText');
-    const effLabel = svExpired ? '状态偏旧·需核验' : ((sv.short_label || sv.state || '未知') + ' · 预算' + (sv.risk_budget_pct ?? 0) + '%');
+    const effLabel = svExpired ? '状态偏旧·暂停开仓' : ((sv.short_label || sv.state || '未知') + ' · 预算' + (sv.risk_budget_pct ?? 0) + '%');
     const effCls = svExpired ? 'chip chip-warn' : (sv.level === 'ok' ? 'chip chip-ok' : (sv.level === 'warn' ? 'chip chip-warn' : 'chip chip-danger'));
     if (vChip) {
       vChip.textContent = effLabel;
@@ -715,9 +763,10 @@ function applyLiveTick(tick) {
       }
       if (Array.isArray(sv.reasons)) sv.reasons.slice(0, 2).forEach(r => bits.push(r));
       if (Array.isArray(sv.bg_tags)) sv.bg_tags.slice(0, 2).forEach(t => bits.push(t));
-      if (svExpired) bits.unshift('状态已过期');
+      if (svExpired) bits.unshift('状态已过期/缺少有效期');
       vSub.textContent = bits.join(' · ');
     }
+    syncBuyCopyButtons(!svAllow, svExpired ? '安全阀已过期，暂停买单复制' : ((sv.reasons && sv.reasons[0]) || '当前安全阀暂停开仓'));
   }
   document.querySelectorAll('[data-live-px]').forEach(el => {
     const q = tick.quotes[el.getAttribute('data-live-px')];
@@ -829,7 +878,9 @@ function refreshApp() {
 }
 loadUsHoldings();
 fetchLiveTick(false);
+enforceValveFreshness();
 setInterval(() => { if (!document.hidden) fetchLiveTick(false); }, 30000);
+setInterval(() => { enforceValveFreshness(); }, 15000);
 (function() {
   let saved = 'light';
   try { const s = localStorage.getItem('mw_theme_v2'); if (s === 'dark' || s === 'light') saved = s; } catch (e) {}
