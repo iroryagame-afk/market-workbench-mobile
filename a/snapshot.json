@@ -1,16 +1,16 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T00:06:06+08:00",
+  "generated_at": "2027-01-01T00:09:36+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
     "level": "caution",
     "headline": "隔夜美股偏弱 · 严禁追高开，回踩低吸为主",
-    "metrics_line": "SPY -0.93% · QQQ -1.26% · 罗素IWM -1.16% · 韩国综合 -0.25% · 台湾加权 +0.11% · 原油 +5.19%",
-    "spy_chg": -0.93,
-    "qqq_chg": -1.26,
-    "iwm_chg": -1.16,
+    "metrics_line": "SPY -0.96% · QQQ -1.30% · 罗素IWM -1.15% · 韩国综合 -0.31% · 台湾加权 +0.08% · 原油 +5.11%",
+    "spy_chg": -0.96,
+    "qqq_chg": -1.3,
+    "iwm_chg": -1.15,
     "weak_links": [],
     "adjustments": [
       "不追高开（>+2% 放弃），等 09:40 后回踩分时均价或买点区间再轻仓低吸",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 11:03 ET",
-    "updated_at": "2027-01-01T00:03:55+08:00"
+    "ny_time": "2026-12-31 11:09 ET",
+    "updated_at": "2027-01-01T00:09:24+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 00:02:07",
+    "at": "2027-01-01 00:07:13",
     "p0_count": 5,
     "other_count": 55
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "00:06",
+      "updated_hm": "00:09",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2931,7 +2931,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T23:01:43+08:00",
+    "published": "2027-01-01T00:06:30+08:00",
     "count": 9,
     "items": [
       {
@@ -3158,8 +3158,17 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2026-12-31T23:01:43+08:00",
+    "global_news_published": "2027-01-01T00:06:30+08:00",
     "global_news": [
+      {
+        "topic": "CPV西弗吉尼亚Shay燃气电站容量协议",
+        "headline": "CPV西弗吉尼亚Shay燃气电站容量协议：北京时间12月31日23:01公司通稿列表，23:04:13采集",
+        "detail": "此前设备协议后，2.1GW项目新增约11年容量销售协议，买方为超大规模云服务商关联方；公司通稿入口 Kenon披露转载 前次设备协议",
+        "step": "2.1GW项目签约约11年容量销售",
+        "time": "2026-12-31T23:01:00+08:00",
+        "major": false,
+        "url": "https://www.prnewswire.com/news-releases/opc-energys-us-subsidiary-cpv-enters-into-a-long-term-capacity-agreement-with-a-global-hyperscaler--------------------------------for-the-2-1-gw-shay-project-302977054.html"
+      },
       {
         "topic": "盖蒂图片社债务重组",
         "headline": "盖蒂图片社债务重组：22:46:20采集",
@@ -3258,15 +3267,6 @@
         "time": "2026-12-31T18:26:06+08:00",
         "major": false,
         "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833521718_1.pdf"
-      },
-      {
-        "topic": "宁波中百拟收购广东洋基",
-        "headline": "宁波中百拟收购广东洋基：北京时间12月31日18:10:38公告列表，18:17:31采集",
-        "detail": "百货零售商拟现金取得广东洋基控制权，尚处意向阶段；标的生产动力及储能电池极柱，客户包括比亚迪、科达利等，不能据此认定新增订单",
-        "step": "签署投资意向协议并收到交易所问询报道",
-        "time": "2026-12-31T18:10:38+08:00",
-        "major": false,
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833521100_1.pdf"
       }
     ]
   },
@@ -4394,8 +4394,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 00:06",
-      "updated": "2027-01-01T00:06:05+08:00",
+      "asof": "2027-01-01 00:09",
+      "updated": "2027-01-01T00:09:34+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
