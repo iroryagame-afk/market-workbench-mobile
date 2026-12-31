@@ -764,7 +764,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-01</span>
           <span>·</span>
-          <span>更新 03:43</span>
+          <span>更新 03:47</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -1155,13 +1155,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-01T03:43:07+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-01T03:47:39+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-01T03:43:07+08:00');
+    const ts = Date.parse('2027-01-01T03:47:39+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-01T03:43:07+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-01T03:47:39+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
