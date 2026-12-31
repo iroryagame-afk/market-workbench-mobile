@@ -1,16 +1,16 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T23:59:52+08:00",
-  "trade_date": "2026-12-31",
+  "generated_at": "2027-01-01T00:04:03+08:00",
+  "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
     "level": "caution",
     "headline": "隔夜美股偏弱 · 严禁追高开，回踩低吸为主",
-    "metrics_line": "SPY -0.88% · QQQ -1.13% · 罗素IWM -1.10% · 韩国综合 -0.05% · 台湾加权 +0.25% · 原油 +5.48%",
-    "spy_chg": -0.88,
-    "qqq_chg": -1.13,
-    "iwm_chg": -1.1,
+    "metrics_line": "SPY -0.93% · QQQ -1.26% · 罗素IWM -1.16% · 韩国综合 -0.25% · 台湾加权 +0.11% · 原油 +5.19%",
+    "spy_chg": -0.93,
+    "qqq_chg": -1.26,
+    "iwm_chg": -1.16,
     "weak_links": [],
     "adjustments": [
       "不追高开（>+2% 放弃），等 09:40 后回踩分时均价或买点区间再轻仓低吸",
@@ -18,53 +18,53 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 10:58 ET",
-    "updated_at": "2026-12-31T23:58:26+08:00"
+    "ny_time": "2026-12-31 11:03 ET",
+    "updated_at": "2027-01-01T00:03:55+08:00"
   },
   "session_stage": {
-    "code": "evening_final",
-    "label": "晚间定版",
-    "time_hint": "22:00–24:00",
-    "focus": "晚间休整 · 已完成今日定版，次晨 08:50 刷新隔夜美股与盘前计划",
-    "auto_adjust_note": "17:55 / 21:55 已同步富途「今日」分组；次晨 08:50 将结合隔夜美股自动刷新盘前提示。",
+    "code": "rest_day",
+    "label": "休市复盘",
+    "time_hint": "非交易日",
+    "focus": "休市复盘 · 核对下个交易日策略买区、防守位与红利波段价位",
+    "auto_adjust_note": "休市日静默不发打扰推送；下个交易日 08:50 自动刷新隔夜外盘与盘前计划。",
     "next_trigger": "下个交易日 08:50 盘前更新",
-    "is_trading_day": true,
+    "is_trading_day": false,
     "steps": [
       {
         "code": "pre_open",
         "label": "盘前准备",
         "time": "07:00–09:25",
-        "state": "done"
+        "state": "pending"
       },
       {
         "code": "open_auction",
         "label": "早盘承接",
         "time": "09:25–10:15",
-        "state": "done"
+        "state": "pending"
       },
       {
         "code": "midday",
         "label": "盘中跟踪",
         "time": "10:15–14:30",
-        "state": "done"
+        "state": "pending"
       },
       {
         "code": "tail_rush",
         "label": "尾盘抢筹",
         "time": "14:30–15:05",
-        "state": "done"
+        "state": "pending"
       },
       {
         "code": "post_close",
         "label": "盘后初版",
         "time": "15:05–17:55",
-        "state": "done"
+        "state": "pending"
       },
       {
         "code": "evening_final",
         "label": "晚间定版",
         "time": "17:55–22:00",
-        "state": "active"
+        "state": "pending"
       }
     ]
   },
@@ -277,9 +277,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 23:57:00",
-    "p0_count": 6,
-    "other_count": 63
+    "at": "2027-01-01 00:02:07",
+    "p0_count": 5,
+    "other_count": 55
   },
   "market_temp": {
     "status": "ok",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "23:59",
+      "updated_hm": "00:04",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -512,49 +512,103 @@
     },
     "mainline_scoops": [
       {
-        "code": "SZ.300166",
-        "name": "东方国信",
+        "code": "SZ.300311",
+        "name": "任子行",
         "sector": "电子身份证",
         "concepts": [
           "电子身份证",
-          "IT服务概念",
-          "华为欧拉"
+          "VPN"
         ],
         "legs": [
           "龙头带后排"
         ],
-        "score": 77.2,
+        "score": 70.2,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
-          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.62%",
-          "成交 5.2 亿 · 拒绝追高尾巴"
+          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.08%",
+          "成交 4.0 亿 · 拒绝追高尾巴"
         ],
         "horizon_code": "short",
         "horizon_label": "短线 · 1–3天",
         "signal_time": "2026-12-31",
-        "close_px": 9.99,
+        "close_px": 5.93,
         "live_px": null,
         "live_pct": null,
         "live_time": "",
         "intraday_flag": "",
         "intraday_note": "",
-        "defense_px": 9.39,
-        "target_px": 10.99,
-        "tp1_px": 10.49,
-        "buy_low": 9.79,
-        "buy_high": 10.04,
+        "defense_px": 5.59,
+        "target_px": 6.52,
+        "tp1_px": 6.22,
+        "buy_low": 5.81,
+        "buy_high": 5.96,
+        "buy_rule_hint": "",
+        "upside_pct": 9.9,
+        "risk_pct": null,
+        "activity_mult": 2.28,
+        "swing_status": "回踩买区",
+        "defense_note": "短线防守止损 5.59（破当日低点/回撤-6%止损）",
+        "policy_tag": null,
+        "vol_state": "probe",
+        "vol_label": "上涨放量·下跌缩量",
+        "vol_note": "近10日单日放量 2.3倍 · 涨时量是跌时 1.4倍",
+        "score_100": 77,
+        "grade": "A",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
+        "score_breakdown": {
+          "vol": 30,
+          "struct": 20,
+          "mainline": 15,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.300188",
+        "name": "国投智能",
+        "sector": "电子身份证",
+        "concepts": [
+          "财税改革",
+          "电子身份证",
+          "华为算力"
+        ],
+        "legs": [
+          "龙头带后排"
+        ],
+        "score": 77.4,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.71%",
+          "成交 5.1 亿 · 拒绝追高尾巴"
+        ],
+        "horizon_code": "short",
+        "horizon_label": "短线 · 1–3天",
+        "signal_time": "2026-12-31",
+        "close_px": 13.04,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 12.26,
+        "target_px": 14.34,
+        "tp1_px": 13.69,
+        "buy_low": 12.78,
+        "buy_high": 13.11,
         "buy_rule_hint": "",
         "upside_pct": 10.0,
         "risk_pct": null,
         "activity_mult": null,
         "swing_status": "回踩买区",
-        "defense_note": "短线防守止损 9.39（破当日低点/回撤-6%止损）",
+        "defense_note": "短线防守止损 12.26（破当日低点/回撤-6%止损）",
         "policy_tag": "AI算力与国产芯片",
         "vol_state": "wash",
-        "vol_label": "当日放量跟随(2.3x)",
-        "vol_note": "成交 5.2亿 · 量比 2.26x · 换手 5.6%",
+        "vol_label": "当日放量跟随(4.3x)",
+        "vol_note": "成交 5.1亿 · 量比 4.30x · 换手 4.7%",
         "score_100": 76,
         "grade": "A",
         "pos_pct": "单票 5%",
@@ -568,110 +622,55 @@
         }
       },
       {
-        "code": "SZ.300130",
-        "name": "新国都",
+        "code": "SZ.300520",
+        "name": "科大国创",
         "sector": "电子身份证",
         "concepts": [
-          "AI智能体",
           "电子身份证",
-          "CIPS概念"
+          "华为昇腾",
+          "量子计算"
         ],
         "legs": [
           "龙头带后排"
         ],
-        "score": 71.2,
+        "score": 76.8,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.59%",
-          "成交 5.1 亿 · 拒绝追高尾巴"
+          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.38%",
+          "成交 3.1 亿 · 拒绝追高尾巴"
         ],
         "horizon_code": "short",
         "horizon_label": "短线 · 1–3天",
         "signal_time": "2026-12-31",
-        "close_px": 20.54,
+        "close_px": 23.16,
         "live_px": null,
         "live_pct": null,
         "live_time": "",
         "intraday_flag": "",
         "intraday_note": "",
-        "defense_px": 19.31,
-        "target_px": 22.59,
-        "tp1_px": 21.56,
-        "buy_low": 20.13,
-        "buy_high": 20.64,
+        "defense_px": 21.77,
+        "target_px": 25.48,
+        "tp1_px": 24.32,
+        "buy_low": 22.7,
+        "buy_high": 23.28,
         "buy_rule_hint": "",
         "upside_pct": 10.0,
         "risk_pct": null,
         "activity_mult": null,
         "swing_status": "回踩买区",
-        "defense_note": "短线防守止损 19.31（破当日低点/回撤-6%止损）",
-        "policy_tag": null,
+        "defense_note": "短线防守止损 21.77（破当日低点/回撤-6%止损）",
+        "policy_tag": "AI算力与国产芯片",
         "vol_state": "wash",
-        "vol_label": "当日放量跟随(2.2x)",
-        "vol_note": "成交 5.1亿 · 量比 2.17x · 换手 5.7%",
-        "score_100": 71,
-        "grade": "B+",
+        "vol_label": "当日放量跟随(2.9x)",
+        "vol_note": "成交 3.1亿 · 量比 2.90x · 换手 4.9%",
+        "score_100": 76,
+        "grade": "A",
         "pos_pct": "单票 5%",
         "pos_split": "",
         "score_breakdown": {
           "vol": 24,
-          "struct": 20,
-          "mainline": 15,
-          "risk": 12,
-          "cap_note": "弱市封顶85"
-        }
-      },
-      {
-        "code": "SZ.300608",
-        "name": "思特奇",
-        "sector": "远程办公",
-        "concepts": [
-          "AI智能体",
-          "华为欧拉",
-          "电子身份证"
-        ],
-        "legs": [
-          "龙头带后排"
-        ],
-        "score": 77.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
-          "龙头 电科数字(2连板高标) 封板带动 · 未封板 +6.48%",
-          "成交 4.2 亿 · 拒绝追高尾巴"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": "2026-12-31",
-        "close_px": 10.02,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 9.42,
-        "target_px": 11.02,
-        "tp1_px": 10.52,
-        "buy_low": 9.82,
-        "buy_high": 10.07,
-        "buy_rule_hint": "",
-        "upside_pct": 10.0,
-        "risk_pct": null,
-        "activity_mult": 2.88,
-        "swing_status": "回踩买区",
-        "defense_note": "短线防守止损 9.42（破当日低点/回撤-6%止损）",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 2.33倍 · 涨/跌量比 1.01倍",
-        "score_100": 66,
-        "grade": "B+",
-        "pos_pct": "单票 5%",
-        "pos_split": "",
-        "score_breakdown": {
-          "vol": 14,
           "struct": 20,
           "mainline": 20,
           "risk": 12,
@@ -1179,8 +1178,8 @@
   "mainline_echelons": {
     "status": "ok",
     "trade_date": "2026-12-31",
-    "source_db": "quant_live",
-    "updated_at": "2026-12-31T17:35:03+08:00",
+    "source_db": "quant_intraday",
+    "updated_at": "2026-12-31T14:50:06+08:00",
     "max_board_height": 3,
     "total_limit_up": 29,
     "themes": [
@@ -1189,7 +1188,7 @@
         "aliases": [
           "量子计算"
         ],
-        "pct_chg": 7.91,
+        "pct_chg": 7.75,
         "limit_up_count": 5,
         "constituent_count": 44,
         "dragons": [
@@ -1197,7 +1196,7 @@
             "code": "SZ.003029",
             "name": "吉大正元",
             "pct": 10.01,
-            "amount_yi": 9.34,
+            "amount_yi": 9.3,
             "boards": 3,
             "seal_time": "09:32",
             "role_tag": "3连板高标",
@@ -1207,7 +1206,7 @@
             "code": "SZ.000948",
             "name": "南天信息",
             "pct": 10.0,
-            "amount_yi": 3.27,
+            "amount_yi": 3.23,
             "boards": 1,
             "seal_time": "09:34",
             "role_tag": "日内首封前排",
@@ -1218,18 +1217,18 @@
           {
             "code": "SH.600536",
             "name": "中国软件",
-            "pct": 6.89,
-            "amount_yi": 16.04,
+            "pct": 4.73,
+            "amount_yi": 8.3,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
             "live_quote": true
           },
           {
-            "code": "SZ.300229",
-            "name": "拓尔思",
-            "pct": 9.93,
-            "amount_yi": 12.28,
+            "code": "SZ.300579",
+            "name": "数字认证",
+            "pct": 8.32,
+            "amount_yi": 6.9,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -1238,43 +1237,43 @@
         ],
         "followers": [
           {
-            "code": "SZ.300520",
-            "name": "科大国创",
-            "pct": 8.13,
-            "amount_yi": 6.84,
+            "code": "SZ.300895",
+            "name": "铜牛信息",
+            "pct": 7.9,
+            "amount_yi": 2.96,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手10.5%",
+            "role_tag": "换手7.9%",
             "live_quote": true
           },
           {
-            "code": "SZ.300634",
-            "name": "彩讯股份",
-            "pct": 7.13,
-            "amount_yi": 3.92,
+            "code": "SZ.300188",
+            "name": "国投智能",
+            "pct": 6.71,
+            "amount_yi": 5.09,
             "boards": null,
             "seal_time": "",
             "role_tag": "换手4.7%",
             "live_quote": true
           },
           {
-            "code": "SZ.300166",
-            "name": "东方国信",
-            "pct": 6.62,
-            "amount_yi": 5.17,
+            "code": "SZ.300520",
+            "name": "科大国创",
+            "pct": 6.38,
+            "amount_yi": 3.14,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手5.6%",
+            "role_tag": "换手4.9%",
             "live_quote": true
           },
           {
-            "code": "SZ.300130",
-            "name": "新国都",
-            "pct": 6.59,
-            "amount_yi": 5.06,
+            "code": "SZ.300311",
+            "name": "任子行",
+            "pct": 6.08,
+            "amount_yi": 3.98,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手5.7%",
+            "role_tag": "换手12.7%",
             "live_quote": true
           }
         ],
@@ -1328,7 +1327,7 @@
       {
         "sector": "数字水印",
         "aliases": [],
-        "pct_chg": 7.61,
+        "pct_chg": 7.52,
         "limit_up_count": 6,
         "constituent_count": 31,
         "dragons": [
@@ -1336,7 +1335,7 @@
             "code": "SH.600571",
             "name": "信雅达",
             "pct": 9.97,
-            "amount_yi": 3.3,
+            "amount_yi": 3.27,
             "boards": 1,
             "seal_time": "09:30",
             "role_tag": "日内首封前排",
@@ -1346,7 +1345,7 @@
             "code": "SZ.002197",
             "name": "证通电子",
             "pct": 10.06,
-            "amount_yi": 3.84,
+            "amount_yi": 3.8,
             "boards": 1,
             "seal_time": "09:30",
             "role_tag": "日内首封前排",
@@ -1355,35 +1354,65 @@
         ],
         "cores": [
           {
-            "code": "SZ.300369",
-            "name": "绿盟科技",
-            "pct": 13.9,
-            "amount_yi": 28.84,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "放量容量中军",
-            "live_quote": true
-          },
-          {
             "code": "SZ.300768",
             "name": "迪普科技",
             "pct": 20.01,
-            "amount_yi": 16.08,
+            "amount_yi": 15.88,
             "boards": null,
             "seal_time": "",
             "role_tag": "大成交涨停中军",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.300369",
+            "name": "绿盟科技",
+            "pct": 8.48,
+            "amount_yi": 14.58,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "放量容量中军",
             "live_quote": true
           }
         ],
         "followers": [
           {
-            "code": "SH.688787",
-            "name": "海天瑞声",
-            "pct": 3.25,
-            "amount_yi": 3.39,
+            "code": "SH.688225",
+            "name": "亚信集团",
+            "pct": 8.76,
+            "amount_yi": 3.92,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手5.8%",
+            "role_tag": "换手4.6%",
+            "live_quote": true
+          },
+          {
+            "code": "SH.688489",
+            "name": "三未信安",
+            "pct": 5.83,
+            "amount_yi": 7.62,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "换手6.9%",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.300166",
+            "name": "东方国信",
+            "pct": 5.55,
+            "amount_yi": 2.52,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "换手2.8%",
+            "live_quote": true
+          },
+          {
+            "code": "SH.688787",
+            "name": "海天瑞声",
+            "pct": 3.61,
+            "amount_yi": 1.66,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "换手2.9%",
             "live_quote": true
           }
         ],
@@ -1437,7 +1466,7 @@
       {
         "sector": "远程办公",
         "aliases": [],
-        "pct_chg": 6.96,
+        "pct_chg": 6.97,
         "limit_up_count": 6,
         "constituent_count": 61,
         "dragons": [
@@ -1445,7 +1474,7 @@
             "code": "SH.600850",
             "name": "电科数字",
             "pct": 10.03,
-            "amount_yi": 6.34,
+            "amount_yi": 6.31,
             "boards": 2,
             "seal_time": "09:30",
             "role_tag": "2连板高标",
@@ -1455,7 +1484,7 @@
             "code": "SH.601360",
             "name": "三六零",
             "pct": 9.96,
-            "amount_yi": 41.11,
+            "amount_yi": 40.86,
             "boards": 1,
             "seal_time": "09:55",
             "role_tag": "日内首封前排",
@@ -1466,63 +1495,63 @@
           {
             "code": "SZ.300454",
             "name": "深信服",
-            "pct": 15.66,
-            "amount_yi": 59.53,
+            "pct": 7.8,
+            "amount_yi": 25.36,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
             "live_quote": true
           },
           {
-            "code": "SZ.002230",
-            "name": "科大讯飞",
-            "pct": 5.32,
-            "amount_yi": 19.25,
+            "code": "SH.600588",
+            "name": "用友网络",
+            "pct": 10.02,
+            "amount_yi": 13.02,
             "boards": null,
             "seal_time": "",
-            "role_tag": "放量容量中军",
+            "role_tag": "大成交涨停中军",
             "live_quote": true
           }
         ],
         "followers": [
           {
-            "code": "SZ.300047",
-            "name": "天源迪科",
-            "pct": 7.77,
-            "amount_yi": 6.03,
+            "code": "SZ.300921",
+            "name": "南凌科技",
+            "pct": 7.19,
+            "amount_yi": 3.28,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手11.2%",
+            "role_tag": "换手11.3%",
             "live_quote": true
           },
           {
-            "code": "SZ.300608",
-            "name": "思特奇",
-            "pct": 6.48,
-            "amount_yi": 4.25,
+            "code": "SZ.300047",
+            "name": "天源迪科",
+            "pct": 6.63,
+            "amount_yi": 3.02,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手14.1%",
+            "role_tag": "换手5.7%",
             "live_quote": true
           },
           {
             "code": "SZ.300250",
             "name": "初灵信息",
-            "pct": 6.42,
-            "amount_yi": 3.61,
+            "pct": 6.0,
+            "amount_yi": 2.13,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手15.1%",
+            "role_tag": "换手9.0%",
             "live_quote": true
           },
           {
             "code": "SZ.300730",
             "name": "科创信息",
-            "pct": 5.9,
-            "amount_yi": 1.69,
+            "pct": 5.38,
+            "amount_yi": 1.02,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手8.0%",
+            "role_tag": "换手4.9%",
             "live_quote": true
           }
         ],
@@ -1534,16 +1563,6 @@
             "amount_yi": null,
             "boards": 1,
             "seal_time": "09:55",
-            "role_tag": "",
-            "live_quote": false
-          },
-          {
-            "code": "SH.600588",
-            "name": "用友网络",
-            "pct": 10.02,
-            "amount_yi": null,
-            "boards": 1,
-            "seal_time": "10:17",
             "role_tag": "",
             "live_quote": false
           },
@@ -1588,7 +1607,7 @@
         "aliases": [
           "IPV6"
         ],
-        "pct_chg": 6.44,
+        "pct_chg": 6.36,
         "limit_up_count": 13,
         "constituent_count": 118,
         "dragons": [
@@ -1596,7 +1615,7 @@
             "code": "SZ.000938",
             "name": "紫光股份",
             "pct": 10.02,
-            "amount_yi": 40.8,
+            "amount_yi": 40.49,
             "boards": 1,
             "seal_time": "09:42",
             "role_tag": "日内首封前排",
@@ -1606,7 +1625,7 @@
             "code": "SZ.000158",
             "name": "常山北明",
             "pct": 9.97,
-            "amount_yi": 32.78,
+            "amount_yi": 32.64,
             "boards": 1,
             "seal_time": "09:53",
             "role_tag": "日内首封前排",
@@ -1618,7 +1637,7 @@
             "code": "SZ.300017",
             "name": "网宿科技",
             "pct": 19.99,
-            "amount_yi": 58.03,
+            "amount_yi": 57.34,
             "boards": null,
             "seal_time": "",
             "role_tag": "大成交涨停中军",
@@ -1627,8 +1646,8 @@
           {
             "code": "SH.600410",
             "name": "华胜天成",
-            "pct": 5.16,
-            "amount_yi": 30.39,
+            "pct": 5.47,
+            "amount_yi": 19.26,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -1637,43 +1656,43 @@
         ],
         "followers": [
           {
-            "code": "SH.600845",
-            "name": "宝信软件",
-            "pct": 8.71,
-            "amount_yi": 9.51,
+            "code": "SZ.300609",
+            "name": "汇纳科技",
+            "pct": 7.61,
+            "amount_yi": 1.44,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手2.2%",
+            "role_tag": "换手6.4%",
             "live_quote": true
           },
           {
-            "code": "SZ.301218",
-            "name": "华是科技",
-            "pct": 8.58,
-            "amount_yi": 6.29,
+            "code": "SZ.300277",
+            "name": "汽轮科技",
+            "pct": 6.69,
+            "amount_yi": 1.62,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手16.6%",
+            "role_tag": "换手2.0%",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.300541",
+            "name": "先进数通",
+            "pct": 6.5,
+            "amount_yi": 1.59,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "换手4.1%",
             "live_quote": true
           },
           {
             "code": "SZ.300846",
             "name": "首都在线",
-            "pct": 8.54,
-            "amount_yi": 4.73,
+            "pct": 6.38,
+            "amount_yi": 2.13,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手7.4%",
-            "live_quote": true
-          },
-          {
-            "code": "SZ.300687",
-            "name": "赛意信息",
-            "pct": 8.29,
-            "amount_yi": 6.7,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "换手7.8%",
+            "role_tag": "换手3.4%",
             "live_quote": true
           }
         ],
@@ -1737,7 +1756,7 @@
       {
         "sector": "华为昇腾",
         "aliases": [],
-        "pct_chg": 5.85,
+        "pct_chg": 5.76,
         "limit_up_count": 10,
         "constituent_count": 111,
         "dragons": [
@@ -1745,7 +1764,7 @@
             "code": "SH.688031",
             "name": "星环科技-U",
             "pct": 20.0,
-            "amount_yi": 10.23,
+            "amount_yi": 10.18,
             "boards": 1,
             "seal_time": "09:40",
             "role_tag": "20cm领封",
@@ -1755,7 +1774,7 @@
             "code": "SZ.002212",
             "name": "天融信",
             "pct": 9.97,
-            "amount_yi": 43.94,
+            "amount_yi": 43.89,
             "boards": 1,
             "seal_time": "09:55",
             "role_tag": "日内首封前排",
@@ -1767,7 +1786,7 @@
             "code": "SH.688561",
             "name": "奇安信-U",
             "pct": 20.01,
-            "amount_yi": 30.66,
+            "amount_yi": 30.59,
             "boards": null,
             "seal_time": "",
             "role_tag": "大成交涨停中军",
@@ -1776,8 +1795,8 @@
           {
             "code": "SZ.300339",
             "name": "润和软件",
-            "pct": 5.27,
-            "amount_yi": 14.66,
+            "pct": 4.54,
+            "amount_yi": 7.18,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -1786,43 +1805,43 @@
         ],
         "followers": [
           {
-            "code": "SZ.301391",
-            "name": "卡莱特",
-            "pct": 8.79,
-            "amount_yi": 6.69,
+            "code": "SZ.300659",
+            "name": "中孚信息",
+            "pct": 8.7,
+            "amount_yi": 3.48,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手12.6%",
+            "role_tag": "换手14.5%",
+            "live_quote": true
+          },
+          {
+            "code": "SH.688590",
+            "name": "新致软件",
+            "pct": 8.21,
+            "amount_yi": 1.03,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "换手3.8%",
             "live_quote": true
           },
           {
             "code": "SZ.300170",
             "name": "汉得信息",
-            "pct": 8.21,
-            "amount_yi": 15.87,
+            "pct": 7.28,
+            "amount_yi": 8.6,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手10.7%",
+            "role_tag": "换手5.9%",
             "live_quote": true
           },
           {
-            "code": "SH.688228",
-            "name": "开普云",
-            "pct": 8.03,
-            "amount_yi": 1.14,
+            "code": "SZ.300366",
+            "name": "创意信息",
+            "pct": 6.81,
+            "amount_yi": 1.44,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手2.7%",
-            "live_quote": true
-          },
-          {
-            "code": "SZ.300541",
-            "name": "先进数通",
-            "pct": 7.55,
-            "amount_yi": 3.09,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "换手7.9%",
+            "role_tag": "换手5.8%",
             "live_quote": true
           }
         ],
@@ -1886,7 +1905,7 @@
       {
         "sector": "VPN",
         "aliases": [],
-        "pct_chg": 8.14,
+        "pct_chg": 8.06,
         "limit_up_count": 4,
         "constituent_count": 20,
         "dragons": [
@@ -1894,7 +1913,7 @@
             "code": "SH.688030",
             "name": "山石网科",
             "pct": 19.98,
-            "amount_yi": 7.7,
+            "amount_yi": 7.63,
             "boards": 1,
             "seal_time": "13:54",
             "role_tag": "20cm领封",
@@ -1904,7 +1923,7 @@
             "code": "SH.688158",
             "name": "优刻得-W",
             "pct": 19.99,
-            "amount_yi": 12.82,
+            "amount_yi": 12.6,
             "boards": 1,
             "seal_time": "13:55",
             "role_tag": "20cm领封",
@@ -1915,8 +1934,8 @@
           {
             "code": "SH.603019",
             "name": "中科曙光",
-            "pct": 2.76,
-            "amount_yi": 19.59,
+            "pct": 1.42,
+            "amount_yi": 6.41,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -1925,8 +1944,8 @@
           {
             "code": "SH.600602",
             "name": "云赛智联",
-            "pct": 6.21,
-            "amount_yi": 5.61,
+            "pct": 5.3,
+            "amount_yi": 2.84,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -1935,33 +1954,33 @@
         ],
         "followers": [
           {
-            "code": "SZ.002757",
-            "name": "南兴股份",
-            "pct": 6.99,
-            "amount_yi": 1.86,
+            "code": "SZ.002439",
+            "name": "启明星辰",
+            "pct": 4.84,
+            "amount_yi": 37.89,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手4.3%",
-            "live_quote": true
-          },
-          {
-            "code": "SZ.002238",
-            "name": "天威视讯",
-            "pct": 5.58,
-            "amount_yi": 1.04,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "换手2.3%",
+            "role_tag": "换手24.1%",
             "live_quote": true
           },
           {
             "code": "SZ.300383",
             "name": "光环新网",
-            "pct": 5.34,
-            "amount_yi": 4.05,
+            "pct": 3.3,
+            "amount_yi": 1.49,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手2.5%",
+            "role_tag": "换手0.9%",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.002474",
+            "name": "榕基软件",
+            "pct": 2.63,
+            "amount_yi": 9.92,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "换手24.2%",
             "live_quote": true
           }
         ],
@@ -1992,26 +2011,26 @@
       {
         "sector": "词元概念",
         "aliases": [],
-        "pct_chg": 8.06,
+        "pct_chg": 8.04,
         "limit_up_count": 3,
         "constituent_count": 14,
         "dragons": [],
         "cores": [
           {
-            "code": "SZ.300058",
-            "name": "蓝色光标",
-            "pct": 3.84,
-            "amount_yi": 16.7,
+            "code": "SZ.002230",
+            "name": "科大讯飞",
+            "pct": 4.47,
+            "amount_yi": 9.01,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
             "live_quote": true
           },
           {
-            "code": "SZ.300418",
-            "name": "昆仑万维",
-            "pct": 4.54,
-            "amount_yi": 11.85,
+            "code": "SZ.300058",
+            "name": "蓝色光标",
+            "pct": 3.03,
+            "amount_yi": 7.18,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -2022,31 +2041,41 @@
           {
             "code": "SZ.300624",
             "name": "万兴科技",
-            "pct": 5.06,
-            "amount_yi": 3.69,
+            "pct": 3.85,
+            "amount_yi": 1.64,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手5.2%",
-            "live_quote": true
-          },
-          {
-            "code": "SZ.000815",
-            "name": "美利云",
-            "pct": 4.09,
-            "amount_yi": 4.26,
-            "boards": null,
-            "seal_time": "",
-            "role_tag": "换手4.6%",
+            "role_tag": "换手2.3%",
             "live_quote": true
           },
           {
             "code": "SZ.300364",
             "name": "中文在线",
-            "pct": 3.21,
-            "amount_yi": 6.66,
+            "pct": 2.92,
+            "amount_yi": 3.3,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手4.8%",
+            "role_tag": "换手2.4%",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.300418",
+            "name": "昆仑万维",
+            "pct": 2.87,
+            "amount_yi": 5.06,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "换手1.3%",
+            "live_quote": true
+          },
+          {
+            "code": "SZ.000815",
+            "name": "美利云",
+            "pct": 1.93,
+            "amount_yi": 1.37,
+            "boards": null,
+            "seal_time": "",
+            "role_tag": "换手1.5%",
             "live_quote": true
           }
         ],
@@ -2087,7 +2116,7 @@
       {
         "sector": "华为欧拉",
         "aliases": [],
-        "pct_chg": 6.99,
+        "pct_chg": 6.86,
         "limit_up_count": 2,
         "constituent_count": 46,
         "dragons": [
@@ -2104,20 +2133,20 @@
         ],
         "cores": [
           {
-            "code": "SZ.002065",
-            "name": "东华软件",
-            "pct": 6.97,
-            "amount_yi": 8.22,
+            "code": "SZ.300674",
+            "name": "宇信科技",
+            "pct": 6.48,
+            "amount_yi": 23.36,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
             "live_quote": true
           },
           {
-            "code": "SZ.301236",
-            "name": "软通动力",
-            "pct": 3.3,
-            "amount_yi": 6.76,
+            "code": "SZ.002065",
+            "name": "东华软件",
+            "pct": 4.31,
+            "amount_yi": 3.07,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -2128,41 +2157,41 @@
           {
             "code": "SZ.300348",
             "name": "长亮科技",
-            "pct": 7.94,
-            "amount_yi": 6.65,
+            "pct": 7.45,
+            "amount_yi": 3.79,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手8.5%",
+            "role_tag": "换手4.9%",
             "live_quote": true
           },
           {
-            "code": "SH.688316",
-            "name": "青云科技-U",
-            "pct": 7.61,
-            "amount_yi": 1.7,
+            "code": "SZ.300687",
+            "name": "赛意信息",
+            "pct": 5.76,
+            "amount_yi": 2.56,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手8.4%",
+            "role_tag": "换手3.0%",
             "live_quote": true
           },
           {
-            "code": "SZ.300674",
-            "name": "宇信科技",
-            "pct": 6.78,
-            "amount_yi": 40.29,
+            "code": "SZ.300608",
+            "name": "思特奇",
+            "pct": 4.99,
+            "amount_yi": 2.02,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手23.9%",
+            "role_tag": "换手6.8%",
             "live_quote": true
           },
           {
-            "code": "SZ.300542",
-            "name": "新晨科技",
-            "pct": 6.44,
-            "amount_yi": 1.74,
+            "code": "SZ.300598",
+            "name": "诚迈科技",
+            "pct": 4.81,
+            "amount_yi": 1.05,
             "boards": null,
             "seal_time": "",
-            "role_tag": "换手6.0%",
+            "role_tag": "换手1.9%",
             "live_quote": true
           }
         ],
@@ -2990,13 +3019,13 @@
         ],
         "matched_stocks": [
           {
-            "code": "SZ.300166",
-            "name": "东方国信",
+            "code": "SZ.300188",
+            "name": "国投智能",
             "bucket": "主线回踩"
           },
           {
-            "code": "SZ.300608",
-            "name": "思特奇",
+            "code": "SZ.300520",
+            "name": "科大国创",
             "bucket": "主线回踩"
           },
           {
@@ -3048,13 +3077,13 @@
         ],
         "matched_stocks": [
           {
-            "code": "SZ.300166",
-            "name": "东方国信",
+            "code": "SZ.300188",
+            "name": "国投智能",
             "bucket": "主线回踩"
           },
           {
-            "code": "SZ.300608",
-            "name": "思特奇",
+            "code": "SZ.300520",
+            "name": "科大国创",
             "bucket": "主线回踩"
           },
           {
@@ -3082,13 +3111,13 @@
         ],
         "matched_stocks": [
           {
-            "code": "SZ.300166",
-            "name": "东方国信",
+            "code": "SZ.300188",
+            "name": "国投智能",
             "bucket": "主线回踩"
           },
           {
-            "code": "SZ.300608",
-            "name": "思特奇",
+            "code": "SZ.300520",
+            "name": "科大国创",
             "bucket": "主线回踩"
           },
           {
@@ -4365,8 +4394,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 23:59",
-      "updated": "2026-12-31T23:59:51+08:00",
+      "asof": "2027-01-01 00:04",
+      "updated": "2027-01-01T00:04:02+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
@@ -4389,6 +4418,11 @@
         },
         {
           "day": "2026-12-31",
+          "sim_nav": 100000.0,
+          "sim_exposure_pct": 0.0
+        },
+        {
+          "day": "2027-01-01",
           "sim_nav": 100000.0,
           "sim_exposure_pct": 0.0
         }
