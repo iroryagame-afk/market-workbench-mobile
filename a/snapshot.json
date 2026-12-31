@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、本机路径或内网端口",
-  "generated_at": "2026-12-31T08:50:02+08:00",
+  "generated_at": "2026-12-31T08:53:42+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -70,7 +70,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 08:48:14",
+    "at": "2026-12-31 08:53:19",
     "p0_count": 9,
     "other_count": 51
   },
@@ -272,7 +272,7 @@
       "headline": "31日盘中参考 · 适用 2026-12-31",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-30 · 低位突破/缠论量价待补日线",
-      "updated_hm": "08:50",
+      "updated_hm": "08:53",
       "next_update": "09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2046,7 +2046,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T08:07:28+08:00",
+    "published": "2026-12-31T08:50:43+08:00",
     "count": 9,
     "items": [
       {
@@ -2303,8 +2303,17 @@
   },
   "external_radar": {
     "rule": "外部参考雷达（财哥/大匡/乌江/全球资讯）只读旁证，零名额、不插队、不写组",
-    "global_news_published": "2026-12-31T08:07:28+08:00",
+    "global_news_published": "2026-12-31T08:50:43+08:00",
     "global_news": [
+      {
+        "topic": "美国预测市场战争死亡类合约限制",
+        "headline": "美国预测市场战争死亡类合约限制：北京时间12月31日06:56:31白宫发布65项签署清单，08:19:33采集到清单报道，08:50:43核实原文",
+        "detail": "S.4035签署获确认，沿用04:37:22快讯时间；白宫清单 · 早期快讯 修订商品交易法，限制战争、死亡等相关合约挂牌",
+        "step": "白宫清单确认S4035签署",
+        "time": "2026-12-31T04:37:22+08:00",
+        "major": false,
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/"
+      },
       {
         "topic": "OppFi收购BNCCORP",
         "headline": "OppFi收购BNCCORP：北京时间12月31日07:01:00新闻稿，07:06:19采集",
@@ -2367,15 +2376,6 @@
         "time": "2026-12-31T05:46:07+08:00",
         "major": false,
         "url": "https://tickzen.app/stock-analysis/earnings-calendar/before-market-open"
-      },
-      {
-        "topic": "美国预测市场战争死亡类合约限制",
-        "headline": "美国预测市场战争死亡类合约限制：北京时间12月31日04:37:22报道，04:39:31采集，非签署时间",
-        "detail": "补充报道称本周早些时候已签署，受CFTC监管的战争、暗杀、美军行动、死亡与恐怖主义合约或由个案限制转为禁令；未核签署文件及生效日",
-        "step": "死亡赌注法案签署报道待核",
-        "time": "2026-12-31T04:37:22+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpq9021968.d.html"
       },
       {
         "topic": "土耳其防空系统移出与战机采购",
@@ -3524,8 +3524,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 08:50",
-      "updated": "2026-12-31T08:50:01+08:00",
+      "asof": "2026-12-31 08:53",
+      "updated": "2026-12-31T08:53:41+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
