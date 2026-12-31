@@ -1,23 +1,23 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T23:02:20+08:00",
+  "generated_at": "2026-12-31T23:02:52+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
     "level": "neutral",
     "headline": "隔夜美股平稳 · 按 A 股自身节奏执行",
-    "metrics_line": "SPY -0.38% · QQQ -0.47% · 罗素IWM -0.77% · 韩国综合 +0.92% · 台湾加权 +0.95% · 原油 +5.32%",
-    "spy_chg": -0.38,
-    "qqq_chg": -0.47,
-    "iwm_chg": -0.77,
+    "metrics_line": "SPY -0.39% · QQQ -0.49% · 罗素IWM -0.80% · 韩国综合 +0.83% · 台湾加权 +0.94% · 原油 +5.36%",
+    "spy_chg": -0.39,
+    "qqq_chg": -0.49,
+    "iwm_chg": -0.8,
     "weak_links": [],
     "adjustments": [
       "外盘无显著冲击，严格按 A 股买点区间、止损位与量能门控执行"
     ],
     "trade_date": "2026-12-31",
     "ny_time": "2026-12-31 10:02 ET",
-    "updated_at": "2026-12-31T23:02:14+08:00"
+    "updated_at": "2026-12-31T23:02:30+08:00"
   },
   "session_stage": {
     "code": "evening_final",
@@ -4364,7 +4364,7 @@
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
       "asof": "2026-12-31 23:02",
-      "updated": "2026-12-31T23:02:19+08:00",
+      "updated": "2026-12-31T23:02:51+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
