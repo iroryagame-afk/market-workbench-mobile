@@ -430,7 +430,7 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 06:14</span>
+          <span id="hdrUpdated">北京时间 06:20</span>
         </div>
       </div>
       
@@ -440,7 +440,7 @@ th.num, td.num { text-align: right; }
         <button type="button" class="strat-kpi st-ok" data-sk="ma21_pullback" onclick="toggleStratCard('ma21_pullback', this)">
           <div class="sk-head">
             <span class="sk-name">回踩21日线低吸</span>
-            <span class="sk-cnt tnum">3<span class="sk-unit">只</span></span>
+            <span class="sk-cnt tnum">2<span class="sk-unit">只</span></span>
           </div>
           <div class="sk-rule">多头排列回踩MA21 + 近3日缩量洗盘</div>
           <div class="sk-ref tnum">胜率 56% · PF 1.98</div>
@@ -483,8 +483,8 @@ th.num, td.num { text-align: right; }
       <div class="panel-head">
         <div class="panel-title">
           <span>5 大策略精选池</span>
-          <span class="chip chip-ok tnum">盘后实时 · 扫描 06:14</span>
-          <span class="small muted tnum">扫 229 只 · 命中 10 只</span>
+          <span class="chip chip-ok tnum">盘后实时 · 扫描 06:20</span>
+          <span class="small muted tnum">扫 229 只 · 命中 9 只</span>
         </div>
         <div class="pick-toolbar-right">
           <div class="seg-group" id="viewSeg">
@@ -492,7 +492,7 @@ th.num, td.num { text-align: right; }
             <button type="button" class="seg-btn" onclick="setDiscView('ranked',this)">综合排行</button>
           </div>
           <div class="seg-group" id="discSeg">
-            <button type="button" class="seg-btn active" data-fkey="all" onclick="setDiscFilter('all',this)">全部 (10)</button>
+            <button type="button" class="seg-btn active" data-fkey="all" onclick="setDiscFilter('all',this)">全部 (9)</button>
             <button type="button" class="seg-btn" data-fkey="resonance" onclick="setDiscFilter('resonance',this)">多策略共振 (2)</button>
           </div>
           <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="discSearch" type="search" placeholder="搜代码、板块或策略…" oninput="filterDisc()"></div>
@@ -508,7 +508,7 @@ th.num, td.num { text-align: right; }
               <div>
                 <div class="strat-sec-title">
                   <span>回踩21日线低吸</span>
-                  <span class="chip chip-muted tnum">3 只</span>
+                  <span class="chip chip-muted tnum">2 只</span>
                 </div>
                 <div class="small muted">多头排列回踩MA21 + 近3日缩量洗盘 · <span class="tnum">胜率 56% · PF 1.98</span></div>
               </div>
@@ -621,60 +621,6 @@ th.num, td.num { text-align: right; }
           <div class="pick-foot">
             <span class="small muted pick-reason">量能极健康(U/D 1.3x · 近3日缩量至0.63x)，多头排列回踩MA21(169.76，偏离+2.7%)</span>
             <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 诊断与研究 GH｜参考174.37">复制备注</button>
-          </div>
-        </article>
-        <article class="pick-card disc-card" data-skeys="ma21_pullback" data-res="0" data-dsearch="oke 欧尼克(万欧卡) 天然气 回踩21日线低吸 无顶背驰 ">
-          <div class="pick-top">
-            <div class="pick-id">
-              <div class="pick-title-row">
-                
-                <button type="button" class="code-btn pick-code" data-copy="OKE">OKE</button>
-                <span class="fw-600 truncate">欧尼克(万欧卡)</span>
-                
-              </div>
-              <div class="pick-meta small muted truncate">天然气 · 市值59B · 缩量到买区</div>
-            </div>
-            <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="OKE">93.00</span>
-              <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="OKE">+0.02%</span>
-                <span class="src-pill src-live" data-live-src="OKE">盘后</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pick-badges">
-            
-            
-            
-            <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+3.61%</strong></span>
-            <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
-            <span class="src-pill temp-cool tnum">U/D 1.27x</span>
-            
-          </div>
-
-          <div class="plan-boxes tnum">
-            <div class="plan-cell">
-              <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">93.00</span>
-              <span class="plan-sub"><span class="ok-txt">已达买区 +0.0%</span></span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">紧止损位</span>
-              <span class="plan-val warn-txt">85.93</span>
-              <span class="plan-sub muted">风控 -7.6%</span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">98.58</span>
-              <span class="plan-sub muted">保本 93.28</span>
-            </div>
-          </div>
-
-          <div class="pick-foot">
-            <span class="small muted pick-reason">量能极健康(U/D 1.27x · 近3日缩量至0.53x)，多头排列回踩MA21(91.42，偏离+1.7%)</span>
-            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 天然气 OKE｜参考93.0">复制备注</button>
           </div>
         </article></div>
         </section>
@@ -920,9 +866,9 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">云计算服务商 · 市值2920B · 地量蓄势·等1.5x放量</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="AMZN">269.86</span>
+              <span class="pick-px" data-live-px="AMZN">269.75</span>
               <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.06%</span>
+                <span class="small dn fw-600" data-live-chg="AMZN">-0.10%</span>
                 <span class="src-pill src-live" data-live-src="AMZN">盘后</span>
               </div>
             </div>
@@ -933,7 +879,7 @@ th.num, td.num { text-align: right; }
             
             
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+4.61%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+4.57%</strong></span>
             <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
             <span class="src-pill temp-cool tnum">U/D 1.14x</span>
             
@@ -1306,65 +1252,11 @@ th.num, td.num { text-align: right; }
             <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 诊断与研究 GH｜参考174.37">复制备注</button>
           </div>
         </article>
-        <article class="pick-card disc-card" data-skeys="ma21_pullback" data-res="0" data-dsearch="oke 欧尼克(万欧卡) 天然气 回踩21日线低吸 无顶背驰 ">
-          <div class="pick-top">
-            <div class="pick-id">
-              <div class="pick-title-row">
-                <span class="focus-rk top2 tnum">#3</span>
-                <button type="button" class="code-btn pick-code" data-copy="OKE">OKE</button>
-                <span class="fw-600 truncate">欧尼克(万欧卡)</span>
-                
-              </div>
-              <div class="pick-meta small muted truncate">天然气 · 市值59B · 缩量到买区</div>
-            </div>
-            <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="OKE">93.00</span>
-              <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="OKE">+0.02%</span>
-                <span class="src-pill src-live" data-live-src="OKE">盘后</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pick-badges">
-            
-            <span class="chip chip-ok">回踩21日线低吸</span>
-            
-            <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+3.61%</strong></span>
-            <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
-            <span class="src-pill temp-cool tnum">U/D 1.27x</span>
-            
-          </div>
-
-          <div class="plan-boxes tnum">
-            <div class="plan-cell">
-              <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">93.00</span>
-              <span class="plan-sub"><span class="ok-txt">已达买区 +0.0%</span></span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">紧止损位</span>
-              <span class="plan-val warn-txt">85.93</span>
-              <span class="plan-sub muted">风控 -7.6%</span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">98.58</span>
-              <span class="plan-sub muted">保本 93.28</span>
-            </div>
-          </div>
-
-          <div class="pick-foot">
-            <span class="small muted pick-reason">量能极健康(U/D 1.27x · 近3日缩量至0.53x)，多头排列回踩MA21(91.42，偏离+1.7%)</span>
-            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 天然气 OKE｜参考93.0">复制备注</button>
-          </div>
-        </article>
         <article class="pick-card disc-card" data-skeys="vcp_tight" data-res="0" data-dsearch="iot samsara ai应用软件股 vcp缩量突破 无顶背驰 ">
           <div class="pick-top">
             <div class="pick-id">
               <div class="pick-title-row">
-                <span class="focus-rk  tnum">#4</span>
+                <span class="focus-rk top2 tnum">#3</span>
                 <button type="button" class="code-btn pick-code" data-copy="IOT">IOT</button>
                 <span class="fw-600 truncate">Samsara</span>
                 <span class="tag-accent">已在今美</span>
@@ -1418,7 +1310,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-top">
             <div class="pick-id">
               <div class="pick-title-row">
-                <span class="focus-rk  tnum">#5</span>
+                <span class="focus-rk  tnum">#4</span>
                 <button type="button" class="code-btn pick-code" data-copy="APP">APP</button>
                 <span class="fw-600 truncate">Applovin</span>
                 
@@ -1472,7 +1364,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-top">
             <div class="pick-id">
               <div class="pick-title-row">
-                <span class="focus-rk  tnum">#6</span>
+                <span class="focus-rk  tnum">#5</span>
                 <button type="button" class="code-btn pick-code" data-copy="KMI">KMI</button>
                 <span class="fw-600 truncate">金德尔摩根</span>
                 
@@ -1526,7 +1418,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-top">
             <div class="pick-id">
               <div class="pick-title-row">
-                <span class="focus-rk  tnum">#7</span>
+                <span class="focus-rk  tnum">#6</span>
                 <button type="button" class="code-btn pick-code" data-copy="AMZN">AMZN</button>
                 <span class="fw-600 truncate">亚马逊</span>
                 <span class="tag-accent">已在今美</span>
@@ -1534,9 +1426,9 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">云计算服务商 · 市值2920B · 地量蓄势·等1.5x放量</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="AMZN">269.86</span>
+              <span class="pick-px" data-live-px="AMZN">269.75</span>
               <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.06%</span>
+                <span class="small dn fw-600" data-live-chg="AMZN">-0.10%</span>
                 <span class="src-pill src-live" data-live-src="AMZN">盘后</span>
               </div>
             </div>
@@ -1547,7 +1439,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-blue">VCP缩量突破</span>
             
             <span class="src-pill temp-cool">无顶背驰</span>
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+4.61%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+4.57%</strong></span>
             <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
             <span class="src-pill temp-cool tnum">U/D 1.14x</span>
             
@@ -1580,7 +1472,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-top">
             <div class="pick-id">
               <div class="pick-title-row">
-                <span class="focus-rk  tnum">#8</span>
+                <span class="focus-rk  tnum">#7</span>
                 <button type="button" class="code-btn pick-code" data-copy="BAH">BAH</button>
                 <span class="fw-600 truncate">博思艾伦咨询公司</span>
                 
@@ -1634,7 +1526,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-top">
             <div class="pick-id">
               <div class="pick-title-row">
-                <span class="focus-rk  tnum">#9</span>
+                <span class="focus-rk  tnum">#8</span>
                 <button type="button" class="code-btn pick-code" data-copy="MOH">MOH</button>
                 <span class="fw-600 truncate">Molina Healthcare</span>
                 
@@ -1688,7 +1580,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-top">
             <div class="pick-id">
               <div class="pick-title-row">
-                <span class="focus-rk  tnum">#10</span>
+                <span class="focus-rk  tnum">#9</span>
                 <button type="button" class="code-btn pick-code" data-copy="DHR">DHR</button>
                 <span class="fw-600 truncate">丹纳赫</span>
                 
@@ -1745,14 +1637,14 @@ th.num, td.num { text-align: right; }
       <section class="panel span-6">
         <div class="panel-head">
           <div class="panel-title"><span>富途「今美」同步回执</span><span class="chip chip-blue">待下次盘前/夜盘自动换新</span></div>
-          <span class="small muted tnum">核对 2027-01-01 06:14</span>
+          <span class="small muted tnum">核对 2027-01-01 06:20</span>
         </div>
         <div class="panel-body">
           <div class="small muted" style="margin-bottom:12px">「今美」仅作单向输出镜像（不反过来影响选股评分），自动纳入今日综合 Top 5 + 盘前涨透但高分的 S 级强龙（最多 3 只，写回踩提醒防遗漏）。</div>
           <div class="sub-lbl">富途「今美」当前实际名单（5 只）</div>
           <div class="inline-stock-list" style="margin:6px 0 12px"><button type="button" class="code-btn" data-copy="AMZN">AMZN</button><button type="button" class="code-btn" data-copy="IOT">IOT</button><button type="button" class="code-btn" data-copy="GH">GH</button><button type="button" class="code-btn" data-copy="LDOS">LDOS</button><button type="button" class="code-btn" data-copy="ADP">ADP</button></div>
           <div class="sub-lbl">综合策略 Top 5（直接操作，5 只）</div>
-          <div class="inline-stock-list" style="margin:6px 0 12px"><button type="button" class="code-btn" data-copy="ADP">ADP</button><button type="button" class="code-btn" data-copy="IOT">IOT</button><button type="button" class="code-btn" data-copy="AMZN">AMZN</button><button type="button" class="code-btn" data-copy="OKE">OKE</button><button type="button" class="code-btn" data-copy="DHR">DHR</button></div>
+          <div class="inline-stock-list" style="margin:6px 0 12px"><button type="button" class="code-btn" data-copy="ADP">ADP</button><button type="button" class="code-btn" data-copy="IOT">IOT</button><button type="button" class="code-btn" data-copy="AMZN">AMZN</button><button type="button" class="code-btn" data-copy="DHR">DHR</button><button type="button" class="code-btn" data-copy="GH">GH</button></div>
           <div class="sub-lbl">S 级强龙·等回踩（自动并入防遗漏，0 只）</div>
           <div class="inline-stock-list" style="margin:6px 0 0"><span class="small muted">今日无盘前涨透强龙</span></div>
         </div>
@@ -2119,7 +2011,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T07:14:20+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T07:20:37+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
