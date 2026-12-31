@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T15:47:02+08:00",
+  "generated_at": "2026-12-31T15:53:18+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-30",
-    "ny_time": "2026-12-31 02:46 ET",
-    "updated_at": "2026-12-31T15:46:53+08:00"
+    "ny_time": "2026-12-31 02:52 ET",
+    "updated_at": "2026-12-31T15:52:16+08:00"
   },
   "session_stage": {
     "code": "post_close",
@@ -240,7 +240,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 15:43:44",
+    "at": "2026-12-31 15:48:48",
     "p0_count": 6,
     "other_count": 60
   },
@@ -442,7 +442,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-31 · 低位突破/缠论量价待补日线",
-      "updated_hm": "15:47",
+      "updated_hm": "15:53",
       "next_update": "17:55 龙虎榜定版",
       "strategies": {
         "scoop": {
@@ -2855,7 +2855,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2026-12-31T14:58:08+08:00",
+    "published": "2026-12-31T15:52:29+08:00",
     "count": 9,
     "items": [
       {
@@ -3092,8 +3092,17 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2026-12-31T14:58:08+08:00",
+    "global_news_published": "2026-12-31T15:52:29+08:00",
     "global_news": [
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：北京时间12月31日14:19:03报道，14:21:14采集，本轮补核",
+        "detail": "伊方称当地30日23:30至31日02:00另有7艘油轮触雷起火，14:45:37转述称连同此前6艘两晚合计13艘；快讯 央视转述",
+        "step": "伊方称第二晚七艘两晚累计十三艘待独立确认",
+        "time": "2026-12-31T14:19:03+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzcte8906925.d.html"
+      },
       {
         "topic": "阿斯利康莎伏乐中国准入",
         "headline": "阿斯利康莎伏乐中国准入：北京时间12月31日14:32:00报道，14:34:17采集",
@@ -3192,15 +3201,6 @@
         "time": "2026-12-31T08:34:00+08:00",
         "major": true,
         "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm"
-      },
-      {
-        "topic": "美国精炼铜进口关税",
-        "headline": "美国精炼铜进口关税：美国正式对指定进口精炼铜和铜合金加征关税",
-        "detail": "唯一候选为自由港 US.FCX，核心变量是美国本土铜售价相对国际铜价的溢价；北京时间12月31日10:39:01白宫公告发布，10:46:43采集",
-        "step": "白宫确认2027年15%及2028年30%",
-        "time": "2026-12-31T10:39:01+08:00",
-        "major": true,
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/"
       }
     ]
   },
@@ -4326,8 +4326,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 15:47",
-      "updated": "2026-12-31T15:47:01+08:00",
+      "asof": "2026-12-31 15:53",
+      "updated": "2026-12-31T15:53:16+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
