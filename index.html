@@ -104,6 +104,7 @@ body {
 .dn { color:var(--dn); }
 .b-bar { height:5px; border-radius:999px; background:var(--surface); overflow:hidden; display:flex; gap:1px; margin-top:6px; }
 .b-up { background:var(--up); height:100%; }
+.b-fl { background:var(--border-strong); height:100%; }
 .b-dn { background:var(--dn); height:100%; }
 .tk-row { display:flex; flex-wrap:wrap; gap:6px; }
 .tk-pill {
@@ -133,7 +134,7 @@ body {
   <div class="top-inner">
     <div class="brand"><span class="dot"></span><span>Market Workbench · 双市场研究终端</span></div>
     <div class="top-right">
-      <span class="pill pill-muted mono">2026-12-31 08:36 北京时间</span>
+      <span class="pill pill-muted mono">2026-12-31 08:39 北京时间</span>
       <span class="pill pill-ok">严格脱敏只读</span>
       <button type="button" class="theme-btn" onclick="refreshHub()">刷新</button>
       <button type="button" class="theme-btn" id="hubThemeBtn" onclick="toggleTheme()">深色</button>
@@ -170,18 +171,18 @@ body {
         <div class="m-box">
           <div class="m-lbl">全市场涨跌</div>
           <div class="m-val mono"><span class="up">1365</span>/<span class="dn">4131</span></div>
-          <div class="b-bar"><div class="b-up" style="width:24.5%"></div><div class="b-dn" style="width:75.5%"></div></div>
+          <div class="b-bar" title="涨 1365 / 平 81 / 跌 4131"><div class="b-up" style="width:24.5%"></div><div class="b-fl" style="width:1.5%"></div><div class="b-dn" style="width:74.0%"></div></div>
         </div>
         <div class="m-box">
           <div class="m-lbl">两市成交</div>
           <div class="m-val mono">1.2576万亿</div>
-          <div class="muted small mono" style="margin-top:4px">待处理 9</div>
+          <div class="muted small mono" style="margin-top:4px">待处理 10</div>
         </div>
       </div>
 
       <div>
         <div class="muted small" style="margin-bottom:6px">31日重点推荐预览（最多 3 只）</div>
-        <div class="tk-row"><span class="tk-pill"><span class="tk-name">国机通用</span><span class="mono tk-code">600444</span><span class="pill pill-blue" style="padding:1px 5px;font-size:10px">A·78</span></span><span class="tk-pill"><span class="tk-name">拓邦股份</span><span class="mono tk-code">002139</span><span class="pill pill-blue" style="padding:1px 5px;font-size:10px">A·78</span></span><span class="tk-pill"><span class="tk-name">东华软件</span><span class="mono tk-code">002065</span><span class="pill pill-blue" style="padding:1px 5px;font-size:10px">B+·71</span></span></div>
+        <div class="tk-row"><span class="tk-pill"><span class="tk-name">拓邦股份</span><span class="mono tk-code">002139</span><span class="pill pill-blue" style="padding:1px 5px;font-size:10px">A·78</span></span><span class="tk-pill"><span class="tk-name">国机通用</span><span class="mono tk-code">600444</span><span class="pill pill-blue" style="padding:1px 5px;font-size:10px">A·78</span></span><span class="tk-pill"><span class="tk-name">东华软件</span><span class="mono tk-code">002065</span><span class="pill pill-blue" style="padding:1px 5px;font-size:10px">B+·71</span></span></div>
       </div>
 
       <div class="card-foot">
@@ -208,7 +209,7 @@ body {
         <div class="m-box">
           <div class="m-lbl">板块强弱 (ETF)</div>
           <div class="m-val mono"><span class="up">16</span>/<span class="dn">18</span></div>
-          <div class="b-bar"><div class="b-up" style="width:47.1%"></div><div class="b-dn" style="width:52.9%"></div></div>
+          <div class="b-bar" title="强 16 / 中性 8 / 弱 18"><div class="b-up" style="width:38.1%"></div><div class="b-fl" style="width:19.0%"></div><div class="b-dn" style="width:42.9%"></div></div>
         </div>
         <div class="m-box">
           <div class="m-lbl">策略信号</div>
