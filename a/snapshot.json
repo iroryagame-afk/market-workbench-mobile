@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2026-12-31T15:19:33+08:00",
+  "generated_at": "2026-12-31T15:23:48+08:00",
   "trade_date": "2026-12-31",
   "overnight_us": {
     "status": "ok",
@@ -27,7 +27,7 @@
     "time_hint": "15:05–17:55",
     "focus": "已切换至下一交易日参考 · 复核 15:20 红利长仓波段信号与当日收盘结构",
     "auto_adjust_note": "15:20 自动补日线+策略四前复权推送，15:35 同步富途「今日」初版，17:55 龙虎榜定版。",
-    "next_trigger": "15:20 红利扫描",
+    "next_trigger": "15:35 富途初版",
     "is_trading_day": true,
     "steps": [
       {
@@ -74,7 +74,7 @@
     "shadow_only": true,
     "trade_date": "2026-12-31",
     "session": "close",
-    "updated_at": "2026-12-31T15:05:18+08:00",
+    "updated_at": "2026-12-31T15:21:35+08:00",
     "warehouse": {
       "latest_count": 5219,
       "close_days": 1,
@@ -240,7 +240,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2026-12-31 15:18:24",
+    "at": "2026-12-31 15:23:28",
     "p0_count": 5,
     "other_count": 57
   },
@@ -442,8 +442,8 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "partial",
       "overall_label": "部分已更至 12-31 · 低位突破/缠论量价待补日线",
-      "updated_hm": "15:19",
-      "next_update": "15:20 盘后收盘初版",
+      "updated_hm": "15:23",
+      "next_update": "17:55 龙虎榜定版",
       "strategies": {
         "scoop": {
           "label": "策略一 · 主线回踩",
@@ -475,59 +475,59 @@
     },
     "mainline_scoops": [
       {
-        "code": "SH.600571",
-        "name": "信雅达",
-        "sector": "数字水印",
+        "code": "SZ.300608",
+        "name": "思特奇",
+        "sector": "电子身份证",
         "concepts": [
-          "数字水印",
-          "CIPS概念",
-          "征信"
+          "华为欧拉",
+          "电子身份证",
+          "远程办公"
         ],
         "legs": [
-          "主线中军回踩"
+          "龙头带后排"
         ],
-        "score": 92.1,
+        "score": 77.0,
         "asof_verified": false,
-        "shadow_only_reason": "日线截至 2026-12-30（未对齐最新交易日 2026-12-31）",
+        "shadow_only_reason": "梯队数据截至 2026-12-31（未对齐最新收盘 2026-12-31）",
         "evidences": [
-          "政策/新闻催化(量子与网络安全)：报告：全球超2000个网站存在针对iPhone的恶意软件或脚本，涉银行、政府",
-          "数字水印前排 · 近20日+28.2% · 贴近MA10(11.46)",
-          "成交3.3亿 · 次日触发守10.93(含T+1跳空风险)"
+          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.48%",
+          "成交 4.2 亿 · 拒绝追高尾巴"
         ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-30",
-        "close_px": 11.63,
+        "horizon_code": "short",
+        "horizon_label": "短线 · 1–3天",
+        "signal_time": "2026-12-31",
+        "close_px": null,
         "live_px": null,
         "live_pct": null,
         "live_time": "",
         "intraday_flag": "",
         "intraday_note": "",
-        "defense_px": 10.93,
-        "target_px": 12.79,
-        "tp1_px": 12.21,
-        "buy_low": 11.34,
-        "buy_high": 11.66,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 10.0,
+        "defense_px": null,
+        "target_px": null,
+        "tp1_px": null,
+        "buy_low": null,
+        "buy_high": null,
+        "buy_rule_hint": "",
+        "upside_pct": null,
         "risk_pct": null,
-        "activity_mult": 0.0,
-        "swing_status": "回踩买区",
-        "defense_note": "次日触发守 MA10 下沿 10.93",
-        "policy_tag": "量子与网络安全",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
+        "activity_mult": 2.88,
+        "swing_status": null,
+        "defense_note": "看次日龙头溢价与承接",
+        "policy_tag": "AI算力与国产芯片",
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 2.33倍 · 涨/跌量比 1.01倍",
         "score_100": 62,
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
         "score_breakdown": {
-          "vol": 8,
-          "struct": 26,
+          "vol": 14,
+          "struct": 20,
           "mainline": 20,
           "risk": 8,
-          "cap_note": "量能待核封顶64"
+          "cap_note": "弱市封顶85"
         }
       },
       {
@@ -587,62 +587,6 @@
         }
       },
       {
-        "code": "SZ.300608",
-        "name": "思特奇",
-        "sector": "电子身份证",
-        "concepts": [
-          "华为欧拉",
-          "电子身份证",
-          "远程办公"
-        ],
-        "legs": [
-          "龙头带后排"
-        ],
-        "score": 77.0,
-        "asof_verified": false,
-        "shadow_only_reason": "梯队数据截至 2026-12-31（未对齐最新收盘 2026-12-31）",
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
-          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.48%",
-          "成交 4.2 亿 · 拒绝追高尾巴"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": "2026-12-31",
-        "close_px": null,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": null,
-        "target_px": null,
-        "tp1_px": null,
-        "buy_low": null,
-        "buy_high": null,
-        "buy_rule_hint": "",
-        "upside_pct": null,
-        "risk_pct": null,
-        "activity_mult": 0.0,
-        "swing_status": null,
-        "defense_note": "看次日龙头溢价与承接",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 56,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
-        "score_breakdown": {
-          "vol": 8,
-          "struct": 20,
-          "mainline": 20,
-          "risk": 8,
-          "cap_note": "量能待核封顶64"
-        }
-      },
-      {
         "code": "SH.688787",
         "name": "海天瑞声",
         "sector": "数字水印",
@@ -656,7 +600,7 @@
         "asof_verified": false,
         "shadow_only_reason": "梯队数据截至 2026-12-31（未对齐最新收盘 2026-12-31）",
         "evidences": [
-          "政策/新闻催化(量子与网络安全)：报告：全球超2000个网站存在针对iPhone的恶意软件或脚本，涉银行、政府",
+          "政策/新闻催化(量子与网络安全)：富士通计划在日本投资18亿美元建设量子计算能力",
           "龙头 信雅达(日内首封前排) 封板带动 · 未封板 +3.25%",
           "成交 3.4 亿 · 拒绝追高尾巴"
         ],
@@ -698,8 +642,7 @@
       }
     ],
     "low_breakouts": [],
-    "core_top3": [],
-    "reserve_pool": [
+    "core_top3": [
       {
         "code": "SZ.002065",
         "name": "东华软件",
@@ -712,7 +655,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 56.6,
+        "score": 62.6,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -736,25 +679,27 @@
         "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
         "upside_pct": 12.3,
         "risk_pct": 2.0,
-        "activity_mult": 0.0,
+        "activity_mult": 0.96,
         "swing_status": "回踩买区",
         "defense_note": "守 5.91 结构位",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 55,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
+        "vol_state": "wash",
+        "vol_label": "缩量洗盘·涨放跌缩",
+        "vol_note": "涨时量是跌时 1.9倍 · 回调缩量",
+        "score_100": 71,
+        "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "1笔试仓",
         "score_breakdown": {
-          "vol": 8,
+          "vol": 24,
           "struct": 24,
           "mainline": 15,
           "risk": 8,
-          "cap_note": "量能待核封顶64"
+          "cap_note": "弱市封顶85"
         }
-      },
+      }
+    ],
+    "reserve_pool": [
       {
         "code": "SZ.002176",
         "name": "江特电机",
@@ -765,7 +710,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 56.0,
+        "score": 60.0,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -789,23 +734,23 @@
         "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
         "upside_pct": 10.6,
         "risk_pct": 2.2,
-        "activity_mult": 0.0,
+        "activity_mult": 1.17,
         "swing_status": "回踩买区",
         "defense_note": "守 6.27 结构位",
         "policy_tag": "电车与消费补贴",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 55,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.96倍 · 涨/跌量比 0.87倍",
+        "score_100": 61,
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
         "score_breakdown": {
-          "vol": 8,
+          "vol": 14,
           "struct": 24,
           "mainline": 15,
           "risk": 8,
-          "cap_note": "量能待核封顶64"
+          "cap_note": "弱市封顶85"
         }
       },
       {
@@ -820,7 +765,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 57.2,
+        "score": 61.2,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -844,23 +789,23 @@
         "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
         "upside_pct": 16.0,
         "risk_pct": 2.5,
-        "activity_mult": 0.0,
+        "activity_mult": 1.3,
         "swing_status": "回踩买区",
         "defense_note": "守 359.00 结构位",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 55,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.67倍 · 涨/跌量比 0.65倍",
+        "score_100": 61,
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
         "score_breakdown": {
-          "vol": 8,
+          "vol": 14,
           "struct": 24,
           "mainline": 15,
           "risk": 8,
-          "cap_note": "量能待核封顶64"
+          "cap_note": "弱市封顶85"
         }
       },
       {
@@ -875,7 +820,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 56.4,
+        "score": 60.4,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -899,23 +844,23 @@
         "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
         "upside_pct": 11.3,
         "risk_pct": 1.8,
-        "activity_mult": 0.0,
+        "activity_mult": 2.09,
         "swing_status": "回踩买区",
         "defense_note": "守 32.05 结构位",
         "policy_tag": "AI算力与国产芯片",
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 55,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 1.26倍 · 涨/跌量比 1.15倍",
+        "score_100": 61,
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
         "score_breakdown": {
-          "vol": 8,
+          "vol": 14,
           "struct": 24,
           "mainline": 15,
           "risk": 8,
-          "cap_note": "量能待核封顶64"
+          "cap_note": "弱市封顶85"
         }
       },
       {
@@ -926,7 +871,7 @@
         "legs": [
           "腿2·缠论/低位"
         ],
-        "score": 75.7,
+        "score": 79.7,
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
@@ -950,23 +895,175 @@
         "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
         "upside_pct": 13.5,
         "risk_pct": 4.3,
-        "activity_mult": 0.0,
+        "activity_mult": 1.13,
         "swing_status": "守线持有",
         "defense_note": "守 174.95 结构位",
         "policy_tag": null,
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.91倍 · 涨/跌量比 0.90倍",
+        "score_100": 57,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 30,
+          "mainline": 5,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SH.603678",
+        "name": "火炬电子",
+        "sector": "陶瓷基板",
+        "concepts": [
+          "陶瓷基板"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 58.4,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 25.85,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 25.3,
+        "target_px": 32.98,
+        "tp1_px": 29.41,
+        "buy_low": 25.45,
+        "buy_high": 25.93,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 27.6,
+        "risk_pct": 2.1,
+        "activity_mult": 1.13,
+        "swing_status": "回踩买区",
+        "defense_note": "守 25.30 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.76倍 · 涨/跌量比 0.90倍",
         "score_100": 51,
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
         "score_breakdown": {
-          "vol": 8,
-          "struct": 30,
+          "vol": 14,
+          "struct": 24,
           "mainline": 5,
           "risk": 8,
-          "cap_note": "量能待核封顶64"
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.002636",
+        "name": "金安国纪",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 58.6,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 42.35,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 41.21,
+        "target_px": 57.67,
+        "tp1_px": 50.01,
+        "buy_low": 41.46,
+        "buy_high": 42.48,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 36.2,
+        "risk_pct": 2.7,
+        "activity_mult": 1.05,
+        "swing_status": "回踩买区",
+        "defense_note": "守 41.21 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.71倍 · 涨/跌量比 0.87倍",
+        "score_100": 51,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.300260",
+        "name": "新莱应材",
+        "sector": "",
+        "concepts": [],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 57.8,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 38.81,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 37.58,
+        "target_px": 49.44,
+        "tp1_px": 44.12,
+        "buy_low": 37.84,
+        "buy_high": 38.93,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 27.4,
+        "risk_pct": 3.2,
+        "activity_mult": 1.38,
+        "swing_status": "回踩买区",
+        "defense_note": "守 37.58 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.69倍 · 涨/跌量比 0.86倍",
+        "score_100": 51,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 8,
+          "cap_note": "弱市封顶85"
         }
       },
       {
@@ -1020,108 +1117,6 @@
           "vol": 8,
           "struct": 24,
           "mainline": 15,
-          "risk": 8,
-          "cap_note": "量能待核封顶64"
-        }
-      },
-      {
-        "code": "SH.603678",
-        "name": "火炬电子",
-        "sector": "陶瓷基板",
-        "concepts": [
-          "陶瓷基板"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 54.4,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 25.85,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 25.3,
-        "target_px": 32.98,
-        "tp1_px": 29.41,
-        "buy_low": 25.45,
-        "buy_high": 25.93,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 27.6,
-        "risk_pct": 2.1,
-        "activity_mult": 0.0,
-        "swing_status": "回踩买区",
-        "defense_note": "守 25.30 结构位",
-        "policy_tag": null,
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 45,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
-        "score_breakdown": {
-          "vol": 8,
-          "struct": 24,
-          "mainline": 5,
-          "risk": 8,
-          "cap_note": "量能待核封顶64"
-        }
-      },
-      {
-        "code": "SZ.002636",
-        "name": "金安国纪",
-        "sector": "",
-        "concepts": [],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 54.6,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 42.35,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 41.21,
-        "target_px": 57.67,
-        "tp1_px": 50.01,
-        "buy_low": 41.46,
-        "buy_high": 42.48,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 36.2,
-        "risk_pct": 2.7,
-        "activity_mult": 0.0,
-        "swing_status": "回踩买区",
-        "defense_note": "守 41.21 结构位",
-        "policy_tag": null,
-        "vol_state": "stale",
-        "vol_label": "量能缓存未对齐(2026-12-30)",
-        "vol_note": "本地日线仅截至 2026-12-30（未同步至 2026-12-31）",
-        "score_100": 45,
-        "grade": "B",
-        "pos_pct": "0% 仅观察",
-        "pos_split": "不开仓",
-        "score_breakdown": {
-          "vol": 8,
-          "struct": 24,
-          "mainline": 5,
           "risk": 8,
           "cap_note": "量能待核封顶64"
         }
@@ -1439,15 +1434,15 @@
         "policy_catalysts": [
           {
             "theme": "量子与网络安全",
-            "headline": "报告：全球超2000个网站存在针对iPhone的恶意软件或脚本，涉银行、政府机构和医院等：网络安全机构ReconX当地时间12月30日发布报告称",
-            "time": "2026-12-31T09:05:20+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313968869889.html"
-          },
-          {
-            "theme": "量子与网络安全",
             "headline": "富士通计划在日本投资18亿美元建设量子计算能力",
             "time": "2026-12-31T09:24:12+08:00",
             "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfytcs0991632.d.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "网络安全概念大幅高开 中新赛克3连板",
+            "time": "2026-12-31T09:29:50+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968976677.html"
           }
         ]
       },
@@ -2667,7 +2662,7 @@
     "freshness_note": "旧日数据(12-30)·等待 12-31 收盘刷新",
     "strategy_name": "策略四 · 红利长仓波段（底仓70%+机动30%）",
     "rule_summary": "前复权日线校验 · MA20回踩-2%(量比≤1.20x)或RSI≤36低吸机动仓 · MA20乖离+6%或RSI≥72高抛机动仓（招商银行需-3.5%/RSI≤36深回踩）· 底仓不设短线-6%止损",
-    "updated_at": "2026-12-30T17:48:15+08:00",
+    "updated_at": "2026-12-31T15:21:54+08:00",
     "trade_date": "2026-12-30",
     "count": 8,
     "buy_dip_count": 0,
@@ -2696,9 +2691,9 @@
         "boll_hi": 44.9,
         "low_buy_px": 41.51,
         "high_sell_px": 45.59,
-        "sell_zone_low": null,
-        "sell_zone_high": null,
-        "trigger_reason": "",
+        "sell_zone_low": 45.11,
+        "sell_zone_high": 45.59,
+        "trigger_reason": "RSI超买 72.4",
         "signal": "sell_high",
         "verdict": "机动仓高抛区",
         "action_note": "RSI超买 72.4 → 仅高抛30%机动仓落袋，70%底仓不动"
@@ -2937,30 +2932,6 @@
         ]
       },
       {
-        "theme": "电车与消费补贴",
-        "polarity": "bullish",
-        "headline": "2027年手机将不再享国补，华为Mate 90系列率先开启新年优惠活动：华为Mate 90系列今日推出新年礼遇活动，至高可享1000元限时优惠，还可享受至高12期分期免息，以旧换新至高补贴80",
-        "time": "2026-12-31T09:16:35+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313968928216.html",
-        "sectors": [
-          "新能源汽车",
-          "固态电池",
-          "家电消费"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SH.688709",
-            "name": "成都华微",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.002176",
-            "name": "江特电机",
-            "bucket": "备选池"
-          }
-        ]
-      },
-      {
         "theme": "中字头与央企政策",
         "polarity": "bullish",
         "headline": "中字头概念延续强势 中铝国际2连板",
@@ -3086,6 +3057,30 @@
           {
             "code": "SZ.002065",
             "name": "东华软件",
+            "bucket": "缠论量价"
+          }
+        ]
+      },
+      {
+        "theme": "电车与消费补贴",
+        "polarity": "bullish",
+        "headline": "国家统计局：装备制造业和高技术制造业PMI持续位于扩张区间：国家统计局服务业调查中心首席统计师霍丽慧解读2026年12月中国采购经理指数表示，新动能保持增长。装备制造业和高技术制造业PMI分别",
+        "time": "2026-12-31T09:38:00+08:00",
+        "url": "https://finance.eastmoney.com/a/202612313968979769.html",
+        "sectors": [
+          "新能源汽车",
+          "固态电池",
+          "家电消费"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SH.688709",
+            "name": "成都华微",
+            "bucket": "备选池"
+          },
+          {
+            "code": "SZ.002176",
+            "name": "江特电机",
             "bucket": "备选池"
           }
         ]
@@ -4350,8 +4345,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2026-12-31 15:19",
-      "updated": "2026-12-31T15:19:32+08:00",
+      "asof": "2026-12-31 15:23",
+      "updated": "2026-12-31T15:23:47+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
@@ -4388,9 +4383,104 @@
           "score": 62.6,
           "source": "缠论低位",
           "status": "待下交易日开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "code": "SZ.003013",
+          "name": "地铁设计",
+          "score": 99.0,
+          "source": "B4·日线趋势回踩MA10",
+          "status": "待下交易日开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "code": "SH.603009",
+          "name": "北特科技",
+          "score": 99.0,
+          "source": "B4·日线趋势回踩MA10",
+          "status": "待下交易日开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "code": "SZ.002432",
+          "name": "九安医疗",
+          "score": 93.1,
+          "source": "B4·日线趋势回踩MA10",
+          "status": "待下交易日开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "code": "SH.603915",
+          "name": "国茂股份",
+          "score": 88.4,
+          "source": "B4·日线趋势回踩MA10",
+          "status": "待下交易日开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "code": "SZ.002338",
+          "name": "奥普光电",
+          "score": 84.0,
+          "source": "B4·日线趋势回踩MA10",
+          "status": "待下交易日开盘撮合"
         }
       ],
       "sim_trade_log": [
+        {
+          "signal_at": "2026-12-31 15:00",
+          "code": "SZ.002338",
+          "name": "奥普光电",
+          "side": "计划买入",
+          "source": "B4·日线趋势回踩MA10",
+          "result": "已挂单 · 待下交易日开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-31 15:00",
+          "code": "SH.603915",
+          "name": "国茂股份",
+          "side": "计划买入",
+          "source": "B4·日线趋势回踩MA10",
+          "result": "已挂单 · 待下交易日开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-31 15:00",
+          "code": "SZ.002432",
+          "name": "九安医疗",
+          "side": "计划买入",
+          "source": "B4·日线趋势回踩MA10",
+          "result": "已挂单 · 待下交易日开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-31 15:00",
+          "code": "SH.603009",
+          "name": "北特科技",
+          "side": "计划买入",
+          "source": "B4·日线趋势回踩MA10",
+          "result": "已挂单 · 待下交易日开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-31 15:00",
+          "code": "SZ.003013",
+          "name": "地铁设计",
+          "side": "计划买入",
+          "source": "B4·日线趋势回踩MA10",
+          "result": "已挂单 · 待下交易日开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
         {
           "signal_at": "2026-12-31 15:00",
           "code": "SZ.002065",
