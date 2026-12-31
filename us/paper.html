@@ -250,6 +250,9 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
 th { text-align: left; font-size: var(--text-xs); color: var(--text-muted); font-weight: 500; padding: 9px 8px; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
 td { padding: 10px 8px; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+.compact-tbl { font-size: 13px; }
+.compact-tbl th { padding: 8px 6px; }
+.compact-tbl td { padding: 8px 6px; }
 tr:last-child td { border-bottom: none; }
 th.num, td.num { text-align: right; }
 
@@ -427,16 +430,16 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 01:58</span>
+          <span id="hdrUpdated">北京时间 02:02</span>
         </div>
       </div>
       
     <div class="sim-grid-2" style="margin-bottom:20px">
       <section class="panel">
-        <div class="panel-head"><div class="panel-title"><span>A 盘 · 正盘 30m 突破对照</span><span class="chip chip-muted">对照组</span></div></div>
+        <div class="panel-head"><div class="panel-title"><span>A 盘 · 正盘 30m 突破对照</span><span class="chip chip-muted">尚未启动自动撮合</span></div></div>
         <div class="panel-body">
           <div class="dual-nav tnum" style="margin-bottom:8px">$100,000.00 <span class="small muted">(0.00%)</span></div>
-          <div class="small muted">现行 30 分钟 Pivot 观察（待 Codex 修复 90s ETF 报价窗后切 v2）</div>
+          <div class="small muted">现行 30 分钟正盘突破对照（当前仅保留预设本金，未启用自动模拟成交）。</div>
         </div>
       </section>
       <section class="panel">
@@ -451,7 +454,7 @@ th.num, td.num { text-align: right; }
 
     <section class="panel" style="margin-bottom:20px">
       <div class="panel-head">
-        <div class="panel-title"><span>夜盘独立账本 · 跨市场买→盘前卖</span><span class="chip chip-blue">待 12/31 V1 收尾后启航（Phase 2）</span></div>
+        <div class="panel-title"><span>夜盘独立账本 · 跨市场买→盘前卖</span><span class="chip chip-muted">尚未启动自动撮合</span></div>
         <span class="tnum fw-600">预备本金 $50,000</span>
       </div>
       <div class="panel-body small muted">BJ 09:00–16:50 跨市场强映射建仓（点差≤0.30%）→ 盘前 +2.5%/+4% 分批限价止盈</div>
@@ -460,29 +463,29 @@ th.num, td.num { text-align: right; }
     <div class="bento-grid">
       <section class="panel span-6">
         <div class="panel-head">
-          <div class="panel-title"><span>B 盘下一交易日重点候补（含 1x ETF）</span><span class="chip chip-ok">防守停开（暂停新开仓·保留风控观察）</span></div>
+          <div class="panel-title"><span>B 盘下一交易日重点候补（含 1x ETF）</span><span class="chip chip-warn">防守停开（暂停新开仓·保留风控观察）</span></div>
         </div>
         <div class="panel-body table-wrap">
           <table>
             <thead><tr><th>代码</th><th>名称</th><th>属性</th><th class="num">现价</th><th class="num">20日突破触发</th></tr></thead>
-            <tbody><tr><td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td><td class="fw-600">铜矿</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">62.95</td><td class="num tnum fw-600">63.97</td></tr><tr><td><button type="button" class="code-btn" data-copy="XLE">XLE</button></td><td class="fw-600">传统能源</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">62.53</td><td class="num tnum fw-600">63.81</td></tr><tr><td><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></td><td class="fw-600">亚马逊</td><td><span class="chip chip-blue">云计算/电商</span></td><td class="num tnum">268.14</td><td class="num tnum fw-600">275.60</td></tr></tbody>
+            <tbody><tr><td><button type="button" class="code-btn" data-copy="COPX">COPX</button></td><td class="fw-600">铜矿</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">62.97</td><td class="num tnum fw-600">63.97</td></tr><tr><td><button type="button" class="code-btn" data-copy="XLE">XLE</button></td><td class="fw-600">传统能源</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">62.53</td><td class="num tnum fw-600">63.81</td></tr><tr><td><button type="button" class="code-btn" data-copy="EWG">EWG</button></td><td class="fw-600">德国市场</td><td><span class="chip chip-blue">1x ETF</span></td><td class="num tnum">40.25</td><td class="num tnum fw-600">41.28</td></tr><tr><td><button type="button" class="code-btn" data-copy="AMZN">AMZN</button></td><td class="fw-600">亚马逊</td><td><span class="chip chip-blue">云计算/电商</span></td><td class="num tnum">268.33</td><td class="num tnum fw-600">275.60</td></tr></tbody>
           </table>
         </div>
       </section>
 
       <section class="panel span-6">
         <div class="panel-head">
-          <div class="panel-title"><span>Shadow 首夜运行摘要</span><span class="chip chip-ok">零进程故障</span></div>
-          <span class="small muted tnum">2026-12-29</span>
+          <div class="panel-title"><span>Shadow 运行摘要</span><span class="chip chip-warn">进程异常 2 次</span></div>
+          <span class="small muted tnum">最新结果 2026-12-30</span>
         </div>
         <div class="panel-body">
           <div class="stat-row">
-            <div class="stat-cell"><div class="lbl">完成轮次</div><div class="val tnum">12 / 12</div></div>
+            <div class="stat-cell"><div class="lbl">完成轮次</div><div class="val tnum">0 / 12</div></div>
             <div class="stat-cell"><div class="lbl">进程异常</div><div class="val tnum">2</div></div>
-            <div class="stat-cell"><div class="lbl">B 组筛选命中</div><div class="val tnum">16</div></div>
-            <div class="stat-cell"><div class="lbl">90s ETF 缺项(修复中)</div><div class="val tnum">51</div></div>
+            <div class="stat-cell"><div class="lbl">B 组筛选命中</div><div class="val tnum">40</div></div>
+            <div class="stat-cell"><div class="lbl">板块缺项次数</div><div class="val tnum">27</div></div>
           </div>
-          <div class="small muted">注：Codex 正在独立分支修复板块 ETF 90 秒新鲜度误杀问题，修复回归后再切换正盘 v2。</div>
+          <div class="small muted">只读同步最近一个完整交易日（2026-12-30）的 Shadow 聚合指标，累计覆盖 2 个交易日。</div>
         </div>
       </section>
     </div>
@@ -501,7 +504,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T02:18:53+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T02:22:04+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
@@ -681,11 +684,11 @@ function renderUsHoldings(data, isLocalMode) {
   const pnlUsd = Number(s.pnl_usd || 0);
   if (chip) {
     chip.textContent = items.length ? (items.length + ' 只 · 总浮盈 ' + (pnlPct >= 0 ? '+' : '') + pnlPct.toFixed(2) + '% (' + (pnlUsd >= 0 ? '+' : '') + pnlUsd.toFixed(1) + '$)') : '当前空仓';
-    chip.className = (s.warn_count > 0 ? 'chip chip-warn' : (pnlPct >= 0 ? 'chip chip-ok' : 'chip chip-blue'));
+    chip.className = ((s.warn_count > 0 || s.caution_count > 0) ? 'chip chip-warn' : (s.verify_count > 0 ? 'chip chip-muted' : (pnlPct >= 0 ? 'chip chip-ok' : 'chip chip-blue')));
   }
   if (meta) {
     const hm = String(data.updated_bj || '').slice(11, 16) || '—';
-    meta.textContent = (data.stale ? '偏旧 · ' : '') + '更新 ' + hm;
+    meta.textContent = (data.stale ? '有待核验 · ' : '') + '更新 ' + hm;
   }
   if (!items.length) {
     if (hdr) hdr.style.display = 'none';
@@ -693,7 +696,7 @@ function renderUsHoldings(data, isLocalMode) {
     return;
   }
   if (hdr) hdr.style.display = '';
-  const stClsMap = { danger: 'chip-warn', warn: 'chip-warn', verify: 'chip-muted', profit: 'chip-blue', watch: 'chip-muted', ok: 'chip-ok' };
+  const stClsMap = { danger: 'chip-danger', warn: 'chip-warn', caution_hold: 'chip-warn', verify: 'chip-muted', profit: 'chip-blue', watch: 'chip-muted', ok: 'chip-ok' };
   body.innerHTML = items.map(x => {
     const pPct = Number(x.pnl_pct || 0);
     const pCls = pPct > 0 ? 'up' : (pPct < 0 ? 'dn' : 'neu');
@@ -969,6 +972,7 @@ loadUsHoldings();
 fetchLiveTick(false);
 enforceValveFreshness();
 setInterval(() => { if (!document.hidden) fetchLiveTick(false); }, 30000);
+setInterval(() => { if (!document.hidden) loadUsHoldings(); }, 60000);
 setInterval(() => { enforceValveFreshness(); }, 15000);
 (function() {
   let saved = 'light';
