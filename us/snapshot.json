@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T06:39:40+08:00",
-  "ny_time": "2026-12-31 17:39 ET",
+  "generated_at": "2027-01-01T06:46:01+08:00",
+  "ny_time": "2026-12-31 17:46 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -51,7 +51,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 84.7,
+      "age_min": 91.0,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,8 +63,8 @@
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 跌破 MA21(722.00)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T06:39:40+08:00",
-    "valid_until": "2027-01-01T07:39:40+08:00"
+    "evaluated_at": "2027-01-01T06:46:01+08:00",
+    "valid_until": "2027-01-01T07:46:01+08:00"
   },
   "indices": [
     {
@@ -515,7 +515,7 @@
       "above_ma20": true,
       "high20": 34.02,
       "dist_high20_pct": -18.12,
-      "turnover_m": 1686.0,
+      "turnover_m": 1686.1,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": -2.07
@@ -535,7 +535,7 @@
       "above_ma20": false,
       "high20": 352.91,
       "dist_high20_pct": -7.38,
-      "turnover_m": 2096.9,
+      "turnover_m": 2097.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -2.29
@@ -575,7 +575,7 @@
       "above_ma20": false,
       "high20": 185.79,
       "dist_high20_pct": -3.3,
-      "turnover_m": 1338.1,
+      "turnover_m": 1339.3,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -2.63
@@ -935,7 +935,7 @@
       "above_ma20": false,
       "high20": 472.5,
       "dist_high20_pct": -8.77,
-      "turnover_m": 2926.9,
+      "turnover_m": 2927.0,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -7.97
@@ -1021,7 +1021,7 @@
       "rs20": 9.78,
       "ma20": 155.18,
       "above_ma20": true,
-      "turnover_yi": 307.9,
+      "turnover_yi": 308.0,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 8.13
@@ -1053,7 +1053,7 @@
       "rs20": 6.72,
       "ma20": 101.33,
       "above_ma20": true,
-      "turnover_yi": 195.7,
+      "turnover_yi": 195.8,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 7.62
@@ -1069,7 +1069,7 @@
       "rs20": 6.72,
       "ma20": 101.33,
       "above_ma20": true,
-      "turnover_yi": 844.7,
+      "turnover_yi": 844.8,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 7.35
@@ -1165,7 +1165,7 @@
       "rs20": 0.52,
       "ma20": 30.65,
       "above_ma20": true,
-      "turnover_yi": 454.9,
+      "turnover_yi": 455.0,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.17
@@ -1181,7 +1181,7 @@
       "rs20": 0.41,
       "ma20": 162.1,
       "above_ma20": true,
-      "turnover_yi": 610.1,
+      "turnover_yi": 610.2,
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 4.15
@@ -1245,7 +1245,7 @@
       "rs20": 1.83,
       "ma20": 40.24,
       "above_ma20": false,
-      "turnover_yi": 131.3,
+      "turnover_yi": 131.4,
       "tier": "watch",
       "tier_label": "轮动观察",
       "rank_score": -1.44
@@ -1309,7 +1309,7 @@
       "rs20": 1.83,
       "ma20": 40.24,
       "above_ma20": false,
-      "turnover_yi": 279.2,
+      "turnover_yi": 279.3,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -1.97
@@ -1325,7 +1325,7 @@
       "rs20": -1.75,
       "ma20": 117.32,
       "above_ma20": false,
-      "turnover_yi": 594.3,
+      "turnover_yi": 594.4,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -3.55
@@ -1389,7 +1389,7 @@
       "rs20": -3.41,
       "ma20": 158.25,
       "above_ma20": false,
-      "turnover_yi": 472.0,
+      "turnover_yi": 472.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -4.64
@@ -1405,7 +1405,7 @@
       "rs20": -7.15,
       "ma20": 44.24,
       "above_ma20": false,
-      "turnover_yi": 83.3,
+      "turnover_yi": 83.4,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -5.19
@@ -1421,7 +1421,7 @@
       "rs20": -5.65,
       "ma20": 441.64,
       "above_ma20": false,
-      "turnover_yi": 765.0,
+      "turnover_yi": 765.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -5.91
@@ -1453,7 +1453,7 @@
       "rs20": -5.65,
       "ma20": 441.64,
       "above_ma20": false,
-      "turnover_yi": 655.0,
+      "turnover_yi": 655.1,
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -6.6
@@ -1512,7 +1512,7 @@
       "code": "US.LIST20882",
       "name": "英伟达持仓概念",
       "change_pct": 0.31,
-      "turnover_yi": 157.1
+      "turnover_yi": 157.2
     },
     {
       "code": "US.LIST20883",
@@ -1524,7 +1524,7 @@
       "code": "US.LIST2153",
       "name": "ARK持仓",
       "change_pct": -0.83,
-      "turnover_yi": 1478.2
+      "turnover_yi": 1478.4
     },
     {
       "code": "US.LIST2555",
@@ -1562,7 +1562,7 @@
           "name": "Rubrik",
           "price": 167.97,
           "change_pct": 2.03,
-          "turnover_m": 1286.1
+          "turnover_m": 1286.2
         },
         {
           "code": "US.CVLT",
@@ -1580,7 +1580,7 @@
           "name": "思科",
           "price": 134.31,
           "change_pct": -2.23,
-          "turnover_m": 3115.3
+          "turnover_m": 3115.4
         },
         {
           "code": "US.PANW",
@@ -1588,7 +1588,7 @@
           "name": "Palo Alto Networks",
           "price": 514.17,
           "change_pct": -1.67,
-          "turnover_m": 2949.8
+          "turnover_m": 2949.9
         }
       ],
       "followers": [
@@ -1748,7 +1748,7 @@
           "name": "Meta Platforms",
           "price": 703.13,
           "change_pct": -0.29,
-          "turnover_m": 9859.0
+          "turnover_m": 9859.3
         },
         {
           "code": "US.AMZN",
@@ -1756,7 +1756,7 @@
           "name": "亚马逊",
           "price": 270.02,
           "change_pct": -0.67,
-          "turnover_m": 6674.0
+          "turnover_m": 6674.4
         }
       ],
       "followers": [
@@ -1796,7 +1796,7 @@
       "above_ma20": true,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "turnover_yi": 307.9,
+      "turnover_yi": 308.0,
       "breadth_up": 0,
       "breadth_total": 7,
       "proxy_etf": {
@@ -1822,7 +1822,7 @@
           "name": "英伟达",
           "price": 134.85,
           "change_pct": -1.33,
-          "turnover_m": 18984.8
+          "turnover_m": 18987.5
         }
       ],
       "cores": [
@@ -1832,7 +1832,7 @@
           "name": "美国超微公司",
           "price": 466.37,
           "change_pct": -1.41,
-          "turnover_m": 7326.4
+          "turnover_m": 7326.6
         },
         {
           "code": "US.INTC",
@@ -1840,7 +1840,7 @@
           "name": "英特尔",
           "price": 55.52,
           "change_pct": -1.86,
-          "turnover_m": 3188.8
+          "turnover_m": 3189.0
         }
       ],
       "followers": [
@@ -1916,7 +1916,7 @@
           "name": "亚马逊",
           "price": 270.02,
           "change_pct": -0.67,
-          "turnover_m": 6674.0
+          "turnover_m": 6674.4
         },
         {
           "code": "US.MSFT",
@@ -1924,7 +1924,7 @@
           "name": "微软",
           "price": 457.31,
           "change_pct": -1.05,
-          "turnover_m": 6657.5
+          "turnover_m": 6657.8
         }
       ],
       "followers": [
@@ -1964,7 +1964,7 @@
       "above_ma20": true,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "turnover_yi": 195.7,
+      "turnover_yi": 195.8,
       "breadth_up": 17,
       "breadth_total": 41,
       "proxy_etf": {
@@ -2000,7 +2000,7 @@
           "name": "Palantir",
           "price": 210.54,
           "change_pct": -1.12,
-          "turnover_m": 3179.7
+          "turnover_m": 3179.9
         },
         {
           "code": "US.APP",
@@ -2008,7 +2008,7 @@
           "name": "Applovin",
           "price": 493.24,
           "change_pct": -0.38,
-          "turnover_m": 1420.2
+          "turnover_m": 1420.3
         }
       ],
       "followers": [
@@ -2018,7 +2018,7 @@
           "name": "Rubrik",
           "price": 167.97,
           "change_pct": 2.03,
-          "turnover_m": 1286.1
+          "turnover_m": 1286.2
         },
         {
           "code": "US.SNOW",
@@ -2048,7 +2048,7 @@
       "above_ma20": true,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "turnover_yi": 844.7,
+      "turnover_yi": 844.8,
       "breadth_up": 3,
       "breadth_total": 17,
       "proxy_etf": {
@@ -2084,7 +2084,7 @@
           "name": "英伟达",
           "price": 134.85,
           "change_pct": -1.33,
-          "turnover_m": 18984.8
+          "turnover_m": 18987.5
         },
         {
           "code": "US.MU",
@@ -2092,7 +2092,7 @@
           "name": "美光科技",
           "price": 680.03,
           "change_pct": -2.61,
-          "turnover_m": 18207.0
+          "turnover_m": 18209.5
         }
       ],
       "followers": [
@@ -2118,7 +2118,7 @@
           "name": "谷歌-C",
           "price": 277.68,
           "change_pct": -0.26,
-          "turnover_m": 4154.6
+          "turnover_m": 4154.9
         }
       ]
     },
@@ -2168,7 +2168,7 @@
           "name": "康菲石油",
           "price": 139.42,
           "change_pct": 0.74,
-          "turnover_m": 1031.2
+          "turnover_m": 1031.3
         },
         {
           "code": "US.DVN",
@@ -2224,7 +2224,7 @@
       "ma20": 261.94,
       "above_ma20": true,
       "high20": 275.6,
-      "turnover_m": 6674.0,
+      "turnover_m": 6674.4,
       "rank": 1,
       "is_top3": true,
       "note_tpl": "优·云计算/电商 AMZN｜突破275.6买"
@@ -2316,13 +2316,13 @@
   ],
   "active_discovery": {
     "scanned_total": 229,
-    "matched_total": 11,
-    "updated_at_bj": "06:39",
+    "matched_total": 12,
+    "updated_at_bj": "06:46",
     "phase": "afterhours",
     "phase_label": "美股盘后（收盘整理）",
     "counts": {
       "ma21_pullback": 4,
-      "vcp_tight": 8,
+      "vcp_tight": 9,
       "pead_drift": 1,
       "mainline_breakout": 0,
       "chan_2buy": 0,
@@ -2579,15 +2579,15 @@
         "exec_reason": "SPY(723.41) 跌破 MA21(722.00)"
       },
       {
-        "ticker": "APP",
-        "name": "Applovin",
+        "ticker": "IBM",
+        "name": "IBM Corp",
         "is_etf": false,
         "in_jinmei": false,
-        "sector_name": "AI应用软件股",
-        "sector_etf": "IGV",
+        "sector_name": "云计算服务商",
+        "sector_etf": "SKYY",
         "sector_tier": "strong",
-        "price": 492.9,
-        "change_pct": -0.07,
+        "price": 279.22,
+        "change_pct": 0.0,
         "live_src": "盘后",
         "vwap": null,
         "above_vwap": null,
@@ -2595,13 +2595,72 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "dist_entry_pct": -3.29,
+        "dist_entry_pct": -2.3,
+        "stop_dist_pct": -4.0,
+        "market_cap_b": 263.9,
+        "ma21": 274.58,
+        "ma50": 256.96,
+        "dist_ma21": 1.7,
+        "rs20": 15.06,
+        "high20": 290.34,
+        "avg_v20": 6722347.0,
+        "ud_vol": 1.22,
+        "vol_ratio": 0.39,
+        "vol3_ratio": 0.37,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 1839.2,
+        "primary_strategy": "VCP缩量突破",
+        "primary_key": "vcp_tight",
+        "strategies": [
+          "VCP缩量突破"
+        ],
+        "strategy_keys": [
+          "vcp_tight"
+        ],
+        "resonance": false,
+        "status_tag": "地量蓄势·等1.5x放量",
+        "entry_px": 285.78,
+        "tp1_px": 302.93,
+        "tp2_px": 308.64,
+        "be_px": 286.64,
+        "stop_px": 274.35,
+        "reason": "地量锁筹(近5日0.44x · U/D 1.22x · 乖离+1.7% · 无顶背驰)，振幅收窄3.6%，破285.78触发",
+        "all_reasons": [
+          "[VCP缩量突破] 地量锁筹(近5日0.44x · U/D 1.22x · 乖离+1.7% · 无顶背驰)，振幅收窄3.6%，破285.78触发"
+        ],
+        "note_tpl": "观察(防守停开·暂停开仓) 云计算服务商 IBM｜参考285.78",
+        "score": 124.0,
+        "event_note": "",
+        "exec_allowed": false,
+        "exec_state": "DEFENSIVE",
+        "exec_budget_pct": 0,
+        "exec_reason": "SPY(723.41) 跌破 MA21(722.00)"
+      },
+      {
+        "ticker": "APP",
+        "name": "Applovin",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "AI应用软件股",
+        "sector_etf": "IGV",
+        "sector_tier": "strong",
+        "price": 493.0,
+        "change_pct": -0.05,
+        "live_src": "盘后",
+        "vwap": null,
+        "above_vwap": null,
+        "vol_pace": null,
+        "intraday_status": "",
+        "intraday_tag": "",
+        "intraday_cls": "",
+        "dist_entry_pct": -3.27,
         "stop_dist_pct": -13.1,
         "market_cap_b": 163.4,
         "ma21": 453.49,
         "ma50": 384.72,
         "dist_ma21": 8.7,
-        "rs20": 17.01,
+        "rs20": 17.04,
         "high20": 509.68,
         "avg_v20": 5324792.0,
         "ud_vol": 2.92,
@@ -2704,8 +2763,8 @@
         "sector_name": "云计算服务商",
         "sector_etf": "SKYY",
         "sector_tier": "strong",
-        "price": 269.81,
-        "change_pct": -0.08,
+        "price": 269.86,
+        "change_pct": -0.06,
         "live_src": "盘后",
         "vwap": null,
         "above_vwap": null,
@@ -2713,13 +2772,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "dist_entry_pct": -2.1,
+        "dist_entry_pct": -2.08,
         "stop_dist_pct": -3.5,
         "market_cap_b": 2919.8,
         "ma21": 261.94,
         "ma50": 258.75,
         "dist_ma21": 3.0,
-        "rs20": 4.59,
+        "rs20": 4.61,
         "high20": 275.6,
         "avg_v20": 38480686.0,
         "ud_vol": 1.14,
@@ -3152,8 +3211,8 @@
         "name": "亚马逊",
         "sector_name": "云计算服务商",
         "source_tag": "VCP缩量突破",
-        "price": 269.81,
-        "change_pct": -0.08,
+        "price": 269.86,
+        "change_pct": -0.06,
         "src": "盘后",
         "vwap": null,
         "above_vwap": null,
@@ -3173,7 +3232,7 @@
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
-        "rs20": 4.59,
+        "rs20": 4.61,
         "is_etf": false,
         "in_jinmei": true,
         "exec_allowed": false,
@@ -3529,7 +3588,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 06:39",
+      "checked_at": "2027-01-01 06:46",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3686,8 +3745,8 @@
         "name": "亚马逊",
         "sector_name": "云计算服务商",
         "source_tag": "VCP缩量突破",
-        "price": 269.81,
-        "change_pct": -0.08,
+        "price": 269.86,
+        "change_pct": -0.06,
         "src": "盘后",
         "vwap": null,
         "above_vwap": null,
@@ -3707,7 +3766,7 @@
         "entry_px": 275.6,
         "stop_px": 265.83,
         "tp1_px": 292.14,
-        "rs20": 4.59,
+        "rs20": 4.61,
         "is_etf": false,
         "in_jinmei": true,
         "exec_allowed": false,
@@ -3805,12 +3864,53 @@
         "is_strong_dragon": false
       },
       {
+        "ticker": "IBM",
+        "name": "IBM Corp",
+        "sector_name": "云计算服务商",
+        "source_tag": "VCP缩量突破",
+        "price": 279.22,
+        "change_pct": 0.0,
+        "src": "盘后",
+        "vwap": null,
+        "above_vwap": null,
+        "vol_pace": null,
+        "intraday_status": "",
+        "intraday_tag": "",
+        "intraday_cls": "",
+        "bid": 278.46,
+        "ask": 279.92,
+        "bid_vol": 19,
+        "ask_vol": 3,
+        "thin_book": false,
+        "pre_vol_pct": null,
+        "spread_pct": 0.523,
+        "pre_vol": 3714,
+        "ov_vol": 3474,
+        "entry_px": 285.78,
+        "stop_px": 274.35,
+        "tp1_px": 302.93,
+        "rs20": 15.06,
+        "is_etf": false,
+        "in_jinmei": false,
+        "exec_allowed": false,
+        "exec_state": "DEFENSIVE",
+        "exec_budget_pct": 0,
+        "exec_reason": "SPY(723.41) 跌破 MA21(722.00)",
+        "bucket": "cond_order",
+        "trigger_px": 285.78,
+        "limit_cap": 287.21,
+        "action_lbl": "防守停开·暂不开仓",
+        "order_hint": "SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 285.78 / 止损参考 274.35）",
+        "copy_order": "",
+        "is_strong_dragon": false
+      },
+      {
         "ticker": "APP",
         "name": "Applovin",
         "sector_name": "AI应用软件股",
         "source_tag": "PEAD财报/催化漂移",
-        "price": 492.9,
-        "change_pct": -0.07,
+        "price": 493.0,
+        "change_pct": -0.05,
         "src": "盘后",
         "vwap": null,
         "above_vwap": null,
@@ -3821,7 +3921,7 @@
         "bid": 492.5,
         "ask": 493.0,
         "bid_vol": 132,
-        "ask_vol": 1,
+        "ask_vol": 38,
         "thin_book": false,
         "pre_vol_pct": null,
         "spread_pct": 0.101,
@@ -3830,7 +3930,7 @@
         "entry_px": 509.68,
         "stop_px": 442.69,
         "tp1_px": 540.26,
-        "rs20": 17.01,
+        "rs20": 17.04,
         "is_etf": false,
         "in_jinmei": false,
         "exec_allowed": false,
@@ -4008,53 +4108,12 @@
         "order_hint": "SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 166.49 / 止损参考 152.08）",
         "copy_order": "",
         "is_strong_dragon": false
-      },
-      {
-        "ticker": "MA",
-        "name": "万事达",
-        "sector_name": "信贷",
-        "source_tag": "回踩21日线低吸",
-        "price": 663.66,
-        "change_pct": 0.01,
-        "src": "盘后",
-        "vwap": null,
-        "above_vwap": null,
-        "vol_pace": null,
-        "intraday_status": "",
-        "intraday_tag": "",
-        "intraday_cls": "",
-        "bid": 663.24,
-        "ask": 667.0,
-        "bid_vol": 4,
-        "ask_vol": 5,
-        "thin_book": false,
-        "pre_vol_pct": null,
-        "spread_pct": 0.565,
-        "pre_vol": 280,
-        "ov_vol": 481,
-        "entry_px": 666.24,
-        "stop_px": 626.27,
-        "tp1_px": 706.21,
-        "rs20": 2.14,
-        "is_etf": false,
-        "in_jinmei": false,
-        "exec_allowed": false,
-        "exec_state": "DEFENSIVE",
-        "exec_budget_pct": 0,
-        "exec_reason": "SPY(723.41) 跌破 MA21(722.00)",
-        "bucket": "cond_order",
-        "trigger_px": 666.24,
-        "limit_cap": 669.57,
-        "action_lbl": "防守停开·暂不开仓",
-        "order_hint": "SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 666.24 / 止损参考 626.27）",
-        "copy_order": "",
-        "is_strong_dragon": false
       }
     ],
     "no_chase": [],
     "counts": {
       "buy_now": 0,
-      "cond_order": 21,
+      "cond_order": 22,
       "no_chase": 0
     },
     "rules": "北京时间 09:00–22:20（冬令时）（美股夜盘+盘前）：仅对买卖价差≤0.35%、盘外有成交且未涨透(-2.5%~+1.5%)的标的限价买半仓；价差偏宽或休市改挂富途正盘条件单（免熬夜）；已涨>1.5%勿追高。"
@@ -4063,7 +4122,7 @@
     "available": true,
     "session_label": "2026年12月30日 16:30场｜北京时间 16:33:00",
     "brief_date": "12-30 16:30",
-    "brief_age_hours": 38.2,
+    "brief_age_hours": 38.3,
     "is_stale_brief": true,
     "headline": "今晚优先核实阿斯麦的深紫外光刻机采购消息，其次观察汽车厂商退出电池合资后能否降低资本支出。正式候选留空。最有分量的采购报道尚缺买方原件，已确认的交易尚难量化净收益。",
     "formal_candidates": [],
@@ -4366,7 +4425,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T06:39:23.454346+08:00",
+    "health_at": "2027-01-01T06:45:24.634841+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4427,7 +4486,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T06:39:49+08:00",
+    "updated_at": "2027-01-01T06:46:08+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4441,7 +4500,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 06:39",
+    "last_eval_bj": "2027-01-01 06:46",
     "b_candidates_next": [
       {
         "code": "COPX",
