@@ -1,13 +1,13 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T21:36:55+08:00",
+  "generated_at": "2027-01-01T22:06:58+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
     "level": "caution",
     "headline": "隔夜美股偏弱 · 严禁追高开，回踩低吸为主",
-    "metrics_line": "SPY +0.00% · QQQ -1.06% · 罗素IWM +0.00% · 韩国综合 -1.16% · 台湾加权 -0.62% · 原油 +5.61%",
+    "metrics_line": "SPY +0.00% · QQQ -1.06% · 罗素IWM +0.00% · 韩国综合 +0.00% · 台湾加权 +0.00% · 原油 +0.00%",
     "spy_chg": 0.0,
     "qqq_chg": -1.06,
     "iwm_chg": 0.0,
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-01 08:36 ET",
-    "updated_at": "2027-01-01T21:36:05+08:00"
+    "ny_time": "2027-01-01 09:06 ET",
+    "updated_at": "2027-01-01T22:06:47+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 21:36:01",
+    "at": "2027-01-01 22:06:26",
     "p0_count": 3,
     "other_count": 66
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "21:36",
+      "updated_hm": "22:06",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2902,7 +2902,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T20:42:36+08:00",
+    "published": "2027-01-01T21:44:00+08:00",
     "count": 8,
     "items": [
       {
@@ -3118,7 +3118,7 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T20:42:36+08:00",
+    "global_news_published": "2027-01-01T21:44:00+08:00",
     "global_news": [
       {
         "topic": "霍尔木兹海峡油轮通航风险",
@@ -4354,8 +4354,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 21:36",
-      "updated": "2027-01-01T21:36:54+08:00",
+      "asof": "2027-01-01 22:06",
+      "updated": "2027-01-01T22:06:57+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,

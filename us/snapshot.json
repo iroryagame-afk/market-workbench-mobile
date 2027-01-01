@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T21:36:05+08:00",
-  "ny_time": "2027-01-01 08:36 ET",
+  "generated_at": "2027-01-01T22:06:47+08:00",
+  "ny_time": "2027-01-01 09:06 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "HALT",
@@ -48,7 +48,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 981.1,
+      "age_min": 1011.8,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -60,8 +60,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩0分）。待行情/会话/窗口恢复后自动解除。",
-    "evaluated_at": "2027-01-01T21:36:05+08:00",
-    "valid_until": "2027-01-01T22:36:05+08:00"
+    "evaluated_at": "2027-01-01T22:06:47+08:00",
+    "valid_until": "2027-01-01T23:06:47+08:00"
   },
   "indices": [
     {
@@ -1415,7 +1415,7 @@
           "name": "F5 Inc",
           "price": 466.28,
           "change_pct": 0.1,
-          "turnover_m": 403.9
+          "turnover_m": 403.8
         }
       ]
     },
@@ -1659,7 +1659,7 @@
           "name": "Snowflake",
           "price": 312.8,
           "change_pct": 1.93,
-          "turnover_m": 1251.4
+          "turnover_m": 1251.2
         },
         {
           "code": "US.DUOL",
@@ -1667,7 +1667,7 @@
           "name": "多邻国",
           "price": 173.78,
           "change_pct": 1.58,
-          "turnover_m": 93.5
+          "turnover_m": 93.4
         }
       ]
     },
@@ -1707,7 +1707,7 @@
           "name": "埃克森美孚",
           "price": 163.73,
           "change_pct": 1.19,
-          "turnover_m": 3622.9
+          "turnover_m": 3620.8
         }
       ],
       "cores": [
@@ -1801,7 +1801,7 @@
           "name": "埃克森美孚",
           "price": 163.73,
           "change_pct": 1.19,
-          "turnover_m": 3622.9
+          "turnover_m": 3620.8
         },
         {
           "code": "US.COP",
@@ -1875,7 +1875,7 @@
           "name": "雷神技术",
           "price": 207.66,
           "change_pct": -0.78,
-          "turnover_m": 640.2
+          "turnover_m": 640.1
         }
       ],
       "cores": [
@@ -1919,7 +1919,7 @@
           "name": "德事隆",
           "price": 79.66,
           "change_pct": -2.03,
-          "turnover_m": 83.5
+          "turnover_m": 83.4
         }
       ]
     },
@@ -2118,7 +2118,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "21:36",
+    "updated_at_bj": "22:06",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3046,13 +3046,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 627.0,
-        "ask": 628.87,
-        "bid_vol": 40,
-        "ask_vol": 160,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.298,
+        "spread_pct": null,
         "pre_vol": 2691,
         "ov_vol": 304,
         "entry_px": 628.87,
@@ -3096,13 +3096,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 44.64,
-        "ask": 44.99,
-        "bid_vol": 200,
-        "ask_vol": 2700,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.781,
+        "spread_pct": null,
         "pre_vol": 2532,
         "ov_vol": 497,
         "entry_px": 44.78,
@@ -3146,13 +3146,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 206.51,
-        "ask": 207.66,
-        "bid_vol": 100,
-        "ask_vol": 400,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.555,
+        "spread_pct": null,
         "pre_vol": 5144,
         "ov_vol": 387,
         "entry_px": 213.3,
@@ -3243,7 +3243,7 @@
       "add_max": 3
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 21:36",
+      "checked_at": "2027-01-01 22:06",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3327,13 +3327,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 627.0,
-        "ask": 628.87,
-        "bid_vol": 40,
-        "ask_vol": 160,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.298,
+        "spread_pct": null,
         "pre_vol": 2691,
         "ov_vol": 304,
         "entry_px": 628.87,
@@ -3368,13 +3368,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 44.64,
-        "ask": 44.99,
-        "bid_vol": 200,
-        "ask_vol": 2700,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.781,
+        "spread_pct": null,
         "pre_vol": 2532,
         "ov_vol": 497,
         "entry_px": 44.78,
@@ -3409,13 +3409,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 206.51,
-        "ask": 207.66,
-        "bid_vol": 100,
-        "ask_vol": 400,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.555,
+        "spread_pct": null,
         "pre_vol": 5144,
         "ov_vol": 387,
         "entry_px": 213.3,
@@ -3532,13 +3532,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 33.3,
-        "ask": 33.49,
-        "bid_vol": 100,
-        "ask_vol": 300,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.569,
+        "spread_pct": null,
         "pre_vol": 8961,
         "ov_vol": 46,
         "entry_px": 34.25,
@@ -3573,13 +3573,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 233.0,
-        "ask": 241.0,
-        "bid_vol": 100,
-        "ask_vol": 100,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 3.376,
+        "spread_pct": null,
         "pre_vol": 177,
         "ov_vol": 67,
         "entry_px": 240.12,
@@ -3614,13 +3614,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 228.25,
-        "ask": 235.0,
-        "bid_vol": 100,
-        "ask_vol": 400,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 2.914,
+        "spread_pct": null,
         "pre_vol": 4,
         "ov_vol": 2,
         "entry_px": 233.15,
@@ -3655,13 +3655,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 278.51,
-        "ask": 278.83,
-        "bid_vol": 200,
-        "ask_vol": 100,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.115,
+        "spread_pct": null,
         "pre_vol": 6372,
         "ov_vol": 3474,
         "entry_px": 285.78,
@@ -3737,13 +3737,13 @@
         "intraday_status": "",
         "intraday_tag": "",
         "intraday_cls": "",
-        "bid": 109.38,
-        "ask": 110.2,
-        "bid_vol": 100,
-        "ask_vol": 100,
+        "bid": null,
+        "ask": null,
+        "bid_vol": 0,
+        "ask_vol": 0,
         "thin_book": false,
         "pre_vol_pct": null,
-        "spread_pct": 0.747,
+        "spread_pct": null,
         "pre_vol": 2619,
         "ov_vol": 349,
         "entry_px": 111.95,
@@ -3777,7 +3777,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-01 20:42",
     "brief_date": "01-01 20:42",
-    "brief_age_hours": 0.9,
+    "brief_age_hours": 1.4,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -3916,19 +3916,19 @@
   "cross_market": {
     "global_strip": [
       {
-        "label": "日经225",
-        "price": 61060.46,
-        "change_pct": 0.5
+        "label": "日经225(EWJ)",
+        "price": 89.45,
+        "change_pct": 0.0
       },
       {
-        "label": "韩国KOSPI",
-        "price": 5177.8,
-        "change_pct": -1.16
+        "label": "韩国KOSPI(EWY)",
+        "price": 123.33,
+        "change_pct": 0.0
       },
       {
-        "label": "台湾加权",
-        "price": 38835.27,
-        "change_pct": -0.62
+        "label": "台湾加权(EWT)",
+        "price": 75.22,
+        "change_pct": 0.0
       },
       {
         "label": "恒生科技",
@@ -3941,34 +3941,24 @@
         "change_pct": 0.76
       },
       {
-        "label": "德国DAX",
-        "price": 26585.06,
-        "change_pct": 0.35
+        "label": "德国DAX(EWG)",
+        "price": 40.19,
+        "change_pct": 0.0
       },
       {
-        "label": "欧洲50",
-        "price": 6300.81,
-        "change_pct": -0.17
+        "label": "欧洲50(VGK)",
+        "price": 83.82,
+        "change_pct": 0.0
       },
       {
-        "label": "纳指期货",
-        "price": 27452.64,
-        "change_pct": -1.32
+        "label": "美原油(USO)",
+        "price": 136.25,
+        "change_pct": 0.0
       },
       {
-        "label": "标普期货",
-        "price": 7303.05,
-        "change_pct": -1.2
-      },
-      {
-        "label": "美原油",
-        "price": 80.64,
-        "change_pct": 5.61
-      },
-      {
-        "label": "COMEX黄金",
-        "price": 3588.9,
-        "change_pct": 1.56
+        "label": "COMEX黄金(GLD)",
+        "price": 326.88,
+        "change_pct": 0.0
       }
     ],
     "links": [
@@ -4025,7 +4015,7 @@
             "price": 239.46,
             "change_pct": -2.07,
             "src": "昨收",
-            "spread_pct": 0.19,
+            "spread_pct": null,
             "ov_turn_wan": 469.5,
             "tp1_px": 245.45,
             "stop_px": 233.47,
@@ -4051,7 +4041,7 @@
             "price": 228.02,
             "change_pct": -2.24,
             "src": "昨收",
-            "spread_pct": 0.24,
+            "spread_pct": null,
             "ov_turn_wan": 77.2,
             "tp1_px": 233.72,
             "stop_px": 222.32,
@@ -4065,26 +4055,26 @@
         "id": "memory_semi",
         "title": "韩国 / 台湾半导体与存储链",
         "region": "亚洲 · 韩/台/日",
-        "avg_change_pct": -0.43,
+        "avg_change_pct": 0.0,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "KS11",
-            "name": "韩国KOSPI",
-            "price": 5177.8,
-            "change_pct": -1.16
+            "name": "韩国KOSPI(EWY)",
+            "price": 123.33,
+            "change_pct": 0.0
           },
           {
             "code": "TWII",
-            "name": "台湾加权",
-            "price": 38835.27,
-            "change_pct": -0.62
+            "name": "台湾加权(EWT)",
+            "price": 75.22,
+            "change_pct": 0.0
           },
           {
             "code": "N225",
-            "name": "日经225",
-            "price": 61060.46,
-            "change_pct": 0.5
+            "name": "日经225(EWJ)",
+            "price": 89.45,
+            "change_pct": 0.0
           }
         ],
         "us_targets": [
@@ -4102,7 +4092,7 @@
             "price": 123.33,
             "change_pct": 0.0,
             "src": "昨收",
-            "spread_pct": 0.39,
+            "spread_pct": null,
             "ov_turn_wan": 2716.2,
             "tp1_px": 126.41,
             "stop_px": 120.25,
@@ -4115,7 +4105,7 @@
             "price": 75.22,
             "change_pct": 0.0,
             "src": "昨收",
-            "spread_pct": 0.76,
+            "spread_pct": null,
             "ov_turn_wan": 142.2,
             "tp1_px": 77.1,
             "stop_px": 73.34,
@@ -4128,7 +4118,7 @@
             "price": 339.09,
             "change_pct": -0.67,
             "src": "昨收",
-            "spread_pct": 0.13,
+            "spread_pct": null,
             "ov_turn_wan": 4615.4,
             "tp1_px": 347.57,
             "stop_px": 330.61,
@@ -4198,7 +4188,7 @@
             "price": 21.72,
             "change_pct": 0.0,
             "src": "昨收",
-            "spread_pct": 0.41,
+            "spread_pct": null,
             "ov_turn_wan": 64.1,
             "tp1_px": 22.26,
             "stop_px": 21.18,
@@ -4211,7 +4201,7 @@
             "price": 31.78,
             "change_pct": 0.0,
             "src": "昨收",
-            "spread_pct": 1.83,
+            "spread_pct": null,
             "ov_turn_wan": 40.7,
             "tp1_px": 32.57,
             "stop_px": 30.99,
@@ -4224,7 +4214,7 @@
             "price": 82.19,
             "change_pct": 0.75,
             "src": "昨收",
-            "spread_pct": 0.05,
+            "spread_pct": null,
             "ov_turn_wan": 1611.8,
             "tp1_px": 84.24,
             "stop_px": 80.14,
@@ -4251,32 +4241,32 @@
         "id": "eu_energy_tech",
         "title": "欧洲股市 + 原油 / 黄金期货先导",
         "region": "欧洲 · 期货",
-        "avg_change_pct": 1.84,
-        "signal": "强势领先·夜盘重点",
+        "avg_change_pct": 0.0,
+        "signal": "中性观察",
         "drivers": [
           {
             "code": "GDAXI",
-            "name": "德国DAX30",
-            "price": 26585.06,
-            "change_pct": 0.35
+            "name": "德国DAX30(EWG)",
+            "price": 40.19,
+            "change_pct": 0.0
           },
           {
             "code": "SX5E",
-            "name": "欧斯托克50",
-            "price": 6300.81,
-            "change_pct": -0.17
+            "name": "欧斯托克50(VGK)",
+            "price": 83.82,
+            "change_pct": 0.0
           },
           {
             "code": "CL00Y",
-            "name": "美原油连续",
-            "price": 80.64,
-            "change_pct": 5.61
+            "name": "美原油连续(USO)",
+            "price": 136.25,
+            "change_pct": 0.0
           },
           {
             "code": "GC00Y",
-            "name": "COMEX黄金",
-            "price": 3588.9,
-            "change_pct": 1.56
+            "name": "COMEX黄金(GLD)",
+            "price": 326.88,
+            "change_pct": 0.0
           }
         ],
         "us_targets": [
@@ -4294,7 +4284,7 @@
             "price": 83.82,
             "change_pct": 0.0,
             "src": "昨收",
-            "spread_pct": 2.8,
+            "spread_pct": null,
             "ov_turn_wan": 0.3,
             "tp1_px": 85.92,
             "stop_px": 81.72,
@@ -4307,7 +4297,7 @@
             "price": 62.74,
             "change_pct": 0.0,
             "src": "昨收",
-            "spread_pct": 0.06,
+            "spread_pct": null,
             "ov_turn_wan": 281.6,
             "tp1_px": 64.31,
             "stop_px": 61.17,
@@ -4320,7 +4310,7 @@
             "price": 165.96,
             "change_pct": 0.0,
             "src": "昨收",
-            "spread_pct": 0.58,
+            "spread_pct": null,
             "ov_turn_wan": 207.9,
             "tp1_px": 170.11,
             "stop_px": 161.81,
@@ -4333,7 +4323,7 @@
             "price": 326.88,
             "change_pct": 0.0,
             "src": "昨收",
-            "spread_pct": 0.09,
+            "spread_pct": null,
             "ov_turn_wan": 4785.9,
             "tp1_px": 335.05,
             "stop_px": 318.71,
@@ -4353,7 +4343,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T21:35:11.864560+08:00",
+    "health_at": "2027-01-01T22:06:00.578838+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4476,7 +4466,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T21:36:10+08:00",
+    "updated_at": "2027-01-01T22:06:53+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（HALT 暂停新开·盯防存量）",
@@ -4490,7 +4480,7 @@
     ],
     "spy_gate": "工作台暂停新增风险（行情/会话/宏观窗口受限）",
     "risk_state": "HALT",
-    "last_eval_bj": "2027-01-01 21:36",
+    "last_eval_bj": "2027-01-01 22:06",
     "b_candidates_next": [
       {
         "code": "SKYY",
