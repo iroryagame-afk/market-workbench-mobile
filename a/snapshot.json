@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T17:30:11+08:00",
+  "generated_at": "2027-01-01T17:59:31+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-01 04:28 ET",
-    "updated_at": "2027-01-01T17:28:31+08:00"
+    "ny_time": "2027-01-01 04:59 ET",
+    "updated_at": "2027-01-01T17:59:17+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,9 +277,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 17:29:36",
+    "at": "2027-01-01 17:54:56",
     "p0_count": 3,
-    "other_count": 61
+    "other_count": 62
   },
   "market_temp": {
     "status": "stale_date",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "17:30",
+      "updated_hm": "17:59",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2902,7 +2902,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T16:37:35+08:00",
+    "published": "2027-01-01T17:38:17+08:00",
     "count": 8,
     "items": [
       {
@@ -3118,8 +3118,26 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T16:37:35+08:00",
+    "global_news_published": "2027-01-01T17:38:17+08:00",
     "global_news": [
+      {
+        "topic": "比亚迪年度销量与海外交付",
+        "headline": "比亚迪年度销量与海外交付：北京时间1月1日17:14:37报道，17:15:48采集",
+        "detail": "李云飞称全年销量超460万辆，海外超180万辆，同比增长76.5%；11月管理层预期已达180万辆",
+        "step": "2026年海外销量超过180万辆",
+        "time": "2027-01-01T17:14:37+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0370324.d.html"
+      },
+      {
+        "topic": "泰国电动车消费税与本地生产替代",
+        "headline": "泰国电动车消费税与本地生产替代：北京时间1月1日16:34:54报道，16:35:43采集同题新浪快讯，16:41:50采集东财",
+        "detail": "泰国新税制今日生效，当地报价显示进口Model Y最高涨90万泰铢；规则解读显示35%为不满足条件时的税率，不适用于所有车型",
+        "step": "新税制生效特斯拉泰国调价",
+        "time": "2027-01-01T16:34:54+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202701013969849797.html"
+      },
       {
         "topic": "消费级存储芯片合约价格",
         "headline": "消费级存储芯片合约价格：北京时间1月1日09:56:51早间报道，09:59:25采集，本轮补核",
@@ -3209,24 +3227,6 @@
         "time": "2027-01-01T11:22:03+08:00",
         "major": false,
         "url": "https://finance.eastmoney.com/a/202701013969824115.html"
-      },
-      {
-        "topic": "理想汽车季度交付",
-        "headline": "理想汽车季度交付：北京时间1月1日10:10公司英文稿，10:16:13采集",
-        "detail": "12月41553辆，全年409264辆；年末累计1949479辆减三季度末1833651辆，推算第四季度115828辆，较原指引11万至11.5万辆上限多828辆，约0.72%，不足以推断利润上修",
-        "step": "2026年第四季度按累计量推算115828辆",
-        "time": "2027-01-01T10:10:00+08:00",
-        "major": false,
-        "url": "https://www.globenewswire.com/news-release/2027/01/01/3428964/0/en/li-auto-inc-december-2026-delivery-update.html"
-      },
-      {
-        "topic": "小鹏汽车季度交付",
-        "headline": "小鹏汽车季度交付：北京时间1月1日09:55:21快讯，09:56:22采集",
-        "detail": "10:07公司英文稿，10:11:02采集；12月60252辆，全年454897辆",
-        "step": "2026年第四季度交付170530辆",
-        "time": "2027-01-01T09:55:21+08:00",
-        "major": false,
-        "url": "https://www.globenewswire.com/news-release/2027/01/01/3428963/0/en/xpeng-announces-vehicle-delivery-results-for-december-and-full-year-2026.html"
       }
     ]
   },
@@ -4354,8 +4354,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 17:30",
-      "updated": "2027-01-01T17:30:10+08:00",
+      "asof": "2027-01-01 17:59",
+      "updated": "2027-01-01T17:59:29+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
