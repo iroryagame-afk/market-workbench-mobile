@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T16:27:06+08:00",
-  "ny_time": "2027-01-01 03:27 ET",
+  "generated_at": "2027-01-01T16:57:46+08:00",
+  "ny_time": "2027-01-01 03:57 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "HALT",
@@ -48,27 +48,27 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 672.1,
+      "age_min": 702.8,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
       "aligned": true,
-      "spread_pp": -0.21,
+      "spread_pp": -1.06,
       "weak_now": false,
       "weak_duration_min": 0.0,
       "growth_breakout_warn": false,
-      "label": "QQQ vs SPY -0.21pp（同步观察）"
+      "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩0分）。待行情/会话/窗口恢复后自动解除。",
-    "evaluated_at": "2027-01-01T16:27:06+08:00",
-    "valid_until": "2027-01-01T17:27:06+08:00"
+    "evaluated_at": "2027-01-01T16:57:46+08:00",
+    "valid_until": "2027-01-01T17:57:46+08:00"
   },
   "indices": [
     {
       "code": "SPY",
       "name": "标普500 (SPY)",
       "price": 723.41,
-      "change_pct": -0.85,
+      "change_pct": 0.0,
       "quote_time": "2026-12-31 16:00:00",
       "r5": -1.5,
       "r20": -1.77,
@@ -96,7 +96,7 @@
       "code": "IWM",
       "name": "罗素2000 (IWM)",
       "price": 259.94,
-      "change_pct": -0.96,
+      "change_pct": 0.0,
       "quote_time": "2026-12-31 15:59:59",
       "r5": -2.56,
       "r20": -5.77,
@@ -110,7 +110,7 @@
   "summary": {
     "etf_total": 41,
     "etf_strong": 12,
-    "etf_weak": 22,
+    "etf_weak": 23,
     "concept_total": 23,
     "concept_strong": 9,
     "jinmei_total": 5,
@@ -135,27 +135,7 @@
       "turnover_m": 446.4,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 17.18
-    },
-    {
-      "code": "US.COPX",
-      "ticker": "COPX",
-      "name": "铜矿",
-      "category": "大宗商品",
-      "price": 62.87,
-      "change_pct": 7.29,
-      "r5": 4.37,
-      "r20": 0.26,
-      "rs20": 2.03,
-      "rs5": 5.87,
-      "ma20": 60.47,
-      "above_ma20": true,
-      "high20": 64.15,
-      "dist_high20_pct": -2.0,
-      "turnover_m": 442.8,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 11.47
+      "rank_score": 16.67
     },
     {
       "code": "US.SKYY",
@@ -175,7 +155,7 @@
       "turnover_m": 16.4,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 9.58
+      "rank_score": 9.07
     },
     {
       "code": "US.IGV",
@@ -183,7 +163,7 @@
       "name": "AI应用/SaaS",
       "category": "细分主线",
       "price": 104.72,
-      "change_pct": -0.82,
+      "change_pct": 0.0,
       "r5": 1.1,
       "r20": 4.3,
       "rs20": 6.07,
@@ -195,7 +175,7 @@
       "turnover_m": 485.4,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 8.01
+      "rank_score": 7.99
     },
     {
       "code": "US.XLC",
@@ -203,7 +183,7 @@
       "name": "通信与互联网",
       "category": "一级行业",
       "price": 113.92,
-      "change_pct": -0.51,
+      "change_pct": 0.0,
       "r5": -2.32,
       "r20": 3.36,
       "rs20": 5.13,
@@ -215,7 +195,27 @@
       "turnover_m": 538.1,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 6.82
+      "rank_score": 6.62
+    },
+    {
+      "code": "US.COPX",
+      "ticker": "COPX",
+      "name": "铜矿",
+      "category": "大宗商品",
+      "price": 62.87,
+      "change_pct": 0.0,
+      "r5": 4.37,
+      "r20": 0.26,
+      "rs20": 2.03,
+      "rs5": 5.87,
+      "ma20": 60.47,
+      "above_ma20": true,
+      "high20": 64.15,
+      "dist_high20_pct": -2.0,
+      "turnover_m": 442.8,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "rank_score": 6.58
     },
     {
       "code": "US.XLE",
@@ -223,7 +223,7 @@
       "name": "传统能源",
       "category": "一级行业",
       "price": 62.74,
-      "change_pct": 0.11,
+      "change_pct": 0.0,
       "r5": 1.95,
       "r20": -0.76,
       "rs20": 1.01,
@@ -235,7 +235,27 @@
       "turnover_m": 1395.2,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 5.99
+      "rank_score": 5.42
+    },
+    {
+      "code": "US.ITA",
+      "ticker": "ITA",
+      "name": "国防军工",
+      "category": "细分主线",
+      "price": 73.43,
+      "change_pct": 0.0,
+      "r5": -2.5,
+      "r20": 1.13,
+      "rs20": 2.9,
+      "rs5": -1.0,
+      "ma20": 73.37,
+      "above_ma20": true,
+      "high20": 76.12,
+      "dist_high20_pct": -3.53,
+      "turnover_m": 111.3,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "rank_score": 5.34
     },
     {
       "code": "US.ARKX",
@@ -243,7 +263,7 @@
       "name": "太空探索",
       "category": "细分主线",
       "price": 28.46,
-      "change_pct": -0.56,
+      "change_pct": 0.0,
       "r5": -3.2,
       "r20": 0.71,
       "rs20": 2.48,
@@ -255,7 +275,67 @@
       "turnover_m": 9.6,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 5.11
+      "rank_score": 4.94
+    },
+    {
+      "code": "US.EWG",
+      "ticker": "EWG",
+      "name": "德国市场",
+      "category": "跨境映射",
+      "price": 40.19,
+      "change_pct": 0.0,
+      "r5": -1.23,
+      "r20": -0.86,
+      "rs20": 0.91,
+      "rs5": 0.27,
+      "ma20": 40.16,
+      "above_ma20": true,
+      "high20": 41.28,
+      "dist_high20_pct": -2.64,
+      "turnover_m": 77.3,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "rank_score": 4.57
+    },
+    {
+      "code": "US.XLK",
+      "ticker": "XLK",
+      "name": "科技硬件/光通信",
+      "category": "一级行业",
+      "price": 162.99,
+      "change_pct": 0.0,
+      "r5": -2.29,
+      "r20": -0.51,
+      "rs20": 1.26,
+      "rs5": -0.79,
+      "ma20": 161.99,
+      "above_ma20": true,
+      "high20": 169.67,
+      "dist_high20_pct": -3.94,
+      "turnover_m": 1311.5,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "rank_score": 4.5
+    },
+    {
+      "code": "US.EWJ",
+      "ticker": "EWJ",
+      "name": "日本市场",
+      "category": "跨境映射",
+      "price": 89.45,
+      "change_pct": 0.0,
+      "r5": -0.43,
+      "r20": -1.54,
+      "rs20": 0.23,
+      "rs5": 1.07,
+      "ma20": 88.81,
+      "above_ma20": true,
+      "high20": 91.54,
+      "dist_high20_pct": -2.28,
+      "turnover_m": 362.5,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "rank_score": 4.39
     },
     {
       "code": "US.BOTZ",
@@ -275,47 +355,7 @@
       "turnover_m": 37.5,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 4.89
-    },
-    {
-      "code": "US.USO",
-      "ticker": "USO",
-      "name": "原油现货",
-      "category": "大宗商品",
-      "price": 136.25,
-      "change_pct": 4.56,
-      "r5": -0.89,
-      "r20": -6.33,
-      "rs20": -4.56,
-      "rs5": 0.61,
-      "ma20": 135.73,
-      "above_ma20": true,
-      "high20": 143.29,
-      "dist_high20_pct": -4.92,
-      "turnover_m": 535.7,
-      "tier": "watch",
-      "tier_label": "轮动观察",
-      "rank_score": 4.89
-    },
-    {
-      "code": "US.ITA",
-      "ticker": "ITA",
-      "name": "国防军工",
-      "category": "细分主线",
-      "price": 73.43,
-      "change_pct": -1.87,
-      "r5": -2.5,
-      "r20": 1.13,
-      "rs20": 2.9,
-      "rs5": -1.0,
-      "ma20": 73.37,
-      "above_ma20": true,
-      "high20": 76.12,
-      "dist_high20_pct": -3.53,
-      "turnover_m": 111.3,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 4.73
+      "rank_score": 4.38
     },
     {
       "code": "US.XME",
@@ -323,7 +363,7 @@
       "name": "金属矿业",
       "category": "细分主线",
       "price": 88.19,
-      "change_pct": 0.85,
+      "change_pct": 0.0,
       "r5": -1.33,
       "r20": -2.47,
       "rs20": -0.7,
@@ -335,67 +375,7 @@
       "turnover_m": 167.4,
       "tier": "watch",
       "tier_label": "轮动观察",
-      "rank_score": 4.68
-    },
-    {
-      "code": "US.EWJ",
-      "ticker": "EWJ",
-      "name": "日本市场",
-      "category": "跨境映射",
-      "price": 89.45,
-      "change_pct": -0.37,
-      "r5": -0.43,
-      "r20": -1.54,
-      "rs20": 0.23,
-      "rs5": 1.07,
-      "ma20": 88.81,
-      "above_ma20": true,
-      "high20": 91.54,
-      "dist_high20_pct": -2.28,
-      "turnover_m": 362.5,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 4.68
-    },
-    {
-      "code": "US.URA",
-      "ticker": "URA",
-      "name": "铀矿与核能",
-      "category": "细分主线",
-      "price": 29.76,
-      "change_pct": 0.78,
-      "r5": -2.18,
-      "r20": -2.6,
-      "rs20": -0.83,
-      "rs5": -0.68,
-      "ma20": 29.73,
-      "above_ma20": true,
-      "high20": 31.52,
-      "dist_high20_pct": -5.58,
-      "turnover_m": 82.3,
-      "tier": "watch",
-      "tier_label": "轮动观察",
-      "rank_score": 4.35
-    },
-    {
-      "code": "US.EWG",
-      "ticker": "EWG",
-      "name": "德国市场",
-      "category": "跨境映射",
-      "price": 40.19,
-      "change_pct": -1.23,
-      "r5": -1.23,
-      "r20": -0.86,
-      "rs20": 0.91,
-      "rs5": 0.27,
-      "ma20": 40.16,
-      "above_ma20": true,
-      "high20": 41.28,
-      "dist_high20_pct": -2.64,
-      "turnover_m": 77.3,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 4.34
+      "rank_score": 3.66
     },
     {
       "code": "US.NLR",
@@ -403,7 +383,7 @@
       "name": "核电能源",
       "category": "细分主线",
       "price": 82.86,
-      "change_pct": 0.46,
+      "change_pct": 0.0,
       "r5": -1.89,
       "r20": -2.45,
       "rs20": -0.68,
@@ -415,27 +395,27 @@
       "turnover_m": 41.2,
       "tier": "watch",
       "tier_label": "轮动观察",
-      "rank_score": 4.31
+      "rank_score": 3.53
     },
     {
-      "code": "US.XLK",
-      "ticker": "XLK",
-      "name": "科技硬件/光通信",
-      "category": "一级行业",
-      "price": 162.99,
-      "change_pct": -1.37,
-      "r5": -2.29,
-      "r20": -0.51,
-      "rs20": 1.26,
-      "rs5": -0.79,
-      "ma20": 161.99,
+      "code": "US.URA",
+      "ticker": "URA",
+      "name": "铀矿与核能",
+      "category": "细分主线",
+      "price": 29.76,
+      "change_pct": 0.0,
+      "r5": -2.18,
+      "r20": -2.6,
+      "rs20": -0.83,
+      "rs5": -0.68,
+      "ma20": 29.73,
       "above_ma20": true,
-      "high20": 169.67,
-      "dist_high20_pct": -3.94,
-      "turnover_m": 1311.5,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 4.18
+      "high20": 31.52,
+      "dist_high20_pct": -5.58,
+      "turnover_m": 82.3,
+      "tier": "watch",
+      "tier_label": "轮动观察",
+      "rank_score": 3.37
     },
     {
       "code": "US.XOP",
@@ -443,7 +423,7 @@
       "name": "油气开采",
       "category": "细分主线",
       "price": 165.96,
-      "change_pct": 0.67,
+      "change_pct": 0.0,
       "r5": 1.45,
       "r20": -5.04,
       "rs20": -3.27,
@@ -455,7 +435,27 @@
       "turnover_m": 201.9,
       "tier": "watch",
       "tier_label": "轮动观察",
-      "rank_score": 3.85
+      "rank_score": 2.94
+    },
+    {
+      "code": "US.USO",
+      "ticker": "USO",
+      "name": "原油现货",
+      "category": "大宗商品",
+      "price": 136.25,
+      "change_pct": 0.0,
+      "r5": -0.89,
+      "r20": -6.33,
+      "rs20": -4.56,
+      "rs5": 0.61,
+      "ma20": 135.73,
+      "above_ma20": true,
+      "high20": 143.29,
+      "dist_high20_pct": -4.92,
+      "turnover_m": 535.7,
+      "tier": "watch",
+      "tier_label": "轮动观察",
+      "rank_score": 1.64
     },
     {
       "code": "US.IBIT",
@@ -475,67 +475,7 @@
       "turnover_m": 1699.2,
       "tier": "watch",
       "tier_label": "轮动观察",
-      "rank_score": -1.36
-    },
-    {
-      "code": "US.SLV",
-      "ticker": "SLV",
-      "name": "白银现货",
-      "category": "大宗商品",
-      "price": 38.03,
-      "change_pct": 4.42,
-      "r5": 0.45,
-      "r20": -5.52,
-      "rs20": -3.75,
-      "rs5": 1.95,
-      "ma20": 39.02,
-      "above_ma20": false,
-      "high20": 42.55,
-      "dist_high20_pct": -10.62,
-      "turnover_m": 941.6,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -2.41
-    },
-    {
-      "code": "US.KWEB",
-      "ticker": "KWEB",
-      "name": "中概互联",
-      "category": "跨境映射",
-      "price": 21.72,
-      "change_pct": 0.74,
-      "r5": -3.12,
-      "r20": -0.09,
-      "rs20": 1.68,
-      "rs5": -1.62,
-      "ma20": 21.84,
-      "above_ma20": false,
-      "high20": 22.67,
-      "dist_high20_pct": -4.19,
-      "turnover_m": 328.8,
-      "tier": "watch",
-      "tier_label": "轮动观察",
-      "rank_score": -2.53
-    },
-    {
-      "code": "US.GLD",
-      "ticker": "GLD",
-      "name": "黄金现货",
-      "category": "大宗商品",
-      "price": 326.88,
-      "change_pct": 1.44,
-      "r5": -1.34,
-      "r20": -2.54,
-      "rs20": -0.77,
-      "rs5": 0.16,
-      "ma20": 336.08,
-      "above_ma20": false,
-      "high20": 352.91,
-      "dist_high20_pct": -7.38,
-      "turnover_m": 2100.3,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -3.01
+      "rank_score": -1.87
     },
     {
       "code": "US.XLRE",
@@ -543,7 +483,7 @@
       "name": "房地产",
       "category": "一级行业",
       "price": 43.7,
-      "change_pct": -1.33,
+      "change_pct": 0.0,
       "r5": -2.11,
       "r20": 0.77,
       "rs20": 2.54,
@@ -555,7 +495,47 @@
       "turnover_m": 234.2,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -3.04
+      "rank_score": -2.76
+    },
+    {
+      "code": "US.KWEB",
+      "ticker": "KWEB",
+      "name": "中概互联",
+      "category": "跨境映射",
+      "price": 21.72,
+      "change_pct": 0.0,
+      "r5": -3.12,
+      "r20": -0.09,
+      "rs20": 1.68,
+      "rs5": -1.62,
+      "ma20": 21.84,
+      "above_ma20": false,
+      "high20": 22.67,
+      "dist_high20_pct": -4.19,
+      "turnover_m": 328.8,
+      "tier": "weak",
+      "tier_label": "弱势回避",
+      "rank_score": -3.48
+    },
+    {
+      "code": "US.XLV",
+      "ticker": "XLV",
+      "name": "医疗健康",
+      "category": "一级行业",
+      "price": 179.66,
+      "change_pct": 0.0,
+      "r5": -0.06,
+      "r20": -1.88,
+      "rs20": -0.11,
+      "rs5": 1.44,
+      "ma20": 180.16,
+      "above_ma20": false,
+      "high20": 185.79,
+      "dist_high20_pct": -3.3,
+      "turnover_m": 1339.6,
+      "tier": "weak",
+      "tier_label": "弱势回避",
+      "rank_score": -3.7
     },
     {
       "code": "US.UFO",
@@ -575,47 +555,7 @@
       "turnover_m": 11.9,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -3.49
-    },
-    {
-      "code": "US.SIL",
-      "ticker": "SIL",
-      "name": "白银矿",
-      "category": "大宗商品",
-      "price": 68.07,
-      "change_pct": 2.24,
-      "r5": -3.01,
-      "r20": -3.59,
-      "rs20": -1.82,
-      "rs5": -1.51,
-      "ma20": 70.17,
-      "above_ma20": false,
-      "high20": 75.94,
-      "dist_high20_pct": -10.36,
-      "turnover_m": 175.8,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -3.52
-    },
-    {
-      "code": "US.XLV",
-      "ticker": "XLV",
-      "name": "医疗健康",
-      "category": "一级行业",
-      "price": 179.66,
-      "change_pct": -0.58,
-      "r5": -0.06,
-      "r20": -1.88,
-      "rs20": -0.11,
-      "rs5": 1.44,
-      "ma20": 180.16,
-      "above_ma20": false,
-      "high20": 185.79,
-      "dist_high20_pct": -3.3,
-      "turnover_m": 1339.6,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -3.54
+      "rank_score": -4.0
     },
     {
       "code": "US.VGK",
@@ -623,7 +563,7 @@
       "name": "欧洲市场",
       "category": "跨境映射",
       "price": 83.82,
-      "change_pct": -0.52,
+      "change_pct": 0.0,
       "r5": -0.97,
       "r20": -2.01,
       "rs20": -0.24,
@@ -635,27 +575,7 @@
       "turnover_m": 186.1,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -3.8
-    },
-    {
-      "code": "US.XLP",
-      "ticker": "XLP",
-      "name": "必需消费",
-      "category": "一级行业",
-      "price": 87.88,
-      "change_pct": -0.25,
-      "r5": -0.55,
-      "r20": -3.17,
-      "rs20": -1.4,
-      "rs5": 0.95,
-      "ma20": 88.96,
-      "above_ma20": false,
-      "high20": 92.81,
-      "dist_high20_pct": -5.31,
-      "turnover_m": 590.1,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -4.17
+      "rank_score": -4.0
     },
     {
       "code": "US.TAN",
@@ -663,7 +583,7 @@
       "name": "光伏太阳能",
       "category": "细分主线",
       "price": 37.69,
-      "change_pct": -0.84,
+      "change_pct": 0.0,
       "r5": -1.39,
       "r20": -2.51,
       "rs20": -0.74,
@@ -675,27 +595,147 @@
       "turnover_m": 34.9,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -4.37
+      "rank_score": -4.38
     },
     {
-      "code": "US.GDX",
-      "ticker": "GDX",
-      "name": "金矿股",
+      "code": "US.GLD",
+      "ticker": "GLD",
+      "name": "黄金现货",
       "category": "大宗商品",
-      "price": 75.06,
-      "change_pct": 1.32,
-      "r5": -2.75,
-      "r20": -4.68,
-      "rs20": -2.91,
-      "rs5": -1.25,
-      "ma20": 77.57,
+      "price": 326.88,
+      "change_pct": 0.0,
+      "r5": -1.34,
+      "r20": -2.54,
+      "rs20": -0.77,
+      "rs5": 0.16,
+      "ma20": 336.08,
       "above_ma20": false,
-      "high20": 83.47,
-      "dist_high20_pct": -10.08,
-      "turnover_m": 1189.8,
+      "high20": 352.91,
+      "dist_high20_pct": -7.38,
+      "turnover_m": 2100.3,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -4.61
+      "rank_score": -4.38
+    },
+    {
+      "code": "US.XLP",
+      "ticker": "XLP",
+      "name": "必需消费",
+      "category": "一级行业",
+      "price": 87.88,
+      "change_pct": 0.0,
+      "r5": -0.55,
+      "r20": -3.17,
+      "rs20": -1.4,
+      "rs5": 0.95,
+      "ma20": 88.96,
+      "above_ma20": false,
+      "high20": 92.81,
+      "dist_high20_pct": -5.31,
+      "turnover_m": 590.1,
+      "tier": "weak",
+      "tier_label": "弱势回避",
+      "rank_score": -4.53
+    },
+    {
+      "code": "US.XLI",
+      "ticker": "XLI",
+      "name": "工业/电力设备",
+      "category": "一级行业",
+      "price": 165.39,
+      "change_pct": 0.0,
+      "r5": -1.89,
+      "r20": -2.89,
+      "rs20": -1.12,
+      "rs5": -0.39,
+      "ma20": 166.17,
+      "above_ma20": false,
+      "high20": 172.47,
+      "dist_high20_pct": -4.1,
+      "turnover_m": 1082.6,
+      "tier": "weak",
+      "tier_label": "弱势回避",
+      "rank_score": -4.71
+    },
+    {
+      "code": "US.XLY",
+      "ticker": "XLY",
+      "name": "可选消费/电车",
+      "category": "一级行业",
+      "price": 116.83,
+      "change_pct": 0.0,
+      "r5": -1.32,
+      "r20": -3.51,
+      "rs20": -1.74,
+      "rs5": 0.18,
+      "ma20": 117.11,
+      "above_ma20": false,
+      "high20": 121.27,
+      "dist_high20_pct": -3.66,
+      "turnover_m": 572.3,
+      "tier": "weak",
+      "tier_label": "弱势回避",
+      "rank_score": -4.91
+    },
+    {
+      "code": "US.XLF",
+      "ticker": "XLF",
+      "name": "金融/券商",
+      "category": "一级行业",
+      "price": 54.9,
+      "change_pct": 0.0,
+      "r5": -1.12,
+      "r20": -3.66,
+      "rs20": -1.89,
+      "rs5": 0.38,
+      "ma20": 55.15,
+      "above_ma20": false,
+      "high20": 56.9,
+      "dist_high20_pct": -3.51,
+      "turnover_m": 1431.2,
+      "tier": "weak",
+      "tier_label": "弱势回避",
+      "rank_score": -4.94
+    },
+    {
+      "code": "US.XLU",
+      "ticker": "XLU",
+      "name": "公用事业",
+      "category": "一级行业",
+      "price": 42.62,
+      "change_pct": 0.0,
+      "r5": -1.68,
+      "r20": -3.44,
+      "rs20": -1.67,
+      "rs5": -0.18,
+      "ma20": 42.99,
+      "above_ma20": false,
+      "high20": 44.54,
+      "dist_high20_pct": -4.32,
+      "turnover_m": 557.1,
+      "tier": "weak",
+      "tier_label": "弱势回避",
+      "rank_score": -4.96
+    },
+    {
+      "code": "US.XLB",
+      "ticker": "XLB",
+      "name": "基础材料",
+      "category": "一级行业",
+      "price": 48.92,
+      "change_pct": 0.0,
+      "r5": -0.79,
+      "r20": -4.34,
+      "rs20": -2.57,
+      "rs5": 0.71,
+      "ma20": 49.64,
+      "above_ma20": false,
+      "high20": 52.53,
+      "dist_high20_pct": -6.87,
+      "turnover_m": 505.4,
+      "tier": "weak",
+      "tier_label": "弱势回避",
+      "rank_score": -5.24
     },
     {
       "code": "US.QTUM",
@@ -715,107 +755,87 @@
       "turnover_m": 36.7,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -4.76
+      "rank_score": -5.27
     },
     {
-      "code": "US.XLY",
-      "ticker": "XLY",
-      "name": "可选消费/电车",
-      "category": "一级行业",
-      "price": 116.83,
-      "change_pct": -0.72,
-      "r5": -1.32,
-      "r20": -3.51,
-      "rs20": -1.74,
-      "rs5": 0.18,
-      "ma20": 117.11,
+      "code": "US.SIL",
+      "ticker": "SIL",
+      "name": "白银矿",
+      "category": "大宗商品",
+      "price": 68.07,
+      "change_pct": 0.0,
+      "r5": -3.01,
+      "r20": -3.59,
+      "rs20": -1.82,
+      "rs5": -1.51,
+      "ma20": 70.17,
       "above_ma20": false,
-      "high20": 121.27,
-      "dist_high20_pct": -3.66,
-      "turnover_m": 572.3,
+      "high20": 75.94,
+      "dist_high20_pct": -10.36,
+      "turnover_m": 175.8,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -4.83
+      "rank_score": -5.38
     },
     {
-      "code": "US.XLB",
-      "ticker": "XLB",
-      "name": "基础材料",
-      "category": "一级行业",
-      "price": 48.92,
-      "change_pct": -0.43,
-      "r5": -0.79,
-      "r20": -4.34,
-      "rs20": -2.57,
-      "rs5": 0.71,
-      "ma20": 49.64,
+      "code": "US.SLV",
+      "ticker": "SLV",
+      "name": "白银现货",
+      "category": "大宗商品",
+      "price": 38.03,
+      "change_pct": 0.0,
+      "r5": 0.45,
+      "r20": -5.52,
+      "rs20": -3.75,
+      "rs5": 1.95,
+      "ma20": 39.02,
       "above_ma20": false,
-      "high20": 52.53,
-      "dist_high20_pct": -6.87,
-      "turnover_m": 505.4,
+      "high20": 42.55,
+      "dist_high20_pct": -10.62,
+      "turnover_m": 941.6,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -4.98
+      "rank_score": -5.58
     },
     {
-      "code": "US.XLU",
-      "ticker": "XLU",
-      "name": "公用事业",
-      "category": "一级行业",
-      "price": 42.62,
-      "change_pct": -0.88,
-      "r5": -1.68,
-      "r20": -3.44,
-      "rs20": -1.67,
-      "rs5": -0.18,
-      "ma20": 42.99,
+      "code": "US.GDX",
+      "ticker": "GDX",
+      "name": "金矿股",
+      "category": "大宗商品",
+      "price": 75.06,
+      "change_pct": 0.0,
+      "r5": -2.75,
+      "r20": -4.68,
+      "rs20": -2.91,
+      "rs5": -1.25,
+      "ma20": 77.57,
       "above_ma20": false,
-      "high20": 44.54,
-      "dist_high20_pct": -4.32,
-      "turnover_m": 557.1,
+      "high20": 83.47,
+      "dist_high20_pct": -10.08,
+      "turnover_m": 1189.8,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -4.98
+      "rank_score": -5.91
     },
     {
-      "code": "US.XLF",
-      "ticker": "XLF",
-      "name": "金融/券商",
-      "category": "一级行业",
-      "price": 54.9,
-      "change_pct": -0.96,
-      "r5": -1.12,
-      "r20": -3.66,
-      "rs20": -1.89,
-      "rs5": 0.38,
-      "ma20": 55.15,
+      "code": "US.JETS",
+      "ticker": "JETS",
+      "name": "航空",
+      "category": "细分主线",
+      "price": 27.1,
+      "change_pct": 0.0,
+      "r5": -3.27,
+      "r20": -5.13,
+      "rs20": -3.36,
+      "rs5": -1.77,
+      "ma20": 27.92,
       "above_ma20": false,
-      "high20": 56.9,
-      "dist_high20_pct": -3.51,
-      "turnover_m": 1431.2,
+      "high20": 29.49,
+      "dist_high20_pct": -8.1,
+      "turnover_m": 76.4,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -5.01
-    },
-    {
-      "code": "US.XLI",
-      "ticker": "XLI",
-      "name": "工业/电力设备",
-      "category": "一级行业",
-      "price": 165.39,
-      "change_pct": -1.49,
-      "r5": -1.89,
-      "r20": -2.89,
-      "rs20": -1.12,
-      "rs5": -0.39,
-      "ma20": 166.17,
-      "above_ma20": false,
-      "high20": 172.47,
-      "dist_high20_pct": -4.1,
-      "turnover_m": 1082.6,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -5.1
+      "rank_score": -6.29
     },
     {
       "code": "US.EWY",
@@ -823,7 +843,7 @@
       "name": "韩国市场",
       "category": "跨境映射",
       "price": 123.33,
-      "change_pct": -0.32,
+      "change_pct": 0.0,
       "r5": -3.15,
       "r20": -6.0,
       "rs20": -4.23,
@@ -835,7 +855,7 @@
       "turnover_m": 993.9,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -6.42
+      "rank_score": -6.74
     },
     {
       "code": "US.SMH",
@@ -855,7 +875,7 @@
       "turnover_m": 2928.4,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -6.9
+      "rank_score": -7.41
     },
     {
       "code": "US.XBI",
@@ -863,7 +883,7 @@
       "name": "生物科技",
       "category": "细分主线",
       "price": 152.01,
-      "change_pct": -0.41,
+      "change_pct": 0.0,
       "r5": -3.26,
       "r20": -7.47,
       "rs20": -5.7,
@@ -875,7 +895,7 @@
       "turnover_m": 861.1,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -7.31
+      "rank_score": -7.58
     },
     {
       "code": "US.EWT",
@@ -883,7 +903,7 @@
       "name": "台湾市场",
       "category": "跨境映射",
       "price": 75.22,
-      "change_pct": -0.57,
+      "change_pct": 0.0,
       "r5": 0.28,
       "r20": -9.14,
       "rs20": -7.37,
@@ -895,27 +915,7 @@
       "turnover_m": 342.6,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -7.44
-    },
-    {
-      "code": "US.JETS",
-      "ticker": "JETS",
-      "name": "航空",
-      "category": "细分主线",
-      "price": 27.1,
-      "change_pct": -3.56,
-      "r5": -3.27,
-      "r20": -5.13,
-      "rs20": -3.36,
-      "rs5": -1.77,
-      "ma20": 27.92,
-      "above_ma20": false,
-      "high20": 29.49,
-      "dist_high20_pct": -8.1,
-      "turnover_m": 76.4,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -7.92
+      "rank_score": -7.61
     },
     {
       "code": "US.BLOK",
@@ -923,7 +923,7 @@
       "name": "区块链/算力",
       "category": "细分主线",
       "price": 43.12,
-      "change_pct": -0.3,
+      "change_pct": 0.0,
       "r5": -3.98,
       "r20": -9.33,
       "rs20": -7.56,
@@ -935,7 +935,7 @@
       "turnover_m": 7.7,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -8.45
+      "rank_score": -8.78
     }
   ],
   "concepts": [
@@ -953,7 +953,7 @@
       "turnover_yi": 176.4,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 14.32
+      "rank_score": 13.38
     },
     {
       "code": "US.LIST22865",
@@ -969,7 +969,7 @@
       "turnover_yi": 38.7,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 11.93
+      "rank_score": 10.99
     },
     {
       "code": "US.LIST2540",
@@ -985,7 +985,7 @@
       "turnover_yi": 397.9,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 8.89
+      "rank_score": 7.95
     },
     {
       "code": "US.LIST23492",
@@ -1001,7 +1001,7 @@
       "turnover_yi": 196.0,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 7.46
+      "rank_score": 6.53
     },
     {
       "code": "US.LIST2582",
@@ -1017,7 +1017,7 @@
       "turnover_yi": 116.7,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 6.62
+      "rank_score": 5.68
     },
     {
       "code": "US.LIST2585",
@@ -1033,7 +1033,7 @@
       "turnover_yi": 105.2,
       "tier": "watch",
       "tier_label": "轮动观察",
-      "rank_score": 5.08
+      "rank_score": 4.14
     },
     {
       "code": "US.LIST2654",
@@ -1049,7 +1049,7 @@
       "turnover_yi": 29.5,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 4.72
+      "rank_score": 3.79
     },
     {
       "code": "US.LIST24338",
@@ -1065,7 +1065,7 @@
       "turnover_yi": 428.9,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 4.53
+      "rank_score": 3.6
     },
     {
       "code": "US.LIST23562",
@@ -1081,7 +1081,7 @@
       "turnover_yi": 611.4,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 4.44
+      "rank_score": 3.51
     },
     {
       "code": "US.LIST23700",
@@ -1097,7 +1097,7 @@
       "turnover_yi": 12.7,
       "tier": "watch",
       "tier_label": "轮动观察",
-      "rank_score": 3.47
+      "rank_score": 2.53
     },
     {
       "code": "US.LIST23979",
@@ -1113,7 +1113,7 @@
       "turnover_yi": 138.2,
       "tier": "strong",
       "tier_label": "主线强板块",
-      "rank_score": 3.39
+      "rank_score": 2.45
     },
     {
       "code": "US.LIST2583",
@@ -1129,7 +1129,7 @@
       "turnover_yi": 64.4,
       "tier": "watch",
       "tier_label": "轮动观察",
-      "rank_score": 3.21
+      "rank_score": 2.27
     },
     {
       "code": "US.LIST2556",
@@ -1145,7 +1145,7 @@
       "turnover_yi": 131.9,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -1.62
+      "rank_score": -2.56
     },
     {
       "code": "US.LIST2517",
@@ -1161,7 +1161,7 @@
       "turnover_yi": 51.2,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -2.05
+      "rank_score": -2.99
     },
     {
       "code": "US.LIST23592",
@@ -1177,7 +1177,7 @@
       "turnover_yi": 31.3,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -2.2
+      "rank_score": -3.14
     },
     {
       "code": "US.LIST2152",
@@ -1193,7 +1193,7 @@
       "turnover_yi": 43.1,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -2.7
+      "rank_score": -3.63
     },
     {
       "code": "US.LIST2594",
@@ -1209,7 +1209,7 @@
       "turnover_yi": 231.9,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -3.43
+      "rank_score": -4.36
     },
     {
       "code": "US.LIST2444",
@@ -1225,7 +1225,7 @@
       "turnover_yi": 596.0,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -3.44
+      "rank_score": -4.37
     },
     {
       "code": "US.LIST2450",
@@ -1241,7 +1241,7 @@
       "turnover_yi": 29.2,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -4.32
+      "rank_score": -5.26
     },
     {
       "code": "US.LIST2548",
@@ -1257,7 +1257,7 @@
       "turnover_yi": 766.9,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -5.04
+      "rank_score": -5.97
     },
     {
       "code": "US.LIST20010",
@@ -1273,7 +1273,7 @@
       "turnover_yi": 83.6,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -5.61
+      "rank_score": -6.55
     },
     {
       "code": "US.LIST2149",
@@ -1289,7 +1289,7 @@
       "turnover_yi": 473.3,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -5.72
+      "rank_score": -6.65
     },
     {
       "code": "US.LIST23925",
@@ -1305,7 +1305,7 @@
       "turnover_yi": 289.2,
       "tier": "weak",
       "tier_label": "弱势回避",
-      "rank_score": -5.95
+      "rank_score": -6.88
     }
   ],
   "smart_money_concepts": [
@@ -1430,53 +1430,17 @@
       "tier": "strong",
       "tier_label": "主线强板块",
       "turnover_yi": 38.7,
-      "breadth_up": 9,
+      "breadth_up": 7,
       "breadth_total": 9,
       "proxy_etf": {
         "ticker": "COPX",
         "name": "铜矿",
         "price": 62.87,
-        "change_pct": 7.29,
+        "change_pct": 0.0,
         "high20": 64.15,
         "above_ma20": true
       },
       "leaders": [
-        {
-          "code": "US.TGB",
-          "ticker": "TGB",
-          "name": "Taseko Mines",
-          "price": 7.19,
-          "change_pct": 24.18,
-          "turnover_m": 168.6
-        },
-        {
-          "code": "US.IE",
-          "ticker": "IE",
-          "name": "Ivanhoe Electric",
-          "price": 6.16,
-          "change_pct": 16.67,
-          "turnover_m": 50.1
-        }
-      ],
-      "cores": [
-        {
-          "code": "US.FCX",
-          "ticker": "FCX",
-          "name": "麦克莫兰铜金",
-          "price": 56.3,
-          "change_pct": 12.53,
-          "turnover_m": 2403.9
-        },
-        {
-          "code": "US.SCCO",
-          "ticker": "SCCO",
-          "name": "南方铜业",
-          "price": 145.92,
-          "change_pct": 4.53,
-          "turnover_m": 365.4
-        }
-      ],
-      "followers": [
         {
           "code": "US.HBM",
           "ticker": "HBM",
@@ -1485,6 +1449,34 @@
           "change_pct": 13.05,
           "turnover_m": 231.9
         },
+        {
+          "code": "US.FCX",
+          "ticker": "FCX",
+          "name": "麦克莫兰铜金",
+          "price": 56.3,
+          "change_pct": 12.53,
+          "turnover_m": 2403.9
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.SCCO",
+          "ticker": "SCCO",
+          "name": "南方铜业",
+          "price": 145.92,
+          "change_pct": 4.53,
+          "turnover_m": 365.4
+        },
+        {
+          "code": "US.BHP",
+          "ticker": "BHP",
+          "name": "必和必拓",
+          "price": 75.66,
+          "change_pct": 1.98,
+          "turnover_m": 255.8
+        }
+      ],
+      "followers": [
         {
           "code": "US.ERO",
           "ticker": "ERO",
@@ -1500,6 +1492,14 @@
           "price": 50.43,
           "change_pct": 4.35,
           "turnover_m": 115.0
+        },
+        {
+          "code": "US.RIO",
+          "ticker": "RIO",
+          "name": "力拓",
+          "price": 77.71,
+          "change_pct": 1.78,
+          "turnover_m": 210.4
         }
       ]
     },
@@ -1604,7 +1604,7 @@
         "ticker": "IGV",
         "name": "AI应用/SaaS",
         "price": 104.72,
-        "change_pct": -0.82,
+        "change_pct": 0.0,
         "high20": 107.47,
         "above_ma20": true
       },
@@ -1688,7 +1688,7 @@
         "ticker": "XLE",
         "name": "传统能源",
         "price": 62.74,
-        "change_pct": 0.11,
+        "change_pct": 0.0,
         "high20": 63.4,
         "above_ma20": true
       },
@@ -1772,7 +1772,7 @@
         "ticker": "XOP",
         "name": "油气开采",
         "price": 165.96,
-        "change_pct": 0.67,
+        "change_pct": 0.0,
         "high20": 174.47,
         "above_ma20": true
       },
@@ -1856,7 +1856,7 @@
         "ticker": "ITA",
         "name": "国防军工",
         "price": 73.43,
-        "change_pct": -1.87,
+        "change_pct": 0.0,
         "high20": 76.12,
         "above_ma20": true
       },
@@ -2116,9 +2116,9 @@
     }
   ],
   "active_discovery": {
-    "scanned_total": 236,
+    "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "16:27",
+    "updated_at_bj": "16:57",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3243,7 +3243,7 @@
       "add_max": 3
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 16:27",
+      "checked_at": "2027-01-01 16:57",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3775,9 +3775,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 14:32",
-    "brief_date": "01-01 14:32",
-    "brief_age_hours": 1.9,
+    "session_label": "实时事件池 · 更新 01-01 16:37",
+    "brief_date": "01-01 16:37",
+    "brief_age_hours": 0.3,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -3918,17 +3918,17 @@
       {
         "label": "日经225(EWJ)",
         "price": 89.45,
-        "change_pct": -0.37
+        "change_pct": 0.0
       },
       {
         "label": "韩国KOSPI(EWY)",
         "price": 123.33,
-        "change_pct": -0.32
+        "change_pct": 0.0
       },
       {
         "label": "台湾加权(EWT)",
         "price": 75.22,
-        "change_pct": -0.57
+        "change_pct": 0.0
       },
       {
         "label": "恒生科技",
@@ -3943,22 +3943,22 @@
       {
         "label": "德国DAX(EWG)",
         "price": 40.19,
-        "change_pct": -1.23
+        "change_pct": 0.0
       },
       {
         "label": "欧洲50(VGK)",
         "price": 83.82,
-        "change_pct": -0.52
+        "change_pct": 0.0
       },
       {
         "label": "美原油(USO)",
         "price": 136.25,
-        "change_pct": 4.56
+        "change_pct": 0.0
       },
       {
         "label": "COMEX黄金(GLD)",
         "price": 326.88,
-        "change_pct": 1.44
+        "change_pct": 0.0
       }
     ],
     "links": [
@@ -4055,26 +4055,26 @@
         "id": "memory_semi",
         "title": "韩国 / 台湾半导体与存储链",
         "region": "亚洲 · 韩/台/日",
-        "avg_change_pct": -0.42,
+        "avg_change_pct": 0.0,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "KS11",
             "name": "韩国KOSPI(EWY)",
             "price": 123.33,
-            "change_pct": -0.32
+            "change_pct": 0.0
           },
           {
             "code": "TWII",
             "name": "台湾加权(EWT)",
             "price": 75.22,
-            "change_pct": -0.57
+            "change_pct": 0.0
           },
           {
             "code": "N225",
             "name": "日经225(EWJ)",
             "price": 89.45,
-            "change_pct": -0.37
+            "change_pct": 0.0
           }
         ],
         "us_targets": [
@@ -4090,7 +4090,7 @@
             "ticker": "EWY",
             "name": "MSCI韩国指数ETF-iS",
             "price": 123.33,
-            "change_pct": -0.32,
+            "change_pct": 0.0,
             "src": "昨收",
             "spread_pct": 0.39,
             "ov_turn_wan": 2716.2,
@@ -4103,7 +4103,7 @@
             "ticker": "EWT",
             "name": "MSCI台湾指数ETF-iS",
             "price": 75.22,
-            "change_pct": -0.57,
+            "change_pct": 0.0,
             "src": "昨收",
             "spread_pct": 0.76,
             "ov_turn_wan": 142.2,
@@ -4186,7 +4186,7 @@
             "ticker": "KWEB",
             "name": "中国海外互联网ETF-Kra",
             "price": 21.72,
-            "change_pct": 0.74,
+            "change_pct": 0.0,
             "src": "昨收",
             "spread_pct": 0.41,
             "ov_turn_wan": 64.1,
@@ -4199,7 +4199,7 @@
             "ticker": "FXI",
             "name": "中国大盘股ETF-iShar",
             "price": 31.78,
-            "change_pct": 1.05,
+            "change_pct": 0.0,
             "src": "昨收",
             "spread_pct": 1.83,
             "ov_turn_wan": 40.7,
@@ -4241,32 +4241,32 @@
         "id": "eu_energy_tech",
         "title": "欧洲股市 + 原油 / 黄金期货先导",
         "region": "欧洲 · 期货",
-        "avg_change_pct": 1.06,
+        "avg_change_pct": 0.0,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "GDAXI",
             "name": "德国DAX30(EWG)",
             "price": 40.19,
-            "change_pct": -1.23
+            "change_pct": 0.0
           },
           {
             "code": "SX5E",
             "name": "欧斯托克50(VGK)",
             "price": 83.82,
-            "change_pct": -0.52
+            "change_pct": 0.0
           },
           {
             "code": "CL00Y",
             "name": "美原油连续(USO)",
             "price": 136.25,
-            "change_pct": 4.56
+            "change_pct": 0.0
           },
           {
             "code": "GC00Y",
             "name": "COMEX黄金(GLD)",
             "price": 326.88,
-            "change_pct": 1.44
+            "change_pct": 0.0
           }
         ],
         "us_targets": [
@@ -4282,7 +4282,7 @@
             "ticker": "VGK",
             "name": "富时欧洲ETF-Vangua",
             "price": 83.82,
-            "change_pct": -0.52,
+            "change_pct": 0.0,
             "src": "昨收",
             "spread_pct": 2.8,
             "ov_turn_wan": 0.3,
@@ -4295,7 +4295,7 @@
             "ticker": "XLE",
             "name": "能源指数ETF-SPDR",
             "price": 62.74,
-            "change_pct": 0.11,
+            "change_pct": 0.0,
             "src": "昨收",
             "spread_pct": 0.06,
             "ov_turn_wan": 281.6,
@@ -4308,7 +4308,7 @@
             "ticker": "XOP",
             "name": "标普油气开采指数ETF-SP",
             "price": 165.96,
-            "change_pct": 0.67,
+            "change_pct": 0.0,
             "src": "昨收",
             "spread_pct": 0.58,
             "ov_turn_wan": 207.9,
@@ -4321,7 +4321,7 @@
             "ticker": "GLD",
             "name": "黄金ETF-SPDR",
             "price": 326.88,
-            "change_pct": 1.44,
+            "change_pct": 0.0,
             "src": "昨收",
             "spread_pct": 0.09,
             "ov_turn_wan": 4785.9,
@@ -4343,7 +4343,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T16:26:55.595315+08:00",
+    "health_at": "2027-01-01T16:57:44.613186+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4466,7 +4466,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T16:27:11+08:00",
+    "updated_at": "2027-01-01T16:57:53+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（HALT 暂停新开·盯防存量）",
@@ -4480,20 +4480,20 @@
     ],
     "spy_gate": "工作台暂停新增风险（行情/会话/宏观窗口受限）",
     "risk_state": "HALT",
-    "last_eval_bj": "2027-01-01 16:27",
+    "last_eval_bj": "2027-01-01 16:57",
     "b_candidates_next": [
-      {
-        "code": "COPX",
-        "name": "铜矿",
-        "price": 62.87,
-        "breakout": 64.15,
-        "kind": "1x ETF"
-      },
       {
         "code": "SKYY",
         "name": "云计算/IDC",
         "price": 162.32,
         "breakout": 166.49,
+        "kind": "1x ETF"
+      },
+      {
+        "code": "COPX",
+        "name": "铜矿",
+        "price": 62.87,
+        "breakout": 64.15,
         "kind": "1x ETF"
       },
       {
@@ -4520,6 +4520,17 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-01 16:18",
+      "title": "霍尔木兹海峡油轮通航风险：苏哈尔港北爆炸及伊方称东部两船起火待排重",
+      "summary": "北京时间1月1日16:18:47转述英国海事通报，16:20:11采集。苏哈尔港以北约9海里一艘油轮发生爆炸，损伤待核。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-01 12:30",
       "title": "蔚来季度交付：2026年第四季度交付104150辆",
@@ -4639,6 +4650,22 @@
           "label": "半导体/EWY",
           "copy": ""
         },
+        {
+          "label": "SMH 半导体",
+          "copy": "SMH"
+        }
+      ]
+    },
+    {
+      "time": "01-01 09:56",
+      "title": "消费级存储芯片合约价格：十二月PC DDR4持平及模组用DDR5下跌9.8%",
+      "summary": "北京时间1月1日09:56:51早间报道，09:59:25采集，本轮补核。原数据12月31日发布，具体时分未核。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 3,
+      "entities": [
         {
           "label": "SMH 半导体",
           "copy": "SMH"
@@ -4820,33 +4847,6 @@
           "copy": "OCS"
         }
       ]
-    },
-    {
-      "time": "01-01 04:04",
-      "title": "Datadog合作伙伴数据安全事件：发言人确认少量伙伴受影响并称已修复",
-      "summary": "北京时间1月1日04:04:05报道，04:05:58采集。此前媒体披露合作伙伴数据风险，发言人称少数伙伴账户受影响。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "DDOG",
-          "copy": "DDOG"
-        }
-      ]
-    },
-    {
-      "time": "01-01 03:18",
-      "title": "霍尔木兹海峡油轮通航风险：伊方称31日海峡周边四艘爆炸待排重",
-      "summary": "北京时间1月1日03:18:55报道，03:21:48采集。伊方称12月31日盖奈姆岛以北一艘、海峡以西一艘、以东两艘油轮爆炸。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 2,
-      "entities": []
     }
   ]
 }

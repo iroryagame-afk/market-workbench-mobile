@@ -1,16 +1,16 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T16:27:38+08:00",
+  "generated_at": "2027-01-01T16:57:55+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
     "level": "caution",
     "headline": "隔夜美股偏弱 · 严禁追高开，回踩低吸为主",
-    "metrics_line": "SPY -0.85% · QQQ -1.06% · 罗素IWM -0.96% · 韩国综合 -0.32% · 台湾加权 -0.57% · 原油 +4.56%",
-    "spy_chg": -0.85,
+    "metrics_line": "SPY +0.00% · QQQ -1.06% · 罗素IWM +0.00% · 韩国综合 +0.00% · 台湾加权 +0.00% · 原油 +0.00%",
+    "spy_chg": 0.0,
     "qqq_chg": -1.06,
-    "iwm_chg": -0.96,
+    "iwm_chg": 0.0,
     "weak_links": [],
     "adjustments": [
       "不追高开（>+2% 放弃），等 09:40 后回踩分时均价或买点区间再轻仓低吸",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-01 03:27 ET",
-    "updated_at": "2027-01-01T16:27:06+08:00"
+    "ny_time": "2027-01-01 03:57 ET",
+    "updated_at": "2027-01-01T16:57:46+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,9 +277,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 16:23:44",
+    "at": "2027-01-01 16:54:09",
     "p0_count": 3,
-    "other_count": 56
+    "other_count": 60
   },
   "market_temp": {
     "status": "stale_date",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "16:27",
+      "updated_hm": "16:57",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2902,7 +2902,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T15:33:34+08:00",
+    "published": "2027-01-01T16:37:35+08:00",
     "count": 8,
     "items": [
       {
@@ -3118,8 +3118,26 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T15:33:34+08:00",
+    "global_news_published": "2027-01-01T16:37:35+08:00",
     "global_news": [
+      {
+        "topic": "消费级存储芯片合约价格",
+        "headline": "消费级存储芯片合约价格：北京时间1月1日09:56:51早间报道，09:59:25采集，本轮补核",
+        "detail": "原数据12月31日发布，具体时分未核；韩媒转述DRAMeXchange，PC DDR4 8Gb固定价28美元持平，模组用DDR5 16Gb从51降至46美元",
+        "step": "十二月PC DDR4持平及模组用DDR5下跌9.8%",
+        "time": "2027-01-01T09:56:51+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202701013969814616.html"
+      },
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：北京时间1月1日16:18:47转述英国海事通报，16:20:11采集",
+        "detail": "苏哈尔港以北约9海里一艘油轮发生爆炸，损伤待核；16:25:45伊方说法另称黎明时两船触雷",
+        "step": "苏哈尔港北爆炸及伊方称东部两船起火待排重",
+        "time": "2027-01-01T16:18:47+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5397445.d.html"
+      },
       {
         "topic": "韩国商品出口与半导体周期",
         "headline": "韩国商品出口与半导体周期：韩国官方发布时点为1月1日当地11:00（北京时间10:00，精确至分钟），14:56:04中文分项报道，14:56:56采集",
@@ -3209,24 +3227,6 @@
         "time": "2027-01-01T09:55:21+08:00",
         "major": false,
         "url": "https://www.globenewswire.com/news-release/2027/01/01/3428963/0/en/xpeng-announces-vehicle-delivery-results-for-december-and-full-year-2026.html"
-      },
-      {
-        "topic": "零跑汽车年度交付",
-        "headline": "零跑汽车年度交付：北京时间1月1日09:15:37报道，09:28:36采集",
-        "detail": "交付1003337辆，略超百万目标；零跑披露转述",
-        "step": "全年交付突破百万辆",
-        "time": "2027-01-01T09:15:37+08:00",
-        "major": false,
-        "url": "https://www.ithome.com/1/050/692.htm"
-      },
-      {
-        "topic": "特斯拉Optimus第三代演示",
-        "headline": "特斯拉Optimus第三代演示：北京时间1月1日01:06:41按特斯拉帖子ID换算，最早公开时点待核",
-        "detail": "01:48:10社区转引，01:59:11采集，本轮补核；官方视频说明称由机载视觉和算力自主执行，未独立验证",
-        "step": "官方视频展示自主动作未披露采购",
-        "time": "2027-01-01T01:06:41+08:00",
-        "major": false,
-        "url": "https://twitter.com/Tesla/status/2138683271575994818"
       }
     ]
   },
@@ -4354,8 +4354,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 16:27",
-      "updated": "2027-01-01T16:27:37+08:00",
+      "asof": "2027-01-01 16:57",
+      "updated": "2027-01-01T16:57:54+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
