@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T12:23:07+08:00",
+  "generated_at": "2027-01-01T12:52:39+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 23:21 ET",
-    "updated_at": "2027-01-01T12:21:46+08:00"
+    "ny_time": "2026-12-31 23:52 ET",
+    "updated_at": "2027-01-01T12:52:24+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 12:20:47",
+    "at": "2027-01-01 12:51:10",
     "p0_count": 3,
     "other_count": 56
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "12:23",
+      "updated_hm": "12:52",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2931,7 +2931,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T11:32:54+08:00",
+    "published": "2027-01-01T12:29:12+08:00",
     "count": 8,
     "items": [
       {
@@ -3147,8 +3147,35 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T11:32:54+08:00",
+    "global_news_published": "2027-01-01T12:29:12+08:00",
     "global_news": [
+      {
+        "topic": "西物院中性束离子源研发",
+        "headline": "西物院中性束离子源研发：北京时间1月1日12:24:35报道，12:24:58采集，研发实际时刻待核",
+        "detail": "技术进展尚无商业采购，两个峰值不推算同时运行功率；24小时查中核原文，7天看运行时长，30天核招标，若工程化延迟则配套需求延后",
+        "step": "最高加速电压122千伏及最高引出束流54安报道",
+        "time": "2027-01-01T12:24:35+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4268276.d.html"
+      },
+      {
+        "topic": "Petronet与卡塔尔能源液化天然气履约",
+        "headline": "Petronet与卡塔尔能源液化天然气履约：北京时间1月1日12:22:22报道，12:24:58采集",
+        "detail": "12月31日已通知下游，原公告时分待核；披露转载显示3月已有不可抗力，本次涉及2027年1月装船量未确认及GAIL、印度石油、BPCL，非新增全面停供",
+        "step": "印度进口商再次发出不可抗力通知",
+        "time": "2027-01-01T12:22:22+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4266528.d.html"
+      },
+      {
+        "topic": "美国联网汽车安全立法与供应链准入",
+        "headline": "美国联网汽车安全立法与供应链准入：全球重大资讯监控｜2027年1月1日12时（北京时间） 中方明确将就美国网联汽车法案采取反制措施",
+        "detail": "具体对象、产品、税率和实施日期尚未公布，暂不把任何一家企业列为受益股；政策进展｜美国当地12月30日签署法案，12月31日签署报道已纳入上轮评估",
+        "step": "中方明确将采取反制并适时公布措施",
+        "time": "2027-01-01T12:00:22+08:00",
+        "major": true,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4253091.d.html"
+      },
       {
         "topic": "攀西特高压交流工程",
         "headline": "攀西特高压交流工程：北京时间1月1日11:22:03报道，11:23:31先采集央视转述，11:26:36采集东财",
@@ -3229,33 +3256,6 @@
         "time": "2027-01-01T06:14:20+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkharun8589721.d.html"
-      },
-      {
-        "topic": "俄亥俄州数据中心税收优惠",
-        "headline": "俄亥俄州数据中心税收优惠：北京时间1月1日06:21:25报道，06:24:08采集",
-        "detail": "报道指州长签署HB176，未来数据中心销售税及使用税最高豁免减半；当地报道确认此前暂停新豁免审批，本次另涉及用电用水约束",
-        "step": "HB176签署收紧新增项目优惠",
-        "time": "2027-01-01T06:21:25+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4440535.d.html"
-      },
-      {
-        "topic": "美国对加拿大汽车关税与本土扩产激励",
-        "headline": "美国对加拿大汽车关税与本土扩产激励：北京时间1月1日07:00:38报道，07:01:43采集",
-        "detail": "卡尼称美方举措违反美墨加协定，属于加方立场，尚无正式反制清单；此前美国公布35%税率",
-        "step": "卡尼质疑协定合规性未公布反制清单",
-        "time": "2027-01-01T07:00:38+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkharuq4463737.d.html"
-      },
-      {
-        "topic": "美国与古巴紧张局势",
-        "headline": "美国与古巴紧张局势：北京时间1月1日06:00:24白宫发布，06:03:33采集",
-        "detail": "要求司法部长等评估与古巴政权有关的人员和组织在美国反共法下的责任，并依法优先执法；备忘录",
-        "step": "白宫指示评估涉古巴组织及个人责任",
-        "time": "2027-01-01T06:00:24+08:00",
-        "major": false,
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
       }
     ]
   },
@@ -4383,8 +4383,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 12:23",
-      "updated": "2027-01-01T12:23:05+08:00",
+      "asof": "2027-01-01 12:52",
+      "updated": "2027-01-01T12:52:38+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,

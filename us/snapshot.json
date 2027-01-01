@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T12:21:46+08:00",
-  "ny_time": "2026-12-31 23:21 ET",
+  "generated_at": "2027-01-01T12:52:24+08:00",
+  "ny_time": "2026-12-31 23:52 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -21,10 +21,9 @@
     "spy_baseline_day": "2026-12-30",
     "session_status": "closed",
     "session_day": "2026-12-31",
-    "data_quality": "vix_misaligned",
+    "data_quality": "ok",
     "reasons": [
       "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
-      "VIX 与 VIX3M 时间戳未对齐（安全降档半仓）",
       "长假前夕（休市至 2027-01-04·控隔夜风险）"
     ],
     "bg_tags": [
@@ -43,16 +42,16 @@
       "available": true,
       "stale": false,
       "delayed": false,
-      "status": "misaligned",
+      "status": "offhours_ref",
       "price": 17.69,
       "prev_close": 16.82,
-      "change_pct": null,
-      "delta": null,
+      "change_pct": 5.17,
+      "delta": 0.87,
       "vix3m": 19.8,
       "vix9d": 15.28,
-      "ratio_vix3m": null,
-      "ratio_vix9d": null,
-      "age_min": 426.8,
+      "ratio_vix3m": 0.8934,
+      "ratio_vix9d": 0.8638,
+      "age_min": 457.4,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,9 +62,9 @@
       "growth_breakout_warn": false,
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
-    "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；VIX 与 VIX3M 时间戳未对齐（安全降档半仓）；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T12:21:46+08:00",
-    "valid_until": "2027-01-01T13:21:46+08:00"
+    "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
+    "evaluated_at": "2027-01-01T12:52:24+08:00",
+    "valid_until": "2027-01-01T13:52:24+08:00"
   },
   "indices": [
     {
@@ -2122,7 +2121,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "12:21",
+    "updated_at_bj": "12:52",
     "phase": "closed",
     "phase_label": "休市静默（次日元旦休市·夜盘关闭）",
     "counts": {
@@ -3519,7 +3518,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 12:21",
+      "checked_at": "2027-01-01 12:52",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4051,9 +4050,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 11:32",
-    "brief_date": "01-01 11:32",
-    "brief_age_hours": 0.8,
+    "session_label": "实时事件池 · 更新 01-01 12:28",
+    "brief_date": "01-01 12:28",
+    "brief_age_hours": 0.4,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4619,7 +4618,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T12:21:28.099399+08:00",
+    "health_at": "2027-01-01T12:51:34.096606+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4742,7 +4741,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T12:21:53+08:00",
+    "updated_at": "2027-01-01T12:52:30+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4756,7 +4755,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 12:21",
+    "last_eval_bj": "2027-01-01 12:52",
     "b_candidates_next": [
       {
         "code": "COPX",
@@ -4796,6 +4795,44 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-01 12:24",
+      "title": "西物院中性束离子源研发：最高加速电压122千伏及最高引出束流54安报道",
+      "summary": "北京时间1月1日12:24:35报道，12:24:58采集，研发实际时刻待核。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-01 12:22",
+      "title": "Petronet与卡塔尔能源液化天然气履约：印度进口商再次发出不可抗力通知",
+      "summary": "北京时间1月1日12:22:22报道，12:24:58采集。12月31日已通知下游，原公告时分待核。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "XLE 能源",
+          "copy": "XLE"
+        }
+      ]
+    },
+    {
+      "time": "01-01 12:00",
+      "title": "美国联网汽车安全立法与供应链准入：中方明确将采取反制并适时公布措施",
+      "summary": "北京时间1月1日12:00:22报道，12:03:26采集。商务部答记者问称将采取反制措施并适时公布。",
+      "tag": "重点事件",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": []
+    },
     {
       "time": "01-01 11:22",
       "title": "攀西特高压交流工程：线路全面进入铁塔组立阶段",
@@ -5075,54 +5112,6 @@
         {
           "label": "DDOG",
           "copy": "DDOG"
-        }
-      ]
-    },
-    {
-      "time": "01-01 01:12",
-      "title": "美国与古巴紧张局势：消息人士质疑古巴远程导弹研发说法",
-      "summary": "北京时间1月1日01:12:34央视转述，01:13:21采集。三名消息人士称美情报机构未发现古巴研发可打击美国本土导弹的证据，尚无公开评估原件。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
-        }
-      ]
-    },
-    {
-      "time": "01-01 01:06",
-      "title": "特斯拉Optimus第三代演示：官方视频展示自主动作未披露采购",
-      "summary": "北京时间1月1日01:06:41按特斯拉帖子ID换算，最早公开时点待核。01:48:10社区转引，01:59:11采集，本轮补核。官方视频说明称由机载视觉和算力自主执行，未独立验证。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "TSLA 特斯拉",
-          "copy": "TSLA"
-        }
-      ]
-    },
-    {
-      "time": "01-01 00:15",
-      "title": "恒大地产集团破产清算：广州中院宣告境内恒大地产集团破产",
-      "summary": "8月21日受理后，12月31日法院裁定宣告破产，公告时分未核。1月1日00:15为报道时间，精确到分，本轮补核，08:06:42采集一财转述。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 4,
-      "entities": [
-        {
-          "label": "内房/地产",
-          "copy": ""
         }
       ]
     }
