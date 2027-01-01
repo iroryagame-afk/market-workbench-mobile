@@ -92,12 +92,22 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 
 .main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .page-wrap { max-width: 1320px; width: 100%; margin: 0 auto; padding: 20px 16px 32px; }
-.page-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px 14px; flex-wrap: wrap; margin-bottom: 20px; }
+.page-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px 14px; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 20px; }
 .page-header h1 { margin: 0; font-size: var(--text-2xl); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; }
 .page-header p { margin: 6px 0 0; font-size: var(--text-sm); color: var(--text-muted); max-width: 68ch; }
 .hdr-meta { font-size: var(--text-xs); color: var(--text-muted); display: flex; align-items: center; gap: 6px 8px; flex-wrap: wrap; max-width: 100%; }
 
 .metric-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; margin-bottom: 22px; }
+
+/* Home Editorial News Digest (Left Column) */
+.hw-list { display: flex; flex-direction: column; }
+.hw-item { display: flex; flex-direction: column; gap: 4px; padding: 13px 0; border-bottom: 1px solid var(--border-subtle); transition: background var(--duration-fast) var(--ease-out); }
+.hw-item:first-child { padding-top: 6px; }
+.hw-item:last-child { border-bottom: none; padding-bottom: 6px; }
+.hw-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.hw-ts { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); font-weight: 500; }
+.hw-title { font-size: var(--text-sm); font-weight: 600; color: var(--text-primary); line-height: 1.4; letter-spacing: -0.01em; }
+.hw-sub { font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
 /* Header Timezone Contrast & Bottom Data Health Traffic Light */
 .tz-pair { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 6px; background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: var(--text-xs); font-weight: 500; white-space: nowrap; }
@@ -109,8 +119,8 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .dh-item.dh-ok { border-left-color: var(--ok); }
 .dh-item.dh-warn { border-left-color: #F59E0B; }
 .dh-item.dh-bad { border-left-color: var(--bad); }
-.dh-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.dh-name { display: inline-flex; align-items: center; gap: 7px; font-size: var(--text-sm); font-weight: 600; color: var(--text-primary); min-width: 0; }
+.dh-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.dh-name { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; color: var(--text-primary); min-width: 0; }
 .dh-lamp { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
 .dh-item.dh-ok .dh-lamp { background: var(--ok); box-shadow: 0 0 0 3px var(--ok-bg); }
 .dh-item.dh-warn .dh-lamp { background: #F59E0B; box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.16); }
@@ -391,6 +401,7 @@ th.num, td.num { text-align: right; }
   .metric-cell { border-bottom: none; }
   .metric-cell:last-child { border-right: none; }
   .ov-grid { grid-template-columns: 11fr 10fr; gap: 22px; align-items: start; }
+  .dh-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
   .act-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .ov-grid .act-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dual-split { grid-template-columns: 1fr 1fr; }
@@ -473,7 +484,7 @@ th.num, td.num { text-align: right; }
       <div class="page-header">
         <div>
           <h1>美股今日总览</h1>
-          <p>统一北京时间：顶部看实盘体检与今日重点跟踪，下方看操作池与事件避雷</p>
+          <p>顶部看大盘与实盘体检，中段盯今日重点跟踪，下方速览全球快讯与事件催化</p>
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
@@ -705,224 +716,22 @@ th.num, td.num { text-align: right; }
     <div class="ov-grid">
       <div class="col-stack">
         
-        <section class="panel">
-          <div class="panel-head">
-            <div class="panel-title"><span>盘前/夜盘操作池</span><span class="chip chip-muted" id="dayPhaseChip">休市预备 · 下个交易日生效</span><span class="small muted">按买卖价差自动分档</span></div>
-            <a class="more-link" href="extended.html">完整夜盘盘前台 →</a>
-          </div>
-          
-          <div class="day-tab-bar">
-            <div class="seg-group" id="daySeg">
-              <button type="button" class="seg-btn " onclick="setDayTab('buy_now',this)">盘前/夜盘可现买 (0)</button>
-              <button type="button" class="seg-btn active" onclick="setDayTab('cond_order',this)">防守停开·仅观察 (23)</button>
-              <button type="button" class="seg-btn " onclick="setDayTab('no_chase',this)">已涨透勿追 (0)</button>
-            </div>
-          </div>
-          <div class="tbl-hdr g-day"><span>标的 / 说明</span><span class="num">现价/涨跌</span><span class="num col-sp" title="买卖价差=(卖一-买一)/中间价，≤0.35% 滑点极低">买卖价差</span><span class="num">操作建议</span></div>
-          <div class="panel-body flush-y">
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="GH">GH</button>
-                  <span class="fw-600 truncate">诊断与研究</span>
-                  
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">回踩21日线低吸+VCP缩量突破</span>
-                  
-                  <span class="tag-accent">已在今美</span>
-                  
-                  
-                </div>
-                <div class="small muted day-hint">结构参考位 174.37 ｜ 止损参考 159.58 ｜ +6%目标 184.83</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="GH">174.37</span>
-                <span class="small up fw-600" data-live-chg="GH">+0.35%</span>
-                <span class="src-pill src-close" data-live-src="GH">昨收</span>
-              </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="GH">2.19%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">防守停开·暂不开仓</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="LMT">LMT</button>
-                  <span class="fw-600 truncate">国防航空与无人机</span>
-                  
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">回踩21日线低吸+缠论多头二买</span>
-                  
-                  
-                  
-                  
-                </div>
-                <div class="small muted day-hint">结构参考位 628.87 ｜ 止损参考 575.59 ｜ +6%目标 666.6</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="LMT">628.87</span>
-                <span class="small dn fw-600" data-live-chg="LMT">-0.86%</span>
-                <span class="src-pill src-close" data-live-src="LMT">昨收</span>
-              </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="LMT">0.30%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">防守停开·暂不开仓</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="IOT">IOT</button>
-                  <span class="fw-600 truncate">AI应用与SaaS</span>
-                  
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">VCP缩量突破</span>
-                  
-                  <span class="tag-accent">已在今美</span>
-                  
-                  
-                </div>
-                <div class="small muted day-hint">结构参考位 44.78 ｜ 止损参考 41.52 ｜ +6%目标 47.47</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IOT">44.67</span>
-                <span class="small up fw-600" data-live-chg="IOT">+0.27%</span>
-                <span class="src-pill src-close" data-live-src="IOT">昨收</span>
-              </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="IOT">0.78%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">防守停开·暂不开仓</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="RTX">RTX</button>
-                  <span class="fw-600 truncate">国防航空与无人机</span>
-                  
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">VCP缩量突破</span>
-                  
-                  
-                  
-                  
-                </div>
-                <div class="small muted day-hint">结构参考位 213.3 ｜ 止损参考 202.27 ｜ +6%目标 226.1</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="RTX">207.66</span>
-                <span class="small dn fw-600" data-live-chg="RTX">-0.78%</span>
-                <span class="src-pill src-close" data-live-src="RTX">昨收</span>
-              </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="RTX">0.56%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">防守停开·暂不开仓</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="AMZN">AMZN</button>
-                  <span class="fw-600 truncate">云计算与IDC</span>
-                  
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">VCP缩量突破</span>
-                  
-                  <span class="tag-accent">已在今美</span>
-                  
-                  
-                </div>
-                <div class="small muted day-hint">结构参考位 275.6 ｜ 止损参考 265.83 ｜ +6%目标 292.14</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="AMZN">270.02</span>
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.67%</span>
-                <span class="src-pill src-close" data-live-src="AMZN">昨收</span>
-              </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.05%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">防守停开·暂不开仓</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
-            <div class="grid-row g-day day-row" data-dbucket="cond_order" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="ADP">ADP</button>
-                  <span class="fw-600 truncate">AI应用与SaaS</span>
-                  
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">VCP缩量突破</span>
-                  
-                  <span class="tag-accent">已在今美</span>
-                  
-                  
-                </div>
-                <div class="small muted day-hint">结构参考位 322.99 ｜ 止损参考 307.36 ｜ +6%目标 342.37</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="ADP">317.76</span>
-                <span class="small dn fw-600" data-live-chg="ADP">-1.17%</span>
-                <span class="src-pill src-close" data-live-src="ADP">昨收</span>
-              </div>
-              <div class="num tnum col-sp warn-txt fw-600" data-live-sp="ADP">0.91%</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">防守停开·暂不开仓</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div></div>
-        </section>
-
-        <section class="panel">
-          <div class="panel-head">
-            <div class="panel-title"><span>美股模拟双盘</span><span class="chip chip-ok" id="paperEvalChip">自动撮合中 · 10:08</span></div>
-            <a class="more-link" href="paper.html">账本详情 →</a>
-          </div>
-          <div class="dual-split">
-            <a class="dual-cell" href="paper.html">
-              <div class="m-top"><span>A 盘 · 正盘 30m 突破</span><span class="chip chip-muted">Shadow同步</span></div>
-              <div class="dual-nav tnum"><span id="paperTaNav">$99,694.43</span> <span id="paperTaRet" class="small dn">-0.31%</span></div>
-              <div class="small muted" id="paperTaSub">同步 Shadow(12-29..12-31)：触发 5 笔 · 计分 5 笔 · 均净收益 -0.31%</div>
-            </a>
-            <a class="dual-cell" href="paper.html">
-              <div class="m-top"><span>B 盘 · 板块先行波段</span><span class="chip chip-ok" id="paperTbSlots">持仓 0/5 槽</span></div>
-              <div class="dual-nav tnum"><span id="paperTbNav">$100,000.00</span> <span id="paperTbRet" class="small neu">0.00%</span></div>
-              <div class="small muted">自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）</div>
-            </a>
-          </div>
-        </section>
-        <section class="panel">
-          <div class="panel-head">
-            <div class="panel-title"><span>亚欧先导与期指风向</span><span class="small muted">夜盘建仓参考</span></div>
-            <a class="more-link" href="extended.html">联动映射 →</a>
-          </div>
-          <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-lbl fw-600">日经225(EWJ)</div><div class="act-bot tnum"><span data-live-gpx="日经225(EWJ)" class="small muted">89.45</span><span data-live-gchg="日经225(EWJ)" class="dn fw-600">-0.37%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">韩国KOSPI(EWY)</div><div class="act-bot tnum"><span data-live-gpx="韩国KOSPI(EWY)" class="small muted">123.33</span><span data-live-gchg="韩国KOSPI(EWY)" class="dn fw-600">-0.32%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">台湾加权(EWT)</div><div class="act-bot tnum"><span data-live-gpx="台湾加权(EWT)" class="small muted">75.22</span><span data-live-gchg="台湾加权(EWT)" class="dn fw-600">-0.57%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">恒生科技</div><div class="act-bot tnum"><span data-live-gpx="恒生科技" class="small muted">3528.55</span><span data-live-gchg="恒生科技" class="up fw-600">+0.09%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">上证指数</div><div class="act-bot tnum"><span data-live-gpx="上证指数" class="small muted">3610.97</span><span data-live-gchg="上证指数" class="up fw-600">+0.76%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">德国DAX(EWG)</div><div class="act-bot tnum"><span data-live-gpx="德国DAX(EWG)" class="small muted">40.19</span><span data-live-gchg="德国DAX(EWG)" class="dn fw-600">-1.23%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">欧洲50(VGK)</div><div class="act-bot tnum"><span data-live-gpx="欧洲50(VGK)" class="small muted">83.82</span><span data-live-gchg="欧洲50(VGK)" class="dn fw-600">-0.52%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">美原油(USO)</div><div class="act-bot tnum"><span data-live-gpx="美原油(USO)" class="small muted">136.25</span><span data-live-gchg="美原油(USO)" class="up fw-600">+4.56%</span></div></div></div></div>
-        </section>
+    <section class="panel">
+      <div class="panel-head">
+        <div class="panel-title"><span>全球财经关键电讯</span><span class="chip chip-muted tnum">最新 9 / 20 条</span></div>
+        <a class="more-link" href="news.html">全部电讯 →</a>
       </div>
-
+      <div class="panel-body flush-y">
+        <div class="hw-list"><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 09:15</span><span class="chip chip-muted">全球催化</span></div><div class="hw-title">零跑汽车年度交付：全年交付突破百万辆</div><div class="hw-sub">北京时间1月1日09:15:37报道，09:28:36采集。交付1003337辆，略超百万目标。零跑披露转述。</div></article><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 08:08</span><span class="chip chip-muted">全球催化</span></div><div class="hw-title">小米汽车年度交付：2026年全年超过43万辆</div><div class="hw-sub">北京时间1月1日08:08:52快讯，08:09:58采集，雷军发文报道同口径。年度交付超43万辆。</div></article><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 08:00</span><span class="chip chip-muted">全球催化</span></div><div class="hw-title">韩国商品出口与半导体周期：十二月出口初值同比增长103.3%</div><div class="hw-sub">北京时间1月1日08:00:22快讯，08:00:31采集。12月出口同比增长103.3%，进口增长39%。另一快讯预期87.9%，首条89%，调查口径不同，前月修订为100.3%。</div></article><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 07:00</span><span class="chip chip-muted">全球催化</span></div><div class="hw-title">美国对加拿大汽车关税与本土扩产激励：卡尼质疑协定合规性未公布反制清单</div><div class="hw-sub">北京时间1月1日07:00:38报道，07:01:43采集。卡尼称美方举措违反美墨加协定，属于加方立场，尚无正式反制清单。</div></article><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 06:21</span><span class="chip chip-muted">全球催化</span></div><div class="hw-title">俄亥俄州数据中心税收优惠：HB176签署收紧新增项目优惠</div><div class="hw-sub">北京时间1月1日06:21:25报道，06:24:08采集。报道指州长签署HB176，未来数据中心销售税及使用税最高豁免减半。</div></article><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 06:14</span><span class="chip chip-muted">全球催化</span></div><div class="hw-title">美国原油月度产量：2026年十月日均产量环比下降28.8万桶</div><div class="hw-sub">北京时间1月1日06:14:20报道，06:14:55采集快讯误写增加，06:36:49采集更正。EIA月表确认9月1392.9万桶降至10月1364.1万桶，原表12月31日发布时分未知。</div></article><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 06:00</span><span class="chip chip-muted">全球催化</span></div><div class="hw-title">美国与古巴紧张局势：白宫指示评估涉古巴组织及个人责任</div><div class="hw-sub">北京时间1月1日06:00:24白宫发布，06:03:33采集。要求司法部长等评估与古巴政权有关的人员和组织在美国反共法下的责任，并依法优先执法。</div></article><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 05:30</span><span class="chip chip-blue">重点事件</span></div><div class="hw-title">美国对加拿大汽车关税与本土扩产激励：加拿大乘用车及核心件35%与扩产优惠分文确认</div><div class="hw-sub">北京时间1月1日05:30:00白宫发布加拿大专项公告，05:42:40采集。附件列明的加拿大原产乘用车和核心汽车零部件，232条款附加税率提高至35%。</div></article><article class="hw-item"><div class="hw-meta"><span class="hw-ts tnum">01-01 05:05</span><span class="chip chip-blue">重点事件</span></div><div class="hw-title">Oculis干眼症PREDICT-1注册试验：Licaminlimab主要与关键次要终点均未达到</div><div class="hw-sub">北京时间2027年1月1日05:05公告，05:08:58采集。Oculis干眼症注册试验PREDICT-1未达到主要及关键次要终点。</div></article></div>
+      </div>
+    </section>
+      </div>
       <div class="col-stack">
         
         <section class="panel">
           <div class="panel-head">
             <div class="panel-title"><span>事件催化 &amp; 关键时点（北京时间）</span><span class="chip chip-muted">正式 2 · 观察 6 · 避雷 2</span></div>
-            <a class="more-link" href="news.html">全部电讯与催化 →</a>
+            <a class="more-link" href="news.html#event-intel">完整事件池 →</a>
           </div>
           <div class="panel-body">
             <div class="ev-clock-box"><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>7天：追踪设备交付期及电池交易条款。1月6日Cal-Maine及Conagra财报分别关注蛋价与食品销量。</span></div></div>
