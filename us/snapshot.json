@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T10:19:08+08:00",
-  "ny_time": "2026-12-31 21:19 ET",
+  "generated_at": "2027-01-01T10:49:59+08:00",
+  "ny_time": "2026-12-31 21:49 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -51,7 +51,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 304.1,
+      "age_min": 335.0,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,8 +63,8 @@
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T10:19:08+08:00",
-    "valid_until": "2027-01-01T11:19:08+08:00"
+    "evaluated_at": "2027-01-01T10:49:59+08:00",
+    "valid_until": "2027-01-01T11:49:59+08:00"
   },
   "indices": [
     {
@@ -2121,7 +2121,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "10:19",
+    "updated_at_bj": "10:50",
     "phase": "closed",
     "phase_label": "休市静默（次日元旦休市·夜盘关闭）",
     "counts": {
@@ -3518,7 +3518,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 10:19",
+      "checked_at": "2027-01-01 10:49",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4050,9 +4050,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 09:29",
-    "brief_date": "01-01 09:29",
-    "brief_age_hours": 0.8,
+    "session_label": "实时事件池 · 更新 01-01 10:33",
+    "brief_date": "01-01 10:33",
+    "brief_age_hours": 0.3,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4083,9 +4083,29 @@
     ],
     "watch_leads": [
       {
+        "ticker": "LI",
+        "summary": "[01-01 10:33] 理想汽车季度交付：12月41553辆，全年409264辆。年末累计1949479辆减三季度末1833651辆，推算第四季度115828辆，较原指引11万至11.5万辆上限多828辆，约0.72%，不足以推断利润上修。 未核到同口径市场一致预期。",
+        "time_label": "01-01 10:33",
+        "bias": "bull",
+        "bias_label": "偏多·待核",
+        "price": 12.41,
+        "change_pct": 2.39,
+        "name": "理想汽车"
+      },
+      {
+        "ticker": "XPEV",
+        "summary": "[01-01 10:33] 小鹏汽车季度交付：10:07公司英文稿，10:11:02采集。12月60252辆，全年454897辆。第四季度170530辆，在原指引169000至174000辆内，比中点少970辆。海外全年超10万辆，未证实零部件新增订单。 未核到同口径市场一致预期。",
+        "time_label": "01-01 10:33",
+        "bias": "bull",
+        "bias_label": "偏多·待核",
+        "price": 9.3,
+        "change_pct": 1.64,
+        "name": "小鹏集团"
+      },
+      {
         "ticker": "TSLA",
-        "summary": "[01-01 09:29] 特斯拉Optimus第三代演示：北京时间1月1日01:06:41按特斯拉帖子ID换算，最早公开时点待核。01:48:10社区转引，01:59:11采集，本轮补核。官方视频说明称由机载视觉和算力自主执行，未独立验证。09:16报道未提供售价或新增采购。",
-        "time_label": "01-01 09:29",
+        "summary": "[01-01 10:33] 特斯拉Optimus第三代演示：北京时间1月1日01:06:41按特斯拉帖子ID换算，最早公开时点待核。01:48:10社区转引，01:59:11采集，本轮补核。官方视频说明称由机载视觉和算力自主执行，未独立验证。09:16报道未提供售价或新增采购。",
+        "time_label": "01-01 10:33",
         "bias": "bull",
         "bias_label": "偏多·待核",
         "price": 389.99,
@@ -4121,26 +4141,6 @@
         "price": 70.27,
         "change_pct": -0.16,
         "name": "Kenon"
-      },
-      {
-        "ticker": "AZN",
-        "summary": "[12-31 15:51] 阿斯利康莎伏乐中国准入：媒体称莎伏乐近日获批联合常规治疗中重度活动性自身抗体阳性系统性红斑狼疮成人，实际批件时间待核。推演：新增治疗选择，集团盈利增量未知。24小时查原始批件，7天看供货，30天跟踪支付准入，适应症不符或价格受限则下修。",
-        "time_label": "12-31 15:51",
-        "bias": "bull",
-        "bias_label": "偏多·待核",
-        "price": 175.45,
-        "change_pct": -0.12,
-        "name": "阿斯利康"
-      },
-      {
-        "ticker": "EH",
-        "summary": "[12-31 15:51] 亿航斯里兰卡运营许可：斯里兰卡运营主体取得EH216-S商业运营许可。31日14:46:30中文转载无新增，补核保留原时点。推演：许可降低当地准入风险，未见收费班次及订单规模。已跨美股交易时段，预期差不明。24小时查航线，7天跟踪售票，30天核运营量，未能开航则商业化推演落空。",
-        "time_label": "12-31 15:51",
-        "bias": "bull",
-        "bias_label": "偏多·待核",
-        "price": 2.97,
-        "change_pct": 1.71,
-        "name": "亿航智能"
       }
     ],
     "risk_vetoes": [
@@ -4180,12 +4180,12 @@
       "OCS"
     ],
     "watch_tickers": [
+      "LI",
+      "XPEV",
       "TSLA",
       "TM",
       "TAYD",
-      "KEN",
-      "AZN",
-      "EH"
+      "KEN"
     ]
   },
   "cross_market": {
@@ -4618,7 +4618,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T10:19:03.829976+08:00",
+    "health_at": "2027-01-01T10:49:09.774380+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4741,7 +4741,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T10:19:13+08:00",
+    "updated_at": "2027-01-01T10:50:05+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4755,7 +4755,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 10:19",
+    "last_eval_bj": "2027-01-01 10:50",
     "b_candidates_next": [
       {
         "code": "COPX",
@@ -4795,6 +4795,46 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-01 10:10",
+      "title": "理想汽车季度交付：2026年第四季度按累计量推算115828辆",
+      "summary": "北京时间1月1日10:10公司英文稿，10:16:13采集。12月41553辆，全年409264辆。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "LI",
+          "copy": "LI"
+        },
+        {
+          "label": "02015.HK",
+          "copy": ""
+        }
+      ]
+    },
+    {
+      "time": "01-01 09:55",
+      "title": "小鹏汽车季度交付：2026年第四季度交付170530辆",
+      "summary": "北京时间1月1日09:55:21快讯，09:56:22采集。10:07公司英文稿，10:11:02采集。12月60252辆，全年454897辆。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "XPEV",
+          "copy": "XPEV"
+        },
+        {
+          "label": "09868.HK",
+          "copy": ""
+        }
+      ]
+    },
     {
       "time": "01-01 09:15",
       "title": "零跑汽车年度交付：全年交付突破百万辆",
@@ -5082,38 +5122,6 @@
         {
           "label": "SKYY 云基建",
           "copy": "SKYY"
-        }
-      ]
-    },
-    {
-      "time": "12-31 23:57",
-      "title": "印度原棉进口关税豁免：48号通知延长至2027年6月底",
-      "summary": "北京时间12月31日23:57:01快讯，23:58:40采集。印度12月31日48/2026号通知，公报首发分秒未知。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 4,
-      "entities": [
-        {
-          "label": "汽车/跨境贸易",
-          "copy": ""
-        }
-      ]
-    },
-    {
-      "time": "12-31 23:01",
-      "title": "CPV西弗吉尼亚Shay燃气电站容量协议：2.1GW项目签约约11年容量销售",
-      "summary": "北京时间12月31日23:01公司通稿列表，23:04:13采集。此前设备协议后，2.1GW项目新增约11年容量销售协议，买方为超大规模云服务商关联方。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "KEN Kenon",
-          "copy": "KEN"
         }
       ]
     }
