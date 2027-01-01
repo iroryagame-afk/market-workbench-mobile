@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T21:04:51+08:00",
-  "ny_time": "2027-01-01 08:04 ET",
+  "generated_at": "2027-01-01T21:36:05+08:00",
+  "ny_time": "2027-01-01 08:36 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "HALT",
@@ -48,7 +48,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 949.8,
+      "age_min": 981.1,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -60,8 +60,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩0分）。待行情/会话/窗口恢复后自动解除。",
-    "evaluated_at": "2027-01-01T21:04:51+08:00",
-    "valid_until": "2027-01-01T22:04:51+08:00"
+    "evaluated_at": "2027-01-01T21:36:05+08:00",
+    "valid_until": "2027-01-01T22:36:05+08:00"
   },
   "indices": [
     {
@@ -2118,7 +2118,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "21:04",
+    "updated_at_bj": "21:36",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3243,7 +3243,7 @@
       "add_max": 3
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 21:04",
+      "checked_at": "2027-01-01 21:36",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3777,7 +3777,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-01 20:42",
     "brief_date": "01-01 20:42",
-    "brief_age_hours": 0.4,
+    "brief_age_hours": 0.9,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -3916,19 +3916,19 @@
   "cross_market": {
     "global_strip": [
       {
-        "label": "日经225(EWJ)",
-        "price": 89.45,
-        "change_pct": 0.0
+        "label": "日经225",
+        "price": 61060.46,
+        "change_pct": 0.5
       },
       {
-        "label": "韩国KOSPI(EWY)",
-        "price": 123.33,
-        "change_pct": 0.0
+        "label": "韩国KOSPI",
+        "price": 5177.8,
+        "change_pct": -1.16
       },
       {
-        "label": "台湾加权(EWT)",
-        "price": 75.22,
-        "change_pct": 0.0
+        "label": "台湾加权",
+        "price": 38835.27,
+        "change_pct": -0.62
       },
       {
         "label": "恒生科技",
@@ -3941,24 +3941,34 @@
         "change_pct": 0.76
       },
       {
-        "label": "德国DAX(EWG)",
-        "price": 40.19,
-        "change_pct": 0.0
+        "label": "德国DAX",
+        "price": 26585.06,
+        "change_pct": 0.35
       },
       {
-        "label": "欧洲50(VGK)",
-        "price": 83.82,
-        "change_pct": 0.0
+        "label": "欧洲50",
+        "price": 6300.81,
+        "change_pct": -0.17
       },
       {
-        "label": "美原油(USO)",
-        "price": 136.25,
-        "change_pct": 0.0
+        "label": "纳指期货",
+        "price": 27452.64,
+        "change_pct": -1.32
       },
       {
-        "label": "COMEX黄金(GLD)",
-        "price": 326.88,
-        "change_pct": 0.0
+        "label": "标普期货",
+        "price": 7303.05,
+        "change_pct": -1.2
+      },
+      {
+        "label": "美原油",
+        "price": 80.64,
+        "change_pct": 5.61
+      },
+      {
+        "label": "COMEX黄金",
+        "price": 3588.9,
+        "change_pct": 1.56
       }
     ],
     "links": [
@@ -4055,26 +4065,26 @@
         "id": "memory_semi",
         "title": "韩国 / 台湾半导体与存储链",
         "region": "亚洲 · 韩/台/日",
-        "avg_change_pct": 0.0,
+        "avg_change_pct": -0.43,
         "signal": "中性观察",
         "drivers": [
           {
             "code": "KS11",
-            "name": "韩国KOSPI(EWY)",
-            "price": 123.33,
-            "change_pct": 0.0
+            "name": "韩国KOSPI",
+            "price": 5177.8,
+            "change_pct": -1.16
           },
           {
             "code": "TWII",
-            "name": "台湾加权(EWT)",
-            "price": 75.22,
-            "change_pct": 0.0
+            "name": "台湾加权",
+            "price": 38835.27,
+            "change_pct": -0.62
           },
           {
             "code": "N225",
-            "name": "日经225(EWJ)",
-            "price": 89.45,
-            "change_pct": 0.0
+            "name": "日经225",
+            "price": 61060.46,
+            "change_pct": 0.5
           }
         ],
         "us_targets": [
@@ -4241,32 +4251,32 @@
         "id": "eu_energy_tech",
         "title": "欧洲股市 + 原油 / 黄金期货先导",
         "region": "欧洲 · 期货",
-        "avg_change_pct": 0.0,
-        "signal": "中性观察",
+        "avg_change_pct": 1.84,
+        "signal": "强势领先·夜盘重点",
         "drivers": [
           {
             "code": "GDAXI",
-            "name": "德国DAX30(EWG)",
-            "price": 40.19,
-            "change_pct": 0.0
+            "name": "德国DAX30",
+            "price": 26585.06,
+            "change_pct": 0.35
           },
           {
             "code": "SX5E",
-            "name": "欧斯托克50(VGK)",
-            "price": 83.82,
-            "change_pct": 0.0
+            "name": "欧斯托克50",
+            "price": 6300.81,
+            "change_pct": -0.17
           },
           {
             "code": "CL00Y",
-            "name": "美原油连续(USO)",
-            "price": 136.25,
-            "change_pct": 0.0
+            "name": "美原油连续",
+            "price": 80.64,
+            "change_pct": 5.61
           },
           {
             "code": "GC00Y",
-            "name": "COMEX黄金(GLD)",
-            "price": 326.88,
-            "change_pct": 0.0
+            "name": "COMEX黄金",
+            "price": 3588.9,
+            "change_pct": 1.56
           }
         ],
         "us_targets": [
@@ -4343,7 +4353,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T21:04:23.059256+08:00",
+    "health_at": "2027-01-01T21:35:11.864560+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4466,7 +4476,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T21:04:57+08:00",
+    "updated_at": "2027-01-01T21:36:10+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（HALT 暂停新开·盯防存量）",
@@ -4480,7 +4490,7 @@
     ],
     "spy_gate": "工作台暂停新增风险（行情/会话/宏观窗口受限）",
     "risk_state": "HALT",
-    "last_eval_bj": "2027-01-01 21:04",
+    "last_eval_bj": "2027-01-01 21:36",
     "b_candidates_next": [
       {
         "code": "SKYY",
