@@ -1,23 +1,7 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="light" data-hero-style="c">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
-<script>
-(function() {
-  var params = new URLSearchParams(window.location.search);
-  var requested = params.get('hero');
-  var style = (requested === 'a' || requested === 'b' || requested === 'c') ? requested : '';
-  if (!style) {
-    try {
-      var saved = localStorage.getItem('mw_a_hero_style_v1');
-      style = (saved === 'a' || saved === 'b' || saved === 'c') ? saved : 'c';
-    } catch (e) { style = 'c'; }
-  }
-  document.documentElement.setAttribute('data-hero-style', style);
-  var theme = params.get('theme');
-  if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
-})();
-</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <link rel="manifest" href="../manifest.webmanifest">
@@ -727,8 +711,6 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
 }
 .stale-banner.show { display: flex; }
 </style>
-<link rel="stylesheet" href="../assets/report-theme.css">
-<script src="../assets/report-theme.js" defer></script>
 </head>
 <body>
 <div class="app-shell">
@@ -782,7 +764,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 07:28</span>
+          <span>更新 07:49</span>
           <span>·</span>
           <span>公网脱敏只读</span>
         </div>
@@ -826,7 +808,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
               <b style="font-size:14px">新策略模拟盘（B 盘）</b>
               <div class="muted small">10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损</div>
             </div>
-            <span class="chip chip-ok">B 盘 · 2027-01-02 07:28</span>
+            <span class="chip chip-ok">B 盘 · 2027-01-02 07:49</span>
           </div>
           <div class="stat-row" style="margin-bottom:0">
             <div class="stat-cell"><div class="lbl">模拟总净值</div><div class="val mono">100,000.00</div></div>
@@ -1023,13 +1005,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T07:28:15+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T07:49:33+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T07:28:15+08:00');
+    const ts = Date.parse('2027-01-02T07:49:33+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T07:28:15+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T07:49:33+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
