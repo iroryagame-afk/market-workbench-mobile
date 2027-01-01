@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-02T05:50:13+08:00",
+  "generated_at": "2027-01-02T06:14:28+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 05:48:07",
+    "at": "2027-01-02 06:13:27",
     "p0_count": 3,
     "other_count": 55
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "05:50",
+      "updated_hm": "06:14",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2902,8 +2902,8 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T04:52:08+08:00",
-    "count": 8,
+    "published": "2027-01-02T05:55:47+08:00",
+    "count": 7,
     "items": [
       {
         "theme": "中字头与央企政策",
@@ -3082,32 +3082,39 @@
             "bucket": "备选池"
           }
         ]
-      },
-      {
-        "theme": "公告风险避雷",
-        "polarity": "risk",
-        "headline": "俄乌假日停火与战俘交换：乌方指称停火违规3940次",
-        "time": "2027-01-01T03:15:55+08:00",
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4494916.d.html",
-        "sectors": [
-          "个股风险"
-        ],
-        "matched_stocks": []
       }
     ]
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T04:52:08+08:00",
+    "global_news_published": "2027-01-02T05:55:47+08:00",
     "global_news": [
       {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：北京时间1月2日04:12:10新浪快讯，04:15:11采集，击中说法待核",
-        "detail": "快讯 安纳多卢转述UKMTO 苏哈尔北10海里事件发生于北京时间1月2日00:00，弹体落海，船员安全、船未损；与此前北9海里爆炸时间不同",
-        "step": "海峡油轮被击中快讯缺船名与通报编号暂不新增计数",
-        "time": "2027-01-02T04:12:10+08:00",
+        "topic": "俄乌假日停火与战俘交换",
+        "headline": "俄乌假日停火与战俘交换：北京时间1月2日05:05:10新浪快讯，05:07:58采集",
+        "detail": "俄乌双方的新年停火正式结束；美联社此前报道短暂停火及双方指控违规",
+        "step": "新年停火到期报道未见续期确认",
+        "time": "2027-01-02T05:05:10+08:00",
         "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutu0024667.d.html"
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutr9465868.d.html"
+      },
+      {
+        "topic": "美国与古巴紧张局势",
+        "headline": "美国与古巴紧张局势：北京时间1月2日05:04:08新浪快讯，05:04:56采集",
+        "detail": "报道：美国准备对古巴发动可能的第二轮打击，重申全面要求；此前美方打击无人机设施",
+        "step": "传美部署装备准备潜在第二轮对古打击",
+        "time": "2027-01-02T05:04:08+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutq3839348.d.html"
+      },
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：北京时间1月2日04:54:47新浪快讯，04:55:37采集",
+        "detail": "市场消息：特朗普预计将授权对伊朗发动更多打击；此前美以通话仅证实讨论背景",
+        "step": "匿名消息对重启打击是否已经批准说法不一",
+        "time": "2027-01-02T04:54:47+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutq3834449.d.html"
       },
       {
         "topic": "Opendoor产权服务平台Rails",
@@ -3128,15 +3135,6 @@
         "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhekcv9599249.d.html"
       },
       {
-        "topic": "美国与古巴紧张局势",
-        "headline": "美国与古巴紧张局势：北京时间1月1日23:26:51新浪转述古方认可照片，23:27:13续称防御用途，23:27:21采集",
-        "detail": "未取得古方原文，按待核处理；照片说法 用途 美方情报函报道 此前美方指称存在攻击能力",
-        "step": "古方官员据报认可无人机照片并称用途为防御",
-        "time": "2027-01-01T23:26:51+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhekcv9585130.d.html"
-      },
-      {
         "topic": "米其林网络安全事件与轮胎交付风险",
         "headline": "米其林网络安全事件与轮胎交付风险：北京时间1月1日22:15 GlobeNewswire公告列表，22:20:53采集，原文页未能复取",
         "detail": "22:28:40新浪转述部分应用可能中断，未核实停产或延迟交货；公告入口 转述 首次观察",
@@ -3144,15 +3142,6 @@
         "time": "2027-01-01T22:15:00+08:00",
         "major": false,
         "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
-      },
-      {
-        "topic": "俄乌假日停火与战俘交换",
-        "headline": "俄乌假日停火与战俘交换：北京时间1月1日19:24:48快讯，19:26:16采集",
-        "detail": "乌方称继此前两批换俘后原则同意新安排；美联社页面标时北京时间18:37:05，更新时刻不明，表述为1月7日前后",
-        "step": "乌方称一月七日前后拟各换俘五百人",
-        "time": "2027-01-01T19:24:48+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4101384.d.html"
       },
       {
         "topic": "中国移动平头哥服务器集采",
@@ -4334,8 +4323,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 05:50",
-      "updated": "2027-01-02T05:50:11+08:00",
+      "asof": "2027-01-02 06:14",
+      "updated": "2027-01-02T06:14:26+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
