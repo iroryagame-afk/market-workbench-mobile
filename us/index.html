@@ -242,9 +242,17 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .search-box input { width: 100%; height: 34px; padding: 0 12px 0 34px; border-radius: var(--radius-sm); background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-primary); font-size: var(--text-sm); outline: none; }
 .search-box .s-ic { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; stroke: var(--text-muted); fill: none; stroke-width: 1.75; pointer-events: none; }
 
-.act-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(152px, 1fr)); gap: 10px; }
-.act-chip { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); background: var(--bg-elevated); min-width: 0; }
+.act-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.act-chip { display: flex; flex-direction: column; gap: 4px; padding: 10px 11px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); background: var(--bg-elevated); min-width: 0; }
+.act-lbl { font-size: var(--text-xs); color: var(--text-primary); line-height: 1.3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.act-bot { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; font-size: var(--text-sm); }
 .act-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; font-size: var(--text-xs); min-width: 0; }
+.radar-feed-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.radar-feed-card { display: flex; flex-direction: column; gap: 5px; padding: 11px 13px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); background: var(--bg-elevated); min-width: 0; }
+.rf-head { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.rf-ts { font-size: 11px; font-weight: 600; color: var(--text-muted); background: var(--bg-surface); border: 1px solid var(--border-subtle); padding: 1px 6px; border-radius: 5px; flex-shrink: 0; }
+.rf-title { font-size: var(--text-sm); font-weight: 600; color: var(--text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; flex: 1; }
+.rf-body { font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .g-link { grid-template-columns: minmax(0, 1fr) 120px 210px; gap: 14px; }
 
 .stat-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
@@ -371,6 +379,7 @@ th.num, td.num { text-align: right; }
 @media (min-width: 900px) {
   .pick-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .strat-matrix { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .radar-feed-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (min-width: 1024px) {
@@ -381,7 +390,9 @@ th.num, td.num { text-align: right; }
   .metric-strip.metric-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .metric-cell { border-bottom: none; }
   .metric-cell:last-child { border-right: none; }
-  .ov-grid { grid-template-columns: 7fr 5fr; gap: 22px; align-items: start; }
+  .ov-grid { grid-template-columns: 11fr 10fr; gap: 22px; align-items: start; }
+  .act-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ov-grid .act-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dual-split { grid-template-columns: 1fr 1fr; }
   .dual-cell { border-bottom: none; border-right: 1px solid var(--border-subtle); }
   .dual-cell:last-child { border-right: none; }
@@ -409,11 +420,12 @@ th.num, td.num { text-align: right; }
   .m-val { font-size: 1.05rem; display: flex; align-items: baseline; gap: 4px; flex-wrap: nowrap; }
   .m-val .src-pill { font-size: 9.5px; padding: 1px 4px; }
   .g-focus, .g-day { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; align-items: start; }
+  .g-focus .cell-top, .g-hold .cell-top { flex-wrap: wrap; row-gap: 4px; }
   .g-focus .day-act-cell, .g-day .day-act-cell { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; align-items: center; padding-top: 7px; border-top: 1px dashed var(--border-subtle); }
   .tbl-hdr.g-hold, .col-lvl { display: none; }
   .g-hold { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; align-items: start; }
   .g-hold .hold-act-cell { grid-column: 1 / -1; align-items: flex-start; text-align: left; padding-top: 7px; border-top: 1px dashed var(--border-subtle); }
-  .hold-mob-lvl { display: block; font-size: 11.5px; color: var(--text-secondary); margin-top: 3px; }
+  .hold-mob-lvl { display: block; font-size: 11px; color: var(--text-secondary); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .vault-bar { padding: 12px 16px; }
   .vault-input { width: 132px; }
   .g-disc { grid-template-columns: minmax(0, 1fr) 64px 74px; gap: 6px; }
@@ -896,6 +908,13 @@ th.num, td.num { text-align: right; }
             </a>
           </div>
         </section>
+        <section class="panel">
+          <div class="panel-head">
+            <div class="panel-title"><span>亚欧先导与期指风向</span><span class="small muted">夜盘建仓参考</span></div>
+            <a class="more-link" href="extended.html">联动映射 →</a>
+          </div>
+          <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-lbl fw-600">日经225(EWJ)</div><div class="act-bot tnum"><span data-live-gpx="日经225(EWJ)" class="small muted">89.45</span><span data-live-gchg="日经225(EWJ)" class="dn fw-600">-0.37%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">韩国KOSPI(EWY)</div><div class="act-bot tnum"><span data-live-gpx="韩国KOSPI(EWY)" class="small muted">123.33</span><span data-live-gchg="韩国KOSPI(EWY)" class="dn fw-600">-0.32%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">台湾加权(EWT)</div><div class="act-bot tnum"><span data-live-gpx="台湾加权(EWT)" class="small muted">75.22</span><span data-live-gchg="台湾加权(EWT)" class="dn fw-600">-0.57%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">恒生科技</div><div class="act-bot tnum"><span data-live-gpx="恒生科技" class="small muted">3528.55</span><span data-live-gchg="恒生科技" class="up fw-600">+0.09%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">上证指数</div><div class="act-bot tnum"><span data-live-gpx="上证指数" class="small muted">3610.97</span><span data-live-gchg="上证指数" class="up fw-600">+0.76%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">德国DAX(EWG)</div><div class="act-bot tnum"><span data-live-gpx="德国DAX(EWG)" class="small muted">40.19</span><span data-live-gchg="德国DAX(EWG)" class="dn fw-600">-1.23%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">欧洲50(VGK)</div><div class="act-bot tnum"><span data-live-gpx="欧洲50(VGK)" class="small muted">83.82</span><span data-live-gchg="欧洲50(VGK)" class="dn fw-600">-0.52%</span></div></div><div class="act-chip"><div class="act-lbl fw-600">美原油(USO)</div><div class="act-bot tnum"><span data-live-gpx="美原油(USO)" class="small muted">136.25</span><span data-live-gchg="美原油(USO)" class="up fw-600">+4.56%</span></div></div></div></div>
+        </section>
       </div>
 
       <div class="col-stack">
@@ -912,24 +931,16 @@ th.num, td.num { text-align: right; }
             <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="OCS">OCS</button><span class="fw-600 truncate">Oculis</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="OCS">7.82</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="OCS">-1.64%</span><span class="src-pill src-close" data-live-src="OCS">昨收</span></div></div><div class="ev-risk-desc">[01-01 06:23] Oculis干眼症注册试验未达终点：Oculis（美股 OCS）干眼症药物关键试验失败，盘后跌约16.5%。公司将研发资源转向神经眼科。本轮为风险预警，无可靠受益候选。 首次公布结果｜北京时间2027年1月1日05:05公告，05:08:58采集。</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="DDOG">DDOG</button><span class="fw-600 truncate">Datadog</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="DDOG">200.73</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="DDOG">-0.84%</span><span class="src-pill src-close" data-live-src="DDOG">昨收</span></div></div><div class="ev-risk-desc">[01-01 05:22] Datadog合作伙伴数据安全事件：此前媒体披露合作伙伴数据风险，发言人称少数伙伴账户受影响。04:04:14发言人后续回应称问题已修复，其他系统和客户未受影响。广泛流失风险下修，非独立审计，未见新增订单。24小时查公告，7天核影响范围，30天看续约，若扩大则重新评估。</div></div>
           </div>
         </section>
-
-        <section class="panel">
-          <div class="panel-head">
-            <div class="panel-title"><span>亚欧先导与期指风向</span><span class="small muted">夜盘建仓参考</span></div>
-            <a class="more-link" href="extended.html">联动映射 →</a>
-          </div>
-          <div class="panel-body"><div class="act-grid"><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">日经225(EWJ)</span><span data-live-gchg="日经225(EWJ)" class="dn fw-600 tnum" style="flex-shrink:0">-0.37%</span></div><div data-live-gpx="日经225(EWJ)" class="small muted tnum">89.45</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">韩国KOSPI(EWY)</span><span data-live-gchg="韩国KOSPI(EWY)" class="dn fw-600 tnum" style="flex-shrink:0">-0.32%</span></div><div data-live-gpx="韩国KOSPI(EWY)" class="small muted tnum">123.33</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">台湾加权(EWT)</span><span data-live-gchg="台湾加权(EWT)" class="dn fw-600 tnum" style="flex-shrink:0">-0.57%</span></div><div data-live-gpx="台湾加权(EWT)" class="small muted tnum">75.22</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">恒生科技</span><span data-live-gchg="恒生科技" class="up fw-600 tnum" style="flex-shrink:0">+0.09%</span></div><div data-live-gpx="恒生科技" class="small muted tnum">3528.55</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">上证指数</span><span data-live-gchg="上证指数" class="up fw-600 tnum" style="flex-shrink:0">+0.76%</span></div><div data-live-gpx="上证指数" class="small muted tnum">3610.97</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">德国DAX(EWG)</span><span data-live-gchg="德国DAX(EWG)" class="dn fw-600 tnum" style="flex-shrink:0">-1.23%</span></div><div data-live-gpx="德国DAX(EWG)" class="small muted tnum">40.19</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">欧洲50(VGK)</span><span data-live-gchg="欧洲50(VGK)" class="dn fw-600 tnum" style="flex-shrink:0">-0.52%</span></div><div data-live-gpx="欧洲50(VGK)" class="small muted tnum">83.82</div></div><div class="act-chip"><div class="act-top"><span class="fw-600 truncate">美原油(USO)</span><span data-live-gchg="美原油(USO)" class="up fw-600 tnum" style="flex-shrink:0">+4.56%</span></div><div data-live-gpx="美原油(USO)" class="small muted tnum">136.25</div></div></div></div>
-        </section>
-
-        <section class="panel" id="liveRadarPanel" style="display:none">
-          <div class="panel-head">
-            <div class="panel-title"><span>30 秒实时雷达信号</span><span class="chip chip-ok" id="livePhaseChip">监听中</span></div>
-            <span class="small muted tnum" id="liveRadarTs">—</span>
-          </div>
-          <div class="panel-body"><div class="wire-list" id="liveRadarList"></div></div>
-        </section>
       </div>
     </div>
+
+    <section class="panel" id="liveRadarPanel" style="display:none;margin-top:22px">
+      <div class="panel-head">
+        <div class="panel-title"><span>30 秒实时雷达信号</span><span class="chip chip-ok" id="livePhaseChip">监听中</span></div>
+        <span class="small muted tnum" id="liveRadarTs">—</span>
+      </div>
+      <div class="panel-body"><div class="radar-feed-grid" id="liveRadarList"></div></div>
+    </section>
     
     <section class="panel dh-panel" id="dataHealthPanel" style="margin-top:22px">
       <div class="panel-head">
@@ -1325,7 +1336,7 @@ function renderUsHoldings(data, isLocalMode) {
       +     '<span class="chip chip-muted">' + escHtml(x.side) + ' ' + escHtml(x.qty) + qtyUnit + '</span>'
       +   '</div>'
       +   '<div class="small muted tnum">成本 ' + Number(x.cost || 0).toFixed(2) + vwapTxt + ' · 日线:' + escHtml(x.chan_day) + ' / 30分:' + escHtml(x.chan_m30) + '</div>'
-      +   '<div class="hold-mob-lvl tnum">减仓 ' + sup + ' ｜ 硬止损 ' + stp + ' ｜ 压力 ' + res + '</div>'
+      +   '<div class="hold-mob-lvl tnum">减仓 ' + sup + ' · 止损 ' + stp + ' · 压力 ' + res + '</div>'
       + '</div>'
       + '<div class="chg-stack tnum">'
       +   '<span class="fw-600"' + liveAttr + '>' + pxDisp + '</span>'
@@ -1625,11 +1636,11 @@ function applyLiveTick(tick) {
     rl.innerHTML = tick.alerts.slice(0, 6).map(a => {
       const hm = String(a.at || '').slice(11, 16) || '刚刚';
       const div = document.createElement('div');
-      div.className = 'wire-row';
-      div.innerHTML = '<div class="wire-ts tnum"></div><div><div class="wire-title"></div><div class="wire-sub"></div></div>';
-      div.querySelector('.wire-ts').textContent = hm;
-      div.querySelector('.wire-title').textContent = a.title || '';
-      div.querySelector('.wire-sub').textContent = a.body || '';
+      div.className = 'radar-feed-card';
+      div.innerHTML = '<div class="rf-head"><span class="rf-ts tnum"></span><span class="rf-title"></span></div><div class="rf-body"></div>';
+      div.querySelector('.rf-ts').textContent = hm;
+      div.querySelector('.rf-title').textContent = a.title || '';
+      div.querySelector('.rf-body').textContent = a.body || '';
       return div.outerHTML;
     }).join('');
   }
