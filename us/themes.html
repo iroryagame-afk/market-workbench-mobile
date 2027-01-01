@@ -98,6 +98,44 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .hdr-meta { font-size: var(--text-xs); color: var(--text-muted); display: flex; align-items: center; gap: 6px 8px; flex-wrap: wrap; max-width: 100%; }
 
 .metric-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); overflow: hidden; margin-bottom: 22px; }
+
+/* Master Traffic Light Switch (1-Second Go / Caution / Stop Decision) */
+.tl-banner { display: flex; flex-direction: column; gap: 14px; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-left: 4px solid var(--border-strong); border-radius: var(--radius-lg); padding: 16px 20px; box-shadow: var(--shadow-sm); margin-bottom: 16px; transition: border-color var(--duration-fast) var(--ease-out); }
+.tl-banner.tl-green { border-left-color: var(--ok); }
+.tl-banner.tl-amber { border-left-color: var(--warn); }
+.tl-banner.tl-red { border-left-color: var(--bad); }
+.tl-main { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.tl-housing { display: flex; flex-direction: column; gap: 5px; padding: 7px 6px; border-radius: 999px; background: var(--bg-elevated); border: 1px solid var(--border-subtle); flex-shrink: 0; }
+.tl-lamp { width: 11px; height: 11px; border-radius: 50%; opacity: 0.16; transition: opacity var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); }
+.lamp-red { background: var(--bad); }
+.lamp-amber { background: var(--warn); }
+.lamp-green { background: var(--ok); }
+.tl-banner.tl-red .lamp-red { opacity: 1; box-shadow: 0 0 0 3px var(--bad-bg); }
+.tl-banner.tl-amber .lamp-amber { opacity: 1; box-shadow: 0 0 0 3px var(--warn-bg); }
+.tl-banner.tl-green .lamp-green { opacity: 1; box-shadow: 0 0 0 3px var(--ok-bg); }
+.tl-copy { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.tl-title { font-size: var(--text-lg); font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
+.tl-banner.tl-green .tl-title { color: var(--ok); }
+.tl-banner.tl-amber .tl-title { color: var(--warn); }
+.tl-banner.tl-red .tl-title { color: var(--bad); }
+.tl-action { font-size: var(--text-sm); color: var(--text-secondary); line-height: 1.5; }
+.tl-subs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding-top: 12px; border-top: 1px solid var(--border-subtle); }
+.tl-sub-item { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.tl-sub-lbl { font-size: 11px; color: var(--text-muted); font-weight: 500; }
+.tl-pill { display: inline-flex; align-items: center; gap: 5px; font-size: var(--text-xs); font-weight: 600; padding: 3px 8px; border-radius: 6px; width: fit-content; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tl-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+.pill-ok { background: var(--ok-bg); color: var(--ok); } .pill-ok .tl-dot { background: var(--ok); }
+.pill-warn { background: var(--warn-bg); color: var(--warn); } .pill-warn .tl-dot { background: var(--warn); }
+.pill-bad { background: var(--bad-bg); color: var(--bad); } .pill-bad .tl-dot { background: var(--bad); }
+@media (min-width: 1024px) {
+  .tl-banner { flex-direction: row; align-items: center; justify-content: space-between; gap: 24px; }
+  .tl-subs { border-top: none; padding-top: 0; border-left: 1px solid var(--border-subtle); padding-left: 20px; flex-shrink: 0; grid-template-columns: repeat(3, auto); gap: 16px; }
+}
+@media (max-width: 719px) {
+  .tl-banner { padding: 14px 15px; }
+  .tl-subs { grid-template-columns: 1fr; gap: 7px; }
+  .tl-sub-item { flex-direction: row; align-items: center; justify-content: space-between; }
+}
 .metric-cell { padding: 16px 18px; display: flex; flex-direction: column; gap: 7px; border-bottom: 1px solid var(--border-subtle); border-right: 1px solid var(--border-subtle); }
 .m-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: var(--text-xs); color: var(--text-muted); }
 .m-val { font-size: var(--text-xl); font-weight: 700; letter-spacing: -0.025em; line-height: 1.2; }
@@ -2202,6 +2240,59 @@ function syncBuyCopyButtons(blocked, reason) {
     btn.title = blocked ? window.__valveBlockReason : '';
   });
 }
+function updateTrafficLight(sv, expired) {
+  const box = document.getElementById('trafficLight');
+  if (!box) return;
+  const ttl = document.getElementById('tlTitle');
+  const act = document.getElementById('tlAction');
+  const subT = document.getElementById('tlSubTrend');
+  const subV = document.getElementById('tlSubVol');
+  const subC = document.getElementById('tlSubCal');
+  const st = (!sv || expired) ? 'HALT' : String(sv.state || 'HALT');
+  const bgt = (!sv || expired) ? 0 : (sv.risk_budget_pct ?? 0);
+  const color = st === 'ATTACK' ? 'green' : (st === 'CAUTIOUS' ? 'amber' : 'red');
+  box.className = 'tl-banner tl-' + color;
+  if (ttl) {
+    ttl.textContent = expired ? '红灯 · 数据偏旧，暂停新开仓（预算 0%）' : (
+      color === 'green' ? ('绿灯 · 可正常开仓（风险预算 ' + bgt + '%）')
+      : (color === 'amber' ? ('黄灯 · 谨慎半仓，只做确认信号（预算 ' + bgt + '%）')
+      : ('红灯 · 暂停新开仓，只守存量（预算 ' + bgt + '%）'))
+    );
+  }
+  if (act) {
+    act.textContent = expired ? '实时风控快照已过期，请刷新核对后再决定是否操作。' : (
+      color === 'green' ? '大盘站稳 MA21 且波动温和，策略触发即可按计划买进；结构健康持仓可原仓过夜。'
+      : (color === 'amber' ? '存在局部波动或长假/早收干扰，新开仓减半且等放量站稳均价；持仓挂好止损控仓过夜。'
+      : '当前不新买、不追高；已有实盘持仓按下方体检表守住硬止损或控仓过夜。')
+    );
+  }
+  if (!sv) return;
+  const rsns = Array.isArray(sv.reasons) ? sv.reasons : [];
+  if (subT) {
+    const spyOk = (sv.spy_above_ma21 !== undefined && sv.spy_above_ma21 !== null) ? sv.spy_above_ma21 : sv.spy_above_ma20;
+    const spyRsn = rsns.find(r => String(r).includes('SPY')) || '未站稳 MA21';
+    subT.className = 'tl-pill pill-' + (spyOk === true ? 'ok' : 'bad');
+    subT.innerHTML = '<i class="tl-dot"></i>' + escHtml(spyOk === true ? '站稳 MA21' : spyRsn);
+  }
+  if (subV) {
+    const vx = sv.vix || {};
+    let vc = 'ok', vt = 'VIX 温和';
+    if (vx.price === null || vx.price === undefined) { vc = 'warn'; vt = 'VIX 待核验'; }
+    else if (Number(vx.price) >= 30 || (Number(vx.price) >= 22 && vx.ratio_vix3m !== null && Number(vx.ratio_vix3m) >= 1.03)) { vc = 'bad'; vt = 'VIX ' + Number(vx.price).toFixed(1) + ' 恐慌'; }
+    else if ((vx.change_pct !== null && Number(vx.change_pct) >= 8) || (vx.ratio_vix3m !== null && Number(vx.ratio_vix3m) >= 1.0)) { vc = 'warn'; vt = 'VIX ' + Number(vx.price).toFixed(1) + ' 偏高'; }
+    else { vc = 'ok'; vt = 'VIX ' + Number(vx.price).toFixed(1) + ' 温和'; }
+    subV.className = 'tl-pill pill-' + vc;
+    subV.innerHTML = '<i class="tl-dot"></i>' + escHtml(vt);
+  }
+  if (subC) {
+    const calRsn = rsns.find(r => /长假|早收|休市|宏观/.test(String(r)));
+    let cc = 'ok', ct = '常规交易窗口';
+    if (calRsn) { cc = 'warn'; ct = String(calRsn).split('（')[0]; }
+    else if (sv.session_status === 'closed') { cc = 'warn'; ct = '当前休市'; }
+    subC.className = 'tl-pill pill-' + cc;
+    subC.innerHTML = '<i class="tl-dot"></i>' + escHtml(ct);
+  }
+}
 function enforceValveFreshness() {
   const nowMs = Date.now();
   const validMs = window.__valveValidUntilMs;
@@ -2214,6 +2305,7 @@ function enforceValveFreshness() {
       if (vChip) { vChip.textContent = '状态偏旧·暂停开仓'; vChip.className = 'chip chip-warn'; }
       const sFoot = document.getElementById('sideValveText');
       if (sFoot) sFoot.textContent = '安全阀 · 状态偏旧';
+      updateTrafficLight(null, true);
     }
     syncBuyCopyButtons(true, why);
   }
@@ -2504,6 +2596,7 @@ function applyLiveTick(tick) {
     const sFoot = document.getElementById('sideValveText');
     if (sFoot) sFoot.textContent = '安全阀 · 缺失核验';
     syncBuyCopyButtons(true, '实时tick缺少新版安全阀，已暂停买单复制');
+    updateTrafficLight(null, true);
   } else {
     const sv = tick.safety_valve;
     const validMs = sv.valid_until ? Date.parse(sv.valid_until) : NaN;
@@ -2545,6 +2638,7 @@ function applyLiveTick(tick) {
       vSub.textContent = bits.join(' · ');
     }
     syncBuyCopyButtons(!svAllow, svExpired ? '安全阀已过期，暂停买单复制' : ((sv.reasons && sv.reasons[0]) || '当前安全阀暂停开仓'));
+    updateTrafficLight(sv, svExpired);
   }
   document.querySelectorAll('[data-live-px]').forEach(el => {
     const q = tick.quotes[el.getAttribute('data-live-px')];
