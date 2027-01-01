@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T06:44:06+08:00",
-  "ny_time": "2027-01-01 17:44 ET",
+  "generated_at": "2027-01-02T07:14:45+08:00",
+  "ny_time": "2027-01-01 18:14 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1529.1,
+      "age_min": 1559.7,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T06:44:06+08:00",
-    "valid_until": "2027-01-02T07:44:06+08:00"
+    "evaluated_at": "2027-01-02T07:14:45+08:00",
+    "valid_until": "2027-01-02T08:14:45+08:00"
   },
   "indices": [
     {
@@ -2117,7 +2117,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "06:44",
+    "updated_at_bj": "07:14",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3514,7 +3514,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 06:44",
+      "checked_at": "2027-01-02 07:14",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4046,9 +4046,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 05:55",
-    "brief_date": "01-02 05:55",
-    "brief_age_hours": 0.8,
+    "session_label": "实时事件池 · 更新 01-02 06:54",
+    "brief_date": "01-02 06:54",
+    "brief_age_hours": 0.3,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4614,7 +4614,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T06:41:59.176451+08:00",
+    "health_at": "2027-01-02T07:12:00.709355+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4742,7 +4742,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T06:43:59+08:00",
+    "updated_at": "2027-01-02T07:14:38+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -4756,7 +4756,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 06:43",
+    "last_eval_bj": "2027-01-02 07:14",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -4796,6 +4796,38 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-02 06:37",
+      "title": "霍尔木兹海峡油轮通航风险：德黑兰传出爆炸且知情人士称美方已展开新一轮打击",
+      "summary": "北京时间06:37:50快讯，06:38:26采集，爆炸获现场报道，行动规模未核。",
+      "tag": "重点事件",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 5,
+      "entities": [
+        {
+          "label": "油气/军工(XLE·ITA)",
+          "copy": ""
+        }
+      ]
+    },
+    {
+      "time": "01-02 06:20",
+      "title": "美国与古巴紧张局势：据报古巴东部部分空域限制延长至北京1月4日03时",
+      "summary": "北京时间06:20:17快讯，06:22:56采集。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "油气/军工(XLE·ITA)",
+          "copy": ""
+        }
+      ]
+    },
     {
       "time": "01-02 05:05",
       "title": "俄乌假日停火与战俘交换：新年停火到期报道未见续期确认",
@@ -5039,33 +5071,6 @@
       "impact_label": "中性",
       "stars": 2,
       "entities": []
-    },
-    {
-      "time": "01-01 12:23",
-      "title": "三门核电三期建设：6号机组核岛首罐混凝土浇筑",
-      "summary": "北京时间1月1日12:23:01报道，12:24:58采集。三门核电6号机组核岛首罐混凝土浇筑，实际时分未披露。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-01 12:22",
-      "title": "Petronet与卡塔尔能源液化天然气履约：印度进口商再次发出不可抗力通知",
-      "summary": "北京时间1月1日12:22:22报道，12:24:58采集。12月31日已通知下游，原公告时分待核。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "XLE 能源",
-          "copy": "XLE"
-        }
-      ]
     }
   ]
 }
