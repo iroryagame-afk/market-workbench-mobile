@@ -240,7 +240,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .ev-row-head .num { text-align: right; }
 .ev-lead-desc { font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.55; }
 .ev-risk-desc { font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.55; border-left: 2px solid var(--warn); padding-left: 8px; }
-.wire-row { display: grid; grid-template-columns: 50px 1fr; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--border-subtle); }
+.wire-row { display: grid; grid-template-columns: 76px 1fr; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--border-subtle); }
 .wire-row:last-child { border-bottom: none; }
 .wire-ts { font-size: var(--text-xs); color: var(--text-muted); padding-top: 2px; }
 .wire-title { font-size: var(--text-sm); font-weight: 500; line-height: 1.5; }
@@ -299,7 +299,21 @@ th.num, td.num { text-align: right; }
 .sk-cnt { font-size: 1.15rem; font-weight: 700; color: var(--st-col); letter-spacing: -0.02em; flex-shrink: 0; }
 .sk-unit { font-size: 11px; font-weight: 500; color: var(--text-muted); margin-left: 2px; }
 .sk-rule { font-size: 11.5px; color: var(--text-secondary); line-height: 1.45; }
-.sk-ref { font-size: 11px; color: var(--text-muted); margin-top: auto; padding-top: 2px; }
+.sk-tag-line { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.sk-ref { font-size: 11px; color: var(--text-muted); }
+.res-strip { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 20px; background: var(--ok-bg); border-bottom: 1px solid var(--border-subtle); }
+.res-strip.is-empty { background: var(--bg-elevated); }
+.res-list { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.res-item { display: inline-flex; align-items: center; gap: 5px; }
+.picks-foot-nav { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 6px 0 4px; }
+.night-play-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.night-play-card { border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 14px 16px; background: var(--bg-elevated); }
+.np-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.night-targets-list { display: flex; flex-direction: column; gap: 6px; }
+.night-target-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 10px; border-radius: var(--radius-sm); background: var(--bg-surface); border: 1px solid var(--border-subtle); }
+.nt-left { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; min-width: 0; }
+.nt-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+.nt-plan { white-space: nowrap; }
 
 .pick-toolbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .strat-section { padding: 4px 0 20px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 18px; }
@@ -399,7 +413,7 @@ th.num, td.num { text-align: right; }
         <a class="mkt-btn" href="../a/index.html">A 股</a>
         <a class="mkt-btn active" href="index.html">美 股</a>
       </div>
-      <nav class="side-nav"><a class="nav-link active" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">今日总览</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">板块梯队</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">策略全池</span></a><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">夜盘盘前</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟复盘</span></a><a class="nav-link" href="news.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg></span><span class="nav-txt">全球电讯</span></a></nav>
+      <nav class="side-nav"><a class="nav-link active" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">今日总览</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">板块与ETF</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">策略全池</span></a><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">夜盘盘前</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟复盘</span></a><a class="nav-link" href="news.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg></span><span class="nav-txt">全球电讯</span></a></nav>
     </div>
     <div class="side-foot">
       <div class="foot-row"><span id="sideValveText">安全阀 · 防守停开</span><span class="tnum">2026-12-31</span></div>
@@ -424,13 +438,13 @@ th.num, td.num { text-align: right; }
       <div class="page-header">
         <div>
           <h1>美股今日总览</h1>
-          <p>统一北京时间：顶部看「今日重点关注 Top 5」，下方看盘前/夜盘操作池与事件避雷</p>
+          <p>统一北京时间：顶部看实盘体检与今日重点跟踪，下方看操作池与事件避雷</p>
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 08:34</span>
+          <span id="hdrUpdated">北京时间 08:40</span>
         </div>
       </div>
       
@@ -453,7 +467,7 @@ th.num, td.num { text-align: right; }
     <div class="metric-cell">
       <div class="m-top"><span>大盘安全阀 &amp; 波动风控</span><span class="chip chip-danger" id="valveChip">防守停开 · 预算0%</span></div>
       <div class="m-val tnum">14 <span class="unit">/ 42 强ETF</span></div>
-      <div class="m-sub tnum" id="valveReasons">VIX 17.69(+5.2%) · R=0.89 · QQQ-SPY -0.21pp · SPY(723.41) 跌破 MA21(722.00) · 长假前夕（休市至 2027-01-04·控隔夜风险） · 季末调仓窗 · 美债 14:00 ET 早收</div>
+      <div class="m-sub tnum" id="valveReasons">VIX 17.69(+5.2%) · R=0.89 · QQQ-SPY -0.21pp · SPY(723.41) 尚未站稳 MA21 确认位(724.17) · 长假前夕（休市至 2027-01-04·控隔夜风险） · 季末调仓窗 · 美债 14:00 ET 早收</div>
     </div></section>
     
     <section class="panel" id="usHoldingsPanel" style="margin-bottom:22px">
@@ -491,7 +505,7 @@ th.num, td.num { text-align: right; }
             <div class="panel-title">
               <span>今日重点跟踪</span>
               <span class="chip chip-muted tnum" title="正盘补建基线 23:32">有效 5 · 新增 0/3 · 弃看 0</span>
-              <span class="chip chip-blue tnum" title="每日定版窗口：每日 22:05–22:20 盘前定版｜上次同步：2026-12-31 13:00">今美上次同步 13:00</span>
+              <span class="chip chip-blue tnum" title="每日定版窗口：每日 22:05–22:20 盘前定版｜上次同步：2026-12-31 13:00">今美上次同步 12-31 13:00</span>
             </div>
             <a class="more-link" href="picks.html">策略全池 (13 只) →</a>
           </div>
@@ -682,11 +696,12 @@ th.num, td.num { text-align: right; }
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">回踩21日线低吸+VCP缩量突破</span>
+                  
                   <span class="tag-accent">已在今美</span>
                   
                   
                 </div>
-                <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 174.53 / 止损参考 159.58）</div>
+                <div class="small muted day-hint">结构参考位 174.53 ｜ 止损参考 159.58 ｜ +6%目标 185.0</div>
               </div>
               <div class="chg-stack tnum">
                 <span class="fw-600" data-live-px="GH">174.53</span>
@@ -709,11 +724,12 @@ th.num, td.num { text-align: right; }
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">回踩21日线低吸</span>
+                  
                   <span class="tag-accent">已在今美</span>
                   
                   
                 </div>
-                <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 140.44 / 止损参考 130.77）</div>
+                <div class="small muted day-hint">结构参考位 140.44 ｜ 止损参考 130.77 ｜ +6%目标 148.87</div>
               </div>
               <div class="chg-stack tnum">
                 <span class="fw-600" data-live-px="LDOS">140.44</span>
@@ -736,15 +752,16 @@ th.num, td.num { text-align: right; }
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">VCP缩量突破</span>
+                  
                   <span class="tag-accent">已在今美</span>
                   
                   
                 </div>
-                <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 44.78 / 止损参考 41.52）</div>
+                <div class="small muted day-hint">结构参考位 44.78 ｜ 止损参考 41.52 ｜ +6%目标 47.47</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="IOT">44.75</span>
-                <span class="small up fw-600" data-live-chg="IOT">+0.17%</span>
+                <span class="fw-600" data-live-px="IOT">44.89</span>
+                <span class="small up fw-600" data-live-chg="IOT">+0.49%</span>
                 <span class="src-pill src-live" data-live-src="IOT">盘后</span>
               </div>
               <div class="num tnum col-sp warn-txt fw-600" data-live-sp="IOT">1.03%</div>
@@ -763,18 +780,19 @@ th.num, td.num { text-align: right; }
                 </div>
                 <div class="chip-subrow">
                   <span class="chip chip-muted">VCP缩量突破</span>
+                  
                   <span class="tag-accent">已在今美</span>
                   
                   
                 </div>
-                <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 275.6 / 止损参考 265.83）</div>
+                <div class="small muted day-hint">结构参考位 275.6 ｜ 止损参考 265.83 ｜ +6%目标 292.14</div>
               </div>
               <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="AMZN">269.67</span>
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.13%</span>
+                <span class="fw-600" data-live-px="AMZN">269.56</span>
+                <span class="small dn fw-600" data-live-chg="AMZN">-0.17%</span>
                 <span class="src-pill src-live" data-live-src="AMZN">盘后</span>
               </div>
-              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.05%</div>
+              <div class="num tnum col-sp ok-txt fw-600" data-live-sp="AMZN">0.10%</div>
               <div class="day-act-cell">
                 <span class="chip chip-blue">防守停开·暂不开仓</span>
                 <span class="small muted">暂停开仓</span>
@@ -793,8 +811,9 @@ th.num, td.num { text-align: right; }
                   
                   
                   
+                  
                 </div>
-                <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 93.0 / 止损参考 85.93）</div>
+                <div class="small muted day-hint">结构参考位 93.0 ｜ 止损参考 85.93 ｜ +6%目标 98.58</div>
               </div>
               <div class="chg-stack tnum">
                 <span class="fw-600" data-live-px="OKE">93.00</span>
@@ -820,8 +839,9 @@ th.num, td.num { text-align: right; }
                   
                   
                   
+                  
                 </div>
-                <div class="small muted day-hint">SPY(723.41) 跌破 MA21(722.00)，暂停新开仓（保留候选观察，结构参考位 285.78 / 止损参考 274.35）</div>
+                <div class="small muted day-hint">结构参考位 285.78 ｜ 止损参考 274.35 ｜ +6%目标 302.93</div>
               </div>
               <div class="chg-stack tnum">
                 <span class="fw-600" data-live-px="IBM">278.94</span>
@@ -838,7 +858,7 @@ th.num, td.num { text-align: right; }
 
         <section class="panel">
           <div class="panel-head">
-            <div class="panel-title"><span>美股模拟双盘</span><span class="chip chip-ok" id="paperEvalChip">自动撮合中 · 08:34</span></div>
+            <div class="panel-title"><span>美股模拟双盘</span><span class="chip chip-ok" id="paperEvalChip">自动撮合中 · 08:41</span></div>
             <a class="more-link" href="paper.html">账本详情 →</a>
           </div>
           <div class="dual-split">
@@ -860,14 +880,14 @@ th.num, td.num { text-align: right; }
         
         <section class="panel">
           <div class="panel-head">
-            <div class="panel-title"><span>事件催化 &amp; 关键时点（北京时间）</span><span class="chip chip-muted">正式 0 · 观察 6 · 避雷 2</span><span class="chip chip-muted">历史简报 · 12-30 16:30待更新</span></div>
+            <div class="panel-title"><span>事件催化 &amp; 关键时点（北京时间）</span><span class="chip chip-muted">正式 2 · 观察 6 · 避雷 2</span></div>
             <a class="more-link" href="news.html">全部电讯与催化 →</a>
           </div>
           <div class="panel-body">
             <div class="ev-clock-box"><div class="ev-clock-line"><span class="chip chip-warn">宏观时钟</span><span>7天：追踪设备交付期及电池交易条款。1月6日Cal-Maine及Conagra财报分别关注蛋价与食品销量。</span></div></div>
-            <div class="ev-empty-formal"><span class="chip chip-muted">正式候选：暂无</span><span class="small muted">未获原件确认或净收益未量化，宁缺毋滥</span></div>
-            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="ASML">ASML</button><span class="fw-600 truncate">阿斯麦</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="ASML">1354.29</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="ASML">-0.98%</span><span class="src-pill src-close" data-live-src="ASML">昨收</span></div></div><div class="ev-lead-desc">16:01快讯及16:05报道称SK海力士拟在两年内向阿斯麦采购约9.31万亿韩元DUV设备。若属实，ASML是被点名的供应商</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVGO">AVGO</button><span class="fw-600 truncate">博通</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AVGO">386.85</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVGO">-1.74%</span><span class="src-pill src-close" data-live-src="AVGO">昨收</span></div></div><div class="ev-lead-desc">甲骨文向博通融资购买OpenAI芯片及Meta租用谷歌TPU仍属匿名消息。即使成交，也要核实是否只是替换原有预算，以及卖方融资带来的信用风险</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="STLA">STLA</button><span class="fw-600 truncate">Stellantis NV</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="STLA">3.00</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="STLA">-0.99%</span><span class="src-pill src-close" data-live-src="STLA">昨收</span></div></div><div class="ev-lead-desc">Stellantis公告确认拟出售StarPlus Energy的49%股权给三星SDI。15:42首见快讯，15:52公司稿</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="RGTI">RGTI</button><span class="fw-600 truncate">Rigetti Computing</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="RGTI">9.90</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="RGTI">-5.44%</span><span class="src-pill src-close" data-live-src="RGTI">昨收</span></div></div><div class="ev-lead-desc">Rigetti公告确认印度客户验收108量子比特系统，拟在四季度确认相关收入，全年约2000万美元指引维持不变。交付风险降低，尚无追加订单</div></div>
-            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="LU">LU</button><span class="fw-600 truncate">陆金所控股</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="LU">7.32</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="LU">+1.39%</span><span class="src-pill src-close" data-live-src="LU">昨收</span></div></div><div class="ev-risk-desc">另据港股公告，陆金所LU第四季预亏148亿至175亿元人民币，其中140亿至160亿元为非现金调整</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AVXL">AVXL</button><span class="fw-600 truncate">Anavex Life Sciences</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="AVXL">0.55</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AVXL">-3.20%</span><span class="src-pill src-close" data-live-src="AVXL">昨收</span></div></div><div class="ev-risk-desc">Anavex第四财季每股亏0.20美元，上年同期亏0.11美元，AVXL盘后跌约13%。今晚未核到重要公司确认盘前发布</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>已核验正式候选</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="FCX">FCX</button><span class="chip chip-ok">正式·85分·PASS</span></div><div class="num tnum fw-600" data-live-px="FCX">56.30</div><div class="chg-stack tnum"><span class="up fw-600" data-live-chg="FCX">+12.53%</span><span class="src-pill src-close" data-live-src="FCX">昨收</span></div></div><div class="ev-lead-desc">美国精炼铜进口关税（12-31 11:52）· 美国正式对指定进口精炼铜和铜合金加征关税。唯一候选为自由港 US.FCX，核心变量是美国本土铜售价相对国际铜价的溢价。 税则附件明确覆盖7403项下四类精炼铜和三类铜合金，不宜扩展到全部铜矿、废铜或铜制品。 政策落地｜2025年措施主要针对半成品和高含铜衍生品。此前已提出分段税率，本次确认按</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="NRG">NRG</button><span class="chip chip-ok">正式·79分·PASS</span></div><div class="num tnum fw-600" data-live-px="NRG">104.87</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="NRG">-1.75%</span><span class="src-pill src-close" data-live-src="NRG">昨收</span></div></div><div class="ev-lead-desc">NRG得州数据中心天然气发电项目（12-30 23:35）· NRG Energy（US.NRG）由观察转为正式候选。得州首个数据中心配套发电项目已签长期购电协议，投运后15年的预期收益有了合同支持。 北京时间12月30日项目快讯20:32:08，采集20:32:48。购电协议报道20:59:06，采集21:00:16。本轮核实SEC披露</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>观察线索（待核验）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="TM">TM</button><span class="fw-600 truncate">丰田汽车</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="TM">222.23</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="TM">-0.09%</span><span class="src-pill src-close" data-live-src="TM">昨收</span></div></div><div class="ev-lead-desc">[01-01 08:24] 美国对加拿大汽车关税与本土扩产激励：卡尼称美方举措违反美墨加协定，属于加方立场，尚无正式反制清单。此前美国公布35%税率。24小时跟踪双方通知，7天看豁免与反制品类，30天核车企采购及钢铝铜来源，若协商暂缓则跨境成本冲击下修。 未核到明确受益标的。</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="TAYD">TAYD</button><span class="fw-600 truncate">Taylor Devices</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="TAYD">57.12</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="TAYD">-2.44%</span><span class="src-pill src-close" data-live-src="TAYD">昨收</span></div></div><div class="ev-lead-desc">[01-01 06:23] Taylor Devices财报预期及订单转化：本轮补核，不重置时效。财报及交叉核对：FY27Q2销售943.95万美元、EPS 0.20美元，上年同期1160.35万美元、0.64美元。较原第三方1400万美元、0.88或0.92美元分别低456.05万美元、0.68或0.72美元，非同口径一致预期差。管理层强调订单转</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="KEN">KEN</button><span class="fw-600 truncate">Kenon</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="KEN">70.27</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="KEN">-0.16%</span><span class="src-pill src-close" data-live-src="KEN">昨收</span></div></div><div class="ev-lead-desc">[01-01 01:07] CPV西弗吉尼亚Shay燃气电站容量协议：此前设备协议后，2.1GW项目新增约11年容量销售协议，买方为超大规模云服务商关联方。公司通稿入口 Kenon披露转载 前次设备协议。推演：长期锁定容量有助项目融资，投运预计远至2032年。KEN通过OPC和CPV间接持有，不能按全额归属或视为即期收入，合同价格和预期差待核。24</div></div><div class="ev-lead-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="AZN">AZN</button><span class="fw-600 truncate">阿斯利康</span><span class="src-pill temp-mild">待核验</span></div><div class="num tnum fw-600" data-live-px="AZN">175.45</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="AZN">-0.12%</span><span class="src-pill src-close" data-live-src="AZN">昨收</span></div></div><div class="ev-lead-desc">[12-31 15:51] 阿斯利康莎伏乐中国准入：媒体称莎伏乐近日获批联合常规治疗中重度活动性自身抗体阳性系统性红斑狼疮成人，实际批件时间待核。推演：新增治疗选择，集团盈利增量未知。24小时查原始批件，7天看供货，30天跟踪支付准入，适应症不符或价格受限则下修。</div></div>
+            <div class="tbl-hdr in-body g-ev"><span>利空避雷（已拦截）</span><span class="num">现价</span><span class="num">涨跌</span></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="OCS">OCS</button><span class="fw-600 truncate">Oculis</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="OCS">7.82</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="OCS">-1.64%</span><span class="src-pill src-close" data-live-src="OCS">昨收</span></div></div><div class="ev-risk-desc">[01-01 06:23] Oculis干眼症注册试验未达终点：Oculis（美股 OCS）干眼症药物关键试验失败，盘后跌约16.5%。公司将研发资源转向神经眼科。本轮为风险预警，无可靠受益候选。 首次公布结果｜北京时间2027年1月1日05:05公告，05:08:58采集。Oculis干眼症注册试验PREDICT-1未达到主要及关键次要终点。 公</div></div><div class="ev-risk-row"><div class="ev-row-head g-ev"><div class="cell-top"><button type="button" class="code-btn" data-copy="DDOG">DDOG</button><span class="fw-600 truncate">Datadog</span><span class="src-pill temp-hot">已拦截</span></div><div class="num tnum fw-600" data-live-px="DDOG">200.73</div><div class="chg-stack tnum"><span class="dn fw-600" data-live-chg="DDOG">-0.84%</span><span class="src-pill src-close" data-live-src="DDOG">昨收</span></div></div><div class="ev-risk-desc">[01-01 05:22] Datadog合作伙伴数据安全事件：此前媒体披露合作伙伴数据风险，发言人称少数伙伴账户受影响。04:04:14发言人后续回应称问题已修复，其他系统和客户未受影响。广泛流失风险下修，非独立审计，未见新增订单。24小时查公告，7天核影响范围，30天看续约，若扩大则重新评估。</div></div>
           </div>
         </section>
 
@@ -892,7 +912,7 @@ th.num, td.num { text-align: right; }
   </div>
 </div>
 
-<nav class="mobile-dock"><a class="active" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>今日总览</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>板块梯队</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>策略全池</span></a><a class="" href="extended.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg><span>夜盘盘前</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>模拟复盘</span></a><a class="" href="news.html"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg><span>全球电讯</span></a></nav>
+<nav class="mobile-dock"><a class="active" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>今日总览</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>板块与ETF</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>策略全池</span></a><a class="" href="extended.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg><span>夜盘盘前</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>模拟复盘</span></a><a class="" href="news.html"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg><span>全球电讯</span></a></nav>
 <div id="toast" class="toast"></div>
 
 <script>
@@ -903,7 +923,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T09:34:21+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T09:40:59+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
