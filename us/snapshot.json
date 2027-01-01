@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T02:43:58+08:00",
-  "ny_time": "2027-01-01 13:43 ET",
+  "generated_at": "2027-01-02T03:14:38+08:00",
+  "ny_time": "2027-01-01 14:14 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1289.0,
+      "age_min": 1319.6,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T02:43:58+08:00",
-    "valid_until": "2027-01-02T03:43:58+08:00"
+    "evaluated_at": "2027-01-02T03:14:38+08:00",
+    "valid_until": "2027-01-02T04:14:38+08:00"
   },
   "indices": [
     {
@@ -2117,7 +2117,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "02:44",
+    "updated_at_bj": "03:14",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3514,7 +3514,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 02:43",
+      "checked_at": "2027-01-02 03:14",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4046,9 +4046,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 01:49",
-    "brief_date": "01-02 01:49",
-    "brief_age_hours": 0.9,
+    "session_label": "实时事件池 · 更新 01-02 02:46",
+    "brief_date": "01-02 02:46",
+    "brief_age_hours": 0.5,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4623,7 +4623,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T02:41:43.769077+08:00",
+    "health_at": "2027-01-02T03:11:45.786946+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4751,7 +4751,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T02:43:51+08:00",
+    "updated_at": "2027-01-02T03:14:31+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -4765,7 +4765,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 02:43",
+    "last_eval_bj": "2027-01-02 03:14",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -4805,6 +4805,28 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-02 02:38",
+      "title": "霍尔木兹海峡油轮通航风险：苏哈尔北10海里油轮近失通报无损待排重",
+      "summary": "北京时间1月2日02:38:52位置快讯，02:39:00抛射物落在附近，02:39:06船员安全且船未受损，02:39:31采集。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-02 02:00",
+      "title": "Opendoor产权服务平台Rails：Rails面向企业和开发者发布",
+      "summary": "北京时间1月2日02:00公司公告列表，02:05:47采集。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-02 01:28",
       "title": "霍尔木兹海峡油轮通航风险：英国预防性撤出驻伊朗使馆人员转远程办公",
@@ -5064,42 +5086,6 @@
         {
           "label": "SMH 半导体",
           "copy": "SMH"
-        }
-      ]
-    },
-    {
-      "time": "01-01 09:56",
-      "title": "消费级存储芯片合约价格：十二月PC DDR4持平及模组用DDR5下跌9.8%",
-      "summary": "北京时间1月1日09:56:51早间报道，09:59:25采集，本轮补核。原数据12月31日发布，具体时分未核。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "SMH 半导体",
-          "copy": "SMH"
-        }
-      ]
-    },
-    {
-      "time": "01-01 09:55",
-      "title": "小鹏汽车季度交付：2026年第四季度交付170530辆",
-      "summary": "北京时间1月1日09:55:21快讯，09:56:22采集。10:07公司英文稿，10:11:02采集。12月60252辆，全年454897辆。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "XPEV",
-          "copy": "XPEV"
-        },
-        {
-          "label": "09868.HK",
-          "copy": ""
         }
       ]
     }
