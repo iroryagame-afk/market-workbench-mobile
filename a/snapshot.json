@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T22:44:47+08:00",
+  "generated_at": "2027-01-01T22:52:13+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -277,9 +277,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 22:44:40",
+    "at": "2027-01-01 22:52:01",
     "p0_count": 3,
-    "other_count": 66
+    "other_count": 58
   },
   "market_temp": {
     "status": "ok",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "22:44",
+      "updated_hm": "22:52",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2902,7 +2902,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T21:44:00+08:00",
+    "published": "2027-01-01T22:47:20+08:00",
     "count": 8,
     "items": [
       {
@@ -3098,8 +3098,17 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T21:44:00+08:00",
+    "global_news_published": "2027-01-01T22:47:20+08:00",
     "global_news": [
+      {
+        "topic": "米其林网络安全事件与轮胎交付风险",
+        "headline": "米其林网络安全事件与轮胎交付风险：北京时间1月1日22:15 GlobeNewswire公告列表，22:20:53采集，原文页未能复取",
+        "detail": "22:28:40新浪转述部分应用可能中断，未核实停产或延迟交货；公告入口 转述 首次观察",
+        "step": "米其林披露网络安全事件及防护措施可能影响服务",
+        "time": "2027-01-01T22:15:00+08:00",
+        "major": false,
+        "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
+      },
       {
         "topic": "霍尔木兹海峡油轮通航风险",
         "headline": "霍尔木兹海峡油轮通航风险：北京时间1月1日19:31纽约时报报道地区会谈计划，19:36:10新浪转述伊方列出伊朗、巴基斯坦、土耳其、埃及、沙特和卡塔尔，19:38:…",
@@ -3198,15 +3207,6 @@
         "time": "2027-01-01T12:24:35+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4268276.d.html"
-      },
-      {
-        "topic": "Petronet与卡塔尔能源液化天然气履约",
-        "headline": "Petronet与卡塔尔能源液化天然气履约：北京时间1月1日12:22:22报道，12:24:58采集",
-        "detail": "12月31日已通知下游，原公告时分待核；披露转载显示3月已有不可抗力，本次涉及2027年1月装船量未确认及GAIL、印度石油、BPCL，非新增全面停供",
-        "step": "印度进口商再次发出不可抗力通知",
-        "time": "2027-01-01T12:22:22+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4266528.d.html"
       }
     ]
   },
@@ -4334,8 +4334,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 22:44",
-      "updated": "2027-01-01T22:44:45+08:00",
+      "asof": "2027-01-01 22:52",
+      "updated": "2027-01-01T22:52:11+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
