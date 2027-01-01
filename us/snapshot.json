@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T13:23:05+08:00",
-  "ny_time": "2027-01-01 00:23 ET",
+  "generated_at": "2027-01-01T13:53:43+08:00",
+  "ny_time": "2027-01-01 00:53 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "HALT",
@@ -24,7 +24,7 @@
     "data_quality": "ok",
     "reasons": [
       "SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
-      "恢复确认中（需2次新时间戳且满30分，约剩30分）"
+      "恢复确认中（需2次新时间戳且满30分，约剩0分）"
     ],
     "bg_tags": [],
     "calendar": {
@@ -48,7 +48,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 488.1,
+      "age_min": 518.7,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,9 +59,9 @@
       "growth_breakout_warn": false,
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
-    "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩30分）。待行情/会话/窗口恢复后自动解除。",
-    "evaluated_at": "2027-01-01T13:23:05+08:00",
-    "valid_until": "2027-01-01T14:23:05+08:00"
+    "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩0分）。待行情/会话/窗口恢复后自动解除。",
+    "evaluated_at": "2027-01-01T13:53:43+08:00",
+    "valid_until": "2027-01-01T14:53:43+08:00"
   },
   "indices": [
     {
@@ -2118,7 +2118,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "13:23",
+    "updated_at_bj": "13:53",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3243,7 +3243,7 @@
       "add_max": 3
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 13:23",
+      "checked_at": "2027-01-01 13:53",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3775,9 +3775,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 12:28",
-    "brief_date": "01-01 12:28",
-    "brief_age_hours": 0.9,
+    "session_label": "实时事件池 · 更新 01-01 13:32",
+    "brief_date": "01-01 13:32",
+    "brief_age_hours": 0.4,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -3807,6 +3807,16 @@
       }
     ],
     "watch_leads": [
+      {
+        "ticker": "NIO",
+        "summary": "[01-01 13:32] 蔚来季度交付：快讯，12:35:21采集公司稿。12月35581辆，全年404451辆。四季度仅比公司指引上限104000辆多150辆，约0.14%，不构成明显超预期。24小时查品牌结构，7天核优惠，30天跟踪订单及毛利，低价车型占比提升可能削弱利润贡献。",
+        "time_label": "01-01 13:32",
+        "bias": "bull",
+        "bias_label": "偏多·待核",
+        "price": 2.53,
+        "change_pct": 1.2,
+        "name": "蔚来"
+      },
       {
         "ticker": "LI",
         "summary": "[01-01 11:32] 理想汽车季度交付：12月41553辆，全年409264辆。年末累计1949479辆减三季度末1833651辆，推算第四季度115828辆，较原指引11万至11.5万辆上限多828辆，约0.72%，不足以推断利润上修。 未核到同口径市场一致预期。",
@@ -3856,16 +3866,6 @@
         "price": 57.12,
         "change_pct": -2.44,
         "name": "Taylor Devices"
-      },
-      {
-        "ticker": "KEN",
-        "summary": "[01-01 01:07] CPV西弗吉尼亚Shay燃气电站容量协议：此前设备协议后，2.1GW项目新增约11年容量销售协议，买方为超大规模云服务商关联方。Kenon前次设备协议。推演：长期锁定容量有助项目融资，投运预计远至2032年。",
-        "time_label": "01-01 01:07",
-        "bias": "bull",
-        "bias_label": "偏多·待核",
-        "price": 70.27,
-        "change_pct": -0.16,
-        "name": "Kenon"
       }
     ],
     "risk_vetoes": [
@@ -3905,12 +3905,12 @@
       "OCS"
     ],
     "watch_tickers": [
+      "NIO",
       "LI",
       "XPEV",
       "TSLA",
       "TM",
-      "TAYD",
-      "KEN"
+      "TAYD"
     ]
   },
   "cross_market": {
@@ -4343,7 +4343,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T13:22:02.052985+08:00",
+    "health_at": "2027-01-01T13:52:50.958532+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4466,7 +4466,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T13:23:15+08:00",
+    "updated_at": "2027-01-01T13:53:50+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（HALT 暂停新开·盯防存量）",
@@ -4480,7 +4480,7 @@
     ],
     "spy_gate": "工作台暂停新增风险（行情/会话/宏观窗口受限）",
     "risk_state": "HALT",
-    "last_eval_bj": "2027-01-01 13:23",
+    "last_eval_bj": "2027-01-01 13:53",
     "b_candidates_next": [
       {
         "code": "COPX",
@@ -4521,6 +4521,26 @@
   },
   "news_wire": [
     {
+      "time": "01-01 12:30",
+      "title": "蔚来季度交付：2026年第四季度交付104150辆",
+      "summary": "北京时间1月1日12:30公司发布，12:31:08先采集快讯，12:35:21采集公司稿。12月35581辆，全年404451辆。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "NIO",
+          "copy": "NIO"
+        },
+        {
+          "label": "09866.HK",
+          "copy": ""
+        }
+      ]
+    },
+    {
       "time": "01-01 12:24",
       "title": "西物院中性束离子源研发：最高加速电压122千伏及最高引出束流54安报道",
       "summary": "北京时间1月1日12:24:35报道，12:24:58采集，研发实际时刻待核。",
@@ -4528,6 +4548,17 @@
       "is_formal": false,
       "impact": "neutral",
       "impact_label": "中性",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-01 12:23",
+      "title": "三门核电三期建设：6号机组核岛首罐混凝土浇筑",
+      "summary": "北京时间1月1日12:23:01报道，12:24:58采集。三门核电6号机组核岛首罐混凝土浇筑，实际时分未披露。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
       "stars": 2,
       "entities": []
     },
@@ -4807,38 +4838,6 @@
       "impact_label": "利空",
       "stars": 2,
       "entities": []
-    },
-    {
-      "time": "01-01 01:55",
-      "title": "霍尔木兹海峡油轮通航风险：特朗普回应尚未决定恢复大规模打击",
-      "summary": "北京时间1月1日01:55:07 Axios发布，02:03:19采集中文快讯。此前消息人士称美方开会讨论，特朗普本人称尚未决定是否再度大规模打击伊朗。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 4,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
-        }
-      ]
-    },
-    {
-      "time": "01-01 01:36",
-      "title": "Datadog合作伙伴数据安全事件：媒体引述合作方通知披露信息泄露",
-      "summary": "北京时间1月1日01:36:49快讯，01:38:15采集，实际事发及通知时间早于报道。未核到公司完整公告。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "DDOG",
-          "copy": "DDOG"
-        }
-      ]
     }
   ]
 }
