@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T22:25:32+08:00",
-  "ny_time": "2027-01-01 09:25 ET",
+  "generated_at": "2027-01-01T22:53:46+08:00",
+  "ny_time": "2027-01-01 09:53 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1030.5,
+      "age_min": 1058.8,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T22:25:32+08:00",
-    "valid_until": "2027-01-01T23:25:32+08:00"
+    "evaluated_at": "2027-01-01T22:53:46+08:00",
+    "valid_until": "2027-01-01T23:53:46+08:00"
   },
   "indices": [
     {
@@ -2117,7 +2117,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "22:25",
+    "updated_at_bj": "22:53",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3514,7 +3514,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 22:25",
+      "checked_at": "2027-01-01 22:53",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4046,9 +4046,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 20:42",
-    "brief_date": "01-01 20:42",
-    "brief_age_hours": 1.7,
+    "session_label": "实时事件池 · 更新 01-01 22:47",
+    "brief_date": "01-01 22:47",
+    "brief_age_hours": 0.1,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4614,7 +4614,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T22:24:46.010325+08:00",
+    "health_at": "2027-01-01T22:53:30.114843+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4737,7 +4737,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T22:25:41+08:00",
+    "updated_at": "2027-01-01T22:54:16+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4751,7 +4751,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 22:25",
+    "last_eval_bj": "2027-01-01 22:54",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -4791,6 +4791,17 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-01 22:15",
+      "title": "米其林网络安全事件与轮胎交付风险：米其林披露网络安全事件及防护措施可能影响服务",
+      "summary": "北京时间1月1日22:15 GlobeNewswire公告列表，22:20:53采集，原文页未能复取。22:28:40新浪转述部分应用可能中断，未核实停产或延迟交货。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-01 19:36",
       "title": "霍尔木兹海峡油轮通航风险：伊方披露1月3日德黑兰地区外长会拟参会名单",
@@ -5093,22 +5104,6 @@
         {
           "label": "SMH 半导体",
           "copy": "SMH"
-        }
-      ]
-    },
-    {
-      "time": "01-01 07:00",
-      "title": "美国对加拿大汽车关税与本土扩产激励：卡尼质疑协定合规性未公布反制清单",
-      "summary": "北京时间1月1日07:00:38报道，07:01:43采集。卡尼称美方举措违反美墨加协定，属于加方立场，尚无正式反制清单。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 4,
-      "entities": [
-        {
-          "label": "TM 丰田",
-          "copy": "TM"
         }
       ]
     }
