@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T10:33:05+08:00",
+  "generated_at": "2027-01-01T10:37:19+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 10:29:26",
+    "at": "2027-01-01 10:34:30",
     "p0_count": 3,
     "other_count": 55
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "10:33",
+      "updated_hm": "10:37",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2931,7 +2931,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T09:29:37+08:00",
+    "published": "2027-01-01T10:33:59+08:00",
     "count": 9,
     "items": [
       {
@@ -3158,8 +3158,26 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T09:29:37+08:00",
+    "global_news_published": "2027-01-01T10:33:59+08:00",
     "global_news": [
+      {
+        "topic": "理想汽车季度交付",
+        "headline": "理想汽车季度交付：北京时间1月1日10:10公司英文稿，10:16:13采集",
+        "detail": "12月41553辆，全年409264辆；年末累计1949479辆减三季度末1833651辆，推算第四季度115828辆，较原指引11万至11.5万辆上限多828辆，约0.72%，不足以推断利润上修",
+        "step": "2026年第四季度按累计量推算115828辆",
+        "time": "2027-01-01T10:10:00+08:00",
+        "major": false,
+        "url": "https://www.globenewswire.com/news-release/2027/01/01/3428964/0/en/li-auto-inc-december-2026-delivery-update.html"
+      },
+      {
+        "topic": "小鹏汽车季度交付",
+        "headline": "小鹏汽车季度交付：北京时间1月1日09:55:21快讯，09:56:22采集",
+        "detail": "10:07公司英文稿，10:11:02采集；12月60252辆，全年454897辆",
+        "step": "2026年第四季度交付170530辆",
+        "time": "2027-01-01T09:55:21+08:00",
+        "major": false,
+        "url": "https://www.globenewswire.com/news-release/2027/01/01/3428963/0/en/xpeng-announces-vehicle-delivery-results-for-december-and-full-year-2026.html"
+      },
       {
         "topic": "零跑汽车年度交付",
         "headline": "零跑汽车年度交付：北京时间1月1日09:15:37报道，09:28:36采集",
@@ -3249,24 +3267,6 @@
         "time": "2026-12-31T21:17:00+08:00",
         "major": false,
         "url": "https://www.prnewswire.com/news-releases/taylor-devices-announces-fiscal-year-2027-second-quarter-and-first-half-results-302977005.html"
-      },
-      {
-        "topic": "Oculis干眼症PREDICT-1注册试验",
-        "headline": "Oculis干眼症PREDICT-1注册试验：全球重大资讯监控｜2027年1月1日05时（北京时间） Oculis（美股 OCS）干眼症药物关键试验失败，盘后跌约16.5%",
-        "detail": "公司将研发资源转向神经眼科；本轮为风险预警，无可靠受益候选",
-        "step": "Licaminlimab主要与关键次要终点均未达到",
-        "time": "2027-01-01T05:05:00+08:00",
-        "major": true,
-        "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html"
-      },
-      {
-        "topic": "Datadog合作伙伴数据安全事件",
-        "headline": "Datadog合作伙伴数据安全事件：北京时间1月1日04:04:05报道，04:05:58采集",
-        "detail": "此前媒体披露合作伙伴数据风险，发言人称少数伙伴账户受影响；04:04:14发言人后续回应称问题已修复，其他系统和客户未受影响",
-        "step": "发言人确认少量伙伴受影响并称已修复",
-        "time": "2027-01-01T04:04:05+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamnq8663816.d.html"
       }
     ]
   },
@@ -3910,7 +3910,7 @@
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
       "asof": "2026-12-31 15:00:00",
-      "updated": "2027-01-01T10:31:40+08:00",
+      "updated": "2027-01-01T10:35:45+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 97319.21,
       "sim_cash": 8124.21,
@@ -4394,8 +4394,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 10:33",
-      "updated": "2027-01-01T10:33:03+08:00",
+      "asof": "2027-01-01 10:37",
+      "updated": "2027-01-01T10:37:17+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
