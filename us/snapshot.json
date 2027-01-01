@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T20:33:08+08:00",
-  "ny_time": "2027-01-01 07:33 ET",
+  "generated_at": "2027-01-01T21:04:51+08:00",
+  "ny_time": "2027-01-01 08:04 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "HALT",
@@ -48,7 +48,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 918.1,
+      "age_min": 949.8,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -60,8 +60,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩0分）。待行情/会话/窗口恢复后自动解除。",
-    "evaluated_at": "2027-01-01T20:33:08+08:00",
-    "valid_until": "2027-01-01T21:33:08+08:00"
+    "evaluated_at": "2027-01-01T21:04:51+08:00",
+    "valid_until": "2027-01-01T22:04:51+08:00"
   },
   "indices": [
     {
@@ -2118,7 +2118,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "20:33",
+    "updated_at_bj": "21:04",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3243,7 +3243,7 @@
       "add_max": 3
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 20:33",
+      "checked_at": "2027-01-01 21:04",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3775,9 +3775,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 19:38",
-    "brief_date": "01-01 19:38",
-    "brief_age_hours": 0.9,
+    "session_label": "实时事件池 · 更新 01-01 20:42",
+    "brief_date": "01-01 20:42",
+    "brief_age_hours": 0.4,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4343,7 +4343,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T20:33:27.492729+08:00",
+    "health_at": "2027-01-01T21:04:23.059256+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4466,7 +4466,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T20:33:39+08:00",
+    "updated_at": "2027-01-01T21:04:57+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（HALT 暂停新开·盯防存量）",
@@ -4480,7 +4480,7 @@
     ],
     "spy_gate": "工作台暂停新增风险（行情/会话/宏观窗口受限）",
     "risk_state": "HALT",
-    "last_eval_bj": "2027-01-01 20:33",
+    "last_eval_bj": "2027-01-01 21:04",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -4520,6 +4520,17 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-01 19:36",
+      "title": "霍尔木兹海峡油轮通航风险：伊方披露1月3日德黑兰地区外长会拟参会名单",
+      "summary": "北京时间1月1日19:31纽约时报报道地区会谈计划，19:36:10新浪转述伊方列出伊朗、巴基斯坦、土耳其、埃及、沙特和卡塔尔，19:38:45采集名单。仅为计划，未核得各方全部确认。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-01 19:24",
       "title": "俄乌假日停火与战俘交换：乌方称一月七日前后拟各换俘五百人",
@@ -4827,22 +4838,6 @@
         {
           "label": "TM 丰田",
           "copy": "TM"
-        }
-      ]
-    },
-    {
-      "time": "01-01 06:21",
-      "title": "俄亥俄州数据中心税收优惠：HB176签署收紧新增项目优惠",
-      "summary": "北京时间1月1日06:21:25报道，06:24:08采集。报道指州长签署HB176，未来数据中心销售税及使用税最高豁免减半。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 4,
-      "entities": [
-        {
-          "label": "SKYY 云基建",
-          "copy": "SKYY"
         }
       ]
     }
