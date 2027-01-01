@@ -764,7 +764,7 @@ th.num, td.num { text-align: right; }
     
         <section class="panel" style="margin-bottom:20px">
           <div class="panel-head">
-            <div class="panel-title"><span>5 策略精选 · 盘外执行筛选</span><span class="small muted">按买卖价差自动分档</span></div>
+            <div class="panel-title"><span>5 策略精选 · 盘外执行筛选</span><span class="chip chip-muted" id="dayPhaseChip" style="display:none"></span><span class="small muted">按买卖价差自动分档</span></div>
             <span class="chip chip-muted">仅展示高流动性 Top 8</span>
           </div>
           <div class="ext-rule-bar"><span><strong>当前风控门槛</strong>：防守停开（SPY(723.41) 尚未站稳 MA21 确认位(724.17) · 长假前夕（休市至 2027-01-04·控隔夜风险））· 仅对买卖价差 ≤ 0.35% 且未涨透标的盘外限价买半仓，其余改挂正盘条件单免熬夜。</span></div>
@@ -1390,6 +1390,15 @@ function applyLiveTick(tick) {
   }
   const ageSec = Number.isFinite(tickMs) ? Math.max(0, Math.round((Date.now() - tickMs) / 1000)) : null;
   const isClosedPhase = tick.phase === 'closed';
+  const dpc = document.getElementById('dayPhaseChip');
+  if (dpc) {
+    if (isClosedPhase) {
+      dpc.textContent = '休市预备 · 下个交易日生效';
+      dpc.style.display = '';
+    } else {
+      dpc.style.display = 'none';
+    }
+  }
   const tickStaleLimit = isClosedPhase ? (10 * 60) : (5 * 60);
   const tickWarnLimit = isClosedPhase ? (6 * 60) : 120;
   if (ageSec !== null && ageSec > tickStaleLimit) {

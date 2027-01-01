@@ -883,6 +883,15 @@ function applyLiveTick(tick) {
   }
   const ageSec = Number.isFinite(tickMs) ? Math.max(0, Math.round((Date.now() - tickMs) / 1000)) : null;
   const isClosedPhase = tick.phase === 'closed';
+  const dpc = document.getElementById('dayPhaseChip');
+  if (dpc) {
+    if (isClosedPhase) {
+      dpc.textContent = '休市预备 · 下个交易日生效';
+      dpc.style.display = '';
+    } else {
+      dpc.style.display = 'none';
+    }
+  }
   const tickStaleLimit = isClosedPhase ? (10 * 60) : (5 * 60);
   const tickWarnLimit = isClosedPhase ? (6 * 60) : 120;
   if (ageSec !== null && ageSec > tickStaleLimit) {
