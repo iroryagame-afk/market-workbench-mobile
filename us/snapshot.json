@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T10:16:18+08:00",
-  "ny_time": "2026-12-31 21:16 ET",
+  "generated_at": "2027-01-01T10:17:18+08:00",
+  "ny_time": "2026-12-31 21:17 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -51,7 +51,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 301.3,
+      "age_min": 302.3,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,8 +63,8 @@
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T10:16:18+08:00",
-    "valid_until": "2027-01-01T11:16:18+08:00"
+    "evaluated_at": "2027-01-01T10:17:18+08:00",
+    "valid_until": "2027-01-01T11:17:18+08:00"
   },
   "indices": [
     {
@@ -2121,7 +2121,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "10:16",
+    "updated_at_bj": "10:17",
     "phase": "closed",
     "phase_label": "休市静默（次日元旦休市·夜盘关闭）",
     "counts": {
@@ -3518,7 +3518,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 10:16",
+      "checked_at": "2027-01-01 10:17",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4618,7 +4618,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T10:16:03.511925+08:00",
+    "health_at": "2027-01-01T10:17:03.615575+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4679,7 +4679,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T10:16:26+08:00",
+    "updated_at": "2027-01-01T10:17:22+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4693,7 +4693,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 10:16",
+    "last_eval_bj": "2027-01-01 10:17",
     "b_candidates_next": [
       {
         "code": "COPX",
@@ -4775,9 +4775,9 @@
       "summary": "北京时间1月1日08:00:22快讯，08:00:31采集。12月出口同比增长103.3%，进口增长39%。另一快讯预期87.9%，首条89%，调查口径不同，前月修订为100.3%。",
       "tag": "全球催化",
       "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 4,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
       "entities": [
         {
           "label": "半导体/EWY",
@@ -4814,7 +4814,12 @@
       "impact": "bear",
       "impact_label": "利空",
       "stars": 4,
-      "entities": []
+      "entities": [
+        {
+          "label": "SKYY 云基建",
+          "copy": "SKYY"
+        }
+      ]
     },
     {
       "time": "01-01 06:14",
@@ -4822,10 +4827,19 @@
       "summary": "北京时间1月1日06:14:20报道，06:14:55采集快讯误写增加，06:36:49采集更正。EIA月表确认9月1392.9万桶降至10月1364.1万桶，原表12月31日发布时分未知。",
       "tag": "全球催化",
       "is_formal": false,
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 2,
-      "entities": []
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "XLE 能源",
+          "copy": "XLE"
+        },
+        {
+          "label": "USO 原油",
+          "copy": "USO"
+        }
+      ]
     },
     {
       "time": "01-01 06:00",
@@ -4835,8 +4849,13 @@
       "is_formal": false,
       "impact": "neutral",
       "impact_label": "中性",
-      "stars": 2,
-      "entities": []
+      "stars": 3,
+      "entities": [
+        {
+          "label": "油气/军工(XLE·ITA)",
+          "copy": ""
+        }
+      ]
     },
     {
       "time": "01-01 05:30",
@@ -4917,7 +4936,12 @@
       "impact": "bear",
       "impact_label": "利空",
       "stars": 4,
-      "entities": []
+      "entities": [
+        {
+          "label": "油气/军工(XLE·ITA)",
+          "copy": ""
+        }
+      ]
     },
     {
       "time": "01-01 01:36",
@@ -4943,8 +4967,13 @@
       "is_formal": false,
       "impact": "neutral",
       "impact_label": "中性",
-      "stars": 2,
-      "entities": []
+      "stars": 3,
+      "entities": [
+        {
+          "label": "油气/军工(XLE·ITA)",
+          "copy": ""
+        }
+      ]
     },
     {
       "time": "01-01 01:06",
@@ -4986,8 +5015,13 @@
       "is_formal": false,
       "impact": "bull",
       "impact_label": "利好",
-      "stars": 2,
-      "entities": []
+      "stars": 3,
+      "entities": [
+        {
+          "label": "SKYY 云基建",
+          "copy": "SKYY"
+        }
+      ]
     },
     {
       "time": "12-31 23:57",
@@ -4998,7 +5032,12 @@
       "impact": "bear",
       "impact_label": "利空",
       "stars": 4,
-      "entities": []
+      "entities": [
+        {
+          "label": "汽车/跨境贸易",
+          "copy": ""
+        }
+      ]
     },
     {
       "time": "12-31 23:01",
