@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T01:42:27+08:00",
-  "ny_time": "2027-01-01 12:42 ET",
+  "generated_at": "2027-01-02T02:13:05+08:00",
+  "ny_time": "2027-01-01 13:13 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1227.4,
+      "age_min": 1258.1,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T01:42:27+08:00",
-    "valid_until": "2027-01-02T02:42:27+08:00"
+    "evaluated_at": "2027-01-02T02:13:05+08:00",
+    "valid_until": "2027-01-02T03:13:05+08:00"
   },
   "indices": [
     {
@@ -2117,7 +2117,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "01:42",
+    "updated_at_bj": "02:13",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3514,7 +3514,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 01:42",
+      "checked_at": "2027-01-02 02:13",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4046,9 +4046,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 00:42",
-    "brief_date": "01-02 00:42",
-    "brief_age_hours": 1.0,
+    "session_label": "实时事件池 · 更新 01-02 01:49",
+    "brief_date": "01-02 01:49",
+    "brief_age_hours": 0.4,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4623,7 +4623,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T01:41:39.789101+08:00",
+    "health_at": "2027-01-02T02:11:41.771267+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4751,7 +4751,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T01:42:20+08:00",
+    "updated_at": "2027-01-02T02:12:59+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -4765,7 +4765,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 01:42",
+    "last_eval_bj": "2027-01-02 02:12",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -4805,6 +4805,17 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-02 01:28",
+      "title": "霍尔木兹海峡油轮通航风险：英国预防性撤出驻伊朗使馆人员转远程办公",
+      "summary": "北京时间1月2日01:28:49新浪转述英国外交部，01:30:42采集，英国公告首发分钟未核定。01:41:06 Axios亦引述英方通告并报道美以领导人此前通话。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-02 00:03",
       "title": "美国众议院先进模型开发暂停倡议传闻：市场消息称杰弗里斯呼吁暂停先进模型开发待核",
@@ -5088,26 +5099,6 @@
         },
         {
           "label": "09868.HK",
-          "copy": ""
-        }
-      ]
-    },
-    {
-      "time": "01-01 09:15",
-      "title": "零跑汽车年度交付：全年交付突破百万辆",
-      "summary": "北京时间1月1日09:15:37报道，09:28:36采集。交付1003337辆，略超百万目标。零跑披露转述。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "零跑 09863.HK",
-          "copy": ""
-        },
-        {
-          "label": "国轩 002074.SZ",
           "copy": ""
         }
       ]

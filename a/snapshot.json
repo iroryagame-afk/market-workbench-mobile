@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-02T01:44:05+08:00",
+  "generated_at": "2027-01-02T02:13:20+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-01 12:42 ET",
-    "updated_at": "2027-01-02T01:42:27+08:00"
+    "ny_time": "2027-01-01 13:13 ET",
+    "updated_at": "2027-01-02T02:13:05+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 01:39:35",
+    "at": "2027-01-02 02:10:01",
     "p0_count": 3,
     "other_count": 56
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "01:44",
+      "updated_hm": "02:13",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1728,9 +1728,9 @@
           },
           {
             "theme": "AI算力与国产芯片",
-            "headline": "Sharon AI出口管制后算力转签与融资：转签10.6MW及融资3.3亿美元组合TCV降至89亿美元",
-            "time": "2026-12-30T20:00:00+08:00",
-            "url": "https://sharonai.com/press-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years/"
+            "headline": "沐曦股份CTO杨建：国产算力的下一场竞争在开发者生态：当人工智能成为新一轮科技竞争的战略高地，算力自主早已不只是“造得出芯片”。真正的考验在于：",
+            "time": "2026-12-31T11:24:53+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969038573.html"
           }
         ]
       },
@@ -1877,9 +1877,9 @@
           },
           {
             "theme": "AI算力与国产芯片",
-            "headline": "Sharon AI出口管制后算力转签与融资：转签10.6MW及融资3.3亿美元组合TCV降至89亿美元",
-            "time": "2026-12-30T20:00:00+08:00",
-            "url": "https://sharonai.com/press-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years/"
+            "headline": "沐曦股份CTO杨建：国产算力的下一场竞争在开发者生态：当人工智能成为新一轮科技竞争的战略高地，算力自主早已不只是“造得出芯片”。真正的考验在于：",
+            "time": "2026-12-31T11:24:53+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969038573.html"
           }
         ]
       },
@@ -2187,9 +2187,9 @@
           },
           {
             "theme": "AI算力与国产芯片",
-            "headline": "Sharon AI出口管制后算力转签与融资：转签10.6MW及融资3.3亿美元组合TCV降至89亿美元",
-            "time": "2026-12-30T20:00:00+08:00",
-            "url": "https://sharonai.com/press-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years/"
+            "headline": "沐曦股份CTO杨建：国产算力的下一场竞争在开发者生态：当人工智能成为新一轮科技竞争的战略高地，算力自主早已不只是“造得出芯片”。真正的考验在于：",
+            "time": "2026-12-31T11:24:53+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969038573.html"
           }
         ]
       }
@@ -2902,7 +2902,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T00:42:08+08:00",
+    "published": "2027-01-02T01:49:00+08:00",
     "count": 8,
     "items": [
       {
@@ -3018,9 +3018,9 @@
       {
         "theme": "AI算力与国产芯片",
         "polarity": "bullish",
-        "headline": "Sharon AI出口管制后算力转签与融资：转签10.6MW及融资3.3亿美元组合TCV降至89亿美元",
-        "time": "2026-12-30T20:00:00+08:00",
-        "url": "https://sharonai.com/press-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years/",
+        "headline": "沐曦股份CTO杨建：国产算力的下一场竞争在开发者生态：当人工智能成为新一轮科技竞争的战略高地，算力自主早已不只是“造得出芯片”。真正的考验在于：国产芯片能否与国产模型彼此适配、共同成长，让国产",
+        "time": "2026-12-31T11:24:53+08:00",
+        "url": "https://finance.eastmoney.com/a/202612313969038573.html",
         "sectors": [
           "AI算力",
           "半导体芯片",
@@ -3052,9 +3052,9 @@
       {
         "theme": "AI算力与国产芯片",
         "polarity": "bullish",
-        "headline": "沐曦股份CTO杨建：国产算力的下一场竞争在开发者生态：当人工智能成为新一轮科技竞争的战略高地，算力自主早已不只是“造得出芯片”。真正的考验在于：国产芯片能否与国产模型彼此适配、共同成长，让国产",
-        "time": "2026-12-31T11:24:53+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313969038573.html",
+        "headline": "三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径(High-NA)极紫外(EUV)光刻设备——该设备",
+        "time": "2026-12-31T14:30:25+08:00",
+        "url": "https://finance.eastmoney.com/a/202612313969129670.html",
         "sectors": [
           "AI算力",
           "半导体芯片",
@@ -3098,8 +3098,17 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T00:42:08+08:00",
+    "global_news_published": "2027-01-02T01:49:00+08:00",
     "global_news": [
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：北京时间1月2日01:28:49新浪转述英国外交部，01:30:42采集，英国公告首发分钟未核定",
+        "detail": "01:41:06 Axios亦引述英方通告并报道美以领导人此前通话；英方撤员报道 Axios 此前拟于1月3日举行地区外长会",
+        "step": "英国预防性撤出驻伊朗使馆人员转远程办公",
+        "time": "2027-01-02T01:28:49+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheqmw0085859.d.html"
+      },
       {
         "topic": "美国众议院先进模型开发暂停倡议传闻",
         "headline": "美国众议院先进模型开发暂停倡议传闻：北京时间1月2日00:03:31新浪市场消息，00:06:13采集，未核得讲话原文或正式提案",
@@ -3126,15 +3135,6 @@
         "time": "2027-01-01T22:15:00+08:00",
         "major": false,
         "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
-      },
-      {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：北京时间1月1日19:31纽约时报报道地区会谈计划，19:36:10新浪转述伊方列出伊朗、巴基斯坦、土耳其、埃及、沙特和卡塔尔，19:38:…",
-        "detail": "仅为计划，未核得各方全部确认；名单 会谈背景 此前油轮爆炸数量待排重",
-        "step": "伊方披露1月3日德黑兰地区外长会拟参会名单",
-        "time": "2027-01-01T19:36:10+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5369347.d.html"
       },
       {
         "topic": "俄乌假日停火与战俘交换",
@@ -4334,8 +4334,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 01:44",
-      "updated": "2027-01-02T01:44:04+08:00",
+      "asof": "2027-01-02 02:13",
+      "updated": "2027-01-02T02:13:19+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
