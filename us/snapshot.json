@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T19:31:17+08:00",
-  "ny_time": "2027-01-01 06:31 ET",
+  "generated_at": "2027-01-01T20:01:56+08:00",
+  "ny_time": "2027-01-01 07:01 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "HALT",
@@ -48,7 +48,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 856.3,
+      "age_min": 886.9,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -60,8 +60,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩0分）。待行情/会话/窗口恢复后自动解除。",
-    "evaluated_at": "2027-01-01T19:31:17+08:00",
-    "valid_until": "2027-01-01T20:31:17+08:00"
+    "evaluated_at": "2027-01-01T20:01:56+08:00",
+    "valid_until": "2027-01-01T21:01:56+08:00"
   },
   "indices": [
     {
@@ -2118,7 +2118,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "19:31",
+    "updated_at_bj": "20:01",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3243,7 +3243,7 @@
       "add_max": 3
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 19:31",
+      "checked_at": "2027-01-01 20:01",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3775,9 +3775,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 18:38",
-    "brief_date": "01-01 18:38",
-    "brief_age_hours": 0.9,
+    "session_label": "实时事件池 · 更新 01-01 19:38",
+    "brief_date": "01-01 19:38",
+    "brief_age_hours": 0.4,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -3809,8 +3809,8 @@
     "watch_leads": [
       {
         "ticker": "BABA",
-        "summary": "[01-01 18:38] 中国移动平头哥服务器集采：12月30日资格预审公告，首发分秒未核。北京时间12月31日20:02:23财新页面时间，1月1日17:36:56转载，17:55:18采集转载，本轮补核不续期。财新及IT之家报道中国移动拟采购1375台搭载平头哥PPU1.5的服务器，共11000张卡。",
-        "time_label": "01-01 18:38",
+        "summary": "[01-01 19:38] 中国移动平头哥服务器集采：12月30日资格预审公告，首发分秒未核。北京时间12月31日20:02:23财新页面时间，1月1日17:36:56转载，17:55:18采集转载，本轮补核不续期。财新及IT之家报道中国移动拟采购1375台搭载平头哥PPU1.5的服务器，共11000张卡。",
+        "time_label": "01-01 19:38",
         "bias": "bull",
         "bias_label": "偏多·待核",
         "price": 82.19,
@@ -4343,7 +4343,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T19:30:29.563462+08:00",
+    "health_at": "2027-01-01T20:01:18.483539+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4466,7 +4466,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T19:31:36+08:00",
+    "updated_at": "2027-01-01T20:02:02+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（HALT 暂停新开·盯防存量）",
@@ -4480,7 +4480,7 @@
     ],
     "spy_gate": "工作台暂停新增风险（行情/会话/宏观窗口受限）",
     "risk_state": "HALT",
-    "last_eval_bj": "2027-01-01 19:31",
+    "last_eval_bj": "2027-01-01 20:02",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -4520,6 +4520,28 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-01 19:24",
+      "title": "俄乌假日停火与战俘交换：乌方称一月七日前后拟各换俘五百人",
+      "summary": "北京时间1月1日19:24:48快讯，19:26:16采集。乌方称继此前两批换俘后原则同意新安排。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-01 18:38",
+      "title": "霍尔木兹海峡油轮通航风险：伊方补充超级油轮船对船转运说法未排重",
+      "summary": "北京时间1月1日18:38:18报道，18:39:55采集。革命卫队称两艘超级油轮触雷，涉及船对船转运。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-01 17:14",
       "title": "比亚迪年度销量与海外交付：2026年海外销量超过180万辆",
@@ -4821,42 +4843,6 @@
         {
           "label": "SKYY 云基建",
           "copy": "SKYY"
-        }
-      ]
-    },
-    {
-      "time": "01-01 06:14",
-      "title": "美国原油月度产量：2026年十月日均产量环比下降28.8万桶",
-      "summary": "北京时间1月1日06:14:20报道，06:14:55采集快讯误写增加，06:36:49采集更正。EIA月表确认9月1392.9万桶降至10月1364.1万桶，原表12月31日发布时分未知。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "XLE 能源",
-          "copy": "XLE"
-        },
-        {
-          "label": "USO 原油",
-          "copy": "USO"
-        }
-      ]
-    },
-    {
-      "time": "01-01 06:00",
-      "title": "美国与古巴紧张局势：白宫指示评估涉古巴组织及个人责任",
-      "summary": "北京时间1月1日06:00:24白宫发布，06:03:33采集。要求司法部长等评估与古巴政权有关的人员和组织在美国反共法下的责任，并依法优先执法。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
         }
       ]
     }
