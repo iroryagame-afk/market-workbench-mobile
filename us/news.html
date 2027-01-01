@@ -464,7 +464,7 @@ th.num, td.num { text-align: right; }
       <nav class="side-nav"><a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">今日总览</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">板块与ETF</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">策略全池</span></a><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">夜盘盘前</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟复盘</span></a><a class="nav-link active" href="news.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg></span><span class="nav-txt">全球电讯</span></a></nav>
     </div>
     <div class="side-foot">
-      <div class="foot-row"><span id="sideValveText">安全阀 · 暂停风险</span><span class="tnum">2026-12-31</span></div>
+      <div class="foot-row"><span id="sideValveText">安全阀 · 防守停开</span><span class="tnum">2026-12-31</span></div>
       <div class="theme-seg">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')"><svg class="th-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>浅色</span></button>
         <button type="button" data-set-theme="dark" onclick="setTheme('dark')"><svg class="th-ic" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><span>深色</span></button>
@@ -490,7 +490,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-01 22:06 ｜ 美东 01-01 09:06</span>
+          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-01 22:25 ｜ 美东 01-01 09:25</span>
           <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" style="text-decoration:none" title="点击查看底部 8 路数据刷新红绿灯">数据红绿灯</a>
           <span>美股交易日 2026-12-31</span>
         </div>
@@ -542,7 +542,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T23:06:47+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T23:25:32+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
@@ -859,14 +859,19 @@ function showUsVaultLocked(errMsg) {
   if (errEl) { errEl.textContent = errMsg || ''; errEl.style.display = errMsg ? '' : 'none'; }
   setHealthItem('dh-holdings', 'warn', '已加密锁定', '等待口令解锁', '手机端 AES-256 加密保护中，解锁后显示持仓实时刷新时间');
 }
+window.__vaultLockGen = window.__vaultLockGen || 0;
+window.__vaultAbortCtrl = window.__vaultAbortCtrl || null;
 async function loadUsHoldings() {
   if (!document.getElementById('usHoldingsPanel')) return;
+  const gen = ++window.__vaultLockGen;
   if (LOCAL_CHECKUP_URL) {
     try {
       const r = await fetch(LOCAL_CHECKUP_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+      if (gen !== window.__vaultLockGen) return;
       if (r.ok) { renderUsHoldings(await r.json(), true); return; }
     } catch (e) {}
   }
+  if (gen !== window.__vaultLockGen) return;
   let savedPass = '';
   try { savedPass = localStorage.getItem(VAULT_LS_KEY) || ''; } catch (e) {}
   if (!savedPass) { showUsVaultLocked(''); return; }
@@ -874,15 +879,24 @@ async function loadUsHoldings() {
 }
 async function _tryUnlockWithPass(pass, manual) {
   if (!window.crypto || !crypto.subtle) { showUsVaultLocked('当前浏览器环境不支持解密（需 HTTPS 或本机）'); return; }
+  const gen = ++window.__vaultLockGen;
+  if (window.__vaultAbortCtrl) { try { window.__vaultAbortCtrl.abort(); } catch (e) {} }
+  const ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+  window.__vaultAbortCtrl = ctrl;
   try {
-    const r = await fetch(VAULT_URL + '?_t=' + Date.now(), { cache: 'no-store' });
+    const opts = ctrl ? { cache: 'no-store', signal: ctrl.signal } : { cache: 'no-store' };
+    const r = await fetch(VAULT_URL + '?_t=' + Date.now(), opts);
+    if (gen !== window.__vaultLockGen) return;
     if (!r.ok) { showUsVaultLocked('暂未拉到加密体检包，请稍后刷新'); return; }
     const blob = await r.json();
+    if (gen !== window.__vaultLockGen) return;
     const data = await decryptUsVault(blob, pass);
+    if (gen !== window.__vaultLockGen) return;
     try { localStorage.setItem(VAULT_LS_KEY, pass); } catch (e) {}
     renderUsHoldings(data, false);
     if (manual) showToast('美股实盘体检已解锁并记住口令');
   } catch (e) {
+    if (gen !== window.__vaultLockGen || (e && e.name === 'AbortError')) return;
     if (!manual) { try { localStorage.removeItem(VAULT_LS_KEY); } catch (ex) {} }
     showUsVaultLocked(manual ? '口令不正确，请重试' : '');
   }
@@ -894,6 +908,10 @@ function unlockUsVault() {
   _tryUnlockWithPass(pass, true);
 }
 function lockUsVault() {
+  window.__vaultLockGen = (window.__vaultLockGen || 0) + 1;
+  if (window.__vaultAbortCtrl) { try { window.__vaultAbortCtrl.abort(); } catch (e) {} window.__vaultAbortCtrl = null; }
+  window.__usHoldData = null;
+  window.__usHoldLocal = false;
   try { localStorage.removeItem(VAULT_LS_KEY); } catch (e) {}
   const inp = document.getElementById('usVaultInput');
   if (inp) inp.value = '';
@@ -1029,6 +1047,14 @@ function applyLiveTick(tick) {
       if (info && info.lbl) {
         el.textContent = info.lbl;
         el.className = 'chip ' + (info.cls || 'chip-muted');
+        const row = el.closest('.focus-row, tr');
+        if (row) {
+          row.style.opacity = info.dropped ? '0.62' : '';
+          row.querySelectorAll('[data-buy-copy]').forEach(btn => {
+            btn.disabled = !!info.dropped;
+            if (info.dropped) btn.style.display = 'none';
+          });
+        }
       }
     });
     if (tick.ledger.upd_hm) {
