@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T18:29:54+08:00",
-  "ny_time": "2027-01-01 05:29 ET",
+  "generated_at": "2027-01-01T19:00:36+08:00",
+  "ny_time": "2027-01-01 06:00 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "HALT",
@@ -48,7 +48,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 794.9,
+      "age_min": 825.6,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -60,8 +60,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩0分）。待行情/会话/窗口恢复后自动解除。",
-    "evaluated_at": "2027-01-01T18:29:54+08:00",
-    "valid_until": "2027-01-01T19:29:54+08:00"
+    "evaluated_at": "2027-01-01T19:00:36+08:00",
+    "valid_until": "2027-01-01T20:00:36+08:00"
   },
   "indices": [
     {
@@ -2118,7 +2118,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "18:29",
+    "updated_at_bj": "19:00",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3243,7 +3243,7 @@
       "add_max": 3
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 18:29",
+      "checked_at": "2027-01-01 19:00",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3775,9 +3775,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 17:38",
-    "brief_date": "01-01 17:38",
-    "brief_age_hours": 0.9,
+    "session_label": "实时事件池 · 更新 01-01 18:38",
+    "brief_date": "01-01 18:38",
+    "brief_age_hours": 0.4,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -3808,9 +3808,19 @@
     ],
     "watch_leads": [
       {
+        "ticker": "BABA",
+        "summary": "[01-01 18:38] 中国移动平头哥服务器集采：12月30日资格预审公告，首发分秒未核。北京时间12月31日20:02:23财新页面时间，1月1日17:36:56转载，17:55:18采集转载，本轮补核不续期。财新及IT之家报道中国移动拟采购1375台搭载平头哥PPU1.5的服务器，共11000张卡。",
+        "time_label": "01-01 18:38",
+        "bias": "bull",
+        "bias_label": "偏多·待核",
+        "price": 82.19,
+        "change_pct": 0.75,
+        "name": "阿里巴巴"
+      },
+      {
         "ticker": "TSLA",
-        "summary": "[01-01 17:38] 泰国电动车消费税与本地生产替代：同题新浪快讯，16:41:50采集东财。泰国新税制今日生效，当地报价显示进口Model Y最高涨90万泰铢。规则解读显示35%为不满足条件时的税率，不适用于所有车型。此前已公布税制，本次新增零售端传导。",
-        "time_label": "01-01 17:38",
+        "summary": "[01-01 18:37] 泰国电动车消费税与本地生产替代：同题新浪快讯，16:41:50采集东财。泰国新税制今日生效，当地报价显示进口Model Y最高涨90万泰铢。规则解读显示35%为不满足条件时的税率，不适用于所有车型。此前已公布税制，本次新增零售端传导。",
+        "time_label": "01-01 18:37",
         "bias": "bear",
         "bias_label": "偏空·待核",
         "price": 389.99,
@@ -3856,16 +3866,6 @@
         "price": 222.23,
         "change_pct": -0.09,
         "name": "丰田汽车"
-      },
-      {
-        "ticker": "TAYD",
-        "summary": "[01-01 06:23] Taylor Devices财报预期及订单转化：本轮补核，不重置时效。财报及交叉核对：FY27Q2销售943.95万美元、EPS 0.20美元，上年同期1160.35万美元、0.64美元。",
-        "time_label": "01-01 06:23",
-        "bias": "bear",
-        "bias_label": "偏空·待核",
-        "price": 57.12,
-        "change_pct": -2.44,
-        "name": "Taylor Devices"
       }
     ],
     "risk_vetoes": [
@@ -3905,12 +3905,12 @@
       "OCS"
     ],
     "watch_tickers": [
+      "BABA",
       "TSLA",
       "NIO",
       "LI",
       "XPEV",
-      "TM",
-      "TAYD"
+      "TM"
     ]
   },
   "cross_market": {
@@ -4343,7 +4343,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T18:28:51.343860+08:00",
+    "health_at": "2027-01-01T18:59:40.427403+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4466,7 +4466,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T18:30:01+08:00",
+    "updated_at": "2027-01-01T19:00:42+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（HALT 暂停新开·盯防存量）",
@@ -4480,7 +4480,7 @@
     ],
     "spy_gate": "工作台暂停新增风险（行情/会话/宏观窗口受限）",
     "risk_state": "HALT",
-    "last_eval_bj": "2027-01-01 18:30",
+    "last_eval_bj": "2027-01-01 19:00",
     "b_candidates_next": [
       {
         "code": "SKYY",
