@@ -113,7 +113,8 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .tl-banner.tl-red .lamp-red { opacity: 1; box-shadow: 0 0 0 3px var(--bad-bg); }
 .tl-banner.tl-amber .lamp-amber { opacity: 1; box-shadow: 0 0 0 3px var(--warn-bg); }
 .tl-banner.tl-green .lamp-green { opacity: 1; box-shadow: 0 0 0 3px var(--ok-bg); }
-.tl-copy { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.tl-copy { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 5px; }
+.tl-head { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; }
 .tl-title { font-size: var(--text-lg); font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
 .tl-banner.tl-green .tl-title { color: var(--ok); }
 .tl-banner.tl-amber .tl-title { color: var(--warn); }
@@ -2253,10 +2254,10 @@ function updateTrafficLight(sv, expired) {
   const color = st === 'ATTACK' ? 'green' : (st === 'CAUTIOUS' ? 'amber' : 'red');
   box.className = 'tl-banner tl-' + color;
   if (ttl) {
-    ttl.textContent = expired ? '红灯 · 数据偏旧，暂停新开仓（预算 0%）' : (
-      color === 'green' ? ('绿灯 · 可正常开仓（风险预算 ' + bgt + '%）')
-      : (color === 'amber' ? ('黄灯 · 谨慎半仓，只做确认信号（预算 ' + bgt + '%）')
-      : ('红灯 · 暂停新开仓，只守存量（预算 ' + bgt + '%）'))
+    ttl.textContent = expired ? '红灯 · 数据偏旧，暂停新开仓' : (
+      color === 'green' ? '绿灯 · 可正常开仓'
+      : (color === 'amber' ? '黄灯 · 谨慎半仓，只做确认信号'
+      : '红灯 · 暂停新开仓，只守存量')
     );
   }
   if (act) {
@@ -2632,9 +2633,7 @@ function applyLiveTick(tick) {
       if (qs.spread_pp !== null && qs.spread_pp !== undefined) {
         bits.push('QQQ-SPY ' + (qs.spread_pp > 0 ? '+' : '') + Number(qs.spread_pp).toFixed(2) + 'pp' + (qs.growth_breakout_warn ? '⚠' : ''));
       }
-      if (Array.isArray(sv.reasons)) sv.reasons.slice(0, 2).forEach(r => bits.push(r));
-      if (Array.isArray(sv.bg_tags)) sv.bg_tags.slice(0, 2).forEach(t => bits.push(t));
-      if (svExpired) bits.unshift('状态已过期/缺少有效期');
+      if (svExpired) bits.unshift('状态已过期');
       vSub.textContent = bits.join(' · ');
     }
     syncBuyCopyButtons(!svAllow, svExpired ? '安全阀已过期，暂停买单复制' : ((sv.reasons && sv.reasons[0]) || '当前安全阀暂停开仓'));
@@ -2644,13 +2643,23 @@ function applyLiveTick(tick) {
     const q = tick.quotes[el.getAttribute('data-live-px')];
     if (q && q.px !== undefined) el.textContent = Number(q.px).toFixed(2);
   });
+  const svSpyOk = (tick.safety_valve && typeof tick.safety_valve === 'object')
+    ? ((tick.safety_valve.spy_above_ma21 !== undefined && tick.safety_valve.spy_above_ma21 !== null)
+        ? tick.safety_valve.spy_above_ma21 : tick.safety_valve.spy_above_ma20)
+    : null;
   document.querySelectorAll('[data-live-ma21-chip]').forEach(el => {
-    const q = tick.quotes[el.getAttribute('data-live-ma21-chip')];
+    const code = el.getAttribute('data-live-ma21-chip');
+    const q = tick.quotes[code];
     const ma = Number(el.getAttribute('data-ma21'));
     if (q && q.px !== undefined && Number.isFinite(ma) && ma > 0) {
       const abv = Number(q.px) > ma;
-      el.textContent = abv ? '站上 MA21' : '跌破 MA21';
-      el.className = 'chip ' + (abv ? 'chip-ok' : 'chip-danger');
+      if (code === 'SPY' && abv && svSpyOk === false) {
+        el.textContent = '待站稳 MA21';
+        el.className = 'chip chip-warn';
+      } else {
+        el.textContent = abv ? '站上 MA21' : '跌破 MA21';
+        el.className = 'chip ' + (abv ? 'chip-ok' : 'chip-danger');
+      }
     }
   });
   if (tick.ledger && tick.ledger.items) {
