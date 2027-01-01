@@ -1,8 +1,8 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T23:42:58+08:00",
-  "trade_date": "2027-01-01",
+  "generated_at": "2027-01-02T00:10:45+08:00",
+  "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
     "level": "caution",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-01 10:39 ET",
-    "updated_at": "2027-01-01T23:39:53+08:00"
+    "ny_time": "2027-01-01 11:10 ET",
+    "updated_at": "2027-01-02T00:10:30+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,9 +277,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 23:42:51",
+    "at": "2027-01-02 00:08:17",
     "p0_count": 3,
-    "other_count": 58
+    "other_count": 56
   },
   "market_temp": {
     "status": "ok",
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "23:42",
+      "updated_hm": "00:10",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1474,10 +1474,10 @@
             "live_quote": true
           },
           {
-            "code": "SZ.002230",
-            "name": "SZ.002230",
-            "pct": 5.32,
-            "amount_yi": 19.25,
+            "code": "SZ.002261",
+            "name": "SZ.002261",
+            "pct": 5.7,
+            "amount_yi": 28.05,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -1774,10 +1774,10 @@
             "live_quote": true
           },
           {
-            "code": "SZ.300339",
-            "name": "SZ.300339",
-            "pct": 5.27,
-            "amount_yi": 14.66,
+            "code": "SZ.002230",
+            "name": "SZ.002230",
+            "pct": 5.32,
+            "amount_yi": 19.25,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -2104,20 +2104,20 @@
         ],
         "cores": [
           {
-            "code": "SZ.002065",
-            "name": "SZ.002065",
-            "pct": 6.97,
-            "amount_yi": 8.22,
+            "code": "SZ.300339",
+            "name": "SZ.300339",
+            "pct": 5.27,
+            "amount_yi": 14.66,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
             "live_quote": true
           },
           {
-            "code": "SZ.301236",
-            "name": "SZ.301236",
-            "pct": 3.3,
-            "amount_yi": 6.76,
+            "code": "SZ.002065",
+            "name": "SZ.002065",
+            "pct": 6.97,
+            "amount_yi": 8.22,
             "boards": null,
             "seal_time": "",
             "role_tag": "放量容量中军",
@@ -2902,7 +2902,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-01T22:47:20+08:00",
+    "published": "2027-01-01T23:47:37+08:00",
     "count": 8,
     "items": [
       {
@@ -3098,8 +3098,17 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-01T22:47:20+08:00",
+    "global_news_published": "2027-01-01T23:47:37+08:00",
     "global_news": [
+      {
+        "topic": "美国与古巴紧张局势",
+        "headline": "美国与古巴紧张局势：北京时间1月1日23:26:51新浪转述古方认可照片，23:27:13续称防御用途，23:27:21采集",
+        "detail": "未取得古方原文，按待核处理；照片说法 用途 美方情报函报道 此前美方指称存在攻击能力",
+        "step": "古方官员据报认可无人机照片并称用途为防御",
+        "time": "2027-01-01T23:26:51+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhekcv9585130.d.html"
+      },
       {
         "topic": "米其林网络安全事件与轮胎交付风险",
         "headline": "米其林网络安全事件与轮胎交付风险：北京时间1月1日22:15 GlobeNewswire公告列表，22:20:53采集，原文页未能复取",
@@ -3198,15 +3207,6 @@
         "time": "2027-01-01T12:30:00+08:00",
         "major": false,
         "url": "https://www.globenewswire.com/news-release/2027/01/01/3428966/0/en/nio-inc-provides-december-fourth-quarter-and-full-year-2026-delivery-update.html"
-      },
-      {
-        "topic": "西物院中性束离子源研发",
-        "headline": "西物院中性束离子源研发：北京时间1月1日12:24:35报道，12:24:58采集，研发实际时刻待核",
-        "detail": "技术进展尚无商业采购，两个峰值不推算同时运行功率；24小时查中核原文，7天看运行时长，30天核招标，若工程化延迟则配套需求延后",
-        "step": "最高加速电压122千伏及最高引出束流54安报道",
-        "time": "2027-01-01T12:24:35+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4268276.d.html"
       }
     ]
   },
@@ -4334,8 +4334,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 23:42",
-      "updated": "2027-01-01T23:42:56+08:00",
+      "asof": "2027-01-02 00:10",
+      "updated": "2027-01-02T00:10:43+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
@@ -4363,6 +4363,11 @@
         },
         {
           "day": "2027-01-01",
+          "sim_nav": 100000.0,
+          "sim_exposure_pct": 0.0
+        },
+        {
+          "day": "2027-01-02",
           "sim_nav": 100000.0,
           "sim_exposure_pct": 0.0
         }

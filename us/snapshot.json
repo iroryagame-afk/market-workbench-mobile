@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T23:39:53+08:00",
-  "ny_time": "2027-01-01 10:39 ET",
+  "generated_at": "2027-01-02T00:10:30+08:00",
+  "ny_time": "2027-01-01 11:10 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1104.9,
+      "age_min": 1135.5,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T23:39:53+08:00",
-    "valid_until": "2027-01-02T00:39:53+08:00"
+    "evaluated_at": "2027-01-02T00:10:30+08:00",
+    "valid_until": "2027-01-02T01:10:30+08:00"
   },
   "indices": [
     {
@@ -2117,7 +2117,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "23:39",
+    "updated_at_bj": "00:10",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3514,7 +3514,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 23:39",
+      "checked_at": "2027-01-02 00:10",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4046,9 +4046,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 22:47",
-    "brief_date": "01-01 22:47",
-    "brief_age_hours": 0.9,
+    "session_label": "实时事件池 · 更新 01-01 23:47",
+    "brief_date": "01-01 23:47",
+    "brief_age_hours": 0.4,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4623,7 +4623,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T23:38:31.861348+08:00",
+    "health_at": "2027-01-02T00:08:33.676506+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4751,7 +4751,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T23:39:46+08:00",
+    "updated_at": "2027-01-02T00:10:24+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -4765,7 +4765,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 23:39",
+    "last_eval_bj": "2027-01-02 00:10",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -4805,6 +4805,22 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-01 23:26",
+      "title": "美国与古巴紧张局势：古方官员据报认可无人机照片并称用途为防御",
+      "summary": "北京时间1月1日23:26:51新浪转述古方认可照片，23:27:13续称防御用途，23:27:21采集。未取得古方原文，按待核处理。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "油气/军工(XLE·ITA)",
+          "copy": ""
+        }
+      ]
+    },
     {
       "time": "01-01 22:15",
       "title": "米其林网络安全事件与轮胎交付风险：米其林披露网络安全事件及防护措施可能影响服务",
@@ -5098,26 +5114,6 @@
         {
           "label": "小米 01810.HK",
           "copy": ""
-        }
-      ]
-    },
-    {
-      "time": "01-01 08:00",
-      "title": "韩国商品出口与半导体周期：十二月出口初值同比增长103.3%",
-      "summary": "北京时间1月1日08:00:22快讯，08:00:31采集。12月出口同比增长103.3%，进口增长39%。另一快讯预期87.9%，首条89%，调查口径不同，前月修订为100.3%。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "半导体/EWY",
-          "copy": ""
-        },
-        {
-          "label": "SMH 半导体",
-          "copy": "SMH"
         }
       ]
     }
