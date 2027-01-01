@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T11:52:51+08:00",
+  "generated_at": "2027-01-01T12:22:01+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 22:51 ET",
-    "updated_at": "2027-01-01T11:51:11+08:00"
+    "ny_time": "2026-12-31 23:21 ET",
+    "updated_at": "2027-01-01T12:21:46+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -277,7 +277,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 11:50:25",
+    "at": "2027-01-01 12:20:47",
     "p0_count": 3,
     "other_count": 56
   },
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "11:52",
+      "updated_hm": "12:22",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2932,7 +2932,7 @@
   },
   "policy_catalysts": {
     "published": "2027-01-01T11:32:54+08:00",
-    "count": 9,
+    "count": 8,
     "items": [
       {
         "theme": "中字头与央企政策",
@@ -3138,17 +3138,6 @@
         "headline": "俄乌假日停火与战俘交换：乌方指称停火违规3940次",
         "time": "2027-01-01T03:15:55+08:00",
         "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhamns4494916.d.html",
-        "sectors": [
-          "个股风险"
-        ],
-        "matched_stocks": []
-      },
-      {
-        "theme": "公告风险避雷",
-        "polarity": "risk",
-        "headline": "陆金所控股盈利预警与业务调整：20261229董事会批准收缩零售信贷及第四季度预亏148至175亿元",
-        "time": "2026-12-30T06:14:03+08:00",
-        "url": "https://pdf.dfcfw.com/pdf/H2_AN202612301833335604_1.pdf",
         "sectors": [
           "个股风险"
         ],
@@ -4394,8 +4383,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 11:52",
-      "updated": "2027-01-01T11:52:49+08:00",
+      "asof": "2027-01-01 12:21",
+      "updated": "2027-01-01T12:21:59+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
