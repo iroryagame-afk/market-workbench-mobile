@@ -378,7 +378,7 @@ th.num, td.num { text-align: right; }
 
 @media (min-width: 900px) {
   .pick-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .strat-matrix { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .strat-matrix { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .radar-feed-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -477,7 +477,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-01 10:05 ｜ 美东 12-31 21:05</span>
+          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-01 10:08 ｜ 美东 12-31 21:08</span>
           <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" style="text-decoration:none" title="点击查看底部 8 路数据刷新红绿灯">数据红绿灯</a>
           <span>美股交易日 2026-12-31</span>
         </div>
@@ -541,7 +541,7 @@ th.num, td.num { text-align: right; }
               <span>今日重点跟踪</span>
               <span class="chip chip-muted tnum" title="有效跟踪数 · 正盘强突破自动补加(每日上限3只，防守期不补) · 破位弃看留痕数｜正盘补建基线 23:32">有效 5 · 盘中补加 0/3 · 弃看 0</span>
             </div>
-            <a class="more-link" href="picks.html">策略全池 (12 只) →</a>
+            <a class="more-link" href="picks.html">策略全池 (13 只) →</a>
           </div>
           <div class="tbl-hdr g-focus"><span>排位/来源 · 标的</span><span class="num col-px">现价</span><span class="num">涨跌</span><span class="num col-rs">20日强弱</span><span class="num col-sp">买卖价差</span><span class="num">盘中状态</span></div>
           <div class="panel-body flush-y">
@@ -714,7 +714,7 @@ th.num, td.num { text-align: right; }
           <div class="day-tab-bar">
             <div class="seg-group" id="daySeg">
               <button type="button" class="seg-btn " onclick="setDayTab('buy_now',this)">盘前/夜盘可现买 (0)</button>
-              <button type="button" class="seg-btn active" onclick="setDayTab('cond_order',this)">防守停开·仅观察 (22)</button>
+              <button type="button" class="seg-btn active" onclick="setDayTab('cond_order',this)">防守停开·仅观察 (23)</button>
               <button type="button" class="seg-btn " onclick="setDayTab('no_chase',this)">已涨透勿追 (0)</button>
             </div>
           </div>
@@ -892,7 +892,7 @@ th.num, td.num { text-align: right; }
 
         <section class="panel">
           <div class="panel-head">
-            <div class="panel-title"><span>美股模拟双盘</span><span class="chip chip-ok" id="paperEvalChip">自动撮合中 · 10:05</span></div>
+            <div class="panel-title"><span>美股模拟双盘</span><span class="chip chip-ok" id="paperEvalChip">自动撮合中 · 10:08</span></div>
             <a class="more-link" href="paper.html">账本详情 →</a>
           </div>
           <div class="dual-split">
@@ -962,7 +962,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-warn dh-badge">待拉取</span>
           </div>
           <div class="dh-meta tnum">
-            <span class="dh-time">快照 北京 01-01 10:05</span>
+            <span class="dh-time">快照 北京 01-01 10:08</span>
           </div>
           <div class="dh-desc">每 30 秒自动拉取富途实时价差与雷达；页面打开后自动亮绿灯</div>
         </div>
@@ -972,7 +972,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok dh-badge">正常</span>
           </div>
           <div class="dh-meta tnum">
-            <span class="dh-time">北京 01-01 10:05</span>
+            <span class="dh-time">北京 01-01 10:08</span>
           </div>
           <div class="dh-desc">每 30s 评估 · 当前 防守停开 · VIX 17.69</div>
         </div>
@@ -1012,9 +1012,9 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok dh-badge">正常</span>
           </div>
           <div class="dh-meta tnum">
-            <span class="dh-time">北京 01-01 10:05</span>
+            <span class="dh-time">北京 01-01 10:08</span>
           </div>
-          <div class="dh-desc">每 5m 导出 · 主线梯队 8 个 / 策略候选 12 只</div>
+          <div class="dh-desc">每 5m 导出 · 主线梯队 8 个 / 策略候选 13 只</div>
         </div>
         <div class="dh-item dh-ok" id="dh-paper" data-dh-state="ok">
           <div class="dh-top">
@@ -1022,7 +1022,7 @@ th.num, td.num { text-align: right; }
             <span class="chip chip-ok dh-badge">正常</span>
           </div>
           <div class="dh-meta tnum">
-            <span class="dh-time">北京 01-01 10:05</span>
+            <span class="dh-time">北京 01-01 10:08</span>
           </div>
           <div class="dh-desc">每 30s 巡检撮合 · A盘 Shadow 最新 2026-12-31</div>
         </div>
@@ -1053,7 +1053,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T11:05:22+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T11:08:13+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
