@@ -14,9 +14,41 @@
     'open': 'SIGNAL REVIEW'
   };
 
+  var isAShare = /\/a\//.test(window.location.pathname);
+
   function currentTheme() {
     return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   }
+
+  function currentHeroStyle() {
+    var style = document.documentElement.getAttribute('data-hero-style');
+    if (style === 'a' || style === 'b' || style === 'c') return style;
+    return isAShare ? 'c' : 'a';
+  }
+
+  function syncHeroControls() {
+    var style = currentHeroStyle();
+    document.querySelectorAll('[data-hero-style-select]').forEach(function (select) {
+      select.value = style;
+    });
+  }
+
+  window.setHeroStyle = function (style, updateUrl) {
+    var next = (style === 'a' || style === 'b') ? style : 'c';
+    document.documentElement.setAttribute('data-hero-style', next);
+    try { localStorage.setItem(isAShare ? 'mw_a_hero_style_v1' : 'mw_hero_style_v1', next); } catch (e) {}
+    syncHeroControls();
+    syncThemeControls();
+    if (updateUrl !== false) {
+      addThemeTransition();
+      try {
+        var url = new URL(window.location.href);
+        url.searchParams.set('hero', next);
+        url.searchParams.set('theme', currentTheme());
+        window.history.replaceState(null, '', url.toString());
+      } catch (e) {}
+    }
+  };
 
   function syncThemeControls() {
     var theme = currentTheme();
@@ -28,7 +60,8 @@
       if (label) label.textContent = nextLabel;
     });
     var meta = document.getElementById('metaThemeColor');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0B0F13' : '#F1F0EB');
+    var lightColor = currentHeroStyle() === 'c' ? '#F1F4EE' : (currentHeroStyle() === 'b' ? '#EFF3F4' : '#F1F0EB');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#0B0F13' : lightColor);
   }
 
   function addThemeTransition() {
@@ -76,13 +109,58 @@
     });
   }
 
+  function heroSelect(mobile) {
+    var label = document.createElement('label');
+    label.className = mobile ? 'hero-style-mini hero-style-mini-mobile' : 'hero-style-mini';
+    if (!mobile) {
+      var caption = document.createElement('span');
+      caption.textContent = '首屏风格';
+      label.appendChild(caption);
+    }
+    var select = document.createElement('select');
+    select.setAttribute('data-hero-style-select', '');
+    select.setAttribute('aria-label', '选择页面风格');
+    select.innerHTML = mobile
+      ? '<option value="a">A 研究</option><option value="b">B 瓷白</option><option value="c">C 织纹</option>'
+      : '<option value="a">A · 研究报告</option><option value="b">B · 瓷白轻科技</option><option value="c">C · 流光织纹</option>';
+    select.value = currentHeroStyle();
+    select.addEventListener('change', function () {
+      window.setHeroStyle(select.value);
+    });
+    label.appendChild(select);
+    return label;
+  }
+
+  function installHeroControls() {
+    if (!isAShare) return;
+    document.querySelectorAll('.side-foot').forEach(function (footer) {
+      if (footer.querySelector('[data-hero-style-select]')) return;
+      footer.insertBefore(heroSelect(false), footer.querySelector('.theme-seg') || null);
+    });
+    document.querySelectorAll('.mob-right').forEach(function (mobileRight) {
+      if (mobileRight.querySelector('[data-hero-style-select]')) return;
+      mobileRight.insertBefore(heroSelect(true), mobileRight.querySelector('.theme-seg') || null);
+    });
+    syncHeroControls();
+  }
+
   function enhanceMasthead() {
     document.body.classList.add('report-theme');
     var header = document.querySelector('main.page-wrap .page-header');
     if (!header || !header.querySelector('h1')) return;
     header.classList.add('report-hero');
-    var isAShare = /\/a\//.test(window.location.pathname);
     header.setAttribute('data-market-mark', isAShare ? 'A' : 'US');
+    var pointerFrame = 0;
+    header.addEventListener('pointermove', function (event) {
+      if (!isAShare || currentHeroStyle() !== 'c') return;
+      if (pointerFrame) return;
+      pointerFrame = window.requestAnimationFrame(function () {
+        var rect = header.getBoundingClientRect();
+        header.style.setProperty('--mx', ((event.clientX - rect.left) / rect.width * 100).toFixed(1) + '%');
+        header.style.setProperty('--my', ((event.clientY - rect.top) / rect.height * 100).toFixed(1) + '%');
+        pointerFrame = 0;
+      });
+    });
     if (header.querySelector('.page-eyebrow')) return;
     var file = window.location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
     var eyebrow = document.createElement('div');
@@ -109,6 +187,7 @@
 
   enhanceMasthead();
   installThemeControls();
+  installHeroControls();
 
   var initial = currentTheme();
   try {
@@ -119,4 +198,5 @@
     else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) initial = 'dark';
   } catch (e) {}
   window.setTheme(initial);
+  if (isAShare) window.setHeroStyle(currentHeroStyle(), false);
 })();
