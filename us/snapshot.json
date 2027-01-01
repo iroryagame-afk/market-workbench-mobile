@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T11:20:36+08:00",
-  "ny_time": "2026-12-31 22:20 ET",
+  "generated_at": "2027-01-01T11:51:11+08:00",
+  "ny_time": "2026-12-31 22:51 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -51,7 +51,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 365.6,
+      "age_min": 396.2,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,8 +63,8 @@
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T11:20:36+08:00",
-    "valid_until": "2027-01-01T12:20:36+08:00"
+    "evaluated_at": "2027-01-01T11:51:11+08:00",
+    "valid_until": "2027-01-01T12:51:11+08:00"
   },
   "indices": [
     {
@@ -2121,7 +2121,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "11:20",
+    "updated_at_bj": "11:51",
     "phase": "closed",
     "phase_label": "休市静默（次日元旦休市·夜盘关闭）",
     "counts": {
@@ -3518,7 +3518,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 11:20",
+      "checked_at": "2027-01-01 11:51",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4050,9 +4050,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-01 10:33",
-    "brief_date": "01-01 10:33",
-    "brief_age_hours": 0.8,
+    "session_label": "实时事件池 · 更新 01-01 11:32",
+    "brief_date": "01-01 11:32",
+    "brief_age_hours": 0.3,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4084,8 +4084,8 @@
     "watch_leads": [
       {
         "ticker": "LI",
-        "summary": "[01-01 10:33] 理想汽车季度交付：12月41553辆，全年409264辆。年末累计1949479辆减三季度末1833651辆，推算第四季度115828辆，较原指引11万至11.5万辆上限多828辆，约0.72%，不足以推断利润上修。 未核到同口径市场一致预期。",
-        "time_label": "01-01 10:33",
+        "summary": "[01-01 11:32] 理想汽车季度交付：12月41553辆，全年409264辆。年末累计1949479辆减三季度末1833651辆，推算第四季度115828辆，较原指引11万至11.5万辆上限多828辆，约0.72%，不足以推断利润上修。 未核到同口径市场一致预期。",
+        "time_label": "01-01 11:32",
         "bias": "bull",
         "bias_label": "偏多·待核",
         "price": 12.41,
@@ -4094,8 +4094,8 @@
       },
       {
         "ticker": "XPEV",
-        "summary": "[01-01 10:33] 小鹏汽车季度交付：10:07公司英文稿，10:11:02采集。12月60252辆，全年454897辆。第四季度170530辆，在原指引169000至174000辆内，比中点少970辆。海外全年超10万辆，未证实零部件新增订单。 未核到同口径市场一致预期。",
-        "time_label": "01-01 10:33",
+        "summary": "[01-01 11:32] 小鹏汽车季度交付：10:07公司英文稿，10:11:02采集。12月60252辆，全年454897辆。第四季度170530辆，在原指引169000至174000辆内，比中点少970辆。海外全年超10万辆，未证实零部件新增订单。 未核到同口径市场一致预期。",
+        "time_label": "01-01 11:32",
         "bias": "bull",
         "bias_label": "偏多·待核",
         "price": 9.3,
@@ -4618,7 +4618,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T11:20:15.993955+08:00",
+    "health_at": "2027-01-01T11:50:21.932812+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4741,7 +4741,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T11:20:42+08:00",
+    "updated_at": "2027-01-01T11:51:18+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4755,7 +4755,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 11:20",
+    "last_eval_bj": "2027-01-01 11:51",
     "b_candidates_next": [
       {
         "code": "COPX",
@@ -4795,6 +4795,22 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-01 11:22",
+      "title": "攀西特高压交流工程：线路全面进入铁塔组立阶段",
+      "summary": "北京时间1月1日11:22:03报道，11:23:31先采集央视转述，11:26:36采集东财。攀西特高压交流工程由3月开工推进至全面组塔，计划2028年投运。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "600550.SH",
+          "copy": ""
+        }
+      ]
+    },
     {
       "time": "01-01 10:10",
       "title": "理想汽车季度交付：2026年第四季度按累计量推算115828辆",
@@ -5106,22 +5122,6 @@
         {
           "label": "内房/地产",
           "copy": ""
-        }
-      ]
-    },
-    {
-      "time": "01-01 00:13",
-      "title": "Starcloud轨道数据中心许可：媒体称8.8万颗卫星获许可待核批文",
-      "summary": "北京时间1月1日00:13:23报道，00:14:04采集。快讯称FCC授权Starcloud运营，尚未核实批准令及限制条件。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "SKYY 云基建",
-          "copy": "SKYY"
         }
       ]
     }
