@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T08:56:12+08:00",
+  "generated_at": "2027-01-01T08:56:30+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -18,8 +18,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2026-12-31 19:49 ET",
-    "updated_at": "2027-01-01T08:49:59+08:00"
+    "ny_time": "2026-12-31 19:56 ET",
+    "updated_at": "2027-01-01T08:56:19+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -1089,13 +1089,13 @@
         "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
         "upside_pct": 14.2,
         "risk_pct": 3.2,
-        "activity_mult": 1.04,
+        "activity_mult": 1.09,
         "swing_status": "回踩买区",
         "defense_note": "守 27.01 结构位",
         "policy_tag": null,
         "vol_state": "neutral",
         "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.91倍 · 涨/跌量比 0.95倍",
+        "vol_note": "近5日量 0.85倍 · 涨/跌量比 0.95倍",
         "score_100": 55,
         "grade": "B",
         "pos_pct": "0% 仅观察",
@@ -4395,7 +4395,7 @@
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
       "asof": "2027-01-01 08:56",
-      "updated": "2027-01-01T08:56:11+08:00",
+      "updated": "2027-01-01T08:56:28+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
