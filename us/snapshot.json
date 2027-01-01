@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T09:52:42+08:00",
-  "ny_time": "2026-12-31 20:52 ET",
+  "generated_at": "2027-01-01T10:05:22+08:00",
+  "ny_time": "2026-12-31 21:05 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -51,7 +51,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 277.7,
+      "age_min": 290.4,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,8 +63,8 @@
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T09:52:42+08:00",
-    "valid_until": "2027-01-01T10:52:42+08:00"
+    "evaluated_at": "2027-01-01T10:05:22+08:00",
+    "valid_until": "2027-01-01T11:05:22+08:00"
   },
   "indices": [
     {
@@ -111,11 +111,11 @@
     }
   ],
   "summary": {
-    "etf_total": 42,
-    "etf_strong": 14,
+    "etf_total": 41,
+    "etf_strong": 13,
     "etf_weak": 22,
-    "concept_total": 34,
-    "concept_strong": 15,
+    "concept_total": 23,
+    "concept_strong": 10,
     "jinmei_total": 5,
     "jinmei_strong": 1
   },
@@ -163,7 +163,7 @@
     {
       "code": "US.SKYY",
       "ticker": "SKYY",
-      "name": "云基建",
+      "name": "云计算/IDC",
       "category": "细分主线",
       "price": 162.32,
       "change_pct": -1.12,
@@ -181,29 +181,9 @@
       "rank_score": 9.62
     },
     {
-      "code": "US.WCLD",
-      "ticker": "WCLD",
-      "name": "云计算",
-      "category": "细分主线",
-      "price": 44.06,
-      "change_pct": -0.63,
-      "r5": 3.21,
-      "r20": 5.41,
-      "rs20": 7.21,
-      "rs5": 3.94,
-      "ma20": 42.27,
-      "above_ma20": true,
-      "high20": 44.89,
-      "dist_high20_pct": -1.85,
-      "turnover_m": 10.9,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 9.08
-    },
-    {
       "code": "US.IGV",
       "ticker": "IGV",
-      "name": "软件/SaaS",
+      "name": "AI应用/SaaS",
       "category": "细分主线",
       "price": 104.72,
       "change_pct": -0.82,
@@ -964,7 +944,7 @@
   "concepts": [
     {
       "code": "US.LIST2570",
-      "name": "网络安全概念",
+      "name": "网络安全",
       "group": "AI软件与安全",
       "proxy_etf": "CIBR",
       "change_pct": -1.42,
@@ -980,7 +960,7 @@
     },
     {
       "code": "US.LIST22865",
-      "name": "铜概念",
+      "name": "铜矿资源",
       "group": "能源与资源",
       "proxy_etf": "COPX",
       "change_pct": 4.46,
@@ -996,7 +976,7 @@
     },
     {
       "code": "US.LIST2540",
-      "name": "云计算服务商",
+      "name": "云计算与IDC",
       "group": "AI软件与安全",
       "proxy_etf": "SKYY",
       "change_pct": -0.67,
@@ -1011,40 +991,8 @@
       "rank_score": 8.92
     },
     {
-      "code": "US.LIST2521",
-      "name": "IDC数据中心",
-      "group": "AI算力与硬件",
-      "proxy_etf": "SKYY",
-      "change_pct": -1.39,
-      "r5": 0.87,
-      "r20": 7.98,
-      "rs20": 9.78,
-      "ma20": 155.18,
-      "above_ma20": true,
-      "turnover_yi": 309.0,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 8.13
-    },
-    {
-      "code": "US.LIST2520",
-      "name": "SaaS概念",
-      "group": "AI软件与安全",
-      "proxy_etf": "IGV",
-      "change_pct": -0.6,
-      "r5": 1.19,
-      "r20": 4.92,
-      "rs20": 6.72,
-      "ma20": 101.33,
-      "above_ma20": true,
-      "turnover_yi": 376.7,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 7.68
-    },
-    {
       "code": "US.LIST23492",
-      "name": "AI应用软件股",
+      "name": "AI应用与SaaS",
       "group": "AI软件与安全",
       "proxy_etf": "IGV",
       "change_pct": -0.66,
@@ -1057,22 +1005,6 @@
       "tier": "strong",
       "tier_label": "主线强板块",
       "rank_score": 7.62
-    },
-    {
-      "code": "US.LIST24349",
-      "name": "Anthropic概念",
-      "group": "AI软件与安全",
-      "proxy_etf": "IGV",
-      "change_pct": -0.9,
-      "r5": 1.19,
-      "r20": 4.92,
-      "rs20": 6.72,
-      "ma20": 101.33,
-      "above_ma20": true,
-      "turnover_yi": 847.2,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 7.35
     },
     {
       "code": "US.LIST2582",
@@ -1091,24 +1023,8 @@
       "rank_score": 6.9
     },
     {
-      "code": "US.LIST23548",
-      "name": "无人机概念股",
-      "group": "硬科技与航天",
-      "proxy_etf": "ITA",
-      "change_pct": -0.38,
-      "r5": -1.21,
-      "r20": 1.94,
-      "rs20": 3.74,
-      "ma20": 73.3,
-      "above_ma20": true,
-      "turnover_yi": 8.8,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 6.1
-    },
-    {
       "code": "US.LIST2654",
-      "name": "美国国防航空",
+      "name": "国防航空与无人机",
       "group": "硬科技与航天",
       "proxy_etf": "ITA",
       "change_pct": -1.2,
@@ -1140,7 +1056,7 @@
     },
     {
       "code": "US.LIST24338",
-      "name": "物理AI",
+      "name": "物理AI与机器人",
       "group": "硬科技与航天",
       "proxy_etf": "BOTZ",
       "change_pct": -0.69,
@@ -1155,24 +1071,8 @@
       "rank_score": 4.27
     },
     {
-      "code": "US.LIST2653",
-      "name": "机器人概念股",
-      "group": "硬科技与航天",
-      "proxy_etf": "BOTZ",
-      "change_pct": -0.78,
-      "r5": -1.44,
-      "r20": -1.28,
-      "rs20": 0.52,
-      "ma20": 30.65,
-      "above_ma20": true,
-      "turnover_yi": 456.3,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "rank_score": 4.17
-    },
-    {
       "code": "US.LIST23562",
-      "name": "AI眼镜概念股",
+      "name": "AI眼镜",
       "group": "硬科技与航天",
       "proxy_etf": "XLK",
       "change_pct": -0.82,
@@ -1204,7 +1104,7 @@
     },
     {
       "code": "US.LIST23700",
-      "name": "稀土概念",
+      "name": "稀土资源",
       "group": "能源与资源",
       "proxy_etf": "XME",
       "change_pct": -1.08,
@@ -1236,7 +1136,7 @@
     },
     {
       "code": "US.LIST2556",
-      "name": "太空概念",
+      "name": "太空航天",
       "group": "硬科技与航天",
       "proxy_etf": "UFO",
       "change_pct": 0.22,
@@ -1252,7 +1152,7 @@
     },
     {
       "code": "US.LIST23592",
-      "name": "AI医疗概念股",
+      "name": "AI医疗",
       "group": "医药与消费",
       "proxy_etf": "XLV",
       "change_pct": -0.34,
@@ -1284,7 +1184,7 @@
     },
     {
       "code": "US.LIST2152",
-      "name": "减肥药概念",
+      "name": "减肥药",
       "group": "医药与消费",
       "proxy_etf": "XLV",
       "change_pct": -0.79,
@@ -1297,22 +1197,6 @@
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -1.95
-    },
-    {
-      "code": "US.LIST24213",
-      "name": "SpaceX概念",
-      "group": "硬科技与航天",
-      "proxy_etf": "UFO",
-      "change_pct": -0.26,
-      "r5": -2.92,
-      "r20": 0.03,
-      "rs20": 1.83,
-      "ma20": 40.24,
-      "above_ma20": false,
-      "turnover_yi": 279.8,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -1.97
     },
     {
       "code": "US.LIST2444",
@@ -1332,7 +1216,7 @@
     },
     {
       "code": "US.LIST2594",
-      "name": "量子计算概念",
+      "name": "量子计算",
       "group": "硬科技与航天",
       "proxy_etf": "QTUM",
       "change_pct": -0.86,
@@ -1347,24 +1231,8 @@
       "rank_score": -3.63
     },
     {
-      "code": "US.LIST23939",
-      "name": "储能概念股",
-      "group": "能源与资源",
-      "proxy_etf": "TAN",
-      "change_pct": -1.51,
-      "r5": -1.15,
-      "r20": -2.86,
-      "rs20": -1.06,
-      "ma20": 37.95,
-      "above_ma20": false,
-      "turnover_yi": 23.3,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -4.29
-    },
-    {
       "code": "US.LIST2450",
-      "name": "光伏太阳能",
+      "name": "光伏与储能",
       "group": "能源与资源",
       "proxy_etf": "TAN",
       "change_pct": -1.77,
@@ -1396,7 +1264,7 @@
     },
     {
       "code": "US.LIST20010",
-      "name": "加密货币概念股",
+      "name": "加密货币",
       "group": "加密与中概",
       "proxy_etf": "BLOK",
       "change_pct": 0.32,
@@ -1412,7 +1280,7 @@
     },
     {
       "code": "US.LIST2548",
-      "name": "AI芯片",
+      "name": "AI芯片与半导体",
       "group": "AI算力与硬件",
       "proxy_etf": "SMH",
       "change_pct": -0.8,
@@ -1427,56 +1295,8 @@
       "rank_score": -5.91
     },
     {
-      "code": "US.LIST24210",
-      "name": "CPU概念",
-      "group": "AI算力与硬件",
-      "proxy_etf": "SMH",
-      "change_pct": -1.41,
-      "r5": -2.85,
-      "r20": -7.45,
-      "rs20": -5.65,
-      "ma20": 441.64,
-      "above_ma20": false,
-      "turnover_yi": 309.7,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -6.58
-    },
-    {
-      "code": "US.LIST20077",
-      "name": "半导体精选",
-      "group": "AI算力与硬件",
-      "proxy_etf": "SMH",
-      "change_pct": -1.43,
-      "r5": -2.85,
-      "r20": -7.45,
-      "rs20": -5.65,
-      "ma20": 441.64,
-      "above_ma20": false,
-      "turnover_yi": 657.3,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -6.6
-    },
-    {
-      "code": "US.LIST24212",
-      "name": "功率半导体",
-      "group": "AI算力与硬件",
-      "proxy_etf": "SMH",
-      "change_pct": -1.47,
-      "r5": -2.85,
-      "r20": -7.45,
-      "rs20": -5.65,
-      "ma20": 441.64,
-      "above_ma20": false,
-      "turnover_yi": 67.5,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -6.65
-    },
-    {
       "code": "US.LIST23925",
-      "name": "存储概念",
+      "name": "存储芯片",
       "group": "AI算力与硬件",
       "proxy_etf": "SMH",
       "change_pct": -1.63,
@@ -1489,22 +1309,6 @@
       "tier": "weak",
       "tier_label": "弱势回避",
       "rank_score": -6.82
-    },
-    {
-      "code": "US.LIST23702",
-      "name": "稳定币概念",
-      "group": "加密与中概",
-      "proxy_etf": "BLOK",
-      "change_pct": -1.35,
-      "r5": -2.02,
-      "r20": -8.95,
-      "rs20": -7.15,
-      "ma20": 44.24,
-      "above_ma20": false,
-      "turnover_yi": 76.2,
-      "tier": "weak",
-      "tier_label": "弱势回避",
-      "rank_score": -7.03
     }
   ],
   "smart_money_concepts": [
@@ -1535,7 +1339,7 @@
   ],
   "echelons": [
     {
-      "concept": "网络安全概念",
+      "concept": "网络安全",
       "group": "AI软件与安全",
       "plate_code": "US.LIST2570",
       "change_pct": -1.42,
@@ -1619,7 +1423,7 @@
       ]
     },
     {
-      "concept": "铜概念",
+      "concept": "铜矿资源",
       "group": "能源与资源",
       "plate_code": "US.LIST22865",
       "change_pct": 4.46,
@@ -1703,7 +1507,7 @@
       ]
     },
     {
-      "concept": "云计算服务商",
+      "concept": "云计算与IDC",
       "group": "AI软件与安全",
       "plate_code": "US.LIST2540",
       "change_pct": -0.67,
@@ -1717,7 +1521,7 @@
       "breadth_total": 17,
       "proxy_etf": {
         "ticker": "SKYY",
-        "name": "云基建",
+        "name": "云计算/IDC",
         "price": 162.32,
         "change_pct": -1.12,
         "high20": 166.49,
@@ -1787,175 +1591,7 @@
       ]
     },
     {
-      "concept": "IDC数据中心",
-      "group": "AI算力与硬件",
-      "plate_code": "US.LIST2521",
-      "change_pct": -1.39,
-      "r20": 7.98,
-      "rs20": 9.78,
-      "above_ma20": true,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "turnover_yi": 309.0,
-      "breadth_up": 0,
-      "breadth_total": 7,
-      "proxy_etf": {
-        "ticker": "SKYY",
-        "name": "云基建",
-        "price": 162.32,
-        "change_pct": -1.12,
-        "high20": 166.49,
-        "above_ma20": true
-      },
-      "leaders": [
-        {
-          "code": "US.MCHP",
-          "ticker": "MCHP",
-          "name": "微芯科技",
-          "price": 65.04,
-          "change_pct": -1.31,
-          "turnover_m": 449.8
-        },
-        {
-          "code": "US.NVDA",
-          "ticker": "NVDA",
-          "name": "英伟达",
-          "price": 134.85,
-          "change_pct": -1.33,
-          "turnover_m": 19072.1
-        }
-      ],
-      "cores": [
-        {
-          "code": "US.AMD",
-          "ticker": "AMD",
-          "name": "美国超微公司",
-          "price": 466.37,
-          "change_pct": -1.41,
-          "turnover_m": 7335.9
-        },
-        {
-          "code": "US.INTC",
-          "ticker": "INTC",
-          "name": "英特尔",
-          "price": 55.52,
-          "change_pct": -1.86,
-          "turnover_m": 3198.7
-        }
-      ],
-      "followers": [
-        {
-          "code": "US.DLR",
-          "ticker": "DLR",
-          "name": "数字房地产信托公司",
-          "price": 167.53,
-          "change_pct": -1.41,
-          "turnover_m": 230.7
-        },
-        {
-          "code": "US.EQIX",
-          "ticker": "EQIX",
-          "name": "易昆尼克斯",
-          "price": 1049.22,
-          "change_pct": -1.47,
-          "turnover_m": 431.4
-        },
-        {
-          "code": "US.IRM",
-          "ticker": "IRM",
-          "name": "铁山",
-          "price": 112.72,
-          "change_pct": -1.95,
-          "turnover_m": 155.4
-        }
-      ]
-    },
-    {
-      "concept": "SaaS概念",
-      "group": "AI软件与安全",
-      "plate_code": "US.LIST2520",
-      "change_pct": -0.6,
-      "r20": 4.92,
-      "rs20": 6.72,
-      "above_ma20": true,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "turnover_yi": 376.7,
-      "breadth_up": 9,
-      "breadth_total": 29,
-      "proxy_etf": {
-        "ticker": "IGV",
-        "name": "软件/SaaS",
-        "price": 104.72,
-        "change_pct": -0.82,
-        "high20": 107.47,
-        "above_ma20": true
-      },
-      "leaders": [
-        {
-          "code": "US.TTD",
-          "ticker": "TTD",
-          "name": "The Trade Desk",
-          "price": 14.53,
-          "change_pct": 2.11,
-          "turnover_m": 168.8
-        },
-        {
-          "code": "US.ADSK",
-          "ticker": "ADSK",
-          "name": "欧特克",
-          "price": 218.45,
-          "change_pct": 1.05,
-          "turnover_m": 274.7
-        }
-      ],
-      "cores": [
-        {
-          "code": "US.AMZN",
-          "ticker": "AMZN",
-          "name": "亚马逊",
-          "price": 270.02,
-          "change_pct": -0.67,
-          "turnover_m": 6678.3
-        },
-        {
-          "code": "US.MSFT",
-          "ticker": "MSFT",
-          "name": "微软",
-          "price": 457.31,
-          "change_pct": -1.05,
-          "turnover_m": 6664.1
-        }
-      ],
-      "followers": [
-        {
-          "code": "US.GDDY",
-          "ticker": "GDDY",
-          "name": "GoDaddy",
-          "price": 106.46,
-          "change_pct": 0.93,
-          "turnover_m": 159.6
-        },
-        {
-          "code": "US.NOW",
-          "ticker": "NOW",
-          "name": "ServiceNow",
-          "price": 81.63,
-          "change_pct": 0.75,
-          "turnover_m": 1324.1
-        },
-        {
-          "code": "US.BABA",
-          "ticker": "BABA",
-          "name": "阿里巴巴",
-          "price": 82.19,
-          "change_pct": 0.75,
-          "turnover_m": 663.7
-        }
-      ]
-    },
-    {
-      "concept": "AI应用软件股",
+      "concept": "AI应用与SaaS",
       "group": "AI软件与安全",
       "plate_code": "US.LIST23492",
       "change_pct": -0.66,
@@ -1969,7 +1605,7 @@
       "breadth_total": 41,
       "proxy_etf": {
         "ticker": "IGV",
-        "name": "软件/SaaS",
+        "name": "AI应用/SaaS",
         "price": 104.72,
         "change_pct": -0.82,
         "high20": 107.47,
@@ -2035,90 +1671,6 @@
           "price": 173.78,
           "change_pct": 1.58,
           "turnover_m": 93.5
-        }
-      ]
-    },
-    {
-      "concept": "Anthropic概念",
-      "group": "AI软件与安全",
-      "plate_code": "US.LIST24349",
-      "change_pct": -0.9,
-      "r20": 4.92,
-      "rs20": 6.72,
-      "above_ma20": true,
-      "tier": "strong",
-      "tier_label": "主线强板块",
-      "turnover_yi": 847.2,
-      "breadth_up": 3,
-      "breadth_total": 17,
-      "proxy_etf": {
-        "ticker": "IGV",
-        "name": "软件/SaaS",
-        "price": 104.72,
-        "change_pct": -0.82,
-        "high20": 107.47,
-        "above_ma20": true
-      },
-      "leaders": [
-        {
-          "code": "US.SNOW",
-          "ticker": "SNOW",
-          "name": "Snowflake",
-          "price": 312.8,
-          "change_pct": 1.93,
-          "turnover_m": 1251.4
-        },
-        {
-          "code": "US.NOW",
-          "ticker": "NOW",
-          "name": "ServiceNow",
-          "price": 81.63,
-          "change_pct": 0.75,
-          "turnover_m": 1324.1
-        }
-      ],
-      "cores": [
-        {
-          "code": "US.NVDA",
-          "ticker": "NVDA",
-          "name": "英伟达",
-          "price": 134.85,
-          "change_pct": -1.33,
-          "turnover_m": 19072.1
-        },
-        {
-          "code": "US.MU",
-          "ticker": "MU",
-          "name": "美光科技",
-          "price": 680.03,
-          "change_pct": -2.61,
-          "turnover_m": 18300.6
-        }
-      ],
-      "followers": [
-        {
-          "code": "US.ZM",
-          "ticker": "ZM",
-          "name": "Zoom通讯",
-          "price": 88.25,
-          "change_pct": 0.08,
-          "turnover_m": 114.3
-        },
-        {
-          "code": "US.SKM",
-          "ticker": "SKM",
-          "name": "韩国SK电信",
-          "price": 30.42,
-          "change_pct": -0.13,
-          "turnover_m": 26.1
-        },
-        {
-          "code": "US.GOOG",
-          "ticker": "GOOG",
-          "name": "谷歌-C",
-          "price": 277.68,
-          "change_pct": -0.26,
-          "turnover_m": 4162.2
         }
       ]
     },
@@ -2203,6 +1755,258 @@
           "price": 46.98,
           "change_pct": -0.17,
           "turnover_m": 422.9
+        }
+      ]
+    },
+    {
+      "concept": "国防航空与无人机",
+      "group": "硬科技与航天",
+      "plate_code": "US.LIST2654",
+      "change_pct": -1.2,
+      "r20": 1.94,
+      "rs20": 3.74,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 29.5,
+      "breadth_up": 1,
+      "breadth_total": 9,
+      "proxy_etf": {
+        "ticker": "ITA",
+        "name": "国防军工",
+        "price": 73.43,
+        "change_pct": -1.87,
+        "high20": 76.12,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.BWXT",
+          "ticker": "BWXT",
+          "name": "BWX Technologies",
+          "price": 137.6,
+          "change_pct": 0.5,
+          "turnover_m": 106.8
+        },
+        {
+          "code": "US.RTX",
+          "ticker": "RTX",
+          "name": "雷神技术",
+          "price": 207.66,
+          "change_pct": -0.78,
+          "turnover_m": 640.2
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.BA",
+          "ticker": "BA",
+          "name": "波音",
+          "price": 158.98,
+          "change_pct": -1.0,
+          "turnover_m": 1008.8
+        },
+        {
+          "code": "US.LMT",
+          "ticker": "LMT",
+          "name": "洛克希德马丁",
+          "price": 628.87,
+          "change_pct": -0.86,
+          "turnover_m": 503.0
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.HII",
+          "ticker": "HII",
+          "name": "亨廷顿英格尔斯工业",
+          "price": 319.66,
+          "change_pct": -1.07,
+          "turnover_m": 65.4
+        },
+        {
+          "code": "US.CW",
+          "ticker": "CW",
+          "name": "寇蒂斯莱特",
+          "price": 493.68,
+          "change_pct": -1.08,
+          "turnover_m": 85.8
+        },
+        {
+          "code": "US.TXT",
+          "ticker": "TXT",
+          "name": "德事隆",
+          "price": 79.66,
+          "change_pct": -2.03,
+          "turnover_m": 83.5
+        }
+      ]
+    },
+    {
+      "concept": "页岩油",
+      "group": "能源与资源",
+      "plate_code": "US.LIST2585",
+      "change_pct": 0.93,
+      "r20": -4.7,
+      "rs20": -2.9,
+      "above_ma20": true,
+      "tier": "watch",
+      "tier_label": "轮动观察",
+      "turnover_yi": 105.2,
+      "breadth_up": 6,
+      "breadth_total": 13,
+      "proxy_etf": {
+        "ticker": "XOP",
+        "name": "油气开采",
+        "price": 165.96,
+        "change_pct": 0.67,
+        "high20": 177.55,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.CVX",
+          "ticker": "CVX",
+          "name": "雪佛龙",
+          "price": 215.87,
+          "change_pct": 1.29,
+          "turnover_m": 2719.3
+        },
+        {
+          "code": "US.MUR",
+          "ticker": "MUR",
+          "name": "墨菲石油",
+          "price": 30.47,
+          "change_pct": 1.23,
+          "turnover_m": 29.6
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.XOM",
+          "ticker": "XOM",
+          "name": "埃克森美孚",
+          "price": 163.73,
+          "change_pct": 1.19,
+          "turnover_m": 3622.9
+        },
+        {
+          "code": "US.COP",
+          "ticker": "COP",
+          "name": "康菲石油",
+          "price": 139.42,
+          "change_pct": 0.74,
+          "turnover_m": 1032.8
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.OXY",
+          "ticker": "OXY",
+          "name": "西方石油",
+          "price": 53.13,
+          "change_pct": 0.55,
+          "turnover_m": 572.9
+        },
+        {
+          "code": "US.OVV",
+          "ticker": "OVV",
+          "name": "Ovintiv",
+          "price": 58.27,
+          "change_pct": 0.52,
+          "turnover_m": 129.3
+        },
+        {
+          "code": "US.DVN",
+          "ticker": "DVN",
+          "name": "戴文能源",
+          "price": 44.02,
+          "change_pct": -0.02,
+          "turnover_m": 656.7
+        }
+      ]
+    },
+    {
+      "concept": "物理AI与机器人",
+      "group": "硬科技与航天",
+      "plate_code": "US.LIST24338",
+      "change_pct": -0.69,
+      "r20": -1.28,
+      "rs20": 0.52,
+      "above_ma20": true,
+      "tier": "strong",
+      "tier_label": "主线强板块",
+      "turnover_yi": 428.9,
+      "breadth_up": 4,
+      "breadth_total": 17,
+      "proxy_etf": {
+        "ticker": "BOTZ",
+        "name": "AI机器人",
+        "price": 30.86,
+        "change_pct": -0.1,
+        "high20": 31.98,
+        "above_ma20": true
+      },
+      "leaders": [
+        {
+          "code": "US.SE",
+          "ticker": "SE",
+          "name": "Sea",
+          "price": 74.67,
+          "change_pct": 3.01,
+          "turnover_m": 262.5
+        },
+        {
+          "code": "US.ADSK",
+          "ticker": "ADSK",
+          "name": "欧特克",
+          "price": 218.45,
+          "change_pct": 1.05,
+          "turnover_m": 274.7
+        }
+      ],
+      "cores": [
+        {
+          "code": "US.NVDA",
+          "ticker": "NVDA",
+          "name": "英伟达",
+          "price": 134.85,
+          "change_pct": -1.33,
+          "turnover_m": 19072.1
+        },
+        {
+          "code": "US.AMD",
+          "ticker": "AMD",
+          "name": "美国超微公司",
+          "price": 466.37,
+          "change_pct": -1.41,
+          "turnover_m": 7335.9
+        }
+      ],
+      "followers": [
+        {
+          "code": "US.ADBE",
+          "ticker": "ADBE",
+          "name": "Adobe",
+          "price": 202.2,
+          "change_pct": 0.2,
+          "turnover_m": 708.2
+        },
+        {
+          "code": "US.TRMB",
+          "ticker": "TRMB",
+          "name": "天宝导航公司",
+          "price": 57.18,
+          "change_pct": 0.18,
+          "turnover_m": 77.9
+        },
+        {
+          "code": "US.PTC",
+          "ticker": "PTC",
+          "name": "PTC Inc",
+          "price": 197.14,
+          "change_pct": 0.0,
+          "turnover_m": 100.2
         }
       ]
     }
@@ -2315,18 +2119,18 @@
     }
   ],
   "active_discovery": {
-    "scanned_total": 229,
-    "matched_total": 10,
-    "updated_at_bj": "09:52",
+    "scanned_total": 236,
+    "matched_total": 12,
+    "updated_at_bj": "10:05",
     "phase": "closed",
     "phase_label": "休市静默（次日元旦休市·夜盘关闭）",
     "counts": {
-      "ma21_pullback": 1,
-      "vcp_tight": 9,
+      "ma21_pullback": 2,
+      "vcp_tight": 10,
       "pead_drift": 1,
       "mainline_breakout": 0,
-      "chan_2buy": 0,
-      "resonance": 1
+      "chan_2buy": 1,
+      "resonance": 2
     },
     "backtest_ref": {
       "ma21_pullback": "3.2年回测: 胜率56.4% · PF 1.98 · 缩量回踩MA21低吸",
@@ -2399,11 +2203,73 @@
         "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)"
       },
       {
+        "ticker": "LMT",
+        "name": "洛克希德马丁",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "国防航空与无人机",
+        "sector_etf": "ITA",
+        "sector_tier": "strong",
+        "price": 628.87,
+        "change_pct": -0.86,
+        "live_src": "昨收",
+        "vwap": null,
+        "above_vwap": null,
+        "vol_pace": null,
+        "intraday_status": "",
+        "intraday_tag": "",
+        "intraday_cls": "",
+        "dist_entry_pct": 0.0,
+        "stop_dist_pct": -8.5,
+        "market_cap_b": 145.3,
+        "ma21": 612.32,
+        "ma50": 604.17,
+        "dist_ma21": 2.7,
+        "rs20": 6.74,
+        "high20": 635.99,
+        "avg_v20": 968395.0,
+        "ud_vol": 1.42,
+        "vol_ratio": 0.94,
+        "vol3_ratio": 0.7,
+        "chan_top_div": true,
+        "chan_tag": "缠论顶背驰预警",
+        "turnover_m": 574.1,
+        "primary_strategy": "回踩21日线低吸",
+        "primary_key": "ma21_pullback",
+        "strategies": [
+          "回踩21日线低吸",
+          "缠论多头二买"
+        ],
+        "strategy_keys": [
+          "ma21_pullback",
+          "chan_2buy"
+        ],
+        "resonance": true,
+        "status_tag": "极缩贴线",
+        "entry_px": 628.87,
+        "tp1_px": 666.6,
+        "tp2_px": 679.18,
+        "be_px": 630.76,
+        "stop_px": 575.59,
+        "reason": "量能极健康(U/D 1.42x · 近3日缩量至0.7x)，多头排列回踩MA21(612.32，偏离+2.7%)",
+        "all_reasons": [
+          "[回踩21日线低吸] 量能极健康(U/D 1.42x · 近3日缩量至0.7x)，多头排列回踩MA21(612.32，偏离+2.7%)",
+          "[缠论多头二买] 回踩低点618.34高于前低563.21(二买不破低)，MACD柱转强且放量站回MA21(612.32)，U/D 1.42x"
+        ],
+        "note_tpl": "观察(防守停开·暂停开仓) 国防航空与无人机 LMT｜参考628.87",
+        "score": 137.2,
+        "event_note": "",
+        "exec_allowed": false,
+        "exec_state": "DEFENSIVE",
+        "exec_budget_pct": 0,
+        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)"
+      },
+      {
         "ticker": "ADP",
         "name": "自动数据处理",
         "is_etf": false,
         "in_jinmei": true,
-        "sector_name": "SaaS概念",
+        "sector_name": "AI应用与SaaS",
         "sector_etf": "IGV",
         "sector_tier": "strong",
         "price": 317.76,
@@ -2449,7 +2315,7 @@
         "all_reasons": [
           "[VCP缩量突破] 地量锁筹(近5日0.57x · U/D 2.07x · 乖离+1.0% · 无顶背驰)，振幅收窄3.4%，破322.99触发"
         ],
-        "note_tpl": "观察(防守停开·暂停开仓) SaaS概念 ADP｜参考322.99",
+        "note_tpl": "观察(防守停开·暂停开仓) AI应用与SaaS ADP｜参考322.99",
         "score": 126.0,
         "event_note": "",
         "exec_allowed": false,
@@ -2462,7 +2328,7 @@
         "name": "Samsara",
         "is_etf": false,
         "in_jinmei": true,
-        "sector_name": "AI应用软件股",
+        "sector_name": "AI应用与SaaS",
         "sector_etf": "IGV",
         "sector_tier": "strong",
         "price": 44.67,
@@ -2508,7 +2374,7 @@
         "all_reasons": [
           "[VCP缩量突破] 地量锁筹(近5日0.54x · U/D 2.08x · 乖离+5.2% · 无顶背驰)，振幅收窄5.9%，破44.78触发"
         ],
-        "note_tpl": "观察(防守停开·暂停开仓) AI应用软件股 IOT｜参考44.78",
+        "note_tpl": "观察(防守停开·暂停开仓) AI应用与SaaS IOT｜参考44.78",
         "score": 130.0,
         "event_note": "",
         "exec_allowed": false,
@@ -2521,7 +2387,7 @@
         "name": "IBM Corp",
         "is_etf": false,
         "in_jinmei": false,
-        "sector_name": "云计算服务商",
+        "sector_name": "云计算与IDC",
         "sector_etf": "SKYY",
         "sector_tier": "strong",
         "price": 279.22,
@@ -2567,7 +2433,7 @@
         "all_reasons": [
           "[VCP缩量突破] 地量锁筹(近5日0.44x · U/D 1.22x · 乖离+1.7% · 无顶背驰)，振幅收窄3.6%，破285.78触发"
         ],
-        "note_tpl": "观察(防守停开·暂停开仓) 云计算服务商 IBM｜参考285.78",
+        "note_tpl": "观察(防守停开·暂停开仓) 云计算与IDC IBM｜参考285.78",
         "score": 124.0,
         "event_note": "",
         "exec_allowed": false,
@@ -2580,7 +2446,7 @@
         "name": "Applovin",
         "is_etf": false,
         "in_jinmei": false,
-        "sector_name": "AI应用软件股",
+        "sector_name": "AI应用与SaaS",
         "sector_etf": "IGV",
         "sector_tier": "strong",
         "price": 493.24,
@@ -2626,8 +2492,67 @@
         "all_reasons": [
           "[PEAD财报/催化漂移] 12-18放2.6倍天量大涨+9.2%(U/D 2.92x)，死守缺口低点447.16，上破509.68延续"
         ],
-        "note_tpl": "观察(防守停开·暂停开仓) AI应用软件股 APP｜参考509.68",
+        "note_tpl": "观察(防守停开·暂停开仓) AI应用与SaaS APP｜参考509.68",
         "score": 123.5,
+        "event_note": "",
+        "exec_allowed": false,
+        "exec_state": "DEFENSIVE",
+        "exec_budget_pct": 0,
+        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)"
+      },
+      {
+        "ticker": "RTX",
+        "name": "雷神技术",
+        "is_etf": false,
+        "in_jinmei": false,
+        "sector_name": "国防航空与无人机",
+        "sector_etf": "ITA",
+        "sector_tier": "strong",
+        "price": 207.66,
+        "change_pct": -0.78,
+        "live_src": "昨收",
+        "vwap": null,
+        "above_vwap": null,
+        "vol_pace": null,
+        "intraday_status": "",
+        "intraday_tag": "",
+        "intraday_cls": "",
+        "dist_entry_pct": -2.64,
+        "stop_dist_pct": -5.2,
+        "market_cap_b": 280.2,
+        "ma21": 204.76,
+        "ma50": 199.94,
+        "dist_ma21": 1.4,
+        "rs20": 5.52,
+        "high20": 213.3,
+        "avg_v20": 3829075.0,
+        "ud_vol": 1.43,
+        "vol_ratio": 1.12,
+        "vol3_ratio": 0.88,
+        "chan_top_div": false,
+        "chan_tag": "无顶背驰",
+        "turnover_m": 792.3,
+        "primary_strategy": "VCP缩量突破",
+        "primary_key": "vcp_tight",
+        "strategies": [
+          "VCP缩量突破"
+        ],
+        "strategy_keys": [
+          "vcp_tight"
+        ],
+        "resonance": false,
+        "status_tag": "地量蓄势·等1.5x放量",
+        "entry_px": 213.3,
+        "tp1_px": 226.1,
+        "tp2_px": 230.36,
+        "be_px": 213.94,
+        "stop_px": 202.27,
+        "reason": "地量锁筹(近5日0.7x · U/D 1.43x · 乖离+1.4% · 无顶背驰)，振幅收窄3.8%，破213.30触发",
+        "all_reasons": [
+          "[VCP缩量突破] 地量锁筹(近5日0.7x · U/D 1.43x · 乖离+1.4% · 无顶背驰)，振幅收窄3.8%，破213.30触发"
+        ],
+        "note_tpl": "观察(防守停开·暂停开仓) 国防航空与无人机 RTX｜参考213.3",
+        "score": 121.7,
         "event_note": "",
         "exec_allowed": false,
         "exec_state": "DEFENSIVE",
@@ -2698,7 +2623,7 @@
         "name": "亚马逊",
         "is_etf": false,
         "in_jinmei": true,
-        "sector_name": "云计算服务商",
+        "sector_name": "云计算与IDC",
         "sector_etf": "SKYY",
         "sector_tier": "strong",
         "price": 270.02,
@@ -2744,7 +2669,7 @@
         "all_reasons": [
           "[VCP缩量突破] 地量锁筹(近5日0.61x · U/D 1.14x · 乖离+3.1% · 无顶背驰)，振幅收窄2.1%，破275.60触发"
         ],
-        "note_tpl": "观察(防守停开·暂停开仓) 云计算服务商 AMZN｜参考275.6",
+        "note_tpl": "观察(防守停开·暂停开仓) 云计算与IDC AMZN｜参考275.6",
         "score": 117.8,
         "event_note": "",
         "exec_allowed": false,
@@ -2757,7 +2682,7 @@
         "name": "博思艾伦咨询公司",
         "is_etf": false,
         "in_jinmei": false,
-        "sector_name": "网络安全概念",
+        "sector_name": "网络安全",
         "sector_etf": "CIBR",
         "sector_tier": "strong",
         "price": 109.92,
@@ -2803,7 +2728,7 @@
         "all_reasons": [
           "[VCP缩量突破] 地量锁筹(近5日0.48x · U/D 2.41x · 乖离+4.1% · 无顶背驰)，振幅收窄5.4%，破111.95触发"
         ],
-        "note_tpl": "观察(防守停开·暂停开仓) 网络安全概念 BAH｜参考111.95",
+        "note_tpl": "观察(防守停开·暂停开仓) 网络安全 BAH｜参考111.95",
         "score": 138.3,
         "event_note": "",
         "exec_allowed": false,
@@ -2985,9 +2910,59 @@
         "focus_rank": 1
       },
       {
+        "ticker": "LMT",
+        "name": "洛克希德马丁",
+        "sector_name": "国防航空与无人机",
+        "source_tag": "回踩21日线低吸+缠论多头二买",
+        "price": 628.87,
+        "change_pct": -0.86,
+        "src": "昨收",
+        "vwap": null,
+        "above_vwap": null,
+        "vol_pace": null,
+        "intraday_status": "",
+        "intraday_tag": "",
+        "intraday_cls": "",
+        "bid": 627.0,
+        "ask": 628.87,
+        "bid_vol": 40,
+        "ask_vol": 160,
+        "thin_book": false,
+        "pre_vol_pct": null,
+        "spread_pct": 0.298,
+        "pre_vol": 2691,
+        "ov_vol": 304,
+        "entry_px": 628.87,
+        "stop_px": 575.59,
+        "tp1_px": 666.6,
+        "rs20": 6.74,
+        "is_etf": false,
+        "in_jinmei": false,
+        "exec_allowed": false,
+        "exec_state": "DEFENSIVE",
+        "exec_budget_pct": 0,
+        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
+        "bucket": "cond_order",
+        "trigger_px": 628.87,
+        "limit_cap": 632.01,
+        "action_lbl": "防守停开·暂不开仓",
+        "order_hint": "结构参考位 628.87 ｜ 止损参考 575.59 ｜ +6%目标 666.6",
+        "copy_order": "",
+        "is_strong_dragon": false,
+        "focus_score": 80,
+        "focus_grade": "A",
+        "focus_tags": [
+          "多策略共振",
+          "主线强板块",
+          "挂正盘条件单"
+        ],
+        "focus_verdict": "多策略共振 · 主线强板块 · 挂正盘条件单",
+        "focus_rank": 2
+      },
+      {
         "ticker": "IOT",
         "name": "Samsara",
-        "sector_name": "AI应用软件股",
+        "sector_name": "AI应用与SaaS",
         "source_tag": "VCP缩量突破",
         "price": 44.67,
         "change_pct": 0.27,
@@ -3032,12 +3007,62 @@
           "挂正盘条件单"
         ],
         "focus_verdict": "VCP缩量突破 · 主线强板块 · 挂正盘条件单",
-        "focus_rank": 2
+        "focus_rank": 3
+      },
+      {
+        "ticker": "RTX",
+        "name": "雷神技术",
+        "sector_name": "国防航空与无人机",
+        "source_tag": "VCP缩量突破",
+        "price": 207.66,
+        "change_pct": -0.78,
+        "src": "昨收",
+        "vwap": null,
+        "above_vwap": null,
+        "vol_pace": null,
+        "intraday_status": "",
+        "intraday_tag": "",
+        "intraday_cls": "",
+        "bid": 206.51,
+        "ask": 207.66,
+        "bid_vol": 100,
+        "ask_vol": 400,
+        "thin_book": false,
+        "pre_vol_pct": null,
+        "spread_pct": 0.555,
+        "pre_vol": 5144,
+        "ov_vol": 387,
+        "entry_px": 213.3,
+        "stop_px": 202.27,
+        "tp1_px": 226.1,
+        "rs20": 5.52,
+        "is_etf": false,
+        "in_jinmei": false,
+        "exec_allowed": false,
+        "exec_state": "DEFENSIVE",
+        "exec_budget_pct": 0,
+        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
+        "bucket": "cond_order",
+        "trigger_px": 213.3,
+        "limit_cap": 214.37,
+        "action_lbl": "防守停开·暂不开仓",
+        "order_hint": "结构参考位 213.3 ｜ 止损参考 202.27 ｜ +6%目标 226.1",
+        "copy_order": "",
+        "is_strong_dragon": false,
+        "focus_score": 78,
+        "focus_grade": "A",
+        "focus_tags": [
+          "VCP缩量突破",
+          "主线强板块",
+          "挂正盘条件单"
+        ],
+        "focus_verdict": "VCP缩量突破 · 主线强板块 · 挂正盘条件单",
+        "focus_rank": 4
       },
       {
         "ticker": "AMZN",
         "name": "亚马逊",
-        "sector_name": "云计算服务商",
+        "sector_name": "云计算与IDC",
         "source_tag": "VCP缩量突破",
         "price": 270.02,
         "change_pct": -0.67,
@@ -3075,106 +3100,6 @@
         "copy_order": "",
         "is_strong_dragon": false,
         "focus_score": 78,
-        "focus_grade": "A",
-        "focus_tags": [
-          "VCP缩量突破",
-          "主线强板块",
-          "挂正盘条件单"
-        ],
-        "focus_verdict": "VCP缩量突破 · 主线强板块 · 挂正盘条件单",
-        "focus_rank": 3
-      },
-      {
-        "ticker": "ADP",
-        "name": "自动数据处理",
-        "sector_name": "SaaS概念",
-        "source_tag": "VCP缩量突破",
-        "price": 317.76,
-        "change_pct": -1.17,
-        "src": "昨收",
-        "vwap": null,
-        "above_vwap": null,
-        "vol_pace": null,
-        "intraday_status": "",
-        "intraday_tag": "",
-        "intraday_cls": "",
-        "bid": 316.68,
-        "ask": 319.57,
-        "bid_vol": 40,
-        "ask_vol": 80,
-        "thin_book": false,
-        "pre_vol_pct": null,
-        "spread_pct": 0.908,
-        "pre_vol": 185,
-        "ov_vol": 335,
-        "entry_px": 322.99,
-        "stop_px": 307.36,
-        "tp1_px": 342.37,
-        "rs20": 1.99,
-        "is_etf": false,
-        "in_jinmei": true,
-        "exec_allowed": false,
-        "exec_state": "DEFENSIVE",
-        "exec_budget_pct": 0,
-        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
-        "bucket": "cond_order",
-        "trigger_px": 322.99,
-        "limit_cap": 324.6,
-        "action_lbl": "防守停开·暂不开仓",
-        "order_hint": "结构参考位 322.99 ｜ 止损参考 307.36 ｜ +6%目标 342.37",
-        "copy_order": "",
-        "is_strong_dragon": false,
-        "focus_score": 75,
-        "focus_grade": "A",
-        "focus_tags": [
-          "VCP缩量突破",
-          "主线强板块",
-          "挂正盘条件单"
-        ],
-        "focus_verdict": "VCP缩量突破 · 主线强板块 · 挂正盘条件单",
-        "focus_rank": 4
-      },
-      {
-        "ticker": "KMI",
-        "name": "金德尔摩根",
-        "sector_name": "天然气",
-        "source_tag": "VCP缩量突破",
-        "price": 33.37,
-        "change_pct": -1.97,
-        "src": "昨收",
-        "vwap": null,
-        "above_vwap": null,
-        "vol_pace": null,
-        "intraday_status": "",
-        "intraday_tag": "",
-        "intraday_cls": "",
-        "bid": 33.3,
-        "ask": 33.49,
-        "bid_vol": 100,
-        "ask_vol": 300,
-        "thin_book": false,
-        "pre_vol_pct": null,
-        "spread_pct": 0.569,
-        "pre_vol": 8961,
-        "ov_vol": 46,
-        "entry_px": 34.25,
-        "stop_px": 32.63,
-        "tp1_px": 36.3,
-        "rs20": 1.41,
-        "is_etf": false,
-        "in_jinmei": false,
-        "exec_allowed": false,
-        "exec_state": "DEFENSIVE",
-        "exec_budget_pct": 0,
-        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
-        "bucket": "cond_order",
-        "trigger_px": 34.25,
-        "limit_cap": 34.42,
-        "action_lbl": "防守停开·暂不开仓",
-        "order_hint": "结构参考位 34.25 ｜ 止损参考 32.63 ｜ +6%目标 36.3",
-        "copy_order": "",
-        "is_strong_dragon": false,
-        "focus_score": 75,
         "focus_grade": "A",
         "focus_tags": [
           "VCP缩量突破",
@@ -3467,7 +3392,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 09:52",
+      "checked_at": "2027-01-01 10:05",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3479,17 +3404,17 @@
       ],
       "target_tickers": [
         "GH",
+        "LMT",
         "IOT",
-        "AMZN",
-        "ADP",
-        "KMI"
+        "RTX",
+        "AMZN"
       ],
       "target_focus_tickers": [
         "GH",
+        "LMT",
         "IOT",
-        "AMZN",
-        "ADP",
-        "KMI"
+        "RTX",
+        "AMZN"
       ],
       "target_dragon_tickers": [],
       "in_sync": false
@@ -3538,9 +3463,50 @@
         "is_strong_dragon": false
       },
       {
+        "ticker": "LMT",
+        "name": "洛克希德马丁",
+        "sector_name": "国防航空与无人机",
+        "source_tag": "回踩21日线低吸+缠论多头二买",
+        "price": 628.87,
+        "change_pct": -0.86,
+        "src": "昨收",
+        "vwap": null,
+        "above_vwap": null,
+        "vol_pace": null,
+        "intraday_status": "",
+        "intraday_tag": "",
+        "intraday_cls": "",
+        "bid": 627.0,
+        "ask": 628.87,
+        "bid_vol": 40,
+        "ask_vol": 160,
+        "thin_book": false,
+        "pre_vol_pct": null,
+        "spread_pct": 0.298,
+        "pre_vol": 2691,
+        "ov_vol": 304,
+        "entry_px": 628.87,
+        "stop_px": 575.59,
+        "tp1_px": 666.6,
+        "rs20": 6.74,
+        "is_etf": false,
+        "in_jinmei": false,
+        "exec_allowed": false,
+        "exec_state": "DEFENSIVE",
+        "exec_budget_pct": 0,
+        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
+        "bucket": "cond_order",
+        "trigger_px": 628.87,
+        "limit_cap": 632.01,
+        "action_lbl": "防守停开·暂不开仓",
+        "order_hint": "结构参考位 628.87 ｜ 止损参考 575.59 ｜ +6%目标 666.6",
+        "copy_order": "",
+        "is_strong_dragon": false
+      },
+      {
         "ticker": "IOT",
         "name": "Samsara",
-        "sector_name": "AI应用软件股",
+        "sector_name": "AI应用与SaaS",
         "source_tag": "VCP缩量突破",
         "price": 44.67,
         "change_pct": 0.27,
@@ -3579,9 +3545,50 @@
         "is_strong_dragon": false
       },
       {
+        "ticker": "RTX",
+        "name": "雷神技术",
+        "sector_name": "国防航空与无人机",
+        "source_tag": "VCP缩量突破",
+        "price": 207.66,
+        "change_pct": -0.78,
+        "src": "昨收",
+        "vwap": null,
+        "above_vwap": null,
+        "vol_pace": null,
+        "intraday_status": "",
+        "intraday_tag": "",
+        "intraday_cls": "",
+        "bid": 206.51,
+        "ask": 207.66,
+        "bid_vol": 100,
+        "ask_vol": 400,
+        "thin_book": false,
+        "pre_vol_pct": null,
+        "spread_pct": 0.555,
+        "pre_vol": 5144,
+        "ov_vol": 387,
+        "entry_px": 213.3,
+        "stop_px": 202.27,
+        "tp1_px": 226.1,
+        "rs20": 5.52,
+        "is_etf": false,
+        "in_jinmei": false,
+        "exec_allowed": false,
+        "exec_state": "DEFENSIVE",
+        "exec_budget_pct": 0,
+        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
+        "bucket": "cond_order",
+        "trigger_px": 213.3,
+        "limit_cap": 214.37,
+        "action_lbl": "防守停开·暂不开仓",
+        "order_hint": "结构参考位 213.3 ｜ 止损参考 202.27 ｜ +6%目标 226.1",
+        "copy_order": "",
+        "is_strong_dragon": false
+      },
+      {
         "ticker": "AMZN",
         "name": "亚马逊",
-        "sector_name": "云计算服务商",
+        "sector_name": "云计算与IDC",
         "source_tag": "VCP缩量突破",
         "price": 270.02,
         "change_pct": -0.67,
@@ -3622,7 +3629,7 @@
       {
         "ticker": "ADP",
         "name": "自动数据处理",
-        "sector_name": "SaaS概念",
+        "sector_name": "AI应用与SaaS",
         "source_tag": "VCP缩量突破",
         "price": 317.76,
         "change_pct": -1.17,
@@ -3786,7 +3793,7 @@
       {
         "ticker": "IBM",
         "name": "IBM Corp",
-        "sector_name": "云计算服务商",
+        "sector_name": "云计算与IDC",
         "source_tag": "VCP缩量突破",
         "price": 279.22,
         "change_pct": -2.23,
@@ -3827,7 +3834,7 @@
       {
         "ticker": "APP",
         "name": "Applovin",
-        "sector_name": "AI应用软件股",
+        "sector_name": "AI应用与SaaS",
         "source_tag": "PEAD财报/催化漂移",
         "price": 493.24,
         "change_pct": -0.38,
@@ -3868,7 +3875,7 @@
       {
         "ticker": "BAH",
         "name": "博思艾伦咨询公司",
-        "sector_name": "网络安全概念",
+        "sector_name": "网络安全",
         "source_tag": "VCP缩量突破",
         "price": 109.92,
         "change_pct": -1.18,
@@ -3905,94 +3912,12 @@
         "order_hint": "结构参考位 111.95 ｜ 止损参考 104.45 ｜ +6%目标 118.67",
         "copy_order": "",
         "is_strong_dragon": false
-      },
-      {
-        "ticker": "WCLD",
-        "name": "云计算",
-        "sector_name": "云计算",
-        "source_tag": "主线1x ETF",
-        "price": 44.06,
-        "change_pct": -0.63,
-        "src": "昨收",
-        "vwap": null,
-        "above_vwap": null,
-        "vol_pace": null,
-        "intraday_status": "",
-        "intraday_tag": "",
-        "intraday_cls": "",
-        "bid": 43.61,
-        "ask": 44.52,
-        "bid_vol": 6900,
-        "ask_vol": 6700,
-        "thin_book": false,
-        "pre_vol_pct": null,
-        "spread_pct": 2.065,
-        "pre_vol": 513,
-        "ov_vol": 0,
-        "entry_px": 44.89,
-        "stop_px": 41.42,
-        "tp1_px": 47.58,
-        "rs20": 7.21,
-        "is_etf": true,
-        "in_jinmei": false,
-        "exec_allowed": false,
-        "exec_state": "DEFENSIVE",
-        "exec_budget_pct": 0,
-        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
-        "bucket": "cond_order",
-        "trigger_px": 44.89,
-        "limit_cap": 45.11,
-        "action_lbl": "防守停开·暂不开仓",
-        "order_hint": "结构参考位 44.89 ｜ 止损参考 41.42 ｜ +6%目标 47.58",
-        "copy_order": "",
-        "is_strong_dragon": false
-      },
-      {
-        "ticker": "IGV",
-        "name": "软件/SaaS",
-        "sector_name": "软件/SaaS",
-        "source_tag": "主线1x ETF",
-        "price": 104.72,
-        "change_pct": -0.82,
-        "src": "昨收",
-        "vwap": null,
-        "above_vwap": null,
-        "vol_pace": null,
-        "intraday_status": "",
-        "intraday_tag": "",
-        "intraday_cls": "",
-        "bid": 104.6,
-        "ask": 105.25,
-        "bid_vol": 200,
-        "ask_vol": 1600,
-        "thin_book": false,
-        "pre_vol_pct": null,
-        "spread_pct": 0.619,
-        "pre_vol": 18543,
-        "ov_vol": 4981,
-        "entry_px": 107.47,
-        "stop_px": 98.44,
-        "tp1_px": 113.92,
-        "rs20": 6.72,
-        "is_etf": true,
-        "in_jinmei": false,
-        "exec_allowed": false,
-        "exec_state": "DEFENSIVE",
-        "exec_budget_pct": 0,
-        "exec_reason": "SPY(723.41) 尚未站稳 MA21 确认位(724.17)",
-        "bucket": "cond_order",
-        "trigger_px": 107.47,
-        "limit_cap": 108.01,
-        "action_lbl": "防守停开·暂不开仓",
-        "order_hint": "结构参考位 107.47 ｜ 止损参考 98.44 ｜ +6%目标 113.92",
-        "copy_order": "",
-        "is_strong_dragon": false
       }
     ],
     "no_chase": [],
     "counts": {
       "buy_now": 0,
-      "cond_order": 20,
+      "cond_order": 22,
       "no_chase": 0
     },
     "rules": "北京时间 09:00–22:20（冬令时）（美股夜盘+盘前）：仅对买卖价差≤0.35%、盘外有成交且未涨透(-2.5%~+1.5%)的标的限价买半仓；价差偏宽或休市改挂富途正盘条件单（免熬夜）；已涨>1.5%勿追高。"
@@ -4001,7 +3926,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-01 09:29",
     "brief_date": "01-01 09:29",
-    "brief_age_hours": 0.4,
+    "brief_age_hours": 0.6,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4567,7 +4492,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T09:52:00.351385+08:00",
+    "health_at": "2027-01-01T10:05:02.212834+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4628,7 +4553,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T09:52:49+08:00",
+    "updated_at": "2027-01-01T10:05:29+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4642,7 +4567,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 09:52",
+    "last_eval_bj": "2027-01-01 10:05",
     "b_candidates_next": [
       {
         "code": "COPX",
@@ -4653,16 +4578,16 @@
       },
       {
         "code": "SKYY",
-        "name": "云基建",
+        "name": "云计算/IDC",
         "price": 162.32,
         "breakout": 166.49,
         "kind": "1x ETF"
       },
       {
-        "code": "WCLD",
-        "name": "云计算",
-        "price": 44.06,
-        "breakout": 44.89,
+        "code": "XLE",
+        "name": "传统能源",
+        "price": 62.74,
+        "breakout": 63.81,
         "kind": "1x ETF"
       },
       {
@@ -4673,11 +4598,11 @@
         "kind": "回踩21日线低吸"
       },
       {
-        "code": "ADP",
-        "name": "自动数据处理",
-        "price": 317.76,
-        "breakout": 322.99,
-        "kind": "VCP缩量突破"
+        "code": "LMT",
+        "name": "洛克希德马丁",
+        "price": 628.87,
+        "breakout": 628.87,
+        "kind": "回踩21日线低吸"
       }
     ]
   },
