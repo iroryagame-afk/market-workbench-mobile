@@ -1,7 +1,7 @@
 {
   "schema": "a_workbench_mobile_public_v1",
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
-  "generated_at": "2027-01-01T22:29:13+08:00",
+  "generated_at": "2027-01-01T22:37:51+08:00",
   "trade_date": "2027-01-01",
   "overnight_us": {
     "status": "ok",
@@ -277,12 +277,12 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-01 22:26:44",
+    "at": "2027-01-01 22:36:51",
     "p0_count": 3,
     "other_count": 67
   },
   "market_temp": {
-    "status": "stale_date",
+    "status": "ok",
     "day": "2026-12-31",
     "up": 4759,
     "down": 711,
@@ -363,7 +363,7 @@
         "note": null
       },
       "a_activity": {
-        "status": "ok",
+        "status": "stale",
         "day": "2026-12-28",
         "asof": null,
         "note": null
@@ -479,7 +479,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "22:29",
+      "updated_hm": "22:37",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1217,7 +1217,7 @@
         "cores": [
           {
             "code": "SH.600536",
-            "name": "中国软件",
+            "name": "SH.600536",
             "pct": 6.89,
             "amount_yi": 16.04,
             "boards": null,
@@ -1227,7 +1227,7 @@
           },
           {
             "code": "SZ.300229",
-            "name": "拓尔思",
+            "name": "SZ.300229",
             "pct": 9.93,
             "amount_yi": 12.28,
             "boards": null,
@@ -1239,7 +1239,7 @@
         "followers": [
           {
             "code": "SZ.300520",
-            "name": "科大国创",
+            "name": "SZ.300520",
             "pct": 8.13,
             "amount_yi": 6.84,
             "boards": null,
@@ -1249,7 +1249,7 @@
           },
           {
             "code": "SZ.300634",
-            "name": "彩讯股份",
+            "name": "SZ.300634",
             "pct": 7.13,
             "amount_yi": 3.92,
             "boards": null,
@@ -1259,7 +1259,7 @@
           },
           {
             "code": "SZ.300166",
-            "name": "东方国信",
+            "name": "SZ.300166",
             "pct": 6.62,
             "amount_yi": 5.17,
             "boards": null,
@@ -1269,7 +1269,7 @@
           },
           {
             "code": "SZ.300130",
-            "name": "新国都",
+            "name": "SZ.300130",
             "pct": 6.59,
             "amount_yi": 5.06,
             "boards": null,
@@ -1312,16 +1312,16 @@
         ],
         "policy_catalysts": [
           {
-            "theme": "中字头与央企政策",
-            "headline": "中字头概念延续强势 中铝国际2连板",
-            "time": "2026-12-31T09:35:05+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313968979318.html"
+            "theme": "量子与网络安全",
+            "headline": "富士通计划在日本投资18亿美元建设量子计算能力",
+            "time": "2026-12-31T09:24:12+08:00",
+            "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfytcs0991632.d.html"
           },
           {
-            "theme": "中字头与央企政策",
-            "headline": "中国诚通：科学谋划高质量发展实践路径：近日，中国诚通召开董事会战略研讨会和领导班子务虚研讨会，深入贯彻党的二十届五中全会和中央经济工作会议精神，",
-            "time": "2026-12-31T14:20:41+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969126047.html"
+            "theme": "量子与网络安全",
+            "headline": "网络安全概念大幅高开 中新赛克3连板",
+            "time": "2026-12-31T09:29:50+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313968976677.html"
           }
         ]
       },
@@ -1356,7 +1356,7 @@
         "cores": [
           {
             "code": "SZ.300369",
-            "name": "绿盟科技",
+            "name": "SZ.300369",
             "pct": 13.9,
             "amount_yi": 28.84,
             "boards": null,
@@ -1378,7 +1378,7 @@
         "followers": [
           {
             "code": "SH.688787",
-            "name": "海天瑞声",
+            "name": "SH.688787",
             "pct": 3.25,
             "amount_yi": 3.39,
             "boards": null,
@@ -1465,7 +1465,7 @@
         "cores": [
           {
             "code": "SZ.300454",
-            "name": "深信服",
+            "name": "SZ.300454",
             "pct": 15.66,
             "amount_yi": 59.53,
             "boards": null,
@@ -1475,7 +1475,7 @@
           },
           {
             "code": "SZ.002230",
-            "name": "科大讯飞",
+            "name": "SZ.002230",
             "pct": 5.32,
             "amount_yi": 19.25,
             "boards": null,
@@ -1487,7 +1487,7 @@
         "followers": [
           {
             "code": "SZ.300047",
-            "name": "天源迪科",
+            "name": "SZ.300047",
             "pct": 7.77,
             "amount_yi": 6.03,
             "boards": null,
@@ -1497,7 +1497,7 @@
           },
           {
             "code": "SZ.300608",
-            "name": "思特奇",
+            "name": "SZ.300608",
             "pct": 6.48,
             "amount_yi": 4.25,
             "boards": null,
@@ -1507,7 +1507,7 @@
           },
           {
             "code": "SZ.300250",
-            "name": "初灵信息",
+            "name": "SZ.300250",
             "pct": 6.42,
             "amount_yi": 3.61,
             "boards": null,
@@ -1517,7 +1517,7 @@
           },
           {
             "code": "SZ.300730",
-            "name": "科创信息",
+            "name": "SZ.300730",
             "pct": 5.9,
             "amount_yi": 1.69,
             "boards": null,
@@ -1626,7 +1626,7 @@
           },
           {
             "code": "SH.600410",
-            "name": "华胜天成",
+            "name": "SH.600410",
             "pct": 5.16,
             "amount_yi": 30.39,
             "boards": null,
@@ -1638,7 +1638,7 @@
         "followers": [
           {
             "code": "SH.600845",
-            "name": "宝信软件",
+            "name": "SH.600845",
             "pct": 8.71,
             "amount_yi": 9.51,
             "boards": null,
@@ -1648,7 +1648,7 @@
           },
           {
             "code": "SZ.301218",
-            "name": "华是科技",
+            "name": "SZ.301218",
             "pct": 8.58,
             "amount_yi": 6.29,
             "boards": null,
@@ -1658,7 +1658,7 @@
           },
           {
             "code": "SZ.300846",
-            "name": "首都在线",
+            "name": "SZ.300846",
             "pct": 8.54,
             "amount_yi": 4.73,
             "boards": null,
@@ -1668,7 +1668,7 @@
           },
           {
             "code": "SZ.300687",
-            "name": "赛意信息",
+            "name": "SZ.300687",
             "pct": 8.29,
             "amount_yi": 6.7,
             "boards": null,
@@ -1775,7 +1775,7 @@
           },
           {
             "code": "SZ.300339",
-            "name": "润和软件",
+            "name": "SZ.300339",
             "pct": 5.27,
             "amount_yi": 14.66,
             "boards": null,
@@ -1787,7 +1787,7 @@
         "followers": [
           {
             "code": "SZ.301391",
-            "name": "卡莱特",
+            "name": "SZ.301391",
             "pct": 8.79,
             "amount_yi": 6.69,
             "boards": null,
@@ -1797,7 +1797,7 @@
           },
           {
             "code": "SZ.300170",
-            "name": "汉得信息",
+            "name": "SZ.300170",
             "pct": 8.21,
             "amount_yi": 15.87,
             "boards": null,
@@ -1807,7 +1807,7 @@
           },
           {
             "code": "SH.688228",
-            "name": "开普云",
+            "name": "SH.688228",
             "pct": 8.03,
             "amount_yi": 1.14,
             "boards": null,
@@ -1817,7 +1817,7 @@
           },
           {
             "code": "SZ.300541",
-            "name": "先进数通",
+            "name": "SZ.300541",
             "pct": 7.55,
             "amount_yi": 3.09,
             "boards": null,
@@ -1914,7 +1914,7 @@
         "cores": [
           {
             "code": "SH.603019",
-            "name": "中科曙光",
+            "name": "SH.603019",
             "pct": 2.76,
             "amount_yi": 19.59,
             "boards": null,
@@ -1924,7 +1924,7 @@
           },
           {
             "code": "SH.600602",
-            "name": "云赛智联",
+            "name": "SH.600602",
             "pct": 6.21,
             "amount_yi": 5.61,
             "boards": null,
@@ -1936,7 +1936,7 @@
         "followers": [
           {
             "code": "SZ.002757",
-            "name": "南兴股份",
+            "name": "SZ.002757",
             "pct": 6.99,
             "amount_yi": 1.86,
             "boards": null,
@@ -1946,7 +1946,7 @@
           },
           {
             "code": "SZ.002238",
-            "name": "天威视讯",
+            "name": "SZ.002238",
             "pct": 5.58,
             "amount_yi": 1.04,
             "boards": null,
@@ -1956,7 +1956,7 @@
           },
           {
             "code": "SZ.300383",
-            "name": "光环新网",
+            "name": "SZ.300383",
             "pct": 5.34,
             "amount_yi": 4.05,
             "boards": null,
@@ -1999,7 +1999,7 @@
         "cores": [
           {
             "code": "SZ.300058",
-            "name": "蓝色光标",
+            "name": "SZ.300058",
             "pct": 3.84,
             "amount_yi": 16.7,
             "boards": null,
@@ -2009,7 +2009,7 @@
           },
           {
             "code": "SZ.300418",
-            "name": "昆仑万维",
+            "name": "SZ.300418",
             "pct": 4.54,
             "amount_yi": 11.85,
             "boards": null,
@@ -2021,7 +2021,7 @@
         "followers": [
           {
             "code": "SZ.300624",
-            "name": "万兴科技",
+            "name": "SZ.300624",
             "pct": 5.06,
             "amount_yi": 3.69,
             "boards": null,
@@ -2031,7 +2031,7 @@
           },
           {
             "code": "SZ.000815",
-            "name": "美利云",
+            "name": "SZ.000815",
             "pct": 4.09,
             "amount_yi": 4.26,
             "boards": null,
@@ -2041,7 +2041,7 @@
           },
           {
             "code": "SZ.300364",
-            "name": "中文在线",
+            "name": "SZ.300364",
             "pct": 3.21,
             "amount_yi": 6.66,
             "boards": null,
@@ -2105,7 +2105,7 @@
         "cores": [
           {
             "code": "SZ.002065",
-            "name": "东华软件",
+            "name": "SZ.002065",
             "pct": 6.97,
             "amount_yi": 8.22,
             "boards": null,
@@ -2115,7 +2115,7 @@
           },
           {
             "code": "SZ.301236",
-            "name": "软通动力",
+            "name": "SZ.301236",
             "pct": 3.3,
             "amount_yi": 6.76,
             "boards": null,
@@ -2127,7 +2127,7 @@
         "followers": [
           {
             "code": "SZ.300348",
-            "name": "长亮科技",
+            "name": "SZ.300348",
             "pct": 7.94,
             "amount_yi": 6.65,
             "boards": null,
@@ -2137,7 +2137,7 @@
           },
           {
             "code": "SH.688316",
-            "name": "青云科技-U",
+            "name": "SH.688316",
             "pct": 7.61,
             "amount_yi": 1.7,
             "boards": null,
@@ -2147,7 +2147,7 @@
           },
           {
             "code": "SZ.300674",
-            "name": "宇信科技",
+            "name": "SZ.300674",
             "pct": 6.78,
             "amount_yi": 40.29,
             "boards": null,
@@ -2157,7 +2157,7 @@
           },
           {
             "code": "SZ.300542",
-            "name": "新晨科技",
+            "name": "SZ.300542",
             "pct": 6.44,
             "amount_yi": 1.74,
             "boards": null,
@@ -2918,11 +2918,6 @@
         ],
         "matched_stocks": [
           {
-            "code": "SH.600536",
-            "name": "中国软件",
-            "bucket": "主线中军"
-          },
-          {
             "code": "SH.600850",
             "name": "电科数字",
             "bucket": "主线龙头"
@@ -2942,11 +2937,6 @@
         ],
         "matched_stocks": [
           {
-            "code": "SH.600536",
-            "name": "中国软件",
-            "bucket": "主线中军"
-          },
-          {
             "code": "SH.600850",
             "name": "电科数字",
             "bucket": "主线龙头"
@@ -2965,11 +2955,6 @@
           "央企改革"
         ],
         "matched_stocks": [
-          {
-            "code": "SH.600536",
-            "name": "中国软件",
-            "bucket": "主线中军"
-          },
           {
             "code": "SH.600850",
             "name": "电科数字",
@@ -3023,11 +3008,6 @@
           "央企改革"
         ],
         "matched_stocks": [
-          {
-            "code": "SH.600536",
-            "name": "中国软件",
-            "bucket": "主线中军"
-          },
           {
             "code": "SH.600850",
             "name": "电科数字",
@@ -4354,8 +4334,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-01 22:29",
-      "updated": "2027-01-01T22:29:12+08:00",
+      "asof": "2027-01-01 22:37",
+      "updated": "2027-01-01T22:37:49+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
