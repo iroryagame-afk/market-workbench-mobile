@@ -465,7 +465,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-01 08:56 ｜ 美东 12-31 19:56</span>
+          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-01 09:52 ｜ 美东 12-31 20:52</span>
           <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" style="text-decoration:none" title="点击查看底部 8 路数据刷新红绿灯">数据红绿灯</a>
           <span>美股交易日 2026-12-31</span>
         </div>
@@ -476,7 +476,7 @@ th.num, td.num { text-align: right; }
         <button type="button" class="strat-kpi st-ok" data-sk="ma21_pullback" onclick="toggleStratCard('ma21_pullback', this)">
           <div class="sk-head">
             <span class="sk-name">回踩21日线低吸</span>
-            <span class="sk-cnt tnum">5<span class="sk-unit">只</span></span>
+            <span class="sk-cnt tnum">1<span class="sk-unit">只</span></span>
           </div>
           <div class="sk-tag-line"><span class="chip chip-muted">回调低吸</span><span class="sk-ref tnum">胜率 56% · PF 1.98</span></div>
           <div class="sk-rule">买便宜：多头趋势回踩MA21 + 近3日缩量≤0.85×洗盘</div>
@@ -519,12 +519,12 @@ th.num, td.num { text-align: right; }
       <div class="panel-head">
         <div class="panel-title">
           <span>按策略分栏视图</span>
-          <span class="chip chip-ok tnum">盘后实时 · 扫描 08:56</span>
-          <span class="small muted tnum">扫 229 只 · 命中 14 只</span>
+          <span class="chip chip-ok tnum">休市静态 · 扫描 09:52</span>
+          <span class="small muted tnum">扫 229 只 · 命中 10 只</span>
         </div>
         <div class="pick-toolbar-right">
           <div class="seg-group" id="discSeg">
-            <button type="button" class="seg-btn active" data-fkey="all" onclick="setDiscFilter('all',this)">全部 (14)</button>
+            <button type="button" class="seg-btn active" data-fkey="all" onclick="setDiscFilter('all',this)">全部 (10)</button>
             <button type="button" class="seg-btn" data-fkey="resonance" onclick="setDiscFilter('resonance',this)">跨策略共振 (1)</button>
           </div>
           <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="discSearch" type="search" placeholder="搜代码、行业或策略…" oninput="filterDisc()"></div>
@@ -542,7 +542,7 @@ th.num, td.num { text-align: right; }
                 <div class="strat-sec-title">
                   <span>回踩21日线低吸</span>
                   <span class="chip chip-muted">回调低吸</span>
-                  <span class="chip chip-blue tnum">5 只</span>
+                  <span class="chip chip-blue tnum">1 只</span>
                 </div>
                 <div class="small muted">买便宜：多头趋势回踩MA21 + 近3日缩量≤0.85×洗盘 · <span class="tnum">胜率 56% · PF 1.98</span></div>
               </div>
@@ -561,18 +561,18 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">诊断与研究 · 市值24B · 缩量到买区</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="GH">174.53</span>
+              <span class="pick-px" data-live-px="GH">174.37</span>
               <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="GH">+0.09%</span>
-                <span class="src-pill src-live" data-live-src="GH">盘后</span>
+                <span class="small up fw-600" data-live-chg="GH">+0.35%</span>
+                <span class="src-pill src-close" data-live-src="GH">昨收</span>
               </div>
             </div>
           </div>
 
           <div class="pick-badges">
-            <span class="src-pill temp-mild tnum">距MA21 +2.8% · 3日缩量 0.63×</span>
+            <span class="src-pill temp-mild tnum">距MA21 +2.7% · 3日缩量 0.63×</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.79%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.69%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.30×</span>
           </div>
@@ -580,228 +580,24 @@ th.num, td.num { text-align: right; }
           <div class="plan-boxes tnum">
             <div class="plan-cell">
               <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">174.53</span>
+              <span class="plan-val">174.37</span>
               <span class="plan-sub"><span class="ok-txt">已达买区 +0.0%</span></span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">紧止损位</span>
               <span class="plan-val warn-txt">159.58</span>
-              <span class="plan-sub muted">风控 -8.6%</span>
+              <span class="plan-sub muted">风控 -8.5%</span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">185.00</span>
-              <span class="plan-sub muted">保本 175.05</span>
+              <span class="plan-val ok-txt">184.83</span>
+              <span class="plan-sub muted">保本 174.89</span>
             </div>
           </div>
 
           <div class="pick-foot">
-            <span class="small muted pick-reason">量能极健康(U/D 1.3x · 近3日缩量至0.63x)，多头排列回踩MA21(169.76，偏离+2.8%)</span>
-            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 诊断与研究 GH｜参考174.53">复制备注</button>
-          </div>
-        </article>
-        <article class="pick-card disc-card" data-skeys="ma21_pullback" data-res="0" data-dsearch="ldos leidos 网络安全概念 回踩21日线低吸 无顶背驰">
-          <div class="pick-top">
-            <div class="pick-id">
-              <div class="pick-title-row">
-                <button type="button" class="code-btn pick-code" data-copy="LDOS">LDOS</button>
-                <span class="fw-600 truncate">Leidos</span>
-                
-                
-              </div>
-              <div class="pick-meta small muted truncate">网络安全概念 · 市值17B · 缩量到买区</div>
-            </div>
-            <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="LDOS">140.44</span>
-              <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="LDOS">+0.30%</span>
-                <span class="src-pill src-live" data-live-src="LDOS">盘后</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pick-badges">
-            <span class="src-pill temp-mild tnum">距MA21 +1.0% · 3日缩量 0.46×</span>
-            
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+8.21%</strong></span>
-            <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
-            <span class="src-pill temp-cool tnum">U/D 1.71×</span>
-          </div>
-
-          <div class="plan-boxes tnum">
-            <div class="plan-cell">
-              <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">140.44</span>
-              <span class="plan-sub"><span class="ok-txt">已达买区 +0.0%</span></span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">紧止损位</span>
-              <span class="plan-val warn-txt">130.77</span>
-              <span class="plan-sub muted">风控 -6.9%</span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">148.87</span>
-              <span class="plan-sub muted">保本 140.86</span>
-            </div>
-          </div>
-
-          <div class="pick-foot">
-            <span class="small muted pick-reason">量能极健康(U/D 1.71x · 近3日缩量至0.46x)，多头排列回踩MA21(139.12，偏离+1.0%)</span>
-            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 网络安全概念 LDOS｜参考140.44">复制备注</button>
-          </div>
-        </article>
-        <article class="pick-card disc-card" data-skeys="ma21_pullback" data-res="0" data-dsearch="oke 欧尼克(万欧卡) 天然气 回踩21日线低吸 无顶背驰">
-          <div class="pick-top">
-            <div class="pick-id">
-              <div class="pick-title-row">
-                <button type="button" class="code-btn pick-code" data-copy="OKE">OKE</button>
-                <span class="fw-600 truncate">欧尼克(万欧卡)</span>
-                
-                
-              </div>
-              <div class="pick-meta small muted truncate">天然气 · 市值59B · 缩量到买区</div>
-            </div>
-            <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="OKE">93.00</span>
-              <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="OKE">+0.02%</span>
-                <span class="src-pill src-live" data-live-src="OKE">盘后</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pick-badges">
-            <span class="src-pill temp-mild tnum">距MA21 +1.7% · 3日缩量 0.53×</span>
-            
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+3.61%</strong></span>
-            <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
-            <span class="src-pill temp-cool tnum">U/D 1.27×</span>
-          </div>
-
-          <div class="plan-boxes tnum">
-            <div class="plan-cell">
-              <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">93.00</span>
-              <span class="plan-sub"><span class="ok-txt">已达买区 +0.0%</span></span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">紧止损位</span>
-              <span class="plan-val warn-txt">85.93</span>
-              <span class="plan-sub muted">风控 -7.6%</span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">98.58</span>
-              <span class="plan-sub muted">保本 93.28</span>
-            </div>
-          </div>
-
-          <div class="pick-foot">
-            <span class="small muted pick-reason">量能极健康(U/D 1.27x · 近3日缩量至0.53x)，多头排列回踩MA21(91.42，偏离+1.7%)</span>
-            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 天然气 OKE｜参考93.0">复制备注</button>
-          </div>
-        </article>
-        <article class="pick-card disc-card" data-skeys="ma21_pullback" data-res="0" data-dsearch="ma 万事达 信贷 回踩21日线低吸 缠论顶背驰预警">
-          <div class="pick-top">
-            <div class="pick-id">
-              <div class="pick-title-row">
-                <button type="button" class="code-btn pick-code" data-copy="MA">MA</button>
-                <span class="fw-600 truncate">万事达</span>
-                
-                
-              </div>
-              <div class="pick-meta small muted truncate">信贷 · 市值578B · 缩量到买区</div>
-            </div>
-            <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="MA">664.00</span>
-              <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="MA">+0.06%</span>
-                <span class="src-pill src-live" data-live-src="MA">盘后</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pick-badges">
-            <span class="src-pill temp-mild tnum">距MA21 -0.3% · 3日缩量 0.71×</span>
-            
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+2.19%</strong></span>
-            <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
-            <span class="src-pill temp-cool tnum">U/D 1.86×</span>
-          </div>
-
-          <div class="plan-boxes tnum">
-            <div class="plan-cell">
-              <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">666.24</span>
-              <span class="plan-sub"><span class="muted">距买点 -0.3%</span></span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">紧止损位</span>
-              <span class="plan-val warn-txt">626.27</span>
-              <span class="plan-sub muted">风控 -6.0%</span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">706.21</span>
-              <span class="plan-sub muted">保本 668.24</span>
-            </div>
-          </div>
-
-          <div class="pick-foot">
-            <span class="small muted pick-reason">量能极健康(U/D 1.86x · 近3日缩量至0.71x)，多头排列回踩MA21(666.24，偏离-0.3%)</span>
-            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 信贷 MA｜参考666.24">复制备注</button>
-          </div>
-        </article>
-        <article class="pick-card disc-card" data-skeys="ma21_pullback" data-res="0" data-dsearch="v visa 信贷 回踩21日线低吸 缠论顶背驰预警">
-          <div class="pick-top">
-            <div class="pick-id">
-              <div class="pick-title-row">
-                <button type="button" class="code-btn pick-code" data-copy="V">V</button>
-                <span class="fw-600 truncate">Visa</span>
-                
-                
-              </div>
-              <div class="pick-meta small muted truncate">信贷 · 市值805B · 缩量到买区</div>
-            </div>
-            <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="V">434.32</span>
-              <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="V">+0.02%</span>
-                <span class="src-pill src-live" data-live-src="V">盘后</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pick-badges">
-            <span class="src-pill temp-mild tnum">距MA21 +0.2% · 3日缩量 0.62×</span>
-            
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+4.00%</strong></span>
-            <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
-            <span class="src-pill temp-cool tnum">U/D 1.51×</span>
-          </div>
-
-          <div class="plan-boxes tnum">
-            <div class="plan-cell">
-              <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">434.32</span>
-              <span class="plan-sub"><span class="ok-txt">已达买区 +0.0%</span></span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">紧止损位</span>
-              <span class="plan-val warn-txt">407.48</span>
-              <span class="plan-sub muted">风控 -6.2%</span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">460.38</span>
-              <span class="plan-sub muted">保本 435.62</span>
-            </div>
-          </div>
-
-          <div class="pick-foot">
-            <span class="small muted pick-reason">量能极健康(U/D 1.51x · 近3日缩量至0.62x)，多头排列回踩MA21(433.49，偏离+0.2%)</span>
-            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 信贷 V｜参考434.32">复制备注</button>
+            <span class="small muted pick-reason">量能极健康(U/D 1.3x · 近3日缩量至0.63x)，多头排列回踩MA21(169.76，偏离+2.7%)</span>
+            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 诊断与研究 GH｜参考174.37">复制备注</button>
           </div>
         </article></div>
         </section>
@@ -832,18 +628,18 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">诊断与研究 · 市值24B · 缩量到买区</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="GH">174.53</span>
+              <span class="pick-px" data-live-px="GH">174.37</span>
               <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="GH">+0.09%</span>
-                <span class="src-pill src-live" data-live-src="GH">盘后</span>
+                <span class="small up fw-600" data-live-chg="GH">+0.35%</span>
+                <span class="src-pill src-close" data-live-src="GH">昨收</span>
               </div>
             </div>
           </div>
 
           <div class="pick-badges">
-            <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 174.53 启动</span>
+            <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 174.37 启动</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.79%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.69%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.30×</span>
           </div>
@@ -851,24 +647,24 @@ th.num, td.num { text-align: right; }
           <div class="plan-boxes tnum">
             <div class="plan-cell">
               <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">174.53</span>
+              <span class="plan-val">174.37</span>
               <span class="plan-sub"><span class="ok-txt">已达买区 +0.0%</span></span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">紧止损位</span>
               <span class="plan-val warn-txt">159.58</span>
-              <span class="plan-sub muted">风控 -8.6%</span>
+              <span class="plan-sub muted">风控 -8.5%</span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">185.00</span>
-              <span class="plan-sub muted">保本 175.05</span>
+              <span class="plan-val ok-txt">184.83</span>
+              <span class="plan-sub muted">保本 174.89</span>
             </div>
           </div>
 
           <div class="pick-foot">
-            <span class="small muted pick-reason">量能极健康(U/D 1.3x · 近3日缩量至0.63x)，多头排列回踩MA21(169.76，偏离+2.8%)</span>
-            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 诊断与研究 GH｜参考174.53">复制备注</button>
+            <span class="small muted pick-reason">量能极健康(U/D 1.3x · 近3日缩量至0.63x)，多头排列回踩MA21(169.76，偏离+2.7%)</span>
+            <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 诊断与研究 GH｜参考174.37">复制备注</button>
           </div>
         </article>
         <article class="pick-card disc-card" data-skeys="vcp_tight" data-res="0" data-dsearch="adp 自动数据处理 saas概念 vcp缩量突破 无顶背驰">
@@ -883,10 +679,10 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">SaaS概念 · 市值125B · 地量蓄势·等1.5x放量</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="ADP">317.00</span>
+              <span class="pick-px" data-live-px="ADP">317.76</span>
               <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="ADP">-0.24%</span>
-                <span class="src-pill src-live" data-live-src="ADP">盘后</span>
+                <span class="small dn fw-600" data-live-chg="ADP">-1.17%</span>
+                <span class="src-pill src-close" data-live-src="ADP">昨收</span>
               </div>
             </div>
           </div>
@@ -894,7 +690,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-badges">
             <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 322.99 启动</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+1.75%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+1.99%</strong></span>
             <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
             <span class="src-pill temp-cool tnum">U/D 2.07×</span>
           </div>
@@ -903,7 +699,7 @@ th.num, td.num { text-align: right; }
             <div class="plan-cell">
               <span class="plan-lbl">触发买点</span>
               <span class="plan-val">322.99</span>
-              <span class="plan-sub"><span class="muted">距买点 -1.9%</span></span>
+              <span class="plan-sub"><span class="muted">距买点 -1.6%</span></span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">紧止损位</span>
@@ -918,7 +714,7 @@ th.num, td.num { text-align: right; }
           </div>
 
           <div class="pick-foot">
-            <span class="small muted pick-reason">地量锁筹(近5日0.57x · U/D 2.07x · 乖离+0.8% · 无顶背驰)，振幅收窄3.5%，破322.99触发</span>
+            <span class="small muted pick-reason">地量锁筹(近5日0.57x · U/D 2.07x · 乖离+1.0% · 无顶背驰)，振幅收窄3.4%，破322.99触发</span>
             <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) SaaS概念 ADP｜参考322.99">复制备注</button>
           </div>
         </article>
@@ -934,10 +730,10 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">AI应用软件股 · 市值26B · 地量蓄势·等1.5x放量</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="IOT">44.70</span>
+              <span class="pick-px" data-live-px="IOT">44.67</span>
               <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="IOT">+0.07%</span>
-                <span class="src-pill src-live" data-live-src="IOT">盘后</span>
+                <span class="small up fw-600" data-live-chg="IOT">+0.27%</span>
+                <span class="src-pill src-close" data-live-src="IOT">昨收</span>
               </div>
             </div>
           </div>
@@ -945,7 +741,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-badges">
             <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 44.78 启动</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.16%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.09%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 2.08×</span>
           </div>
@@ -969,7 +765,7 @@ th.num, td.num { text-align: right; }
           </div>
 
           <div class="pick-foot">
-            <span class="small muted pick-reason">地量锁筹(近5日0.54x · U/D 2.08x · 乖离+5.3% · 无顶背驰)，振幅收窄5.9%，破44.78触发</span>
+            <span class="small muted pick-reason">地量锁筹(近5日0.54x · U/D 2.08x · 乖离+5.2% · 无顶背驰)，振幅收窄5.9%，破44.78触发</span>
             <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) AI应用软件股 IOT｜参考44.78">复制备注</button>
           </div>
         </article>
@@ -985,10 +781,10 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">云计算服务商 · 市值264B · 地量蓄势·等1.5x放量</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="IBM">278.67</span>
+              <span class="pick-px" data-live-px="IBM">279.22</span>
               <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="IBM">-0.20%</span>
-                <span class="src-pill src-live" data-live-src="IBM">盘后</span>
+                <span class="small dn fw-600" data-live-chg="IBM">-2.23%</span>
+                <span class="src-pill src-close" data-live-src="IBM">昨收</span>
               </div>
             </div>
           </div>
@@ -996,8 +792,8 @@ th.num, td.num { text-align: right; }
           <div class="pick-badges">
             <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 285.78 启动</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+14.83%</strong></span>
-            <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+15.06%</strong></span>
+            <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span>
             <span class="src-pill temp-cool tnum">U/D 1.22×</span>
           </div>
 
@@ -1005,7 +801,7 @@ th.num, td.num { text-align: right; }
             <div class="plan-cell">
               <span class="plan-lbl">触发买点</span>
               <span class="plan-val">285.78</span>
-              <span class="plan-sub"><span class="muted">距买点 -2.5%</span></span>
+              <span class="plan-sub"><span class="muted">距买点 -2.3%</span></span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">紧止损位</span>
@@ -1020,7 +816,7 @@ th.num, td.num { text-align: right; }
           </div>
 
           <div class="pick-foot">
-            <span class="small muted pick-reason">地量锁筹(近5日0.44x · U/D 1.22x · 乖离+1.5% · 无顶背驰)，振幅收窄3.6%，破285.78触发</span>
+            <span class="small muted pick-reason">地量锁筹(近5日0.44x · U/D 1.22x · 乖离+1.7% · 无顶背驰)，振幅收窄3.6%，破285.78触发</span>
             <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 云计算服务商 IBM｜参考285.78">复制备注</button>
           </div>
         </article>
@@ -1036,10 +832,10 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">天然气 · 市值74B · 地量蓄势·等1.5x放量</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="KMI">33.33</span>
+              <span class="pick-px" data-live-px="KMI">33.37</span>
               <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="KMI">-0.12%</span>
-                <span class="src-pill src-live" data-live-src="KMI">盘后</span>
+                <span class="small dn fw-600" data-live-chg="KMI">-1.97%</span>
+                <span class="src-pill src-close" data-live-src="KMI">昨收</span>
               </div>
             </div>
           </div>
@@ -1047,7 +843,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-badges">
             <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 34.25 启动</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+1.29%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+1.41%</strong></span>
             <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
             <span class="src-pill temp-cool tnum">U/D 1.32×</span>
           </div>
@@ -1056,7 +852,7 @@ th.num, td.num { text-align: right; }
             <div class="plan-cell">
               <span class="plan-lbl">触发买点</span>
               <span class="plan-val">34.25</span>
-              <span class="plan-sub"><span class="muted">距买点 -2.7%</span></span>
+              <span class="plan-sub"><span class="muted">距买点 -2.6%</span></span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">紧止损位</span>
@@ -1071,7 +867,7 @@ th.num, td.num { text-align: right; }
           </div>
 
           <div class="pick-foot">
-            <span class="small muted pick-reason">地量锁筹(近5日0.65x · U/D 1.32x · 乖离+1.6% · 无顶背驰)，振幅收窄3.4%，破34.25触发</span>
+            <span class="small muted pick-reason">地量锁筹(近5日0.65x · U/D 1.32x · 乖离+1.8% · 无顶背驰)，振幅收窄3.4%，破34.25触发</span>
             <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 天然气 KMI｜参考34.25">复制备注</button>
           </div>
         </article>
@@ -1087,10 +883,10 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">云计算服务商 · 市值2920B · 地量蓄势·等1.5x放量</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="AMZN">269.79</span>
+              <span class="pick-px" data-live-px="AMZN">270.02</span>
               <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="AMZN">-0.09%</span>
-                <span class="src-pill src-live" data-live-src="AMZN">盘后</span>
+                <span class="small dn fw-600" data-live-chg="AMZN">-0.67%</span>
+                <span class="src-pill src-close" data-live-src="AMZN">昨收</span>
               </div>
             </div>
           </div>
@@ -1098,7 +894,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-badges">
             <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 275.60 启动</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+4.58%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+4.67%</strong></span>
             <span class="src-pill temp-mild" title="20日相对SPY超额收益0~5个百分点，温和占优">温和</span>
             <span class="src-pill temp-cool tnum">U/D 1.14×</span>
           </div>
@@ -1107,7 +903,7 @@ th.num, td.num { text-align: right; }
             <div class="plan-cell">
               <span class="plan-lbl">触发买点</span>
               <span class="plan-val">275.60</span>
-              <span class="plan-sub"><span class="muted">距买点 -2.1%</span></span>
+              <span class="plan-sub"><span class="muted">距买点 -2.0%</span></span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">紧止损位</span>
@@ -1122,7 +918,7 @@ th.num, td.num { text-align: right; }
           </div>
 
           <div class="pick-foot">
-            <span class="small muted pick-reason">地量锁筹(近5日0.61x · U/D 1.14x · 乖离+3.0% · 无顶背驰)，振幅收窄2.1%，破275.60触发</span>
+            <span class="small muted pick-reason">地量锁筹(近5日0.61x · U/D 1.14x · 乖离+3.1% · 无顶背驰)，振幅收窄2.1%，破275.60触发</span>
             <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 云计算服务商 AMZN｜参考275.6">复制备注</button>
           </div>
         </article>
@@ -1140,8 +936,8 @@ th.num, td.num { text-align: right; }
             <div class="pick-price-col tnum">
               <span class="pick-px" data-live-px="BAH">109.92</span>
               <div class="pick-chg-row">
-                <span class="small neu fw-600" data-live-chg="BAH">0.00%</span>
-                <span class="src-pill src-live" data-live-src="BAH">盘后</span>
+                <span class="small dn fw-600" data-live-chg="BAH">-1.18%</span>
+                <span class="src-pill src-close" data-live-src="BAH">昨收</span>
               </div>
             </div>
           </div>
@@ -1191,8 +987,8 @@ th.num, td.num { text-align: right; }
             <div class="pick-price-col tnum">
               <span class="pick-px" data-live-px="MOH">230.55</span>
               <div class="pick-chg-row">
-                <span class="small neu fw-600" data-live-chg="MOH">0.00%</span>
-                <span class="src-pill src-live" data-live-src="MOH">盘后</span>
+                <span class="small dn fw-600" data-live-chg="MOH">-0.84%</span>
+                <span class="src-pill src-close" data-live-src="MOH">昨收</span>
               </div>
             </div>
           </div>
@@ -1240,10 +1036,10 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">诊断与研究 · 市值166B · 地量蓄势·等1.5x放量</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="DHR">235.66</span>
+              <span class="pick-px" data-live-px="DHR">236.33</span>
               <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="DHR">-0.28%</span>
-                <span class="src-pill src-live" data-live-src="DHR">盘后</span>
+                <span class="small dn fw-600" data-live-chg="DHR">-0.38%</span>
+                <span class="src-pill src-close" data-live-src="DHR">昨收</span>
               </div>
             </div>
           </div>
@@ -1251,7 +1047,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-badges">
             <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 240.12 启动</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+6.81%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+7.11%</strong></span>
             <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
             <span class="src-pill temp-cool tnum">U/D 1.26×</span>
           </div>
@@ -1260,7 +1056,7 @@ th.num, td.num { text-align: right; }
             <div class="plan-cell">
               <span class="plan-lbl">触发买点</span>
               <span class="plan-val">240.12</span>
-              <span class="plan-sub"><span class="muted">距买点 -1.9%</span></span>
+              <span class="plan-sub"><span class="muted">距买点 -1.6%</span></span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">紧止损位</span>
@@ -1275,7 +1071,7 @@ th.num, td.num { text-align: right; }
           </div>
 
           <div class="pick-foot">
-            <span class="small muted pick-reason">地量锁筹(近5日0.64x · U/D 1.26x · 乖离+1.7% · 无顶背驰)，振幅收窄2.2%，破240.12触发</span>
+            <span class="small muted pick-reason">地量锁筹(近5日0.64x · U/D 1.26x · 乖离+2.0% · 无顶背驰)，振幅收窄2.2%，破240.12触发</span>
             <button type="button" class="code-btn" data-copy="观察(防守停开·暂停开仓) 诊断与研究 DHR｜参考240.12">复制备注</button>
           </div>
         </article></div>
@@ -1307,10 +1103,10 @@ th.num, td.num { text-align: right; }
               <div class="pick-meta small muted truncate">AI应用软件股 · 市值163B · 守天量缺口蓄势</div>
             </div>
             <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="APP">493.00</span>
+              <span class="pick-px" data-live-px="APP">493.24</span>
               <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="APP">-0.05%</span>
-                <span class="src-pill src-live" data-live-src="APP">盘后</span>
+                <span class="small dn fw-600" data-live-chg="APP">-0.38%</span>
+                <span class="src-pill src-close" data-live-src="APP">昨收</span>
               </div>
             </div>
           </div>
@@ -1318,7 +1114,7 @@ th.num, td.num { text-align: right; }
           <div class="pick-badges">
             <span class="src-pill temp-hot tnum">守缺口底 442.69 · 破 509.68 延续</span>
             
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+17.04%</strong></span>
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+17.09%</strong></span>
             <span class="src-pill temp-hot" title="20日相对SPY超额收益≥15个百分点，短期偏热防追高">过热</span>
             <span class="src-pill temp-cool tnum">U/D 2.92×</span>
           </div>
@@ -1327,7 +1123,7 @@ th.num, td.num { text-align: right; }
             <div class="plan-cell">
               <span class="plan-lbl">触发买点</span>
               <span class="plan-val">509.68</span>
-              <span class="plan-sub"><span class="muted">距买点 -3.3%</span></span>
+              <span class="plan-sub"><span class="muted">距买点 -3.2%</span></span>
             </div>
             <div class="plan-cell">
               <span class="plan-lbl">紧止损位</span>
@@ -1372,7 +1168,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T09:56:19+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T10:52:42+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
@@ -1435,7 +1231,8 @@ function enforceValveFreshness() {
   const nowMs = Date.now();
   const validMs = window.__valveValidUntilMs;
   const expired = !Number.isFinite(validMs) || (nowMs > validMs);
-  const staleTick = Number.isFinite(window.__lastTickMs) && (nowMs - window.__lastTickMs > 5 * 60 * 1000);
+  const staleLim = (window.__lastTickPhase === 'closed' ? 10 : 5) * 60 * 1000;
+  const staleTick = Number.isFinite(window.__lastTickMs) && (nowMs - window.__lastTickMs > staleLim);
   if (expired || staleTick || !window.__valveAllowBuy) {
     const why = expired ? '安全阀已过期，暂停复制买单' : (staleTick ? '实时心跳偏旧，暂停复制买单' : (window.__valveBlockReason || '安全阀防守/暂停'));
     if (expired || staleTick) {
@@ -1574,6 +1371,26 @@ async function decryptUsVault(blob, pass) {
   const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64ToBytes(blob.iv) }, key, b64ToBytes(blob.ct));
   return JSON.parse(new TextDecoder().decode(pt));
 }
+function updateHoldingsHealthLight(data, isLocalMode) {
+  if (!data || !data.available) {
+    setHealthItem('dh-holdings', 'bad', '不可用', '读取失败', (data && data.stale_reason) || '暂未读到美股实盘体检数据');
+    return;
+  }
+  const items = Array.isArray(data.items) ? data.items : [];
+  const holdTs = String(data.updated_bj || '').replace('T', ' ').slice(5, 16) || '—';
+  const holdMs = data.updated_bj ? Date.parse(data.updated_bj) : NaN;
+  const holdAgeMin = Number.isFinite(holdMs) ? ((Date.now() - holdMs) / 60000) : null;
+  const closedMkt = (window.__lastTickPhase === 'closed');
+  const redLim = closedMkt ? 45 : 30;
+  const warnLim = closedMkt ? 20 : 5;
+  if (data.stale || (holdAgeMin !== null && holdAgeMin > redLim)) {
+    setHealthItem('dh-holdings', 'bad', '超期/偏旧', '北京 ' + holdTs, '实盘体检超 ' + redLim + 'm 未更新或存在待核验标的价格');
+  } else if (holdAgeMin !== null && holdAgeMin > warnLim) {
+    setHealthItem('dh-holdings', 'warn', '略延迟', '北京 ' + holdTs, (isLocalMode ? '本地直连' : '云端已解锁') + ' · ' + items.length + ' 只持仓（约 ' + Math.round(holdAgeMin) + 'm 前更新）');
+  } else {
+    setHealthItem('dh-holdings', 'ok', '正常', '北京 ' + holdTs, (isLocalMode ? '本地私有直连' : '云端加密解锁') + ' · ' + (closedMkt ? '休市每 15m 同步' : '每 60s 自动同步') + ' · ' + items.length + ' 只持仓');
+  }
+}
 function renderUsHoldings(data, isLocalMode) {
   const panel = document.getElementById('usHoldingsPanel');
   if (!panel) return;
@@ -1586,24 +1403,15 @@ function renderUsHoldings(data, isLocalMode) {
   if (vbar) vbar.style.display = 'none';
   if (lbtn) lbtn.style.display = isLocalMode ? 'none' : '';
   window.__usHoldData = data;
+  window.__usHoldLocal = !!isLocalMode;
+  updateHoldingsHealthLight(data, isLocalMode);
   if (!data || !data.available) {
     if (chip) { chip.textContent = '待核验'; chip.className = 'chip chip-warn'; }
     if (hdr) hdr.style.display = 'none';
     if (body) body.innerHTML = '<div class="empty-box">' + escHtml((data && data.stale_reason) || '暂未读到美股实盘数据') + '</div>';
-    setHealthItem('dh-holdings', 'bad', '不可用', '读取失败', (data && data.stale_reason) || '暂未读到美股实盘体检数据');
     return;
   }
   const items = Array.isArray(data.items) ? data.items : [];
-  const holdTs = String(data.updated_bj || '').replace('T', ' ').slice(5, 16) || '—';
-  const holdMs = data.updated_bj ? Date.parse(data.updated_bj) : NaN;
-  const holdAgeMin = Number.isFinite(holdMs) ? ((Date.now() - holdMs) / 60000) : null;
-  if (data.stale || (holdAgeMin !== null && holdAgeMin > 30)) {
-    setHealthItem('dh-holdings', 'bad', '超期/偏旧', '北京 ' + holdTs, '实盘体检超 30m 未更新或存在待核验标的价格');
-  } else if (holdAgeMin !== null && holdAgeMin > 5) {
-    setHealthItem('dh-holdings', 'warn', '略延迟', '北京 ' + holdTs, (isLocalMode ? '本地直连' : '云端已解锁') + ' · ' + items.length + ' 只持仓（约 ' + Math.round(holdAgeMin) + 'm 前更新）');
-  } else {
-    setHealthItem('dh-holdings', 'ok', '正常', '北京 ' + holdTs, (isLocalMode ? '本地私有直连' : '云端加密解锁') + ' · 每 60s 自动同步 · ' + items.length + ' 只持仓');
-  }
   const s = data.summary || {};
   const pnlPct = Number(s.pnl_pct || 0);
   const pnlUsd = Number(s.pnl_usd || 0);
@@ -1728,7 +1536,11 @@ function applyLiveTick(tick) {
   const tickMs = tick.at ? Date.parse(tick.at) : NaN;
   if (Number.isFinite(tickMs) && window.__lastTickMs && tickMs < window.__lastTickMs) return;
   if (Number.isFinite(tickMs)) window.__lastTickMs = tickMs;
-  const isStale = Number.isFinite(tickMs) && (Date.now() - tickMs > 5 * 60 * 1000);
+  const isClosedPhase = tick.phase === 'closed';
+  window.__lastTickPhase = tick.phase || '';
+  if (window.__usHoldData) updateHoldingsHealthLight(window.__usHoldData, window.__usHoldLocal);
+  const staleLimitMs = (isClosedPhase ? 10 : 5) * 60 * 1000;
+  const isStale = Number.isFinite(tickMs) && (Date.now() - tickMs > staleLimitMs);
   const phaseShort = { overnight: '夜盘实时', premarket: '盘前实时', regular: '盘中实时', afterhours: '盘后实时', closed: '休市静态' };
   const pLbl = phaseShort[tick.phase] || '30s 实时';
   const badge = document.getElementById('liveBadge');
@@ -1737,7 +1549,6 @@ function applyLiveTick(tick) {
     badge.className = isStale ? 'chip chip-warn' : 'chip chip-ok';
   }
   const ageSec = Number.isFinite(tickMs) ? Math.max(0, Math.round((Date.now() - tickMs) / 1000)) : null;
-  const isClosedPhase = tick.phase === 'closed';
   const dpc = document.getElementById('dayPhaseChip');
   if (dpc) {
     if (isClosedPhase) {
