@@ -444,24 +444,24 @@ th.num, td.num { text-align: right; }
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span>交易日 2026-12-31</span>
           <span>·</span>
-          <span id="hdrUpdated">北京时间 08:43</span>
+          <span id="hdrUpdated">北京时间 08:47</span>
         </div>
       </div>
       
     <div class="sim-grid-2" style="margin-bottom:20px">
       <section class="panel">
-        <div class="panel-head"><div class="panel-title"><span>A 盘 · 正盘 30m 突破对照</span><span class="chip chip-ok tnum" id="paperEvalChip">自动撮合中 · 08:44</span></div></div>
+        <div class="panel-head"><div class="panel-title"><span>A 盘 · 正盘 30m 突破对照</span><span class="chip chip-muted">Shadow 只读同步</span></div></div>
         <div class="panel-body">
           <div class="dual-nav tnum" style="margin-bottom:8px"><span id="paperTaNav">$99,694.43</span> <span id="paperTaRet" class="small dn">(-0.31%)</span></div>
           <div class="small muted" id="paperTaSub">同步 Shadow(12-29..12-31)：触发 5 笔 · 计分 5 笔 · 均净收益 -0.31%</div>
         </div>
       </section>
       <section class="panel">
-        <div class="panel-head"><div class="panel-title"><span>B 盘 · 板块先行波段（含 1x ETF）</span><span class="chip chip-ok" id="paperTbSlots">持仓 0/5 槽</span></div></div>
+        <div class="panel-head"><div class="panel-title"><span>B 盘 · 板块先行波段（含 1x ETF）</span><span class="chip chip-ok tnum" id="paperEvalChip">自动撮合中 · 08:47</span><span class="chip chip-blue" id="paperTbSlots">持仓 0/5 槽</span></div></div>
         <div class="panel-body">
           <div class="dual-nav tnum" style="margin-bottom:8px"><span id="paperTbNav">$100,000.00</span> <span id="paperTbRet" class="small neu">(0.00%)</span></div>
-          <div class="small muted" style="margin-bottom:6px">D2_SPY(20日放量突破+SPY&gt;MA20) + 板块优先抢槽 + S4(-7%止损/-10%峰值移动止盈/T+30)</div>
-          <div class="small fw-600" style="color:var(--blue)">3.2年回测 5槽复合 +290.9%（基准 +167.8%，SPY +80.2%，PF 1.54） · 现金 $100,000</div>
+          <div class="small muted" style="margin-bottom:6px">5 策略精选 + 主线 1x ETF · 最多 5 槽（ATTACK $20k / CAUTIOUS $10k / DEFENSIVE 停开）· +6%卖半移保本 / -7%止损 / 峰值-10%止盈</div>
+          <div class="small fw-600" style="color:var(--blue)">3.2年回测 5槽复合 +290.9%（PF 1.54） · 现金 $100,000</div>
         </div>
       </section>
     </div>
@@ -471,13 +471,13 @@ th.num, td.num { text-align: right; }
         <div class="panel-title"><span>夜盘独立账本 · 跨市场买→盘前卖</span><span class="chip chip-blue">运行中 · 待夜盘强映射触发</span></div>
         <span class="tnum fw-600">净值 $50,000.00 (0.00%)</span>
       </div>
-      <div class="panel-body small muted">BJ 09:00–16:50 跨市场强映射建仓（点差≤0.30%）→ 盘前 +2.5%/+4% 分批限价止盈</div>
+      <div class="panel-body small muted">BJ 09:00–16:50 跨市场强势主线建仓（点差≤0.35%，最多 2 槽）→ 盘前 +2.5%/+4% 分批止盈 · -2.5%止损</div>
     </section>
 
     <section class="panel" style="margin-bottom:20px">
       <div class="panel-head">
         <div class="panel-title"><span>当前虚拟持仓（B盘 + 夜盘）</span><span class="chip chip-warn">自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）</span></div>
-        <span class="small muted tnum">最近评估 2027-01-01 08:44</span>
+        <span class="small muted tnum">最近评估 2027-01-01 08:47</span>
       </div>
       <div class="panel-body table-wrap">
         <table class="compact-tbl">
@@ -523,7 +523,7 @@ th.num, td.num { text-align: right; }
         <div class="panel-body"><div class="wire-list"><div class="wire-row"><div class="wire-ts tnum">01-01 02:18</div><div><div class="wire-title"><span class="chip chip-muted" style="margin-right:6px">B盘</span>巡检 7 只候补 · 当前安全阀为「防守停开」，按纪律暂停新开仓</div></div></div></div></div>
       </section>
       <section class="panel span-6">
-        <div class="panel-head"><div class="panel-title"><span>已平仓模拟成交记录</span><span class="small muted">含 10bp 滑点摩擦</span></div></div>
+        <div class="panel-head"><div class="panel-title"><span>已平仓模拟成交记录</span><span class="small muted">买卖各 10bp 滑点摩擦</span></div></div>
         <div class="panel-body table-wrap">
           <table class="compact-tbl">
             <thead><tr><th>时间</th><th>代码</th><th>动作</th><th class="num">股数</th><th class="num">开→平</th><th class="num">净收益</th><th>原因</th></tr></thead>
@@ -547,7 +547,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T09:43:58+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T09:47:29+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
@@ -751,18 +751,20 @@ function renderUsHoldings(data, isLocalMode) {
     const vwapTxt = x.vwap ? (' · 均价 ' + Number(x.vwap).toFixed(2)) : '';
     const liveAttr = x.is_option ? '' : (' data-hold-px="' + escHtml(x.ticker) + '"');
     const pnlAttr = x.is_option ? '' : (' data-hold-pnl="' + escHtml(x.ticker) + '" data-hold-cost="' + Number(x.cost || 0) + '" data-hold-side="' + escHtml(x.side) + '"');
+    const qtyUnit = x.is_option ? '张' : '股';
+    const pxDisp = x.is_option ? ('标的 ' + Number(x.price || 0).toFixed(2)) : Number(x.price || 0).toFixed(2);
     return '<div class="grid-row g-hold">'
       + '<div class="cell-main">'
       +   '<div class="cell-top">'
       +     '<button type="button" class="code-btn" data-copy="' + escHtml(x.ticker) + '">' + escHtml(x.ticker) + '</button>'
       +     '<span class="fw-600 truncate">' + escHtml(x.name) + '</span>'
-      +     '<span class="chip chip-muted">' + escHtml(x.side) + ' ' + escHtml(x.qty) + '股</span>'
+      +     '<span class="chip chip-muted">' + escHtml(x.side) + ' ' + escHtml(x.qty) + qtyUnit + '</span>'
       +   '</div>'
       +   '<div class="small muted tnum">成本 ' + Number(x.cost || 0).toFixed(2) + vwapTxt + ' · 日线:' + escHtml(x.chan_day) + ' / 30分:' + escHtml(x.chan_m30) + '</div>'
       +   '<div class="hold-mob-lvl tnum">减仓 ' + sup + ' ｜ 硬止损 ' + stp + ' ｜ 压力 ' + res + '</div>'
       + '</div>'
       + '<div class="chg-stack tnum">'
-      +   '<span class="fw-600"' + liveAttr + '>' + Number(x.price || 0).toFixed(2) + '</span>'
+      +   '<span class="fw-600"' + liveAttr + '>' + pxDisp + '</span>'
       +   '<span class="small ' + pCls + ' fw-600"' + pnlAttr + '>' + pTxt + '</span>'
       +   '<span class="small ' + dChg.cls + '" data-live-chg="' + escHtml(x.ticker) + '">' + dChg.txt + '</span>'
       + '</div>'
