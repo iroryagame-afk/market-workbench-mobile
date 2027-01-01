@@ -822,7 +822,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
       <div class="metric-cell">
         <div class="m-top"><span>4日推荐 & 巡检</span><a class="m-link up" href="open.html#audit">待处理 3</a></div>
         <div class="m-val tnum">3<span class="unit"> 只轻仓观察</span></div>
-        <div class="m-sub">弱市禁强推 · 巡检 05:12</div>
+        <div class="m-sub">弱市禁强推 · 巡检 05:17</div>
       </div>
     </section>
 
@@ -1118,13 +1118,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T05:17:21+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T05:17:57+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T05:17:21+08:00');
+    const ts = Date.parse('2027-01-02T05:17:57+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T05:17:21+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T05:17:57+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
