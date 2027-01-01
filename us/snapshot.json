@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T16:57:46+08:00",
-  "ny_time": "2027-01-01 03:57 ET",
+  "generated_at": "2027-01-01T17:28:31+08:00",
+  "ny_time": "2027-01-01 04:28 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "HALT",
@@ -48,7 +48,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 702.8,
+      "age_min": 733.5,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -60,8 +60,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "工作台暂停新增风险：SPY(723.41) 尚未站稳 MA21 确认位(723.52)；恢复确认中（需2次新时间戳且满30分，约剩0分）。待行情/会话/窗口恢复后自动解除。",
-    "evaluated_at": "2027-01-01T16:57:46+08:00",
-    "valid_until": "2027-01-01T17:57:46+08:00"
+    "evaluated_at": "2027-01-01T17:28:31+08:00",
+    "valid_until": "2027-01-01T18:28:31+08:00"
   },
   "indices": [
     {
@@ -2118,7 +2118,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "16:57",
+    "updated_at_bj": "17:28",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3243,7 +3243,7 @@
       "add_max": 3
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 16:57",
+      "checked_at": "2027-01-01 17:28",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -3777,7 +3777,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-01 16:37",
     "brief_date": "01-01 16:37",
-    "brief_age_hours": 0.3,
+    "brief_age_hours": 0.8,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4343,7 +4343,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T16:57:44.613186+08:00",
+    "health_at": "2027-01-01T17:28:33.656684+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4466,7 +4466,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T16:57:53+08:00",
+    "updated_at": "2027-01-01T17:28:36+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（HALT 暂停新开·盯防存量）",
@@ -4480,7 +4480,7 @@
     ],
     "spy_gate": "工作台暂停新增风险（行情/会话/宏观窗口受限）",
     "risk_state": "HALT",
-    "last_eval_bj": "2027-01-01 16:57",
+    "last_eval_bj": "2027-01-01 17:28",
     "b_candidates_next": [
       {
         "code": "SKYY",
