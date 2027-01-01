@@ -104,8 +104,10 @@ body { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 1.
 .hw-item { display: flex; flex-direction: column; gap: 4px; padding: 13px 0; border-bottom: 1px solid var(--border-subtle); transition: background var(--duration-fast) var(--ease-out); }
 .hw-item:first-child { padding-top: 6px; }
 .hw-item:last-child { border-bottom: none; padding-bottom: 6px; }
-.hw-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.hw-meta { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .hw-ts { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); font-weight: 500; }
+.hw-stars { font-size: 11.5px; letter-spacing: 0.5px; color: #D97706; line-height: 1; }
+.hw-stars-dim { opacity: 0.28; }
 .hw-title { font-size: var(--text-sm); font-weight: 600; color: var(--text-primary); line-height: 1.4; letter-spacing: -0.01em; }
 .hw-sub { font-size: var(--text-xs); color: var(--text-secondary); line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
@@ -488,7 +490,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-01 10:08 ｜ 美东 12-31 21:08</span>
+          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-01 10:16 ｜ 美东 12-31 21:16</span>
           <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" style="text-decoration:none" title="点击查看底部 8 路数据刷新红绿灯">数据红绿灯</a>
           <span>美股交易日 2026-12-31</span>
         </div>
@@ -503,7 +505,7 @@ th.num, td.num { text-align: right; }
         </div>
       </section>
       <section class="panel">
-        <div class="panel-head"><div class="panel-title"><span>B 盘 · 板块先行波段（含 1x ETF）</span><span class="chip chip-ok tnum" id="paperEvalChip">自动撮合中 · 10:08</span><span class="chip chip-blue" id="paperTbSlots">持仓 0/5 槽</span></div></div>
+        <div class="panel-head"><div class="panel-title"><span>B 盘 · 板块先行波段（含 1x ETF）</span><span class="chip chip-ok tnum" id="paperEvalChip">自动撮合中 · 10:16</span><span class="chip chip-blue" id="paperTbSlots">持仓 0/5 槽</span></div></div>
         <div class="panel-body">
           <div class="dual-nav tnum" style="margin-bottom:8px"><span id="paperTbNav">$100,000.00</span> <span id="paperTbRet" class="small neu">(0.00%)</span></div>
           <div class="small muted" style="margin-bottom:6px">6 策略精选 + 主线 1x ETF · 最多 5 槽（ATTACK $20k / CAUTIOUS $10k / DEFENSIVE 停开）· +6%卖半移保本 / -7%止损 / 峰值-10%止盈</div>
@@ -523,7 +525,7 @@ th.num, td.num { text-align: right; }
     <section class="panel" style="margin-bottom:20px">
       <div class="panel-head">
         <div class="panel-title"><span>当前虚拟持仓（B盘 + 夜盘）</span><span class="chip chip-warn">自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）</span></div>
-        <span class="small muted tnum">最近评估 2027-01-01 10:08</span>
+        <span class="small muted tnum">最近评估 2027-01-01 10:16</span>
       </div>
       <div class="panel-body table-wrap">
         <table class="compact-tbl">
@@ -593,7 +595,7 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-01T11:08:13+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-01T11:16:18+08:00");
 window.__valveAllowBuy = false;
 window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
 function syncBuyCopyButtons(blocked, reason) {
@@ -751,7 +753,7 @@ function setNewsCat(cat, btn) {
 function filterNews() {
   const q = ((document.getElementById('newsSearch') || {}).value || '').trim().toLowerCase();
   document.querySelectorAll('.news-item').forEach(r => {
-    const matchCat = newsCat === 'all' || r.getAttribute('data-ncat') === newsCat;
+    const matchCat = newsCat === 'all' || (newsCat === 'high' ? Number(r.getAttribute('data-nstars') || 0) >= 4 : r.getAttribute('data-ncat') === newsCat);
     const matchQ = !q || (r.getAttribute('data-nsearch') || '').includes(q);
     r.style.display = (matchCat && matchQ) ? '' : 'none';
   });

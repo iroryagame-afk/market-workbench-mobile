@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T10:08:13+08:00",
-  "ny_time": "2026-12-31 21:08 ET",
+  "generated_at": "2027-01-01T10:16:18+08:00",
+  "ny_time": "2026-12-31 21:16 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -51,7 +51,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 293.2,
+      "age_min": 301.3,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,8 +63,8 @@
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T10:08:13+08:00",
-    "valid_until": "2027-01-01T11:08:13+08:00"
+    "evaluated_at": "2027-01-01T10:16:18+08:00",
+    "valid_until": "2027-01-01T11:16:18+08:00"
   },
   "indices": [
     {
@@ -2121,7 +2121,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "10:08",
+    "updated_at_bj": "10:16",
     "phase": "closed",
     "phase_label": "休市静默（次日元旦休市·夜盘关闭）",
     "counts": {
@@ -3518,7 +3518,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 10:08",
+      "checked_at": "2027-01-01 10:16",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4052,7 +4052,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-01 09:29",
     "brief_date": "01-01 09:29",
-    "brief_age_hours": 0.6,
+    "brief_age_hours": 0.8,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4618,7 +4618,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T10:08:02.515492+08:00",
+    "health_at": "2027-01-01T10:16:03.511925+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4679,7 +4679,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T10:08:21+08:00",
+    "updated_at": "2027-01-01T10:16:26+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4693,7 +4693,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 10:08",
+    "last_eval_bj": "2027-01-01 10:16",
     "b_candidates_next": [
       {
         "code": "COPX",
@@ -4738,140 +4738,283 @@
       "title": "零跑汽车年度交付：全年交付突破百万辆",
       "summary": "北京时间1月1日09:15:37报道，09:28:36采集。交付1003337辆，略超百万目标。零跑披露转述。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "零跑 09863.HK",
+          "copy": ""
+        },
+        {
+          "label": "国轩 002074.SZ",
+          "copy": ""
+        }
+      ]
     },
     {
       "time": "01-01 08:08",
       "title": "小米汽车年度交付：2026年全年超过43万辆",
       "summary": "北京时间1月1日08:08:52快讯，08:09:58采集，雷军发文报道同口径。年度交付超43万辆。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "小米 01810.HK",
+          "copy": ""
+        }
+      ]
     },
     {
       "time": "01-01 08:00",
       "title": "韩国商品出口与半导体周期：十二月出口初值同比增长103.3%",
       "summary": "北京时间1月1日08:00:22快讯，08:00:31采集。12月出口同比增长103.3%，进口增长39%。另一快讯预期87.9%，首条89%，调查口径不同，前月修订为100.3%。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": [
+        {
+          "label": "半导体/EWY",
+          "copy": ""
+        },
+        {
+          "label": "SMH 半导体",
+          "copy": "SMH"
+        }
+      ]
     },
     {
       "time": "01-01 07:00",
       "title": "美国对加拿大汽车关税与本土扩产激励：卡尼质疑协定合规性未公布反制清单",
       "summary": "北京时间1月1日07:00:38报道，07:01:43采集。卡尼称美方举措违反美墨加协定，属于加方立场，尚无正式反制清单。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": [
+        {
+          "label": "TM 丰田",
+          "copy": "TM"
+        }
+      ]
     },
     {
       "time": "01-01 06:21",
       "title": "俄亥俄州数据中心税收优惠：HB176签署收紧新增项目优惠",
       "summary": "北京时间1月1日06:21:25报道，06:24:08采集。报道指州长签署HB176，未来数据中心销售税及使用税最高豁免减半。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": []
     },
     {
       "time": "01-01 06:14",
       "title": "美国原油月度产量：2026年十月日均产量环比下降28.8万桶",
       "summary": "北京时间1月1日06:14:20报道，06:14:55采集快讯误写增加，06:36:49采集更正。EIA月表确认9月1392.9万桶降至10月1364.1万桶，原表12月31日发布时分未知。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
     },
     {
       "time": "01-01 06:00",
       "title": "美国与古巴紧张局势：白宫指示评估涉古巴组织及个人责任",
       "summary": "北京时间1月1日06:00:24白宫发布，06:03:33采集。要求司法部长等评估与古巴政权有关的人员和组织在美国反共法下的责任，并依法优先执法。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 2,
+      "entities": []
     },
     {
       "time": "01-01 05:30",
       "title": "美国对加拿大汽车关税与本土扩产激励：加拿大乘用车及核心件35%与扩产优惠分文确认",
       "summary": "北京时间1月1日05:30:00白宫发布加拿大专项公告，05:42:40采集。附件列明的加拿大原产乘用车和核心汽车零部件，232条款附加税率提高至35%。",
       "tag": "重点事件",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 5,
+      "entities": [
+        {
+          "label": "TM 丰田",
+          "copy": "TM"
+        }
+      ]
     },
     {
       "time": "01-01 05:05",
       "title": "Oculis干眼症PREDICT-1注册试验：Licaminlimab主要与关键次要终点均未达到",
       "summary": "北京时间2027年1月1日05:05公告，05:08:58采集。Oculis干眼症注册试验PREDICT-1未达到主要及关键次要终点。",
       "tag": "重点事件",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": [
+        {
+          "label": "OCS",
+          "copy": "OCS"
+        }
+      ]
     },
     {
       "time": "01-01 04:04",
       "title": "Datadog合作伙伴数据安全事件：发言人确认少量伙伴受影响并称已修复",
       "summary": "北京时间1月1日04:04:05报道，04:05:58采集。此前媒体披露合作伙伴数据风险，发言人称少数伙伴账户受影响。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "DDOG",
+          "copy": "DDOG"
+        }
+      ]
     },
     {
       "time": "01-01 03:18",
       "title": "霍尔木兹海峡油轮通航风险：伊方称31日海峡周边四艘爆炸待排重",
       "summary": "北京时间1月1日03:18:55报道，03:21:48采集。伊方称12月31日盖奈姆岛以北一艘、海峡以西一艘、以东两艘油轮爆炸。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
     },
     {
       "time": "01-01 03:15",
       "title": "俄乌假日停火与战俘交换：乌方指称停火违规3940次",
       "summary": "北京时间1月1日03:15:55报道，03:18:41采集。换俘后乌方称停火期3人死亡、俄方违规3940次，数字未经独立核实。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
     },
     {
       "time": "01-01 01:55",
       "title": "霍尔木兹海峡油轮通航风险：特朗普回应尚未决定恢复大规模打击",
       "summary": "北京时间1月1日01:55:07 Axios发布，02:03:19采集中文快讯。此前消息人士称美方开会讨论，特朗普本人称尚未决定是否再度大规模打击伊朗。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": []
     },
     {
       "time": "01-01 01:36",
       "title": "Datadog合作伙伴数据安全事件：媒体引述合作方通知披露信息泄露",
       "summary": "北京时间1月1日01:36:49快讯，01:38:15采集，实际事发及通知时间早于报道。未核到公司完整公告。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "DDOG",
+          "copy": "DDOG"
+        }
+      ]
     },
     {
       "time": "01-01 01:12",
       "title": "美国与古巴紧张局势：消息人士质疑古巴远程导弹研发说法",
       "summary": "北京时间1月1日01:12:34央视转述，01:13:21采集。三名消息人士称美情报机构未发现古巴研发可打击美国本土导弹的证据，尚无公开评估原件。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 2,
+      "entities": []
     },
     {
       "time": "01-01 01:06",
       "title": "特斯拉Optimus第三代演示：官方视频展示自主动作未披露采购",
       "summary": "北京时间1月1日01:06:41按特斯拉帖子ID换算，最早公开时点待核。01:48:10社区转引，01:59:11采集，本轮补核。官方视频说明称由机载视觉和算力自主执行，未独立验证。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "TSLA 特斯拉",
+          "copy": "TSLA"
+        }
+      ]
     },
     {
       "time": "01-01 00:15",
       "title": "恒大地产集团破产清算：广州中院宣告境内恒大地产集团破产",
       "summary": "8月21日受理后，12月31日法院裁定宣告破产，公告时分未核。1月1日00:15为报道时间，精确到分，本轮补核，08:06:42采集一财转述。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": [
+        {
+          "label": "内房/地产",
+          "copy": ""
+        }
+      ]
     },
     {
       "time": "01-01 00:13",
       "title": "Starcloud轨道数据中心许可：媒体称8.8万颗卫星获许可待核批文",
       "summary": "北京时间1月1日00:13:23报道，00:14:04采集。快讯称FCC授权Starcloud运营，尚未核实批准令及限制条件。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 2,
+      "entities": []
     },
     {
       "time": "12-31 23:57",
       "title": "印度原棉进口关税豁免：48号通知延长至2027年6月底",
       "summary": "北京时间12月31日23:57:01快讯，23:58:40采集。印度12月31日48/2026号通知，公报首发分秒未知。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": []
     },
     {
       "time": "12-31 23:01",
       "title": "CPV西弗吉尼亚Shay燃气电站容量协议：2.1GW项目签约约11年容量销售",
       "summary": "北京时间12月31日23:01公司通稿列表，23:04:13采集。此前设备协议后，2.1GW项目新增约11年容量销售协议，买方为超大规模云服务商关联方。",
       "tag": "全球催化",
-      "is_formal": false
+      "is_formal": false,
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "KEN Kenon",
+          "copy": "KEN"
+        }
+      ]
     }
   ]
 }
