@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T10:49:59+08:00",
-  "ny_time": "2026-12-31 21:49 ET",
+  "generated_at": "2027-01-01T11:20:36+08:00",
+  "ny_time": "2026-12-31 22:20 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -51,7 +51,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 335.0,
+      "age_min": 365.6,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,8 +63,8 @@
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T10:49:59+08:00",
-    "valid_until": "2027-01-01T11:49:59+08:00"
+    "evaluated_at": "2027-01-01T11:20:36+08:00",
+    "valid_until": "2027-01-01T12:20:36+08:00"
   },
   "indices": [
     {
@@ -2121,7 +2121,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "10:50",
+    "updated_at_bj": "11:20",
     "phase": "closed",
     "phase_label": "休市静默（次日元旦休市·夜盘关闭）",
     "counts": {
@@ -3518,7 +3518,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 10:49",
+      "checked_at": "2027-01-01 11:20",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4052,7 +4052,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-01 10:33",
     "brief_date": "01-01 10:33",
-    "brief_age_hours": 0.3,
+    "brief_age_hours": 0.8,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4618,7 +4618,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T10:49:09.774380+08:00",
+    "health_at": "2027-01-01T11:20:15.993955+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4741,7 +4741,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T10:50:05+08:00",
+    "updated_at": "2027-01-01T11:20:42+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4755,7 +4755,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 10:50",
+    "last_eval_bj": "2027-01-01 11:20",
     "b_candidates_next": [
       {
         "code": "COPX",
