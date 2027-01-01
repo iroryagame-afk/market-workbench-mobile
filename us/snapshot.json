@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T10:17:18+08:00",
-  "ny_time": "2026-12-31 21:17 ET",
+  "generated_at": "2027-01-01T10:19:08+08:00",
+  "ny_time": "2026-12-31 21:19 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -51,7 +51,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 302.3,
+      "age_min": 304.1,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -63,8 +63,8 @@
       "label": "QQQ vs SPY -0.21pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(724.17)；长假前夕（休市至 2027-01-04·控隔夜风险）。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T10:17:18+08:00",
-    "valid_until": "2027-01-01T11:17:18+08:00"
+    "evaluated_at": "2027-01-01T10:19:08+08:00",
+    "valid_until": "2027-01-01T11:19:08+08:00"
   },
   "indices": [
     {
@@ -2121,7 +2121,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "10:17",
+    "updated_at_bj": "10:19",
     "phase": "closed",
     "phase_label": "休市静默（次日元旦休市·夜盘关闭）",
     "counts": {
@@ -3518,7 +3518,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 10:17",
+      "checked_at": "2027-01-01 10:19",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4618,7 +4618,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T10:17:03.615575+08:00",
+    "health_at": "2027-01-01T10:19:03.829976+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4642,6 +4642,68 @@
       "return_pct": -0.31,
       "realized_pnl_usd": -305.57,
       "sim_slots": [],
+      "closed_trades": [
+        {
+          "at_bj": "12-30 04:33",
+          "track": "A盘",
+          "ticker": "INTC",
+          "action": "A盘·10m平仓",
+          "sim_units": 346,
+          "entry_px": 57.75,
+          "exit_px": 57.52,
+          "ret_pct": -0.52,
+          "pnl_usd": -103.54,
+          "reason": "Shadow 30m上穿 57.76（美东 12-29 15:30，扣双边6bp）"
+        },
+        {
+          "at_bj": "12-30 04:02",
+          "track": "A盘",
+          "ticker": "TSLA",
+          "action": "A盘·10m平仓",
+          "sim_units": 52,
+          "entry_px": 383.77,
+          "exit_px": 383.56,
+          "ret_pct": -0.17,
+          "pnl_usd": -34.92,
+          "reason": "Shadow 30m上穿 383.79（美东 12-29 15:00，扣双边6bp）"
+        },
+        {
+          "at_bj": "12-30 02:03",
+          "track": "A盘",
+          "ticker": "AAPL",
+          "action": "A盘·10m平仓",
+          "sim_units": 58,
+          "entry_px": 342.7,
+          "exit_px": 343.02,
+          "ret_pct": -0.03,
+          "pnl_usd": -5.33,
+          "reason": "Shadow 30m上穿 342.7（美东 12-29 13:00，扣双边6bp）"
+        },
+        {
+          "at_bj": "12-30 00:31",
+          "track": "A盘",
+          "ticker": "AMZN",
+          "action": "A盘·10m平仓",
+          "sim_units": 73,
+          "entry_px": 273.2,
+          "exit_px": 273.08,
+          "ret_pct": -0.16,
+          "pnl_usd": -32.76,
+          "reason": "Shadow 30m上穿 273.17（美东 12-29 11:30，扣双边6bp）"
+        },
+        {
+          "at_bj": "12-30 00:01",
+          "track": "A盘",
+          "ticker": "MU",
+          "action": "A盘·10m平仓",
+          "sim_units": 27,
+          "entry_px": 732.26,
+          "exit_px": 728.41,
+          "ret_pct": -0.65,
+          "pnl_usd": -129.01,
+          "reason": "Shadow 30m上穿 732.29（美东 12-29 11:00，扣双边6bp）"
+        }
+      ],
       "closed_count": 5,
       "win_rate": 0.0,
       "shadow_sync_note": "同步 Shadow(12-29..12-31)：触发 5 笔 · 计分 5 笔 · 均净收益 -0.31%"
@@ -4679,7 +4741,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T10:17:22+08:00",
+    "updated_at": "2027-01-01T10:19:13+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
@@ -4693,7 +4755,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 10:17",
+    "last_eval_bj": "2027-01-01 10:19",
     "b_candidates_next": [
       {
         "code": "COPX",
