@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-01T22:53:46+08:00",
-  "ny_time": "2027-01-01 09:53 ET",
+  "generated_at": "2027-01-01T23:39:53+08:00",
+  "ny_time": "2027-01-01 10:39 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1058.8,
+      "age_min": 1104.9,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-01T22:53:46+08:00",
-    "valid_until": "2027-01-01T23:53:46+08:00"
+    "evaluated_at": "2027-01-01T23:39:53+08:00",
+    "valid_until": "2027-01-02T00:39:53+08:00"
   },
   "indices": [
     {
@@ -2117,7 +2117,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "22:53",
+    "updated_at_bj": "23:39",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3514,7 +3514,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-01 22:53",
+      "checked_at": "2027-01-01 23:39",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4048,7 +4048,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-01 22:47",
     "brief_date": "01-01 22:47",
-    "brief_age_hours": 0.1,
+    "brief_age_hours": 0.9,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4155,6 +4155,14 @@
         "price": 200.73,
         "change_pct": -0.84,
         "name": "Datadog"
+      },
+      {
+        "ticker": "AVXL",
+        "reason": "[12-30 06:24] Anavex财年业绩与临床进展：报道或预研 2026-12-30 05:00:00+08:00，采集 2026-12-30 05:04:18+08:00。公司第四季净亏1830万美元，每股亏0.20美元，上年同期亏0.11美元。",
+        "time_label": "12-30 06:24",
+        "price": 0.55,
+        "change_pct": -3.2,
+        "name": "Anavex Life Sciences"
       }
     ],
     "macro_clock": [
@@ -4172,6 +4180,7 @@
       "NRG"
     ],
     "risk_tickers": [
+      "AVXL",
       "DDOG",
       "OCS"
     ],
@@ -4614,7 +4623,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-01T22:53:30.114843+08:00",
+    "health_at": "2027-01-01T23:38:31.861348+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4641,6 +4650,7 @@
       "closed_trades": [
         {
           "at_bj": "12-30 04:33",
+          "sort_ts": "2026-12-30 04:33:12",
           "track": "A盘",
           "ticker": "INTC",
           "action": "A盘·10m平仓",
@@ -4653,6 +4663,7 @@
         },
         {
           "at_bj": "12-30 04:02",
+          "sort_ts": "2026-12-30 04:02:10",
           "track": "A盘",
           "ticker": "TSLA",
           "action": "A盘·10m平仓",
@@ -4665,6 +4676,7 @@
         },
         {
           "at_bj": "12-30 02:03",
+          "sort_ts": "2026-12-30 02:03:14",
           "track": "A盘",
           "ticker": "AAPL",
           "action": "A盘·10m平仓",
@@ -4677,6 +4689,7 @@
         },
         {
           "at_bj": "12-30 00:31",
+          "sort_ts": "2026-12-30 00:31:40",
           "track": "A盘",
           "ticker": "AMZN",
           "action": "A盘·10m平仓",
@@ -4689,6 +4702,7 @@
         },
         {
           "at_bj": "12-30 00:01",
+          "sort_ts": "2026-12-30 00:01:40",
           "track": "A盘",
           "ticker": "MU",
           "action": "A盘·10m平仓",
@@ -4737,10 +4751,10 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-01T22:54:16+08:00",
+    "updated_at": "2027-01-01T23:39:46+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
-    "engine_status_label": "自动撮合运行中（DEFENSIVE 暂停新开·盯防存量）",
+    "engine_status_label": "自动撮合运行中",
     "activity_log": [
       {
         "at": "01-01 02:18",
@@ -4751,7 +4765,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-01 22:54",
+    "last_eval_bj": "2027-01-01 23:39",
     "b_candidates_next": [
       {
         "code": "SKYY",
