@@ -3,7 +3,7 @@
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
   "public_event_picks": {
     "status": "ok",
-    "published": "2027-01-02 16:17",
+    "published": "2027-01-02 17:20",
     "slots": [
       {
         "kind": "cn",
@@ -52,10 +52,10 @@
       {
         "kind": "hour",
         "kind_label": "小时监控",
-        "slot": "2027-01-02 16:00",
+        "slot": "2027-01-02 17:00",
         "state": "当日场次",
-        "asof_hm": "16:17:36",
-        "count_label": "小时静默",
+        "asof_hm": "17:20:09",
+        "count_label": "已出报 · 无A股候选",
         "candidates": []
       }
     ],
@@ -64,35 +64,25 @@
         "event_id": "EVT-20261228-006",
         "unlinked": false,
         "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
+        "headline": "1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
         "type_label": "地缘冲击",
         "is_systemic": true,
         "is_reversed": false,
         "within_24h": true,
-        "major_time": "2027-01-02 12:57",
-        "latest_time": "2027-01-02 16:11",
-        "latest_step": "1月2日航运安全保障暂停说法待核，伊方公布反击范围涉及杜库姆，领空关闭期限明确",
-        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9137703.d.html",
+        "major_time": "2027-01-02 16:35",
+        "latest_time": "2027-01-02 16:35",
+        "latest_step": "",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
         "impact": {
-          "benefit": [
-            "中国海油 600938国内产量占比较高，若实现油价持续上升，现有上游产量可能受益"
-          ],
+          "benefit": [],
           "damage": [
-            "中国国航 601111面临燃油成本压力，取决于对冲及票价转嫁"
+            "北美氮肥产能有替代空间，但公司此前已预期中东供应偏低，须看到新增询价及尿素售价相对天然气成本上升",
+            "A股 云天化（600096）有尿素业务，磷肥又依赖外购硫磺，成本风险可能抵消收益"
           ],
-          "watch": [
-            "尚未证实码头停装、原油减产或海峡全面封航",
-            "油轮运价可能上行，装货量也可能下降，船东净受益不确定",
-            "未证实具体能源设施受损",
-            "两者均不能据以认定原油出口减量"
-          ],
-          "invalidate": [
-            "若安全支持延续、按计划装运或仅涉及军事目标，供应中断假设减弱",
-            "若仓储可替代且港口装运正常，则供应冲击推演失效",
-            "若禁令撤回、出现豁免或装船正常，持续减供推演将明显削弱"
-          ]
+          "watch": [],
+          "invalidate": []
         },
         "timeline": [
           {
@@ -112,11 +102,11 @@
             "is_latest": false
           },
           {
-            "time_str": "16:11",
-            "step": "1月2日航运安全保障暂停说法待核，伊方公布反击范围涉及杜库姆，领空关闭期限明确",
-            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9137703.d.html",
+            "time_str": "16:35",
+            "step": "1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
             "host": "finance.sina.cn",
-            "is_major": false,
+            "is_major": true,
             "is_latest": true
           }
         ]
@@ -881,7 +871,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T17:01:23+08:00",
+  "generated_at": "2027-01-02T17:21:38+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1157,7 +1147,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 16:56:41",
+    "at": "2027-01-02 17:16:58",
     "p0_count": 3,
     "other_count": 57
   },
@@ -1359,7 +1349,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "17:01",
+      "updated_hm": "17:21",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -3814,7 +3804,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T16:17:36+08:00",
+    "published": "2027-01-02T17:20:39+08:00",
     "count": 8,
     "items": [
       {
@@ -4020,16 +4010,16 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T16:17:36+08:00",
+    "global_news_published": "2027-01-02T17:20:39+08:00",
     "global_news": [
       {
         "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：**海运核验** 12月31日美方曾称协助保护过境商船 https://finance.sina.cn/7x24/2026-12-31/de…",
-        "detail": "1月2日13时已报伊方威胁限制油轮停靠；新浪快讯称美军通知航运公司暂停向拟过海峡船只提供安全保障，2027-01-02 16:11:11+08:00 公开，2027-01-02 16:13:19+08:00 采集 https://fin…",
-        "step": "1月2日航运安全保障暂停说法待核，伊方公布反击范围涉及杜库姆，领空关闭期限明确",
-        "time": "2027-01-02T16:11:11+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9137703.d.html"
+        "headline": "霍尔木兹海峡油轮通航风险：**海湾航运风险从口头警告推进到撤船指令",
+        "detail": "** 阿曼苏哈尔港据报要求船只离港，卡塔尔能源两座工业港据报暂停作业；重点核查液化天然气（LNG）、尿素和硫磺能否按期装船",
+        "step": "1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
+        "time": "2027-01-02T16:35:52+08:00",
+        "major": true,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html"
       },
       {
         "topic": "俄乌假日停火与战俘交换",
@@ -5320,8 +5310,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 17:01",
-      "updated": "2027-01-02T17:01:23+08:00",
+      "asof": "2027-01-02 17:21",
+      "updated": "2027-01-02T17:21:38+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
