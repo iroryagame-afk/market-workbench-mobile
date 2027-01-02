@@ -27,7 +27,7 @@ jobs:
       - name: Restore visual references after generated data updates
         env:
           VISUAL_COMMIT: 8698098616fcd421a79e9de3e3bb6a1c1faef59e
-          ASSET_VISUAL_COMMIT: 67484d8c8f9fbf7b467b5992c8010685f4cb6b8e
+          ASSET_VISUAL_COMMIT: fcff6248431b02c4c2b057bd9f85fb336fb4faa2
         run: |
           set -euo pipefail
           repaired=0
