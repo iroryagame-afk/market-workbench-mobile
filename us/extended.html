@@ -393,8 +393,10 @@ th.num, td.num { text-align: right; }
 .div-slot:empty { display: none; }
 .struct-pill-confirmed { border: 1px solid #4f46e5; background: rgba(79, 70, 229, 0.11); color: #3730a3; font-weight: 600; }
 .struct-pill-nested { border: 1px dashed #d97706; background: rgba(217, 119, 6, 0.12); color: #b45309; font-weight: 600; }
+.struct-pill-early30 { border: 1px solid #0284c7; background: rgba(2, 132, 199, 0.11); color: #0369a1; font-weight: 600; }
 html[data-theme="dark"] .struct-pill-confirmed { border-color: #818cf8; background: rgba(99, 102, 241, 0.18); color: #c7d2fe; }
 html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background: rgba(245, 158, 11, 0.18); color: #fde68a; }
+html[data-theme="dark"] .struct-pill-early30 { border-color: #38bdf8; background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
 .opt-alt-wrap { margin-top: 8px; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); background: var(--bg-elevated); padding: 8px 10px; }
 .opt-alt-wrap[hidden], .opt-ref-wrap[hidden] { display: none !important; }
 .opt-alt-sum { cursor: pointer; font-size: var(--text-xs); font-weight: 600; color: var(--blue); list-style: none; }
@@ -589,7 +591,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 15:01 ｜ 美东 01-02 02:01</span>
+          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 15:26 ｜ 美东 01-02 02:26</span>
           <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" onclick="openDataHealthDrawer(event)" style="text-decoration:none" title="点击展开 8 路数据刷新状态体检">数据状态</a>
           <span>美股交易日 2026-12-31</span>
         </div>
@@ -929,34 +931,6 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
                 <span class="small muted">暂停开仓</span>
               </div>
             </div>
-            <div class="grid-row g-day day-row" data-ticker="LMT" data-dbucket="cond_order" style="">
-              <div class="cell-main">
-                <div class="cell-top">
-                  <button type="button" class="code-btn" data-copy="LMT">LMT</button>
-                  <span class="fw-600 truncate">国防航空与无人机</span>
-                  
-                  
-                </div>
-                <div class="chip-subrow">
-                  <span class="chip chip-muted">回踩21日线低吸+缠论多头二买</span>
-                  
-                  
-                  
-                  
-                </div>
-                <div class="small muted day-hint">结构参考位 628.87 ｜ 止损参考 575.59 ｜ +6%目标 666.6</div>
-              </div>
-              <div class="chg-stack tnum">
-                <span class="fw-600" data-live-px="LMT">628.87</span>
-                <span class="small dn fw-600" data-live-chg="LMT">-0.86%</span>
-                <span class="src-pill src-close" data-live-src="LMT">昨收</span>
-              </div>
-              <div class="num tnum col-sp muted fw-600" data-live-sp="LMT">—</div>
-              <div class="day-act-cell">
-                <span class="chip chip-blue">防守停开·暂不开仓</span>
-                <span class="small muted">暂停开仓</span>
-              </div>
-            </div>
             <div class="grid-row g-day day-row" data-ticker="IOT" data-dbucket="cond_order" style="">
               <div class="cell-main">
                 <div class="cell-top">
@@ -1124,6 +1098,34 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
                 <span class="chip chip-blue">防守停开·暂不开仓</span>
                 <span class="small muted">暂停开仓</span>
               </div>
+            </div>
+            <div class="grid-row g-day day-row" data-ticker="MOH" data-dbucket="cond_order" style="">
+              <div class="cell-main">
+                <div class="cell-top">
+                  <button type="button" class="code-btn" data-copy="MOH">MOH</button>
+                  <span class="fw-600 truncate">医疗计划</span>
+                  
+                  
+                </div>
+                <div class="chip-subrow">
+                  <span class="chip chip-muted">VCP缩量突破</span>
+                  
+                  
+                  
+                  
+                </div>
+                <div class="small muted day-hint">结构参考位 233.15 ｜ 止损参考 212.47 ｜ +6%目标 247.14</div>
+              </div>
+              <div class="chg-stack tnum">
+                <span class="fw-600" data-live-px="MOH">230.55</span>
+                <span class="small dn fw-600" data-live-chg="MOH">-0.84%</span>
+                <span class="src-pill src-close" data-live-src="MOH">昨收</span>
+              </div>
+              <div class="num tnum col-sp muted fw-600" data-live-sp="MOH">—</div>
+              <div class="day-act-cell">
+                <span class="chip chip-blue">防守停开·暂不开仓</span>
+                <span class="small muted">暂停开仓</span>
+              </div>
             </div></div>
         </section>
 
@@ -1150,7 +1152,7 @@ function showToast(msg) {
 }
 window.__liveHeartbeatOk = false;
 window.__optValidUntilMs = NaN;
-window.__valveValidUntilMs = Date.parse("2027-01-02T16:01:22+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-02T16:26:44+08:00");
 window.__valveRiskBudgetPct = 0;
 window.__valveAllowBuyNow = false;
 window.__valveAllowCondOrder = false;
@@ -1583,7 +1585,7 @@ function buildStructChipHtml(ev) {
   if (!ev || !ev.badge_text) return '';
   const exp = Number(ev.expires_at || 0);
   if (exp > 0 && (Date.now() / 1000) > exp) return '';
-  const cls = ev.is_nested ? 'chip struct-pill-nested' : 'chip struct-pill-confirmed';
+  const cls = ev.is_nested ? 'chip struct-pill-nested' : (ev.early_watch_30m ? 'chip struct-pill-early30' : 'chip struct-pill-confirmed');
   const expAttr = exp > 0 ? (' data-struct-expires="' + Math.floor(exp) + '"') : '';
   return '<span class="' + cls + '" title="' + escHtml(ev.fact_text || ev.badge_text) + '"' + expAttr + '>' + escHtml(ev.badge_text) + '</span>';
 }

@@ -393,8 +393,10 @@ th.num, td.num { text-align: right; }
 .div-slot:empty { display: none; }
 .struct-pill-confirmed { border: 1px solid #4f46e5; background: rgba(79, 70, 229, 0.11); color: #3730a3; font-weight: 600; }
 .struct-pill-nested { border: 1px dashed #d97706; background: rgba(217, 119, 6, 0.12); color: #b45309; font-weight: 600; }
+.struct-pill-early30 { border: 1px solid #0284c7; background: rgba(2, 132, 199, 0.11); color: #0369a1; font-weight: 600; }
 html[data-theme="dark"] .struct-pill-confirmed { border-color: #818cf8; background: rgba(99, 102, 241, 0.18); color: #c7d2fe; }
 html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background: rgba(245, 158, 11, 0.18); color: #fde68a; }
+html[data-theme="dark"] .struct-pill-early30 { border-color: #38bdf8; background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
 .opt-alt-wrap { margin-top: 8px; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); background: var(--bg-elevated); padding: 8px 10px; }
 .opt-alt-wrap[hidden], .opt-ref-wrap[hidden] { display: none !important; }
 .opt-alt-sum { cursor: pointer; font-size: var(--text-xs); font-weight: 600; color: var(--blue); list-style: none; }
@@ -589,7 +591,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 15:01 ｜ 美东 01-02 02:01</span>
+          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 15:26 ｜ 美东 01-02 02:26</span>
           <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" onclick="openDataHealthDrawer(event)" style="text-decoration:none" title="点击展开 8 路数据刷新状态体检">数据状态</a>
           <span>美股交易日 2026-12-31</span>
         </div>
@@ -599,13 +601,13 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
       <div class="panel-head">
         <div class="panel-title">
           <span>策略筛选</span>
-          <span class="chip chip-ok tnum">休市静态 · 扫描 15:01</span>
-          <span class="small muted tnum">扫 235 只 · 命中 13 只</span>
+          <span class="chip chip-ok tnum">休市静态 · 扫描 15:26</span>
+          <span class="small muted tnum">扫 236 只 · 命中 13 只</span>
         </div>
         <div class="pick-toolbar-right">
           <div class="seg-group" id="discSeg">
             <button type="button" class="seg-btn active" data-fkey="all" onclick="setDiscFilter('all',this)">全部 (13)</button>
-            <button type="button" class="seg-btn" data-fkey="resonance" onclick="setDiscFilter('resonance',this)">跨策略共振 (2)</button>
+            <button type="button" class="seg-btn" data-fkey="resonance" onclick="setDiscFilter('resonance',this)">跨策略共振 (1)</button>
           </div>
           <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="discSearch" type="search" placeholder="搜代码、行业或策略…" oninput="filterDisc()"></div>
         </div>
@@ -625,7 +627,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
                   <span class="chip chip-muted">回调低吸</span>
                   <span class="chip chip-blue tnum">2 只</span>
                 </div>
-                <div class="small muted">买便宜：多头趋势回踩21日线 + 近3日缩量≤0.85×洗盘 · <span class="tnum">胜率 56% · 盈利因子 1.98</span></div>
+                <div class="small muted">买便宜：多头趋势回踩21日线缩量≤0.85×（含盘中破底翻洗盘收回） · <span class="tnum">叠加RS新高胜率 61% · PF 1.24+</span></div>
               </div>
             </div>
           </div>
@@ -682,14 +684,14 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
             <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·GH GH｜回踩21日线低吸破174.37买">暂停开仓</button>
           </div>
         </article>
-        <article class="pick-card disc-card" data-skeys="ma21_pullback,chan_2buy" data-res="1" data-dsearch="lmt 洛克希德马丁 国防航空与无人机 回踩21日线低吸 缠论多头二买 缠论顶背驰预警">
+        <article class="pick-card disc-card" data-skeys="ma21_pullback" data-res="0" data-dsearch="lmt 洛克希德马丁 国防航空与无人机 回踩21日线低吸 缠论顶背驰预警">
           <div class="pick-top">
             <div class="pick-id">
               <div class="pick-title-row">
                 <button type="button" class="code-btn pick-code" data-copy="LMT">LMT</button>
                 <span class="fw-600 truncate">洛克希德马丁</span>
                 
-                <span class="chip chip-ok">跨策略共振</span>
+                
               </div>
               <div class="pick-meta small muted truncate">国防航空与无人机 · 市值145B · 极缩贴线</div>
             </div>
@@ -803,6 +805,57 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
             <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·GH GH｜VCP缩量突破破178.26买">暂停开仓</button>
           </div>
         </article>
+        <article class="pick-card disc-card" data-skeys="vcp_tight" data-res="0" data-dsearch="iot samsara ai应用与saas vcp缩量突破 无顶背驰">
+          <div class="pick-top">
+            <div class="pick-id">
+              <div class="pick-title-row">
+                <button type="button" class="code-btn pick-code" data-copy="IOT">IOT</button>
+                <span class="fw-600 truncate">Samsara</span>
+                
+                <span class="chip chip-blue">RS创20日新高</span>
+              </div>
+              <div class="pick-meta small muted truncate">AI应用与SaaS · 市值26B · 地量蓄势·等1.5x放量</div>
+            </div>
+            <div class="pick-price-col tnum">
+              <span class="pick-px" data-live-px="IOT">44.67</span>
+              <div class="pick-chg-row">
+                <span class="small up fw-600" data-live-chg="IOT">+0.27%</span>
+                <span class="src-pill src-close" data-live-src="IOT">昨收</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pick-badges">
+            <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 44.78 启动</span>
+            
+            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.06%</strong></span>
+            <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
+            <span class="src-pill temp-cool tnum">U/D 2.08×</span>
+          </div>
+
+          <div class="plan-boxes tnum">
+            <div class="plan-cell">
+              <span class="plan-lbl">触发买点</span>
+              <span class="plan-val">44.78</span>
+              <span class="plan-sub"><span class="muted">距买点 -0.2%</span></span>
+            </div>
+            <div class="plan-cell">
+              <span class="plan-lbl">紧止损位</span>
+              <span class="plan-val warn-txt">41.52</span>
+              <span class="plan-sub muted">风控 -7.3%</span>
+            </div>
+            <div class="plan-cell">
+              <span class="plan-lbl">+6%半仓止盈</span>
+              <span class="plan-val ok-txt">47.47</span>
+              <span class="plan-sub muted">保本 44.91</span>
+            </div>
+          </div>
+
+          <div class="pick-foot">
+            <span class="small muted pick-reason">地量锁筹(近5日0.54x · U/D 2.08x · 乖离+5.2% · 无顶背驰)，振幅收窄5.9%，破44.78触发</span>
+            <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·AI应用与SaaS IOT｜VCP缩量突破破44.78买">暂停开仓</button>
+          </div>
+        </article>
         <article class="pick-card disc-card" data-skeys="vcp_tight" data-res="0" data-dsearch="adp 自动数据处理 ai应用与saas vcp缩量突破 无顶背驰">
           <div class="pick-top">
             <div class="pick-id">
@@ -852,57 +905,6 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
           <div class="pick-foot">
             <span class="small muted pick-reason">地量锁筹(近5日0.57x · U/D 2.07x · 乖离+1.0% · 无顶背驰)，振幅收窄3.4%，破322.99触发</span>
             <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·AI应用与SaaS ADP｜VCP缩量突破破322.99买">暂停开仓</button>
-          </div>
-        </article>
-        <article class="pick-card disc-card" data-skeys="vcp_tight" data-res="0" data-dsearch="iot samsara ai应用与saas vcp缩量突破 无顶背驰">
-          <div class="pick-top">
-            <div class="pick-id">
-              <div class="pick-title-row">
-                <button type="button" class="code-btn pick-code" data-copy="IOT">IOT</button>
-                <span class="fw-600 truncate">Samsara</span>
-                
-                
-              </div>
-              <div class="pick-meta small muted truncate">AI应用与SaaS · 市值26B · 地量蓄势·等1.5x放量</div>
-            </div>
-            <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="IOT">44.67</span>
-              <div class="pick-chg-row">
-                <span class="small up fw-600" data-live-chg="IOT">+0.27%</span>
-                <span class="src-pill src-close" data-live-src="IOT">昨收</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pick-badges">
-            <span class="src-pill temp-mild tnum">锁筹蓄势 · 破 44.78 启动</span>
-            
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+10.06%</strong></span>
-            <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
-            <span class="src-pill temp-cool tnum">U/D 2.08×</span>
-          </div>
-
-          <div class="plan-boxes tnum">
-            <div class="plan-cell">
-              <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">44.78</span>
-              <span class="plan-sub"><span class="muted">距买点 -0.2%</span></span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">紧止损位</span>
-              <span class="plan-val warn-txt">41.52</span>
-              <span class="plan-sub muted">风控 -7.3%</span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">47.47</span>
-              <span class="plan-sub muted">保本 44.91</span>
-            </div>
-          </div>
-
-          <div class="pick-foot">
-            <span class="small muted pick-reason">地量锁筹(近5日0.54x · U/D 2.08x · 乖离+5.2% · 无顶背驰)，振幅收窄5.9%，破44.78触发</span>
-            <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·AI应用与SaaS IOT｜VCP缩量突破破44.78买">暂停开仓</button>
           </div>
         </article>
         <article class="pick-card disc-card" data-skeys="vcp_tight" data-res="0" data-dsearch="ibm ibm corp 云计算与idc vcp缩量突破 无顶背驰">
@@ -1275,7 +1277,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
                   <span class="chip chip-muted">缺口低吸</span>
                   <span class="chip chip-blue tnum">1 只</span>
                 </div>
-                <div class="small muted">买缺口：≥1.6×放量跳空高开后缩量回踩，严守缺口底未补 · <span class="tnum">破缺口底即紧止损</span></div>
+                <div class="small muted">买缺口：≥1.6×放量跳空高开后缩量回踩，严守缺口底未补 · <span class="tnum">阀开胜率 58% · PF 1.45</span></div>
               </div>
             </div>
           </div>
@@ -1288,7 +1290,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
                 <button type="button" class="code-btn pick-code" data-copy="S">S</button>
                 <span class="fw-600 truncate">SentinelOne</span>
                 
-                
+                <span class="chip chip-blue">RS创20日新高</span>
               </div>
               <div class="pick-meta small muted truncate">网络安全 · 市值14B · 回踩守缺口</div>
             </div>
@@ -1334,76 +1336,20 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
         </article></div>
           </div>
         </section>
-        <section class="panel strat-card st-accent" data-section-sk="chan_2buy">
-          <div class="strat-card-head">
-            <div class="strat-sec-left">
-              <span class="strat-bar"></span>
-              <div>
-                <div class="strat-sec-title">
-                  <span class="strat-num-badge tnum">S4</span>
-                  <span>缠论多头二买</span>
-                  <span class="chip chip-muted">右侧二买</span>
-                  <span class="chip chip-blue tnum">1 只</span>
+            <section class="panel strat-card strat-card-empty st-accent" data-section-sk="chan_2buy" data-empty-strat="1">
+              <div class="strat-card-head strat-card-quiet">
+                <div class="strat-sec-left">
+                  <span class="strat-bar"></span>
+                  <div class="strat-sec-title">
+                    <span class="strat-num-badge tnum">S4</span>
+                    <span>缠论日线二买</span>
+                    <span class="chip chip-muted">主力二买</span>
+                    <span class="chip chip-muted tnum">0 只 · 暂无达标</span>
+                  </div>
                 </div>
-                <div class="small muted">买结构：回踩不破前低 + MACD转强站回21日线（不抄底） · <span class="tnum">右侧确认 · 严防接刀</span></div>
+                <span class="small muted">买结构：真·日线二买成笔（不破一买前低）+ 缩量站回21日线</span>
               </div>
-            </div>
-          </div>
-          <div class="panel-body">
-            <div class="pick-cards">
-        <article class="pick-card disc-card" data-skeys="ma21_pullback,chan_2buy" data-res="1" data-dsearch="lmt 洛克希德马丁 国防航空与无人机 回踩21日线低吸 缠论多头二买 缠论顶背驰预警">
-          <div class="pick-top">
-            <div class="pick-id">
-              <div class="pick-title-row">
-                <button type="button" class="code-btn pick-code" data-copy="LMT">LMT</button>
-                <span class="fw-600 truncate">洛克希德马丁</span>
-                
-                <span class="chip chip-ok">跨策略共振</span>
-              </div>
-              <div class="pick-meta small muted truncate">国防航空与无人机 · 市值145B · 极缩贴线</div>
-            </div>
-            <div class="pick-price-col tnum">
-              <span class="pick-px" data-live-px="LMT">628.87</span>
-              <div class="pick-chg-row">
-                <span class="small dn fw-600" data-live-chg="LMT">-0.86%</span>
-                <span class="src-pill src-close" data-live-src="LMT">昨收</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pick-badges">
-            <span class="src-pill temp-strong">二买不破低 · MACD转强</span>
-            
-            <span class="src-pill temp-cool tnum">RS20&nbsp;<strong class="up">+6.71%</strong></span>
-            <span class="src-pill temp-strong" title="20日相对SPY超额收益5~15个百分点，主线走强舒适区">走强</span>
-            <span class="src-pill temp-cool tnum">U/D 1.42×</span>
-          </div>
-
-          <div class="plan-boxes tnum">
-            <div class="plan-cell">
-              <span class="plan-lbl">触发买点</span>
-              <span class="plan-val">628.87</span>
-              <span class="plan-sub"><span class="ok-txt">已达买区 +0.0%</span></span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">紧止损位</span>
-              <span class="plan-val warn-txt">609.06</span>
-              <span class="plan-sub muted">风控 -3.2%</span>
-            </div>
-            <div class="plan-cell">
-              <span class="plan-lbl">+6%半仓止盈</span>
-              <span class="plan-val ok-txt">666.60</span>
-              <span class="plan-sub muted">保本 630.76</span>
-            </div>
-          </div>
-
-          <div class="pick-foot">
-            <span class="small muted pick-reason">回踩低点618.34高于前低563.21(二买不破低)，MACD柱转强且放量站回21日线(612.32)，U/D 1.42x</span>
-            <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·国防航空与无人机 LMT｜缠论多头二买破628.87买">暂停开仓</button>
-          </div>
-        </article></div>
-          </div>
-        </section>
+            </section>
             <section class="panel strat-card strat-card-empty st-up" data-section-sk="mainline_breakout" data-empty-strat="1">
               <div class="strat-card-head strat-card-quiet">
                 <div class="strat-sec-left">
@@ -1512,7 +1458,7 @@ function showToast(msg) {
 }
 window.__liveHeartbeatOk = false;
 window.__optValidUntilMs = NaN;
-window.__valveValidUntilMs = Date.parse("2027-01-02T16:01:22+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-02T16:26:44+08:00");
 window.__valveRiskBudgetPct = 0;
 window.__valveAllowBuyNow = false;
 window.__valveAllowCondOrder = false;
@@ -1945,7 +1891,7 @@ function buildStructChipHtml(ev) {
   if (!ev || !ev.badge_text) return '';
   const exp = Number(ev.expires_at || 0);
   if (exp > 0 && (Date.now() / 1000) > exp) return '';
-  const cls = ev.is_nested ? 'chip struct-pill-nested' : 'chip struct-pill-confirmed';
+  const cls = ev.is_nested ? 'chip struct-pill-nested' : (ev.early_watch_30m ? 'chip struct-pill-early30' : 'chip struct-pill-confirmed');
   const expAttr = exp > 0 ? (' data-struct-expires="' + Math.floor(exp) + '"') : '';
   return '<span class="' + cls + '" title="' + escHtml(ev.fact_text || ev.badge_text) + '"' + expAttr + '>' + escHtml(ev.badge_text) + '</span>';
 }
