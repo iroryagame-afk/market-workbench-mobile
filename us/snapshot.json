@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T09:53:33+08:00",
-  "ny_time": "2027-01-01 20:53 ET",
+  "generated_at": "2027-01-02T09:56:32+08:00",
+  "ny_time": "2027-01-01 20:56 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1718.5,
+      "age_min": 1721.5,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T09:53:33+08:00",
-    "valid_until": "2027-01-02T10:53:33+08:00"
+    "evaluated_at": "2027-01-02T09:56:32+08:00",
+    "valid_until": "2027-01-02T10:56:32+08:00"
   },
   "indices": [
     {
@@ -2117,7 +2117,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "09:53",
+    "updated_at_bj": "09:56",
     "phase": "closed",
     "phase_label": "休市静默（夜盘关闭）",
     "counts": {
@@ -3534,7 +3534,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 09:53",
+      "checked_at": "2027-01-02 09:56",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4203,13 +4203,420 @@
       "LI",
       "XPEV",
       "TM"
-    ]
+    ],
+    "event_selection": {
+      "status": "ok",
+      "published": "2027-01-02 09:00",
+      "major_events": [
+        {
+          "event_id": "EVT-20261228-006",
+          "unlinked": false,
+          "topic": "霍尔木兹海峡油轮通航风险",
+          "headline": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
+          "type_label": "地缘冲击",
+          "is_systemic": true,
+          "is_reversed": false,
+          "within_24h": true,
+          "major_time": "2027-01-02 07:17",
+          "latest_time": "2027-01-02 08:27",
+          "latest_step": "伊拉克关闭领空扩大区域航空限制",
+          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9290685.d.html",
+          "source_host": "finance.sina.cn",
+          "formal_count": 0,
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "06:37",
+              "step": "德黑兰传出爆炸且知情人士称美方已展开新一轮打击",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzt5004838.d.html",
+              "host": "finance.sina.cn",
+              "is_major": true,
+              "is_latest": false
+            },
+            {
+              "time_str": "07:17",
+              "step": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9969068.d.html",
+              "host": "finance.sina.cn",
+              "is_major": true,
+              "is_latest": false
+            },
+            {
+              "time_str": "08:27",
+              "step": "伊拉克关闭领空扩大区域航空限制",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9290685.d.html",
+              "host": "finance.sina.cn",
+              "is_major": false,
+              "is_latest": true
+            }
+          ]
+        },
+        {
+          "event_id": "EVT-20261231-015",
+          "unlinked": false,
+          "topic": "美国联网汽车安全立法与供应链准入",
+          "headline": "中方明确将采取反制并适时公布措施",
+          "type_label": "关税与反制",
+          "is_systemic": true,
+          "is_reversed": false,
+          "within_24h": true,
+          "major_time": "2027-01-01 12:00",
+          "latest_time": "2027-01-01 12:00",
+          "latest_step": "",
+          "source_url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4253091.d.html",
+          "source_host": "finance.sina.cn",
+          "formal_count": 0,
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "12-31 12:30",
+              "step": "HR8730送签后路透及BBC报道签署",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+              "host": "www.govinfo.gov",
+              "is_major": true,
+              "is_latest": false
+            },
+            {
+              "time_str": "01-01 12:00",
+              "step": "中方明确将采取反制并适时公布措施",
+              "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4253091.d.html",
+              "host": "finance.sina.cn",
+              "is_major": true,
+              "is_latest": true
+            }
+          ]
+        },
+        {
+          "event_id": "EVT-20270101-006",
+          "unlinked": false,
+          "topic": "美国对加拿大汽车关税与本土扩产激励",
+          "headline": "加拿大乘用车及核心件35%与扩产优惠分文确认",
+          "type_label": "关税与反制",
+          "is_systemic": true,
+          "is_reversed": false,
+          "within_24h": false,
+          "major_time": "2027-01-01 05:30",
+          "latest_time": "2027-01-01 05:30",
+          "latest_step": "",
+          "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+          "source_host": "www.whitehouse.gov",
+          "formal_count": 0,
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "01-01 05:30",
+              "step": "加拿大乘用车及核心件35%与扩产优惠分文确认",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+              "host": "www.whitehouse.gov",
+              "is_major": true,
+              "is_latest": true
+            }
+          ]
+        },
+        {
+          "event_id": "EVT-20261231-010",
+          "unlinked": false,
+          "topic": "美国精炼铜进口关税",
+          "headline": "白宫确认2027年15%及2028年30%",
+          "type_label": "关税与反制",
+          "is_systemic": true,
+          "is_reversed": false,
+          "within_24h": false,
+          "major_time": "2026-12-31 10:39",
+          "latest_time": "2026-12-31 10:39",
+          "latest_step": "",
+          "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "source_host": "www.whitehouse.gov",
+          "formal_count": 1,
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "12-31 10:39",
+              "step": "白宫确认2027年15%及2028年30%",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+              "host": "www.whitehouse.gov",
+              "is_major": true,
+              "is_latest": true
+            }
+          ]
+        },
+        {
+          "event_id": "EVT-20270101-005",
+          "unlinked": false,
+          "topic": "Oculis干眼症PREDICT-1注册试验",
+          "headline": "Licaminlimab主要与关键次要终点均未达到",
+          "type_label": "重大事件",
+          "is_systemic": false,
+          "is_reversed": false,
+          "within_24h": false,
+          "major_time": "2027-01-01 05:05",
+          "latest_time": "2027-01-01 05:05",
+          "latest_step": "",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+          "source_host": "www.globenewswire.com",
+          "formal_count": 0,
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "01-01 05:05",
+              "step": "Licaminlimab主要与关键次要终点均未达到",
+              "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+              "host": "www.globenewswire.com",
+              "is_major": true,
+              "is_latest": true
+            }
+          ]
+        },
+        {
+          "event_id": "",
+          "unlinked": true,
+          "topic": "卢克石油境外资产出售",
+          "headline": "Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
+          "type_label": "重大事件",
+          "is_systemic": false,
+          "is_reversed": false,
+          "within_24h": false,
+          "major_time": "2026-12-31 22:45",
+          "latest_time": "2026-12-31 22:45",
+          "latest_step": "",
+          "source_url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
+          "source_host": "www.dfc.gov",
+          "formal_count": 0,
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "12-31 22:45",
+              "step": "Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
+              "url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
+              "host": "www.dfc.gov",
+              "is_major": true,
+              "is_latest": true
+            }
+          ]
+        },
+        {
+          "event_id": "EVT-20261231-024",
+          "unlinked": false,
+          "topic": "开普云央企运营商推理一体机销售",
+          "headline": "开普云央企运营商两份一体机合同含税41832万元",
+          "type_label": "重大事件",
+          "is_systemic": false,
+          "is_reversed": false,
+          "within_24h": false,
+          "major_time": "2026-12-31 16:54",
+          "latest_time": "2026-12-31 16:54",
+          "latest_step": "",
+          "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833514761_1.pdf",
+          "source_host": "pdf.dfcfw.com",
+          "formal_count": 1,
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "12-31 16:54",
+              "step": "开普云央企运营商两份一体机合同含税41832万元",
+              "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833514761_1.pdf",
+              "host": "pdf.dfcfw.com",
+              "is_major": true,
+              "is_latest": true
+            }
+          ]
+        },
+        {
+          "event_id": "EVT-20270102-003",
+          "unlinked": false,
+          "topic": "光智科技向Coherent供应六英寸磷化铟衬底",
+          "headline": "三年6.01亿美元正式协议并收到2027年部分订单及部分预付款",
+          "type_label": "重大事件",
+          "is_systemic": false,
+          "is_reversed": false,
+          "within_24h": false,
+          "major_time": "2026-12-31 15:48",
+          "latest_time": "2026-12-31 15:48",
+          "latest_step": "",
+          "source_url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12797614&stockid=300489",
+          "source_host": "money.finance.sina.com.cn",
+          "formal_count": 1,
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "12-31 15:48",
+              "step": "三年6.01亿美元正式协议并收到2027年部分订单及部分预付款",
+              "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12797614&stockid=300489",
+              "host": "money.finance.sina.com.cn",
+              "is_major": true,
+              "is_latest": true
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "kind": "us",
+          "kind_label": "美股盘前",
+          "slot": "2027-01-01 16:30",
+          "state": "历史场次",
+          "asof_hm": "16:35:12",
+          "count_label": "美股休市 · 暂不出报",
+          "candidates": []
+        },
+        {
+          "kind": "hour",
+          "kind_label": "小时监控",
+          "slot": "2027-01-02 08:00",
+          "state": "当日场次",
+          "asof_hm": "09:00:45",
+          "count_label": "小时静默",
+          "candidates": []
+        }
+      ],
+      "earlier_96h": [
+        {
+          "stock": "自由港 US.FCX",
+          "ticker": "FCX",
+          "catalyst": "精炼铜关税确定",
+          "logic": "美国矿山按COMEX月均价销售",
+          "gap": "本地溢价可能强于全球铜价",
+          "next": "关税生效与美伦铜价差",
+          "risk": "库存释放、豁免、需求下降",
+          "confidence": "中，定价机制明确但溢价待验",
+          "event_id": "EVT-20261231-010",
+          "topic": "美国精炼铜进口关税",
+          "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "source_host": "www.whitehouse.gov",
+          "pub_time": "2026-12-31 10:39",
+          "over_24h": true,
+          "event_score": 85,
+          "when_label": "2026-12-31 16:30 美股盘前"
+        },
+        {
+          "stock": "自由港 US.FCX",
+          "ticker": "FCX",
+          "catalyst": "精炼铜关税确定",
+          "logic": "美国矿山按COMEX月均价销售",
+          "gap": "本地溢价可能强于全球铜价",
+          "next": "关税生效与美伦铜价差",
+          "risk": "库存释放、豁免、需求下降",
+          "confidence": "中，定价机制明确但溢价待验",
+          "event_id": "EVT-20261231-010",
+          "topic": "美国精炼铜进口关税",
+          "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "source_host": "www.whitehouse.gov",
+          "pub_time": "2026-12-31 10:39",
+          "over_24h": true,
+          "event_score": 85,
+          "when_label": "2026-12-31 10:00 小时"
+        },
+        {
+          "stock": "NRG Energy US.NRG",
+          "ticker": "NRG",
+          "catalyst": "长期购电协议签署",
+          "logic": "自持电站锁定大客户",
+          "gap": "原增长目标之外的项目更可能兑现",
+          "next": "税收协议及并网进度",
+          "risk": "工期、成本、已有部分定价",
+          "confidence": "中，投运尚远",
+          "event_id": "EVT-20261230-041",
+          "topic": "NRG得州数据中心天然气发电项目",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+          "source_host": "www.sec.gov",
+          "pub_time": "2026-12-30 20:32",
+          "over_24h": true,
+          "event_score": 79,
+          "when_label": "2026-12-30 22:00 小时"
+        }
+      ],
+      "perf_review": {
+        "asof": "01-02 09:26",
+        "rows": [
+          {
+            "slot": "2026-12-31",
+            "stock": "自由港 US.FCX",
+            "d1": "+0.90% / +1.86",
+            "d3": "—",
+            "d5": "—",
+            "d10": "—"
+          },
+          {
+            "slot": "2026-12-31T10",
+            "stock": "自由港 US.FCX",
+            "d1": "+0.90% / +1.86",
+            "d3": "—",
+            "d5": "—",
+            "d10": "—"
+          },
+          {
+            "slot": "2026-12-30T22",
+            "stock": "NRG Energy US.NRG",
+            "d1": "-2.37% / -1.63",
+            "d3": "—",
+            "d5": "—",
+            "d10": "—"
+          },
+          {
+            "slot": "2026-12-28T21",
+            "stock": "Alpha Tau US.DRTS",
+            "d1": "+1.92%",
+            "d3": "-3.62%",
+            "d5": "—",
+            "d10": "—"
+          },
+          {
+            "slot": "2026-12-28",
+            "stock": "渤健 US.BIIB",
+            "d1": "-0.17% / +0.16",
+            "d3": "+0.08% / +1.52",
+            "d5": "—",
+            "d10": "—"
+          }
+        ]
+      }
+    }
   },
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
     "session_day": "2027-01-01",
-    "evaluated_at": "2027-01-02T09:53:33+08:00",
-    "valid_until": "2027-01-02T09:55:03+08:00",
+    "evaluated_at": "2027-01-02T09:56:32+08:00",
+    "valid_until": "2027-01-02T09:58:02+08:00",
     "baseline_revision": "46ded3746922",
     "macro_gate": {
       "passed": false,
@@ -4225,7 +4632,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_20:53"
+        "outside_regular_window:closed_20:56"
       ]
     },
     "macro_ref_gate": {
@@ -4266,7 +4673,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_20:53",
+          "outside_regular_window:closed_20:56",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -4297,7 +4704,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_20:53",
+          "outside_regular_window:closed_20:56",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -4329,7 +4736,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_20:53",
+          "outside_regular_window:closed_20:56",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -4362,7 +4769,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_20:53",
+          "outside_regular_window:closed_20:56",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -4395,7 +4802,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_20:53",
+          "outside_regular_window:closed_20:56",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -4428,7 +4835,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_20:53",
+          "outside_regular_window:closed_20:56",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -4462,7 +4869,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_20:53",
+          "outside_regular_window:closed_20:56",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -4496,7 +4903,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_20:53",
+          "outside_regular_window:closed_20:56",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5010,7 +5417,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T09:51:09.926765+08:00",
+    "health_at": "2027-01-02T09:54:10.151824+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -5198,6 +5605,9 @@
       "summary": "新华社快讯页面时间，08:28:35采集，生效时分待核。08时补位08:57:54启动，延迟57分54秒。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9290685.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5209,6 +5619,9 @@
       "summary": "北京时间1月2日07:17:50首次监测到特朗普确认打击的快讯，07:19:14采集。07:21:27以军报告伊朗来袭导弹，07:22:19采集。",
       "tag": "重点事件",
       "is_formal": false,
+      "is_major": true,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9969068.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 5,
@@ -5225,6 +5638,9 @@
       "summary": "北京时间06:37:50快讯，06:38:26采集，爆炸获现场报道，行动规模未核。",
       "tag": "重点事件",
       "is_formal": false,
+      "is_major": true,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzt5004838.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 5,
@@ -5241,6 +5657,9 @@
       "summary": "北京时间06:20:17快讯，06:22:56采集。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzn3735783.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "neutral",
       "impact_label": "中性",
       "stars": 3,
@@ -5257,6 +5676,9 @@
       "summary": "北京时间1月2日05:05:10新浪快讯，05:07:58采集。俄乌双方的新年停火正式结束。。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutr9465868.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5268,6 +5690,9 @@
       "summary": "北京时间1月2日05:04:08新浪快讯，05:04:56采集。报道：美国准备对古巴发动可能的第二轮打击，重申全面要求。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutq3839348.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 4,
@@ -5284,6 +5709,9 @@
       "summary": "北京时间1月2日04:54:47新浪快讯，04:55:37采集。市场消息：特朗普预计将授权对伊朗发动更多打击。。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutq3834449.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 4,
@@ -5300,6 +5728,9 @@
       "summary": "北京时间1月2日04:12:10新浪快讯，04:15:11采集，击中说法待核。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutu0024667.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5311,6 +5742,9 @@
       "summary": "北京时间1月2日02:38:52位置快讯，02:39:00抛射物落在附近，02:39:06船员安全且船未受损，02:39:31采集。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheqmw0114667.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5322,6 +5756,9 @@
       "summary": "北京时间1月2日02:00公司公告列表，02:05:47采集。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429019/0/en/opendoor-launches-rails-the-ai-infrastructure-for-title-for-enterprises-and-developers.html",
+      "source_host": "www.globenewswire.com",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5333,6 +5770,9 @@
       "summary": "北京时间1月2日01:28:49新浪转述英国外交部，01:30:42采集，英国公告首发分钟未核定。01:41:06 Axios亦引述英方通告并报道美以领导人此前通话。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheqmw0085859.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5344,6 +5784,9 @@
       "summary": "北京时间1月2日00:03:31新浪市场消息，00:06:13采集，未核得讲话原文或正式提案。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhekcv9599249.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5355,6 +5798,9 @@
       "summary": "北京时间1月1日23:26:51新浪转述古方认可照片，23:27:13续称防御用途，23:27:21采集。未取得古方原文，按待核处理。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhekcv9585130.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "neutral",
       "impact_label": "中性",
       "stars": 3,
@@ -5371,6 +5817,9 @@
       "summary": "北京时间1月1日22:15 GlobeNewswire公告列表，22:20:53采集，原文页未能复取。22:28:40新浪转述部分应用可能中断，未核实停产或延迟交货。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
+      "source_host": "www.globenewswire.com",
       "impact": "neutral",
       "impact_label": "中性",
       "stars": 2,
@@ -5382,6 +5831,9 @@
       "summary": "北京时间1月1日19:31纽约时报报道地区会谈计划，19:36:10新浪转述伊方列出伊朗、巴基斯坦、土耳其、埃及、沙特和卡塔尔，19:38:45采集名单。仅为计划，未核得各方全部确认。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5369347.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5393,6 +5845,9 @@
       "summary": "北京时间1月1日19:24:48快讯，19:26:16采集。乌方称继此前两批换俘后原则同意新安排。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4101384.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5404,6 +5859,9 @@
       "summary": "北京时间1月1日18:38:18报道，18:39:55采集。革命卫队称两艘超级油轮触雷，涉及船对船转运。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5339988.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
@@ -5415,6 +5873,9 @@
       "summary": "北京时间1月1日17:14:37报道，17:15:48采集。李云飞称全年销量超460万辆，海外超180万辆，同比增长76.5%。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0370324.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bull",
       "impact_label": "利好",
       "stars": 3,
@@ -5435,6 +5896,9 @@
       "summary": "北京时间1月1日16:34:54报道，16:35:43采集同题新浪快讯，16:41:50采集东财。泰国新税制今日生效，当地报价显示进口Model Y最高涨90万泰铢。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.eastmoney.com/a/202701013969849797.html",
+      "source_host": "finance.eastmoney.com",
       "impact": "neutral",
       "impact_label": "中性",
       "stars": 3,
@@ -5459,10 +5923,83 @@
       "summary": "北京时间1月1日16:18:47转述英国海事通报，16:20:11采集。苏哈尔港以北约9海里一艘油轮发生爆炸，损伤待核。",
       "tag": "全球催化",
       "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthi5397445.d.html",
+      "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
       "stars": 2,
       "entities": []
+    },
+    {
+      "time": "01-01 12:30",
+      "title": "蔚来季度交付：2026年第四季度交付104150辆",
+      "summary": "北京时间1月1日12:30公司发布，12:31:08先采集快讯，12:35:21采集公司稿。12月35581辆，全年404451辆。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428966/0/en/nio-inc-provides-december-fourth-quarter-and-full-year-2026-delivery-update.html",
+      "source_host": "www.globenewswire.com",
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "NIO",
+          "copy": "NIO"
+        },
+        {
+          "label": "09866.HK",
+          "copy": ""
+        }
+      ]
+    },
+    {
+      "time": "01-01 12:24",
+      "title": "西物院中性束离子源研发：最高加速电压122千伏及最高引出束流54安报道",
+      "summary": "北京时间1月1日12:24:35报道，12:24:58采集，研发实际时刻待核。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4268276.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-01 12:23",
+      "title": "三门核电三期建设：6号机组核岛首罐混凝土浇筑",
+      "summary": "北京时间1月1日12:23:01报道，12:24:58采集。三门核电6号机组核岛首罐混凝土浇筑，实际时分未披露。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsp5528673.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-01 12:22",
+      "title": "Petronet与卡塔尔能源液化天然气履约：印度进口商再次发出不可抗力通知",
+      "summary": "北京时间1月1日12:22:22报道，12:24:58采集。12月31日已通知下游，原公告时分待核。",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4266528.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "XLE 能源",
+          "copy": "XLE"
+        }
+      ]
     }
   ]
 }
