@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T17:57:02+08:00",
-  "ny_time": "2027-01-02 04:57 ET",
+  "generated_at": "2027-01-02T18:01:24+08:00",
+  "ny_time": "2027-01-02 05:01 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 2202.0,
+      "age_min": 2206.4,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T17:57:02+08:00",
-    "valid_until": "2027-01-02T18:57:02+08:00"
+    "evaluated_at": "2027-01-02T18:01:24+08:00",
+    "valid_until": "2027-01-02T19:01:24+08:00"
   },
   "indices": [
     {
@@ -2245,7 +2245,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "17:57",
+    "updated_at_bj": "18:01",
     "phase": "closed",
     "phase_label": "休市静默",
     "counts": {
@@ -3922,7 +3922,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 17:57",
+      "checked_at": "2027-01-02 18:01",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4456,7 +4456,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-02 17:19",
     "brief_date": "01-02 17:19",
-    "brief_age_hours": 0.6,
+    "brief_age_hours": 0.7,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4608,7 +4608,7 @@
           "level": "L3",
           "level_label": "L3 · 升级爆发",
           "level_reason": "24小时内实质升级 · 板块与代表ETF优先跟踪",
-          "escalation_age_hours": 1.35,
+          "escalation_age_hours": 1.43,
           "last_material_escalation_at": "2027-01-02 16:35",
           "major_time": "2027-01-02 16:35",
           "latest_time": "2027-01-02 16:35",
@@ -4733,7 +4733,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 29.95,
+          "escalation_age_hours": 30.02,
           "last_material_escalation_at": "2027-01-01 12:00",
           "major_time": "2027-01-01 12:00",
           "latest_time": "2027-01-01 12:00",
@@ -4791,7 +4791,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 36.45,
+          "escalation_age_hours": 36.52,
           "last_material_escalation_at": "2027-01-01 05:30",
           "major_time": "2027-01-01 05:30",
           "latest_time": "2027-01-01 05:30",
@@ -4849,7 +4849,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 36.87,
+          "escalation_age_hours": 36.94,
           "last_material_escalation_at": "2027-01-01 05:05",
           "major_time": "2027-01-01 05:05",
           "latest_time": "2027-01-01 05:05",
@@ -4900,7 +4900,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 43.2,
+          "escalation_age_hours": 43.27,
           "last_material_escalation_at": "2026-12-31 22:45",
           "major_time": "2026-12-31 22:45",
           "latest_time": "2026-12-31 22:45",
@@ -5066,8 +5066,8 @@
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
     "session_day": "2027-01-02",
-    "evaluated_at": "2027-01-02T17:57:02+08:00",
-    "valid_until": "2027-01-02T17:58:32+08:00",
+    "evaluated_at": "2027-01-02T18:01:24+08:00",
+    "valid_until": "2027-01-02T18:02:54+08:00",
     "baseline_revision": "2e0600090518",
     "macro_gate": {
       "passed": false,
@@ -5083,7 +5083,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_04:57"
+        "outside_regular_window:closed_05:01"
       ]
     },
     "macro_ref_gate": {
@@ -5124,7 +5124,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:57",
+          "outside_regular_window:closed_05:01",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -5155,7 +5155,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:57",
+          "outside_regular_window:closed_05:01",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5187,7 +5187,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:57",
+          "outside_regular_window:closed_05:01",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5220,7 +5220,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:57",
+          "outside_regular_window:closed_05:01",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -5253,7 +5253,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:57",
+          "outside_regular_window:closed_05:01",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5286,7 +5286,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:57",
+          "outside_regular_window:closed_05:01",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5320,7 +5320,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:57",
+          "outside_regular_window:closed_05:01",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5355,7 +5355,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:57",
+          "outside_regular_window:closed_05:01",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5869,7 +5869,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T17:56:18.701345+08:00",
+    "health_at": "2027-01-02T18:01:19.692413+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -5997,7 +5997,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T17:55:49+08:00",
+    "updated_at": "2027-01-02T18:00:58+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -6011,7 +6011,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 17:55",
+    "last_eval_bj": "2027-01-02 18:00",
     "b_candidates_next": [
       {
         "code": "SKYY",
