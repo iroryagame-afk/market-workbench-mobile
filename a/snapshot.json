@@ -214,146 +214,6 @@
             "is_latest": true
           }
         ]
-      },
-      {
-        "event_id": "EVT-20270101-006",
-        "unlinked": false,
-        "topic": "美国对加拿大汽车关税与本土扩产激励",
-        "headline": "加拿大乘用车及核心件35%与扩产优惠分文确认",
-        "type_label": "关税与反制",
-        "is_systemic": true,
-        "is_reversed": false,
-        "within_24h": false,
-        "level": "L2",
-        "level_label": "僵持核验",
-        "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-        "last_material_escalation_at": "2027-01-01 05:30",
-        "major_time": "2027-01-01 05:30",
-        "latest_time": "2027-01-01 05:30",
-        "latest_step": "",
-        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
-        "source_host": "www.whitehouse.gov",
-        "formal_count": 0,
-        "active_themes": [],
-        "sector_ladder": {
-          "benefit": [],
-          "watch": [],
-          "damage": []
-        },
-        "impact": {
-          "benefit": [],
-          "damage": [],
-          "watch": [
-            "A股暂无可核实直接受益或受损映射"
-          ],
-          "invalidate": [
-            "若豁免扩大、税基较小或谈判改变执行条件，成本冲击将减弱"
-          ]
-        },
-        "timeline": [
-          {
-            "time_str": "01-01 05:30",
-            "step": "加拿大乘用车及核心件35%与扩产优惠分文确认",
-            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
-            "host": "www.whitehouse.gov",
-            "is_major": true,
-            "is_latest": true
-          }
-        ]
-      },
-      {
-        "event_id": "EVT-20270101-005",
-        "unlinked": false,
-        "topic": "Oculis干眼症PREDICT-1注册试验",
-        "headline": "Licaminlimab主要与关键次要终点均未达到",
-        "type_label": "公司重大进展",
-        "is_systemic": false,
-        "is_reversed": false,
-        "within_24h": false,
-        "level": "L2",
-        "level_label": "僵持核验",
-        "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-        "last_material_escalation_at": "2027-01-01 05:05",
-        "major_time": "2027-01-01 05:05",
-        "latest_time": "2027-01-01 05:05",
-        "latest_step": "",
-        "source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
-        "source_host": "www.globenewswire.com",
-        "formal_count": 0,
-        "active_themes": [],
-        "sector_ladder": {
-          "benefit": [],
-          "watch": [],
-          "damage": []
-        },
-        "impact": {
-          "benefit": [],
-          "damage": [],
-          "watch": [
-            "A股暂无可核实直接受益或受损映射"
-          ],
-          "invalidate": []
-        },
-        "timeline": [
-          {
-            "time_str": "01-01 05:05",
-            "step": "Licaminlimab主要与关键次要终点均未达到",
-            "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
-            "host": "www.globenewswire.com",
-            "is_major": true,
-            "is_latest": true
-          }
-        ]
-      },
-      {
-        "event_id": "",
-        "unlinked": true,
-        "topic": "卢克石油境外资产出售",
-        "headline": "Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
-        "type_label": "公司重大进展",
-        "is_systemic": false,
-        "is_reversed": false,
-        "within_24h": false,
-        "level": "L2",
-        "level_label": "僵持核验",
-        "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-        "last_material_escalation_at": "2026-12-31 22:45",
-        "major_time": "2026-12-31 22:45",
-        "latest_time": "2026-12-31 22:45",
-        "latest_step": "",
-        "source_url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
-        "source_host": "www.dfc.gov",
-        "formal_count": 0,
-        "active_themes": [],
-        "sector_ladder": {
-          "benefit": [],
-          "watch": [],
-          "damage": []
-        },
-        "impact": {
-          "benefit": [
-            "燃料用户受益"
-          ],
-          "damage": [
-            "向欧洲出口柴油的炼厂可能承压"
-          ],
-          "watch": [
-            "A股暂无可核实直接受益或受损映射"
-          ],
-          "invalidate": [
-            "审批失败、资产被接管或原料替换成本上升均可能阻断传导"
-          ]
-        },
-        "timeline": [
-          {
-            "time_str": "12-31 22:45",
-            "step": "Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
-            "url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
-            "host": "www.dfc.gov",
-            "is_major": true,
-            "is_latest": true
-          }
-        ]
       }
     ]
   },
@@ -966,7 +826,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T18:17:59+08:00",
+  "generated_at": "2027-01-02T18:22:00+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1444,7 +1304,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "18:17",
+      "updated_hm": "18:22",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -5400,8 +5260,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 18:17",
-      "updated": "2027-01-02T18:17:29+08:00",
+      "asof": "2027-01-02 18:22",
+      "updated": "2027-01-02T18:22:00+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
