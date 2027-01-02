@@ -920,7 +920,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 20:20</span>
+          <span>更新 20:24</span>
           <span>·</span>
           <span>手机端只读</span>
         </div>
@@ -930,7 +930,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
     <div class="bento-grid">
       
         <section class="panel span-12 panel-focus" id="audit" style="scroll-margin-top:85px">
-          <div class="panel-head"><div class="panel-title"><span>后台巡检状态</span><span class="chip chip-warn">待处理 3 项（详情仅本机）</span></div><span class="muted micro tnum">20:19</span></div>
+          <div class="panel-head"><div class="panel-title"><span>后台巡检状态</span><span class="chip chip-warn">待处理 3 项（详情仅本机）</span></div><span class="muted micro tnum">20:24</span></div>
           <div class="panel-body">
             <div class="micro" style="line-height:1.65;color:var(--text-secondary)">当前后台巡检有 3 项待核提示（另有常规提示 57 条）。为保护隐私，手机公开页不展示本机运行日志与内部排查明细，请到电脑端查看逐条内容；不影响当前公开策略页面浏览。</div>
           </div>
@@ -1548,13 +1548,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T20:20:30+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T20:24:46+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T20:20:30+08:00');
+    const ts = Date.parse('2027-01-02T20:24:46+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T20:20:30+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T20:24:46+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
