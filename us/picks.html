@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="市场工作台">
 <meta name="theme-color" content="#F1F0EB" id="metaThemeColor">
-<title>6 大策略分栏精选 · 美股动态工作台</title>
+<title>6 大策略分栏选股 · 美股动态工作台</title>
 <script>
 (function() {
   const params = new URLSearchParams(window.location.search);
@@ -429,6 +429,20 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
 .nt-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-left: auto; }
 .nt-plan { white-space: nowrap; }
 
+.nav-grp-lbl { font-size: 11px; font-weight: 600; color: var(--text-muted); padding: 10px 10px 4px; letter-spacing: 0.04em; }
+.nav-grp-lbl:first-child { padding-top: 2px; }
+.nav-alert-badge { margin-left: auto; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: var(--bad); color: #fff; font-size: 10.5px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+.mobile-dock a { position: relative; }
+.dock-alert-dot { position: absolute; top: 5px; right: calc(50% - 14px); width: 7px; height: 7px; border-radius: 50%; background: var(--bad); }
+.overview-spine { display: flex; flex-direction: column; }
+.dh-drawer-sum { list-style: none; cursor: pointer; }
+.dh-drawer-sum::-webkit-details-marker { display: none; }
+.dh-drawer:not([open]) > .dh-drawer-sum { border-bottom: none; }
+.strat-cards-stack { display: flex; flex-direction: column; gap: 16px; margin-bottom: 18px; }
+.strat-card { overflow: hidden; }
+.strat-card-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px 20px; background: color-mix(in srgb, var(--st-col, var(--accent)) 6%, var(--bg-surface)); border-bottom: 1px solid var(--border-subtle); }
+.strat-card-empty .strat-card-head { border-bottom: none; padding: 11px 20px; background: var(--bg-surface); }
+.strat-num-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 20px; padding: 0 6px; border-radius: 5px; font-size: 11px; font-weight: 700; color: #fff; background: var(--st-col, var(--accent)); }
 .pick-toolbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .strat-section { padding: 4px 0 20px; border-bottom: 1px solid var(--border-subtle); margin-bottom: 18px; }
 .strat-section:last-of-type { border-bottom: none; margin-bottom: 4px; padding-bottom: 4px; }
@@ -535,7 +549,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
         <a class="mkt-btn" href="../a/index.html">A 股</a>
         <a class="mkt-btn active" href="index.html">美 股</a>
       </div>
-      <nav class="side-nav"><a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">今日总览</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">板块与ETF</span></a><a class="nav-link active" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">策略全池</span></a><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">夜盘盘前</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟复盘</span></a><a class="nav-link" href="news.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg></span><span class="nav-txt">全球电讯</span></a></nav>
+      <nav class="side-nav"><div class="nav-grp-lbl">市场决策</div><a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">看盘总览</span><span class="nav-alert-badge tnum" id="navBadgeOverview" style="display:none"></span></a><div class="nav-grp-lbl">选股研究</div><a class="nav-link active" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="nav-txt">策略选股</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><span class="nav-txt">板块主线</span></a><div class="nav-grp-lbl">盘中跟踪</div><a class="nav-link" href="extended.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg></span><span class="nav-txt">夜盘盘前</span></a><a class="nav-link" href="news.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg></span><span class="nav-txt">全球电讯</span></a><div class="nav-grp-lbl">模拟复盘</div><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span><span class="nav-txt">模拟交易</span></a></nav>
     </div>
     <div class="side-foot">
       <div class="foot-row"><span id="sideValveText">安全阀 · 防守停开</span><span class="tnum">2026-12-31</span></div>
@@ -549,7 +563,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
   <div class="main-col">
     <header class="mob-bar">
       <a class="back-pill" href="../index.html">← 总入口</a>
-      <div class="mob-title"><span class="live-dot"></span><span class="truncate">策略全池</span></div>
+      <div class="mob-title"><span class="live-dot"></span><span class="truncate">策略选股</span></div>
       <div class="mob-right">
         <a class="back-pill" href="../a/index.html">A股</a>
         
@@ -560,73 +574,21 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
     <main class="page-wrap">
       <div class="page-header">
         <div>
-          <h1>6 大策略分栏精选</h1>
-          <p>突出每套策略的独特买法与触发条件 · 跨策略共振一览（1x ETF 见「板块与ETF」，执行清单见「今日总览」）</p>
+          <h1>6 大策略分栏选股</h1>
+          <p>按策略独立成卡，展示各策略专属触发买点、止损位与逻辑（0 命中自动安静收起）</p>
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
           <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 10:11 ｜ 美东 01-01 21:11</span>
-          <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" style="text-decoration:none" title="点击查看底部 8 路数据刷新红绿灯">数据红绿灯</a>
+          <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" onclick="openDataHealthDrawer(event)" style="text-decoration:none" title="点击展开 8 路数据刷新状态体检">数据状态</a>
           <span>美股交易日 2026-12-31</span>
         </div>
       </div>
       
-    <section class="strat-overview-wrap" style="margin-bottom:16px">
-      <div class="strat-matrix" id="stratMatrix">
-        <button type="button" class="strat-kpi st-ok" data-sk="ma21_pullback" onclick="toggleStratCard('ma21_pullback', this)">
-          <div class="sk-head">
-            <span class="sk-name">回踩21日线低吸</span>
-            <span class="sk-cnt tnum">2<span class="sk-unit">只</span></span>
-          </div>
-          <div class="sk-tag-line"><span class="chip chip-muted">回调低吸</span><span class="sk-ref tnum">胜率 56% · 盈利因子 1.98</span></div>
-          <div class="sk-rule">买便宜：多头趋势回踩21日线 + 近3日缩量≤0.85×洗盘</div>
-        </button>
-        <button type="button" class="strat-kpi st-blue" data-sk="vcp_tight" onclick="toggleStratCard('vcp_tight', this)">
-          <div class="sk-head">
-            <span class="sk-name">VCP缩量突破</span>
-            <span class="sk-cnt tnum">10<span class="sk-unit">只</span></span>
-          </div>
-          <div class="sk-tag-line"><span class="chip chip-muted">蓄势破高</span><span class="sk-ref tnum">胜率 63% · 盈利因子 2.22</span></div>
-          <div class="sk-rule">买启动：振幅逐级收窄地量锁筹 + 放量突破前高</div>
-        </button>
-        <button type="button" class="strat-kpi st-ok" data-sk="gap_hold" onclick="toggleStratCard('gap_hold', this)">
-          <div class="sk-head">
-            <span class="sk-name">跳空缺口回踩</span>
-            <span class="sk-cnt tnum">1<span class="sk-unit">只</span></span>
-          </div>
-          <div class="sk-tag-line"><span class="chip chip-muted">缺口低吸</span><span class="sk-ref tnum">破缺口底即紧止损</span></div>
-          <div class="sk-rule">买缺口：≥1.6×放量跳空高开后缩量回踩，严守缺口底未补</div>
-        </button>
-        <button type="button" class="strat-kpi st-accent" data-sk="chan_2buy" onclick="toggleStratCard('chan_2buy', this)">
-          <div class="sk-head">
-            <span class="sk-name">缠论多头二买</span>
-            <span class="sk-cnt tnum">1<span class="sk-unit">只</span></span>
-          </div>
-          <div class="sk-tag-line"><span class="chip chip-muted">右侧二买</span><span class="sk-ref tnum">右侧确认 · 严防接刀</span></div>
-          <div class="sk-rule">买结构：回踩不破前低 + MACD转强站回21日线（不抄底）</div>
-        </button>
-        <button type="button" class="strat-kpi st-up is-zero" data-sk="mainline_breakout" onclick="toggleStratCard('mainline_breakout', this)">
-          <div class="sk-head">
-            <span class="sk-name">主线不追高突破</span>
-            <span class="sk-cnt tnum">0<span class="sk-unit">只</span></span>
-          </div>
-          <div class="sk-tag-line"><span class="chip chip-muted">主线破高</span><span class="sk-ref tnum">胜率 54%+ · 盈利因子 2.2</span></div>
-          <div class="sk-rule">买主线：只做强板块 + 距21日线≤7%不追高 + 无顶背驰</div>
-        </button>
-        <button type="button" class="strat-kpi st-warn" data-sk="pead_drift" onclick="toggleStratCard('pead_drift', this)">
-          <div class="sk-head">
-            <span class="sk-name">PEAD财报漂移</span>
-            <span class="sk-cnt tnum">1<span class="sk-unit">只</span></span>
-          </div>
-          <div class="sk-tag-line"><span class="chip chip-muted">事件缺口</span><span class="sk-ref tnum">财报/大消息驱动</span></div>
-          <div class="sk-rule">买催化：≥2.5×天量大涨后死守缺口低点，上破延续</div>
-        </button></div>
-    </section>
-
     <section class="panel" style="margin-bottom:18px">
       <div class="panel-head">
         <div class="panel-title">
-          <span>按策略分栏视图</span>
+          <span>策略筛选</span>
           <span class="chip chip-ok tnum">休市静态 · 扫描 10:11</span>
           <span class="small muted tnum">扫 235 只 · 命中 13 只</span>
         </div>
@@ -638,16 +600,17 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
           <div class="search-box"><svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="discSearch" type="search" placeholder="搜代码、行业或策略…" oninput="filterDisc()"></div>
         </div>
       </div>
-      <div class="res-strip"><span class="chip chip-ok">跨策略共振 (2 只)</span><div class="res-list"><span class="res-item"><button type="button" class="code-btn" data-copy="GH">GH</button><span class="small fw-600">Guardant Health</span><span class="small muted">（回踩21日线低吸 + VCP缩量突破）</span></span><span class="res-item"><button type="button" class="code-btn" data-copy="LMT">LMT</button><span class="small fw-600">洛克希德马丁</span><span class="small muted">（回踩21日线低吸 + 缠论多头二买）</span></span></div></div>
-      <div class="panel-body">
-        <div id="discGroupedView">
-          
-        <section class="strat-section st-ok" data-section-sk="ma21_pullback">
-          <div class="strat-sec-head">
+    </section>
+
+    <div class="strat-cards-stack" id="discGroupedView">
+      
+        <section class="panel strat-card st-ok" data-section-sk="ma21_pullback">
+          <div class="strat-card-head">
             <div class="strat-sec-left">
               <span class="strat-bar"></span>
               <div>
                 <div class="strat-sec-title">
+                  <span class="strat-num-badge tnum">S1</span>
                   <span>回踩21日线低吸</span>
                   <span class="chip chip-muted">回调低吸</span>
                   <span class="chip chip-blue tnum">2 只</span>
@@ -656,7 +619,8 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
               </div>
             </div>
           </div>
-          <div class="pick-cards">
+          <div class="panel-body">
+            <div class="pick-cards">
         <article class="pick-card disc-card" data-skeys="ma21_pullback,vcp_tight" data-res="1" data-dsearch="gh guardant health 诊断与研究 回踩21日线低吸 vcp缩量突破 无顶背驰">
           <div class="pick-top">
             <div class="pick-id">
@@ -759,13 +723,15 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
             <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·国防航空与无人机 LMT｜回踩21日线低吸破628.87买">暂停开仓</button>
           </div>
         </article></div>
+          </div>
         </section>
-        <section class="strat-section st-blue" data-section-sk="vcp_tight">
-          <div class="strat-sec-head">
+        <section class="panel strat-card st-blue" data-section-sk="vcp_tight">
+          <div class="strat-card-head">
             <div class="strat-sec-left">
               <span class="strat-bar"></span>
               <div>
                 <div class="strat-sec-title">
+                  <span class="strat-num-badge tnum">S2</span>
                   <span>VCP缩量突破</span>
                   <span class="chip chip-muted">蓄势破高</span>
                   <span class="chip chip-blue tnum">10 只</span>
@@ -774,7 +740,8 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
               </div>
             </div>
           </div>
-          <div class="pick-cards">
+          <div class="panel-body">
+            <div class="pick-cards">
         <article class="pick-card disc-card" data-skeys="ma21_pullback,vcp_tight" data-res="1" data-dsearch="gh guardant health 诊断与研究 回踩21日线低吸 vcp缩量突破 无顶背驰">
           <div class="pick-top">
             <div class="pick-id">
@@ -1285,13 +1252,15 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
             <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="DHR DHR｜VCP缩量突破破240.12买">暂停开仓</button>
           </div>
         </article></div>
+          </div>
         </section>
-        <section class="strat-section st-ok" data-section-sk="gap_hold">
-          <div class="strat-sec-head">
+        <section class="panel strat-card st-ok" data-section-sk="gap_hold">
+          <div class="strat-card-head">
             <div class="strat-sec-left">
               <span class="strat-bar"></span>
               <div>
                 <div class="strat-sec-title">
+                  <span class="strat-num-badge tnum">S3</span>
                   <span>跳空缺口回踩</span>
                   <span class="chip chip-muted">缺口低吸</span>
                   <span class="chip chip-blue tnum">1 只</span>
@@ -1300,7 +1269,8 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
               </div>
             </div>
           </div>
-          <div class="pick-cards">
+          <div class="panel-body">
+            <div class="pick-cards">
         <article class="pick-card disc-card" data-skeys="gap_hold" data-res="0" data-dsearch="s sentinelone 网络安全 跳空缺口回踩 无顶背驰">
           <div class="pick-top">
             <div class="pick-id">
@@ -1352,13 +1322,15 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
             <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·网络安全 S｜跳空缺口回踩破39.29买">暂停开仓</button>
           </div>
         </article></div>
+          </div>
         </section>
-        <section class="strat-section st-accent" data-section-sk="chan_2buy">
-          <div class="strat-sec-head">
+        <section class="panel strat-card st-accent" data-section-sk="chan_2buy">
+          <div class="strat-card-head">
             <div class="strat-sec-left">
               <span class="strat-bar"></span>
               <div>
                 <div class="strat-sec-title">
+                  <span class="strat-num-badge tnum">S4</span>
                   <span>缠论多头二买</span>
                   <span class="chip chip-muted">右侧二买</span>
                   <span class="chip chip-blue tnum">1 只</span>
@@ -1367,7 +1339,8 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
               </div>
             </div>
           </div>
-          <div class="pick-cards">
+          <div class="panel-body">
+            <div class="pick-cards">
         <article class="pick-card disc-card" data-skeys="ma21_pullback,chan_2buy" data-res="1" data-dsearch="lmt 洛克希德马丁 国防航空与无人机 回踩21日线低吸 缠论多头二买 缠论顶背驰预警">
           <div class="pick-top">
             <div class="pick-id">
@@ -1419,13 +1392,29 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
             <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·国防航空与无人机 LMT｜缠论多头二买破628.87买">暂停开仓</button>
           </div>
         </article></div>
+          </div>
         </section>
-        <section class="strat-section st-warn" data-section-sk="pead_drift">
-          <div class="strat-sec-head">
+            <section class="panel strat-card strat-card-empty st-up" data-section-sk="mainline_breakout" data-empty-strat="1">
+              <div class="strat-card-head strat-card-quiet">
+                <div class="strat-sec-left">
+                  <span class="strat-bar"></span>
+                  <div class="strat-sec-title">
+                    <span class="strat-num-badge tnum">S5</span>
+                    <span>主线不追高突破</span>
+                    <span class="chip chip-muted">主线破高</span>
+                    <span class="chip chip-muted tnum">0 只 · 暂无达标</span>
+                  </div>
+                </div>
+                <span class="small muted">买主线：只做强板块 + 距21日线≤7%不追高 + 无顶背驰</span>
+              </div>
+            </section>
+        <section class="panel strat-card st-warn" data-section-sk="pead_drift">
+          <div class="strat-card-head">
             <div class="strat-sec-left">
               <span class="strat-bar"></span>
               <div>
                 <div class="strat-sec-title">
+                  <span class="strat-num-badge tnum">S6</span>
                   <span>PEAD财报漂移</span>
                   <span class="chip chip-muted">事件缺口</span>
                   <span class="chip chip-blue tnum">1 只</span>
@@ -1434,7 +1423,8 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
               </div>
             </div>
           </div>
-          <div class="pick-cards">
+          <div class="panel-body">
+            <div class="pick-cards">
         <article class="pick-card disc-card" data-skeys="pead_drift" data-res="0" data-dsearch="app applovin ai应用与saas pead财报/催化漂移 无顶背驰">
           <div class="pick-top">
             <div class="pick-id">
@@ -1486,22 +1476,20 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
             <button type="button" class="code-btn" data-buy-copy="1" data-buy-kind="cond_order" data-orig-label="复制备注" disabled style="opacity:0.45;cursor:not-allowed" data-copy="优·AI应用与SaaS APP｜PEAD财报/催化漂移破509.68买">暂停开仓</button>
           </div>
         </article></div>
+          </div>
         </section>
-          <div class="strat-empty-bar small muted">当前 0 命中策略：主线不追高突破(主线破高)（严格执行量能 U/D≥1.1× 与大盘流动性门槛，宁缺毋滥）</div>
-        </div>
-      </div>
-    </section>
+    </div>
 
     <div class="picks-foot-nav small muted">
-      <span>1x 美股 ETF 已统一归入 <a class="more-link" href="themes.html#etfs">板块与ETF →</a></span>
+      <span>1x 美股 ETF 已统一归入 <a class="more-link" href="themes.html#etfs">板块主线 →</a></span>
       <span>·</span>
-      <span>今日最终 Top 5 执行清单与富途「今美」状态见 <a class="more-link" href="index.html">今日总览 →</a></span>
+      <span>今日核心选股 Top 5 见 <a class="more-link" href="index.html">看盘总览 →</a></span>
     </div>
     </main>
   </div>
 </div>
 
-<nav class="mobile-dock"><a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>今日总览</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>板块与ETF</span></a><a class="active" href="picks.html"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>策略全池</span></a><a class="" href="extended.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg><span>夜盘盘前</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>模拟复盘</span></a><a class="" href="news.html"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg><span>全球电讯</span></a></nav>
+<nav class="mobile-dock"><a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>看盘总览</span><i class="dock-alert-dot" id="dockDotOverview" style="display:none"></i></a><a class="active" href="picks.html"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><span>策略选股</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><span>板块主线</span></a><a class="" href="extended.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2.5 12h19"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg><span>夜盘盘前</span></a><a class="" href="news.html"><svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1z"/><path d="M7 9h10M7 13h6M7 17h4"/></svg><span>全球电讯</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg><span>模拟交易</span></a></nav>
 <div id="toast" class="toast"></div>
 
 <script>
@@ -1789,9 +1777,14 @@ function filterDisc() {
     const matchQ = !q || (r.getAttribute('data-dsearch') || '').includes(q);
     r.style.display = (matchTab && matchQ) ? '' : 'none';
   });
-  document.querySelectorAll('.strat-section').forEach(sec => {
+  document.querySelectorAll('.strat-card').forEach(sec => {
     const sk = sec.getAttribute('data-section-sk');
+    const isEmptyStrat = sec.getAttribute('data-empty-strat') === '1';
     const secOk = (discFilter === 'all' || discFilter === 'resonance' || discFilter === sk);
+    if (isEmptyStrat) {
+      sec.style.display = (discFilter === 'all' && !q) ? '' : 'none';
+      return;
+    }
     const hasVisible = Array.from(sec.querySelectorAll('.disc-card')).some(c => c.style.display !== 'none');
     sec.style.display = (secOk && hasVisible) ? '' : 'none';
   });
@@ -1998,6 +1991,42 @@ function sweepStructBadges() {
     }
   }
 }
+function openDataHealthDrawer(e) {
+  const el = document.getElementById('dataHealthPanel');
+  if (el) {
+    if (e) e.preventDefault();
+    el.open = true;
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+window.__holdAlertCnt = 0;
+window.__radarAlertCnt = 0;
+function updateNavAlertBadge() {
+  const tot = (window.__holdAlertCnt || 0) + (window.__radarAlertCnt || 0);
+  const b = document.getElementById('navBadgeOverview');
+  if (b) {
+    if (tot > 0) { b.textContent = String(tot); b.style.display = 'inline-flex'; }
+    else { b.textContent = ''; b.style.display = 'none'; }
+  }
+  const d = document.getElementById('dockDotOverview');
+  if (d) d.style.display = tot > 0 ? 'block' : 'none';
+}
+window.__holdUserToggled = false;
+function setUsHoldCollapsed(collapsed) {
+  const box = document.getElementById('usHoldCollapse');
+  const btn = document.getElementById('usHoldToggleBtn');
+  if (box) box.style.display = collapsed ? 'none' : '';
+  if (btn) {
+    btn.style.display = '';
+    btn.textContent = collapsed ? '展开详情' : '收起详情';
+  }
+}
+function toggleUsHoldCollapse() {
+  window.__holdUserToggled = true;
+  const box = document.getElementById('usHoldCollapse');
+  if (!box) return;
+  setUsHoldCollapsed(box.style.display !== 'none');
+}
 function renderUsHoldings(data, isLocalMode) {
   const panel = document.getElementById('usHoldingsPanel');
   if (!panel) return;
@@ -2007,6 +2036,7 @@ function renderUsHoldings(data, isLocalMode) {
   const body = document.getElementById('usHoldBody');
   const vbar = document.getElementById('usVaultBar');
   const lbtn = document.getElementById('usVaultLockBtn');
+  const tbtn = document.getElementById('usHoldToggleBtn');
   if (vbar) vbar.style.display = 'none';
   if (lbtn) lbtn.style.display = isLocalMode ? 'none' : '';
   window.__usHoldData = data;
@@ -2016,6 +2046,10 @@ function renderUsHoldings(data, isLocalMode) {
   const holdDivMap = (structObs && structObs.holdings_by_ticker && typeof structObs.holdings_by_ticker === 'object') ? structObs.holdings_by_ticker : {};
   if (!data || !data.available) {
     clearStructBadges();
+    window.__holdAlertCnt = 1;
+    updateNavAlertBadge();
+    setUsHoldCollapsed(false);
+    if (tbtn) tbtn.style.display = 'none';
     if (chip) { chip.textContent = '待核验'; chip.className = 'chip chip-warn'; }
     if (hdr) hdr.style.display = 'none';
     if (body) body.innerHTML = '<div class="empty-box">' + escHtml((data && data.stale_reason) || '暂未读到美股实盘数据') + '</div>';
@@ -2025,9 +2059,27 @@ function renderUsHoldings(data, isLocalMode) {
   const s = data.summary || {};
   const pnlPct = Number(s.pnl_pct || 0);
   const pnlUsd = Number(s.pnl_usd || 0);
+  const nowSecH = Date.now() / 1000;
+  let topDivCnt = 0;
+  Object.keys(holdDivMap).forEach(tk => {
+    const ev = holdDivMap[tk];
+    if (ev && (!ev.expires_at || nowSecH <= Number(ev.expires_at)) && (ev.side === 'top' || ev.is_nested)) topDivCnt++;
+  });
+  const riskCnt = Number(s.warn_count || 0) + Number(s.verify_count || 0) + topDivCnt;
+  const mustExpand = Boolean(data.stale || riskCnt > 0 || Number(s.caution_count || 0) > 0 || Number(s.tp_count || 0) > 0);
+  window.__holdAlertCnt = riskCnt;
+  updateNavAlertBadge();
   if (chip) {
-    chip.textContent = items.length ? (items.length + ' 只 · 总浮盈 ' + (pnlPct >= 0 ? '+' : '') + pnlPct.toFixed(2) + '% (' + (pnlUsd >= 0 ? '+' : '') + pnlUsd.toFixed(1) + '$)') : '当前空仓';
-    chip.className = ((s.warn_count > 0 || s.caution_count > 0) ? 'chip chip-warn' : (s.verify_count > 0 ? 'chip chip-muted' : (pnlPct >= 0 ? 'chip chip-ok' : 'chip chip-blue')));
+    if (!items.length) {
+      chip.textContent = '当前空仓 · 无风险';
+      chip.className = 'chip chip-ok';
+    } else if (!mustExpand) {
+      chip.textContent = '全正常 · ' + items.length + ' 只 (' + (pnlPct >= 0 ? '+' : '') + pnlPct.toFixed(2) + '%)';
+      chip.className = 'chip chip-ok';
+    } else {
+      chip.textContent = items.length + ' 只 · 总浮盈 ' + (pnlPct >= 0 ? '+' : '') + pnlPct.toFixed(2) + '% (' + (pnlUsd >= 0 ? '+' : '') + pnlUsd.toFixed(1) + '$)';
+      chip.className = ((s.warn_count > 0 || s.caution_count > 0 || topDivCnt > 0) ? 'chip chip-warn' : (s.verify_count > 0 ? 'chip chip-muted' : (pnlPct >= 0 ? 'chip chip-ok' : 'chip chip-blue')));
+    }
   }
   if (meta) {
     const hm = String(data.updated_bj || '').slice(11, 16) || '—';
@@ -2037,6 +2089,7 @@ function renderUsHoldings(data, isLocalMode) {
     mountStructBadges(structObs);
     if (hdr) hdr.style.display = 'none';
     if (body) body.innerHTML = '<div class="empty-box">当前无美股实盘持仓</div>';
+    if (!window.__holdUserToggled) setUsHoldCollapsed(true);
     return;
   }
   if (hdr) hdr.style.display = '';
@@ -2083,12 +2136,16 @@ function renderUsHoldings(data, isLocalMode) {
       + '</div>';
   }).join('');
   mountStructBadges(structObs);
+  if (mustExpand) setUsHoldCollapsed(false);
+  else if (!window.__holdUserToggled) setUsHoldCollapsed(true);
 }
 function showUsVaultLocked(errMsg, isExplicitLock) {
   window.__vaultLockGen = (window.__vaultLockGen || 0) + 1;
   if (window.__vaultAbortCtrl) { try { window.__vaultAbortCtrl.abort(); } catch (e) {} window.__vaultAbortCtrl = null; }
   window.__usHoldData = null;
   window.__usHoldLocal = false;
+  window.__holdAlertCnt = 0;
+  updateNavAlertBadge();
   clearStructBadges();
   const chip = document.getElementById('usHoldSummaryChip');
   const meta = document.getElementById('usHoldMeta');
@@ -2096,7 +2153,10 @@ function showUsVaultLocked(errMsg, isExplicitLock) {
   const body = document.getElementById('usHoldBody');
   const vbar = document.getElementById('usVaultBar');
   const lbtn = document.getElementById('usVaultLockBtn');
+  const tbtn = document.getElementById('usHoldToggleBtn');
   const errEl = document.getElementById('usVaultErr');
+  setUsHoldCollapsed(false);
+  if (tbtn) tbtn.style.display = 'none';
   if (chip) { chip.textContent = isExplicitLock ? '已加密锁定' : '待核验/锁定'; chip.className = 'chip chip-blue'; }
   if (meta) meta.textContent = '—';
   if (hdr) hdr.style.display = 'none';
@@ -2454,17 +2514,27 @@ function applyLiveTick(tick) {
     });
   }
   const rp = document.getElementById('liveRadarPanel');
+  const rb = document.getElementById('liveRadarBody');
   const rl = document.getElementById('liveRadarList');
   if (rp && rl && Array.isArray(tick.alerts)) {
+    const pc = document.getElementById('livePhaseChip');
+    const rt = document.getElementById('liveRadarTs');
+    const nowMsR = Date.now();
+    const recent15 = tick.alerts.filter(a => {
+      const t = a && a.at ? Date.parse(a.at) : NaN;
+      return Number.isFinite(t) && (nowMsR - t >= 0) && (nowMsR - t <= 15 * 60 * 1000);
+    }).length;
+    window.__radarAlertCnt = recent15;
+    updateNavAlertBadge();
     if (tick.alerts.length === 0) {
       rl.innerHTML = '';
-      rp.style.display = 'none';
+      if (rb) rb.style.display = 'none';
+      if (pc) { pc.textContent = (tick.phase === 'closed' ? '休市静态' : (tick.phase_label || '监听中')) + ' · 暂无触发'; pc.className = 'chip chip-muted'; }
+      if (rt) rt.textContent = '实时触发时自动展开';
     } else {
-      rp.style.display = '';
-      const pc = document.getElementById('livePhaseChip');
-      if (pc) pc.textContent = tick.phase_label || '监听中';
-      const rt = document.getElementById('liveRadarTs');
-      if (rt) rt.textContent = tick.bj_hms || '';
+      if (rb) rb.style.display = '';
+      if (pc) { pc.textContent = (tick.phase_label || '监听中') + ' · ' + tick.alerts.length + ' 条'; pc.className = 'chip chip-ok'; }
+      if (rt) rt.textContent = tick.bj_hms ? ('更新 ' + tick.bj_hms) : '';
       rl.innerHTML = tick.alerts.slice(0, 6).map(a => {
         const mdhm = String(a.at || '').replace('T', ' ').slice(5, 16) || '刚刚';
         const div = document.createElement('div');
