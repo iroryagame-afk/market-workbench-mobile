@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T12:58:29+08:00",
-  "ny_time": "2027-01-01 23:58 ET",
+  "generated_at": "2027-01-02T13:29:09+08:00",
+  "ny_time": "2027-01-02 00:29 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -20,7 +20,7 @@
     "spy_ma21": 721.36,
     "spy_baseline_day": "2026-12-31",
     "session_status": "closed",
-    "session_day": "2027-01-01",
+    "session_day": "2027-01-02",
     "data_quality": "ok",
     "reasons": [
       "SPY(723.41) 尚未站稳 MA21 确认位(723.52)"
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1903.5,
+      "age_min": 1934.1,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T12:58:29+08:00",
-    "valid_until": "2027-01-02T13:58:29+08:00"
+    "evaluated_at": "2027-01-02T13:29:09+08:00",
+    "valid_until": "2027-01-02T14:29:09+08:00"
   },
   "indices": [
     {
@@ -2245,9 +2245,9 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "12:58",
+    "updated_at_bj": "13:29",
     "phase": "closed",
-    "phase_label": "休市静默（夜盘关闭）",
+    "phase_label": "休市静默",
     "counts": {
       "ma21_pullback": 2,
       "vcp_tight": 10,
@@ -3868,7 +3868,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 12:58",
+      "checked_at": "2027-01-02 13:29",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4400,9 +4400,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 12:15",
-    "brief_date": "01-02 12:15",
-    "brief_age_hours": 0.7,
+    "session_label": "实时事件池 · 更新 01-02 13:20",
+    "brief_date": "01-02 13:20",
+    "brief_age_hours": 0.1,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4540,41 +4540,30 @@
     ],
     "event_selection": {
       "status": "ok",
-      "published": "2027-01-02 12:15",
+      "published": "2027-01-02 13:21",
       "major_events": [
         {
           "event_id": "EVT-20261228-006",
           "unlinked": false,
           "topic": "霍尔木兹海峡油轮通航风险",
-          "headline": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
+          "headline": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
           "type_label": "地缘冲击",
           "is_systemic": true,
           "is_reversed": false,
           "within_24h": true,
-          "major_time": "2027-01-02 07:17",
-          "latest_time": "2027-01-02 11:08",
-          "latest_step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
-          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
+          "major_time": "2027-01-02 12:57",
+          "latest_time": "2027-01-02 12:57",
+          "latest_step": "",
+          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
           "source_host": "finance.sina.cn",
           "formal_count": 0,
           "impact": {
-            "benefit": [
-              "康菲石油COP可能受益于非海湾原油溢价"
-            ],
-            "damage": [
-              "达美航空DAL面临航油成本风险",
-              "空运绕飞和保险成本可能上升，未核到油港停装、海峡新增封航、撤单或替代采购",
-              "若承保费用上升，炼厂、航空成本承压"
-            ],
+            "benefit": [],
+            "damage": [],
             "watch": [
-              "航运净受益未知",
-              "若能源设施遇袭或海湾装船受到限制，亚洲炼厂可能转买非海湾原油，远距离运输需求上升，但出口量下降也会抵消油运收益"
+              "康菲石油 US.COP美国本土产量可能受益，但卡塔尔业务也有中断风险"
             ],
-            "invalidate": [
-              "复航且出口稳定则持续冲击减弱",
-              "若通航稳定或谈判恢复，断供推演弱化",
-              "若打击限于军事目标且航运恢复，持续供应冲击假设失效"
-            ]
+            "invalidate": []
           },
           "timeline": [
             {
@@ -4594,11 +4583,11 @@
               "is_latest": false
             },
             {
-              "time_str": "11:08",
-              "step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
-              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
+              "time_str": "12:57",
+              "step": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
               "host": "finance.sina.cn",
-              "is_major": false,
+              "is_major": true,
               "is_latest": true
             }
           ]
@@ -4841,10 +4830,10 @@
         {
           "kind": "hour",
           "kind_label": "小时监控",
-          "slot": "2027-01-02 12:00",
+          "slot": "2027-01-02 13:00",
           "state": "当日场次",
-          "asof_hm": "12:15:55",
-          "count_label": "小时静默",
+          "asof_hm": "13:20:47",
+          "count_label": "已出报 · 无美股候选",
           "candidates": []
         }
       ],
@@ -4905,7 +4894,7 @@
         }
       ],
       "perf_review": {
-        "asof": "01-02 12:28",
+        "asof": "01-02 13:28",
         "rows": [
           {
             "slot": "2026-12-31",
@@ -4953,10 +4942,10 @@
   },
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
-    "session_day": "2027-01-01",
-    "evaluated_at": "2027-01-02T12:58:29+08:00",
-    "valid_until": "2027-01-02T12:59:59+08:00",
-    "baseline_revision": "46ded3746922",
+    "session_day": "2027-01-02",
+    "evaluated_at": "2027-01-02T13:29:09+08:00",
+    "valid_until": "2027-01-02T13:30:39+08:00",
+    "baseline_revision": "68c800748198",
     "macro_gate": {
       "passed": false,
       "in_action_window": false,
@@ -4971,7 +4960,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_23:58"
+        "outside_regular_window:closed_00:29"
       ]
     },
     "macro_ref_gate": {
@@ -5012,7 +5001,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_23:58",
+          "outside_regular_window:closed_00:29",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -5043,7 +5032,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_23:58",
+          "outside_regular_window:closed_00:29",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5075,7 +5064,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_23:58",
+          "outside_regular_window:closed_00:29",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5108,7 +5097,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_23:58",
+          "outside_regular_window:closed_00:29",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -5141,7 +5130,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_23:58",
+          "outside_regular_window:closed_00:29",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5174,7 +5163,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_23:58",
+          "outside_regular_window:closed_00:29",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5208,7 +5197,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_23:58",
+          "outside_regular_window:closed_00:29",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5242,7 +5231,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_23:58",
+          "outside_regular_window:closed_00:29",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5756,7 +5745,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T12:57:21.397119+08:00",
+    "health_at": "2027-01-02T13:28:27.073767+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -5884,7 +5873,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T12:58:22+08:00",
+    "updated_at": "2027-01-02T13:29:03+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -5898,7 +5887,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 12:58",
+    "last_eval_bj": "2027-01-02 13:29",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -5938,6 +5927,43 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-02 12:57",
+      "title": "霍尔木兹海峡油轮通航风险：伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
+      "summary": "实质升级，12:57:21为可见报道时间，12:59:59首次采集，原声明首发待核，伊方称21:30起实施，尚未证实实际停装",
+      "tag": "重点事件",
+      "is_formal": false,
+      "is_major": true,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 4,
+      "entities": [
+        {
+          "label": "XLE 能源",
+          "copy": "XLE"
+        },
+        {
+          "label": "USO 原油",
+          "copy": "USO"
+        }
+      ]
+    },
+    {
+      "time": "01-02 12:05",
+      "title": "龙芯3B6600研发及商业化：回片后公开展示及性能主张",
+      "summary": "IT之家转央视于2027-01-02 12:05:36+08:00 报道，2027-01-02 12:20:50+跨轮补核，央视原始播出时点待核",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://www.ithome.com/1/050/931.htm",
+      "source_host": "www.ithome.com",
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-02 11:53",
       "title": "江苏消费品以旧换新执行：江苏报道沿用清洁机器人及厨卫补助和新能源乘用车皮卡分档",
@@ -6273,34 +6299,6 @@
       "source_host": "www.globenewswire.com",
       "impact": "neutral",
       "impact_label": "中性",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-01 19:36",
-      "title": "霍尔木兹海峡油轮通航风险：伊方披露1月3日德黑兰地区外长会拟参会名单",
-      "summary": "北京时间1月1日19:31纽约时报报道地区会谈计划，19:36:10新浪转述伊方列出伊朗、巴基斯坦、土耳其、埃及、沙特和卡塔尔仅为计划，未核得各方全部确认",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxqf5369347.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-01 19:24",
-      "title": "俄乌假日停火与战俘交换：乌方称一月七日前后拟各换俘五百人",
-      "summary": "北京时间1月1日19:24:48快讯乌方称继此前两批换俘后原则同意新安排",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpy4101384.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
       "stars": 2,
       "entities": []
     }
