@@ -78,7 +78,7 @@
         "impact": {
           "benefit": [
             "油轮运价可能上行，装货量也可能下降，船东净受益不确定",
-            "三地公司敞口，供跟踪 - A股与港股｜中国海油 600938／00883国内产量占比较高，若实现油价持续上升，现有上游产量可能受益",
+            "三地公司敞口，供跟踪 - A股｜中国海油 600938国内产量占比较高，若实现油价持续上升，现有上游产量可能受益",
             "未见可核撤单、转单或明确承运受益人，运价上行与船舶停航风险相抵"
           ],
           "damage": [
@@ -268,7 +268,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T15:27:09+08:00",
+  "generated_at": "2027-01-02T15:47:49+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -544,7 +544,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 15:25:36",
+    "at": "2027-01-02 15:45:49",
     "p0_count": 3,
     "other_count": 57
   },
@@ -746,7 +746,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "15:27",
+      "updated_hm": "15:47",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1580,15 +1580,15 @@
         "policy_catalysts": [
           {
             "theme": "量子与网络安全",
-            "headline": "网络安全概念大幅高开 中新赛克3连板",
-            "time": "2026-12-31T09:29:50+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313968976677.html"
-          },
-          {
-            "theme": "量子与网络安全",
             "headline": "加拿大政府劝民众备现金，单周纸币增量创纪录：据彭博社12月30日报道，在加拿大政府发布一系列网络安全风险警告、包括建议加拿大人持有现金储备后，加",
             "time": "2026-12-31T09:51:24+08:00",
             "url": "https://finance.eastmoney.com/a/202612313968983057.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "多家支付机构密集收到风险提示 要求关注AI网络攻击风险：财联社记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全",
+            "time": "2026-12-31T13:27:17+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969074313.html"
           }
         ]
       },
@@ -1689,15 +1689,15 @@
         "policy_catalysts": [
           {
             "theme": "量子与网络安全",
-            "headline": "网络安全概念大幅高开 中新赛克3连板",
-            "time": "2026-12-31T09:29:50+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313968976677.html"
-          },
-          {
-            "theme": "量子与网络安全",
             "headline": "加拿大政府劝民众备现金，单周纸币增量创纪录：据彭博社12月30日报道，在加拿大政府发布一系列网络安全风险警告、包括建议加拿大人持有现金储备后，加",
             "time": "2026-12-31T09:51:24+08:00",
             "url": "https://finance.eastmoney.com/a/202612313968983057.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "多家支付机构密集收到风险提示 要求关注AI网络攻击风险：财联社记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全",
+            "time": "2026-12-31T13:27:17+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969074313.html"
           }
         ]
       },
@@ -1838,15 +1838,15 @@
         "policy_catalysts": [
           {
             "theme": "中字头与央企政策",
-            "headline": "中字头概念延续强势 中铝国际2连板",
-            "time": "2026-12-31T09:35:05+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313968979318.html"
-          },
-          {
-            "theme": "中字头与央企政策",
             "headline": "中国诚通：科学谋划高质量发展实践路径：近日，中国诚通召开董事会战略研讨会和领导班子务虚研讨会，深入贯彻党的二十届五中全会和中央经济工作会议精神，",
             "time": "2026-12-31T14:20:41+08:00",
             "url": "https://finance.eastmoney.com/a/202612313969126047.html"
+          },
+          {
+            "theme": "中字头与央企政策",
+            "headline": "开普云央企运营商推理一体机销售：开普云央企运营商两份一体机合同含税41832万元",
+            "time": "2026-12-31T16:54:03+08:00",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833514761_1.pdf"
           }
         ]
       },
@@ -3207,25 +3207,6 @@
       {
         "theme": "中字头与央企政策",
         "polarity": "bullish",
-        "headline": "中字头概念延续强势 中铝国际2连板",
-        "time": "2026-12-31T09:35:05+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313968979318.html",
-        "sectors": [
-          "中字头",
-          "中特估",
-          "央企改革"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SH.600850",
-            "name": "电科数字",
-            "bucket": "主线龙头"
-          }
-        ]
-      },
-      {
-        "theme": "中字头与央企政策",
-        "polarity": "bullish",
         "headline": "中国诚通：科学谋划高质量发展实践路径：近日，中国诚通召开董事会战略研讨会和领导班子务虚研讨会，深入贯彻党的二十届五中全会和中央经济工作会议精神，认真落实中央企业负责人会议工作部署，聚焦充分发挥",
         "time": "2026-12-31T14:20:41+08:00",
         "url": "https://finance.eastmoney.com/a/202612313969126047.html",
@@ -3379,6 +3360,35 @@
             "code": "SZ.300308",
             "name": "中际旭创",
             "bucket": "备选池"
+          }
+        ]
+      },
+      {
+        "theme": "量子与网络安全",
+        "polarity": "bullish",
+        "headline": "加拿大政府劝民众备现金，单周纸币增量创纪录：据彭博社12月30日报道，在加拿大政府发布一系列网络安全风险警告、包括建议加拿大人持有现金储备后，加拿大实物货币供应出现有记录以来单周最大增幅。",
+        "time": "2026-12-31T09:51:24+08:00",
+        "url": "https://finance.eastmoney.com/a/202612313968983057.html",
+        "sectors": [
+          "量子科技",
+          "网络安全",
+          "数字安全"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SZ.003029",
+            "name": "吉大正元",
+            "bucket": "主线龙头"
+          },
+          {
+            "code": "SZ.000948",
+            "name": "南天信息",
+            "bucket": "主线龙头"
+          },
+          {
+            "code": "SH.600536",
+            "name": "SH.600536",
+            "bucket": "主线中军"
           }
         ]
       },
@@ -4145,6 +4155,7 @@
     "virtual_only": true,
     "disclaimer": "10万元纯虚拟模拟盘（A 盘现行策略 vs B 盘新策略），与个人实盘完全隔离",
     "plan_a": {
+      "schema": null,
       "label": "现行策略模拟盘（A 盘）",
       "subtitle": "10万本金 · 单票20%上限 · 最多5只 · 缠论/Pivot/分时信号次分钟撮合",
       "status": "ok",
@@ -4159,6 +4170,8 @@
       "sim_floating": -2680.79,
       "sim_fees": 91.79,
       "sim_exposure_pct": 91.7,
+      "closed_count": 0,
+      "live_win_rate_pct": null,
       "sim_curve": [
         {
           "day": "2026-12-23",
@@ -4303,6 +4316,8 @@
           "name": "恒宝股份",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4314,6 +4329,8 @@
           "name": "金龙羽",
           "side": "卖点",
           "source": "Pivot",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4325,6 +4342,8 @@
           "name": "格尔软件",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4336,6 +4355,8 @@
           "name": "日发精机",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4347,6 +4368,8 @@
           "name": "格尔软件",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4358,6 +4381,8 @@
           "name": "石头科技",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4369,6 +4394,8 @@
           "name": "英力特",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4380,6 +4407,8 @@
           "name": "华勤技术",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4391,6 +4420,8 @@
           "name": "春光科技",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4402,6 +4433,8 @@
           "name": "华亚智能",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4413,6 +4446,8 @@
           "name": "兆威机电",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4424,6 +4459,8 @@
           "name": "浙江众成",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4435,6 +4472,8 @@
           "name": "SZ.003040",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "收市不追单",
           "fill_px": null,
           "lot_units": 0,
@@ -4446,6 +4485,8 @@
           "name": "天赐材料",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4457,6 +4498,8 @@
           "name": "龙蟠科技",
           "side": "卖点",
           "source": "Pivot",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4468,6 +4511,8 @@
           "name": "长亮科技",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4479,6 +4524,8 @@
           "name": "楚天龙",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4490,6 +4537,8 @@
           "name": "三一重工",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4501,6 +4550,8 @@
           "name": "晓程科技",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4512,6 +4563,8 @@
           "name": "兆威机电",
           "side": "买点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "仓位或现金不足",
           "fill_px": null,
           "lot_units": 0,
@@ -4523,6 +4576,8 @@
           "name": "长亮科技",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4534,6 +4589,8 @@
           "name": "龙蟠科技",
           "side": "买点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "仓位或现金不足",
           "fill_px": null,
           "lot_units": 0,
@@ -4545,6 +4602,8 @@
           "name": "内蒙一机",
           "side": "买点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "仓位或现金不足",
           "fill_px": null,
           "lot_units": 0,
@@ -4556,6 +4615,8 @@
           "name": "东方电子",
           "side": "买点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "仓位或现金不足",
           "fill_px": null,
           "lot_units": 0,
@@ -4567,6 +4628,8 @@
           "name": "新疆火炬",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4578,6 +4641,8 @@
           "name": "SZ.003021",
           "side": "买点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "非交易时段",
           "fill_px": null,
           "lot_units": 0,
@@ -4589,6 +4654,8 @@
           "name": "SZ.002709",
           "side": "卖点",
           "source": "缠论",
+          "event_type": "",
+          "fill_status": "",
           "result": "非交易时段",
           "fill_px": null,
           "lot_units": 0,
@@ -4600,6 +4667,8 @@
           "name": "阳谷华泰",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4611,6 +4680,8 @@
           "name": "大胜达",
           "side": "卖点",
           "source": "分时",
+          "event_type": "",
+          "fill_status": "",
           "result": "无模拟持仓",
           "fill_px": null,
           "lot_units": 0,
@@ -4622,6 +4693,8 @@
           "name": "太极股份",
           "side": "买点",
           "source": "Pivot",
+          "event_type": "",
+          "fill_status": "",
           "result": "仓位或现金不足",
           "fill_px": null,
           "lot_units": 0,
@@ -4630,11 +4703,12 @@
       ]
     },
     "plan_b": {
+      "schema": "a_workbench_paper_b_v3",
       "label": "新策略模拟盘（B 盘）",
-      "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
+      "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 15:27",
-      "updated": "2027-01-02T15:27:07+08:00",
+      "asof": "2027-01-02 15:47",
+      "updated": "2027-01-02T15:47:22+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
@@ -4644,6 +4718,8 @@
       "sim_floating": 0.0,
       "sim_fees": 0.0,
       "sim_exposure_pct": 0.0,
+      "closed_count": 0,
+      "live_win_rate_pct": null,
       "sim_curve": [
         {
           "day": "2026-12-29",
@@ -4673,63 +4749,29 @@
       ],
       "sim_strategies": [],
       "sim_open_items": [],
-      "sim_pending": [
-        {
-          "signal_day": "2026-12-31",
-          "code": "SZ.002065",
-          "name": "东华软件",
-          "score": 62.6,
-          "source": "缠论低位",
-          "status": "待下交易日开盘撮合"
-        },
-        {
-          "signal_day": "2026-12-31",
-          "code": "SZ.003013",
-          "name": "地铁设计",
-          "score": 99.0,
-          "source": "B4·日线趋势回踩MA10",
-          "status": "待下交易日开盘撮合"
-        },
-        {
-          "signal_day": "2026-12-31",
-          "code": "SH.603009",
-          "name": "北特科技",
-          "score": 99.0,
-          "source": "B4·日线趋势回踩MA10",
-          "status": "待下交易日开盘撮合"
-        },
-        {
-          "signal_day": "2026-12-31",
-          "code": "SZ.002432",
-          "name": "九安医疗",
-          "score": 93.1,
-          "source": "B4·日线趋势回踩MA10",
-          "status": "待下交易日开盘撮合"
-        },
-        {
-          "signal_day": "2026-12-31",
-          "code": "SH.603915",
-          "name": "国茂股份",
-          "score": 88.4,
-          "source": "B4·日线趋势回踩MA10",
-          "status": "待下交易日开盘撮合"
-        },
-        {
-          "signal_day": "2026-12-31",
-          "code": "SZ.002338",
-          "name": "奥普光电",
-          "score": 84.0,
-          "source": "B4·日线趋势回踩MA10",
-          "status": "待下交易日开盘撮合"
-        }
-      ],
+      "sim_pending": [],
       "sim_trade_log": [
         {
+          "signal_at": "2026-12-31 15:47",
+          "code": "MIGRATION",
+          "name": "规则升级 v2→v3",
+          "side": "迁移撤单",
+          "source": "v2→v3升级",
+          "event_type": "migration_cancel",
+          "fill_status": "canceled",
+          "result": "升级v3双引擎，撤回 6 笔旧规则待撮合挂单",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
           "signal_at": "2026-12-31 15:00",
           "code": "SZ.002338",
           "name": "奥普光电",
           "side": "计划买入",
           "source": "B4·日线趋势回踩MA10",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
@@ -4741,6 +4783,8 @@
           "name": "国茂股份",
           "side": "计划买入",
           "source": "B4·日线趋势回踩MA10",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
@@ -4752,6 +4796,8 @@
           "name": "九安医疗",
           "side": "计划买入",
           "source": "B4·日线趋势回踩MA10",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
@@ -4763,6 +4809,8 @@
           "name": "北特科技",
           "side": "计划买入",
           "source": "B4·日线趋势回踩MA10",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
@@ -4774,6 +4822,8 @@
           "name": "地铁设计",
           "side": "计划买入",
           "source": "B4·日线趋势回踩MA10",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
@@ -4785,6 +4835,8 @@
           "name": "东华软件",
           "side": "计划买入",
           "source": "缠论低位",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
@@ -4796,6 +4848,8 @@
           "name": "上证指数大盘开关",
           "side": "风控暂停",
           "source": "大盘>MA20门控",
+          "event_type": "",
+          "fill_status": "",
           "result": "暂停开新仓(沪指 3583.57 < MA20 3610.25)",
           "fill_px": 3583.57,
           "lot_units": 0,
@@ -4807,6 +4861,8 @@
           "name": "上证指数大盘开关",
           "side": "风控暂停",
           "source": "大盘>MA20门控",
+          "event_type": "",
+          "fill_status": "",
           "result": "暂停开新仓(沪指 3562.50 < MA20 3614.46)",
           "fill_px": 3562.5,
           "lot_units": 0,
@@ -4818,6 +4874,8 @@
           "name": "上证指数大盘开关",
           "side": "风控暂停",
           "source": "大盘>MA20门控",
+          "event_type": "",
+          "fill_status": "",
           "result": "暂停开新仓(沪指 3562.50 < MA20 3614.46)",
           "fill_px": 3562.5,
           "lot_units": 0,
@@ -4829,6 +4887,8 @@
           "name": "上证指数大盘开关",
           "side": "自动撤单",
           "source": "大盘>MA20门控",
+          "event_type": "",
+          "fill_status": "",
           "result": "撤回 3 笔未成交买单（暂停开新仓(沪指 3562.50 < MA20 3614.46)）",
           "fill_px": 3562.5,
           "lot_units": 0,
@@ -4840,6 +4900,8 @@
           "name": "天威视讯",
           "side": "计划买入",
           "source": "缠论低位",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
@@ -4851,6 +4913,8 @@
           "name": "中航光电",
           "side": "计划买入",
           "source": "缠论低位",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
@@ -4862,12 +4926,22 @@
           "name": "英力特",
           "side": "计划买入",
           "source": "缠论低位",
+          "event_type": "",
+          "fill_status": "",
           "result": "已挂单 · 待下交易日开盘撮合",
           "fill_px": null,
           "lot_units": 0,
           "sim_pnl": null
         }
-      ]
+      ],
+      "market_regime": {
+        "checked": true,
+        "day": "2026-12-31",
+        "close": 3610.97,
+        "ma20": 3607.6,
+        "open_allowed": true,
+        "label": "允许开仓(沪指 3610.97 ≥ MA20 3607.60)"
+      }
     }
   }
 }
