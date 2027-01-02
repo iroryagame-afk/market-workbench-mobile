@@ -1,23 +1,7 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="light" data-hero-style="c">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="utf-8">
-<script>
-(function() {
-  var params = new URLSearchParams(window.location.search);
-  var requested = params.get('hero');
-  var style = (requested === 'a' || requested === 'b' || requested === 'c') ? requested : '';
-  if (!style) {
-    try {
-      var saved = localStorage.getItem('mw_home_hero_style_v1');
-      style = (saved === 'a' || saved === 'b' || saved === 'c') ? saved : 'c';
-    } catch (e) { style = 'c'; }
-  }
-  document.documentElement.setAttribute('data-hero-style', style);
-  var theme = params.get('theme');
-  if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
-})();
-</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <link rel="manifest" href="./manifest.webmanifest">
@@ -144,15 +128,13 @@ body {
   font-size:11px; color:var(--muted);
 }
 </style>
-<link rel="stylesheet" href="./assets/report-theme.css">
-<script src="./assets/report-theme.js" defer></script>
 </head>
 <body>
 <header class="topbar">
   <div class="top-inner">
     <div class="brand"><span class="dot"></span><span>Market Workbench · 双市场研究终端</span></div>
     <div class="top-right">
-      <span class="pill pill-muted mono">2027-01-02 07:56 北京时间</span>
+      <span class="pill pill-muted mono">2027-01-02 08:02 北京时间</span>
       <span class="pill pill-ok">严格脱敏只读</span>
       <button type="button" class="theme-btn" onclick="refreshHub()">刷新</button>
       <button type="button" class="theme-btn" id="hubThemeBtn" onclick="toggleTheme()">深色</button>
