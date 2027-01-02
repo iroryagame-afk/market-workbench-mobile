@@ -1096,7 +1096,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T20:37:19+08:00",
+  "generated_at": "2027-01-02T21:07:39+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1113,8 +1113,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-02 07:36 ET",
-    "updated_at": "2027-01-02T20:36:12+08:00"
+    "ny_time": "2027-01-02 08:07 ET",
+    "updated_at": "2027-01-02T21:07:23+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -1372,7 +1372,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 20:34:18",
+    "at": "2027-01-02 21:04:47",
     "p0_count": 3,
     "other_count": 58
   },
@@ -1574,7 +1574,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "20:37",
+      "updated_hm": "21:07",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2443,12 +2443,6 @@
             "headline": "开普云央企运营商推理一体机销售：开普云央企运营商两份一体机合同含税41832万元",
             "time": "2026-12-31T16:54:03+08:00",
             "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833514761_1.pdf"
-          },
-          {
-            "theme": "中字头与央企政策",
-            "headline": "6万亿化债收官：地方省4000多亿利息 助力隐性债务清零：随着北京市财政局今年底成功发行8.21亿元再融资专项债券，用于置换存量隐性债务，为期三",
-            "time": "2026-12-31T14:48:11+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969112089.html"
           }
         ]
       },
@@ -2562,14 +2556,7 @@
             "live_quote": false
           }
         ],
-        "policy_catalysts": [
-          {
-            "theme": "量子与网络安全",
-            "headline": "辅助入侵爆发式增长，金融行业网络安全警报拉响，创业板金融科技ETF万家标的指数大涨近4%：12月31日，2026年收官日，A股三大指数全线上涨，",
-            "time": "2026-12-31T14:38:01+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969135827.html"
-          }
-        ]
+        "policy_catalysts": []
       },
       {
         "sector": "IT服务概念",
@@ -2727,12 +2714,6 @@
             "headline": "开普云央企运营商推理一体机销售：开普云央企运营商两份一体机合同含税41832万元",
             "time": "2026-12-31T16:54:03+08:00",
             "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833514761_1.pdf"
-          },
-          {
-            "theme": "中字头与央企政策",
-            "headline": "6万亿化债收官：地方省4000多亿利息 助力隐性债务清零：随着北京市财政局今年底成功发行8.21亿元再融资专项债券，用于置换存量隐性债务，为期三",
-            "time": "2026-12-31T14:48:11+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969112089.html"
           }
         ]
       },
@@ -2866,14 +2847,7 @@
             "live_quote": false
           }
         ],
-        "policy_catalysts": [
-          {
-            "theme": "量子与网络安全",
-            "headline": "辅助入侵爆发式增长，金融行业网络安全警报拉响，创业板金融科技ETF万家标的指数大涨近4%：12月31日，2026年收官日，A股三大指数全线上涨，",
-            "time": "2026-12-31T14:38:01+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969135827.html"
-          }
-        ]
+        "policy_catalysts": []
       },
       {
         "sector": "词元概念",
@@ -3226,14 +3200,7 @@
             "live_quote": false
           }
         ],
-        "policy_catalysts": [
-          {
-            "theme": "量子与网络安全",
-            "headline": "辅助入侵爆发式增长，金融行业网络安全警报拉响，创业板金融科技ETF万家标的指数大涨近4%：12月31日，2026年收官日，A股三大指数全线上涨，",
-            "time": "2026-12-31T14:38:01+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969135827.html"
-          }
-        ]
+        "policy_catalysts": []
       },
       {
         "sector": "华为算力",
@@ -3385,14 +3352,7 @@
             "live_quote": false
           }
         ],
-        "policy_catalysts": [
-          {
-            "theme": "量子与网络安全",
-            "headline": "辅助入侵爆发式增长，金融行业网络安全警报拉响，创业板金融科技ETF万家标的指数大涨近4%：12月31日，2026年收官日，A股三大指数全线上涨，",
-            "time": "2026-12-31T14:38:01+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969135827.html"
-          }
-        ]
+        "policy_catalysts": []
       }
     ]
   },
@@ -4163,59 +4123,6 @@
         ]
       },
       {
-        "theme": "中字头与央企政策",
-        "polarity": "bullish",
-        "headline": "6万亿化债收官：地方省4000多亿利息 助力隐性债务清零：随着北京市财政局今年底成功发行8.21亿元再融资专项债券，用于置换存量隐性债务，为期三年总额6万亿元的隐性债务置换计划全部完成。这是地",
-        "time": "2026-12-31T14:48:11+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313969112089.html",
-        "sectors": [
-          "中字头",
-          "中特估",
-          "央企改革"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SH.600536",
-            "name": "中国软件",
-            "bucket": "主线中军"
-          },
-          {
-            "code": "SH.600850",
-            "name": "电科数字",
-            "bucket": "主线龙头"
-          }
-        ]
-      },
-      {
-        "theme": "量子与网络安全",
-        "polarity": "bullish",
-        "headline": "辅助入侵爆发式增长，金融行业网络安全警报拉响，创业板金融科技ETF万家标的指数大涨近4%：12月31日，2026年收官日，A股三大指数全线上涨，网络安全板块强势拉升，带动金融科技、软件概念集体",
-        "time": "2026-12-31T14:38:01+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313969135827.html",
-        "sectors": [
-          "量子科技",
-          "网络安全",
-          "数字安全"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.003029",
-            "name": "吉大正元",
-            "bucket": "主线龙头"
-          },
-          {
-            "code": "SZ.000948",
-            "name": "南天信息",
-            "bucket": "主线龙头"
-          },
-          {
-            "code": "SH.600536",
-            "name": "中国软件",
-            "bucket": "主线中军"
-          }
-        ]
-      },
-      {
         "theme": "电车与消费补贴",
         "polarity": "bullish",
         "headline": "江苏消费品以旧换新执行：江苏报道沿用清洁机器人及厨卫补助和新能源乘用车皮卡分档",
@@ -4242,19 +4149,6 @@
         "matched_stocks": []
       },
       {
-        "theme": "机器人与具身智能",
-        "polarity": "bullish",
-        "headline": "人形机器人租赁价格“跳水”：日租金从万元跌至300 有人“每月亏”：临近元旦，吴涛所在的公司突然连续接到多笔机器人租赁订单，但对方给出的价格，却让他心凉了半截，“（租金）勉强够本。”实际上，这",
-        "time": "2026-12-31T14:47:09+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313969111335.html",
-        "sectors": [
-          "人形机器人",
-          "具身智能",
-          "机器人零部件"
-        ],
-        "matched_stocks": []
-      },
-      {
         "theme": "锂电与新能源链",
         "polarity": "bullish",
         "headline": "上海南港储能柜出口与阿曼交付：南港披露全年1008台及阳光电源190台装船",
@@ -4264,6 +4158,45 @@
           "固态电池",
           "磷酸铁锂",
           "新能源车链"
+        ],
+        "matched_stocks": []
+      },
+      {
+        "theme": "汽车出海与航运港口",
+        "polarity": "bullish",
+        "headline": "霍尔木兹海峡油轮通航风险：1月2日航运安全保障暂停说法待核，伊方公布反击范围涉及杜库姆，领空关闭期限明确",
+        "time": "2027-01-02T16:11:11+08:00",
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9137703.d.html",
+        "sectors": [
+          "汽车出海",
+          "航运概念",
+          "港口概念"
+        ],
+        "matched_stocks": []
+      },
+      {
+        "theme": "汽车出海与航运港口",
+        "polarity": "bullish",
+        "headline": "霍尔木兹海峡油轮通航风险：1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
+        "time": "2027-01-02T16:35:52+08:00",
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
+        "sectors": [
+          "汽车出海",
+          "航运概念",
+          "港口概念"
+        ],
+        "matched_stocks": []
+      },
+      {
+        "theme": "并购重组与资本政策",
+        "polarity": "bullish",
+        "headline": "卢克石油境外资产出售：Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
+        "time": "2026-12-31T22:45:01+08:00",
+        "url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
+        "sectors": [
+          "并购重组",
+          "券商",
+          "金融科技"
         ],
         "matched_stocks": []
       },
@@ -5582,8 +5515,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 20:37",
-      "updated": "2027-01-02T20:37:19+08:00",
+      "asof": "2027-01-02 21:07",
+      "updated": "2027-01-02T21:07:39+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
