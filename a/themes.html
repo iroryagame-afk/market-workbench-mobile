@@ -302,9 +302,47 @@ body {
    5. Bento Panels & Data Lists
    ========================================================================== */
 .ov-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.ov-pairs { display: flex; flex-direction: column; gap: 14px; }
+.ov-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; align-items: stretch; }
+.ov-pair > .panel { height: 100%; }
+.ov-pair > .panel > .panel-body { flex: 1; }
+.ov-pair > .panel > .dual-split { flex: 1; align-items: stretch; }
 .col-stack { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .bento-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .side-stack { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.strat-strip {
+  background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg);
+  padding: 12px 15px; margin-bottom: 14px; box-shadow: var(--shadow-sm);
+}
+.strat-strip-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 9px; font-size: var(--text-sm); }
+.strat-pill-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 720px) { .strat-pill-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1120px) { .strat-pill-row { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.strat-pill-link {
+  display: flex; justify-content: space-between; align-items: center; gap: 6px;
+  padding: 8px 10px; border-radius: var(--radius-sm); text-decoration: none;
+  background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-primary);
+  font-size: var(--text-xs); transition: border-color var(--duration-fast) var(--ease-out), background var(--duration-fast) var(--ease-out);
+}
+.strat-pill-link:hover { border-color: var(--border-strong); background: var(--bg-hover); }
+.strat-pill-link .sp-name { font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.strat-pill-link .sp-cnt { color: var(--text-muted); font-weight: 600; flex-shrink: 0; }
+.strat-hub-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+@media (min-width: 720px) { .strat-hub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1180px) { .strat-hub-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.strat-hub-card {
+  text-align: left; cursor: pointer; padding: 11px 13px; border-radius: var(--radius-md);
+  background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-primary);
+  box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;
+  transition: border-color var(--duration-fast) var(--ease-out), background var(--duration-fast) var(--ease-out);
+}
+.strat-hub-card:hover { border-color: var(--border-strong); background: var(--bg-elevated); }
+.strat-hub-card.active { border-color: var(--accent); background: var(--accent-soft); }
+.sh-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.sh-title { font-size: var(--text-xs); font-weight: 700; color: var(--text-primary); }
+.sh-cnt { font-size: var(--text-xs); font-weight: 700; color: var(--blue); flex-shrink: 0; }
+.sh-sub { line-height: 1.4; }
+
 .panel {
   min-width: 0; background: var(--bg-surface); border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);
@@ -622,11 +660,12 @@ html[data-theme="dark"] .px-pos { background: rgba(129, 140, 248, 0.18); color: 
   padding: 10px 12px; border-radius: 9px; border: 1px solid var(--border-subtle);
   background: var(--bg-elevated); display: flex; flex-direction: column; gap: 5px;
 }
-.act-card-sell { border-left: 4px solid #d97706; background: rgba(217, 119, 6, 0.08); }
-.act-card-buy { border-left: 4px solid #e11d48; background: rgba(225, 29, 72, 0.05); }
-.act-card-warn { border-left: 4px solid #dc2626; background: rgba(220, 38, 38, 0.08); }
-html[data-theme="dark"] .act-card-sell { background: rgba(245, 158, 11, 0.14); }
-html[data-theme="dark"] .act-card-buy { background: rgba(244, 63, 94, 0.11); }
+.act-card.act-card-sell { border-left: 4px solid #d97706; background: rgba(217, 119, 6, 0.08); }
+.act-card.act-card-buy { border-left: 4px solid #e11d48; background: rgba(225, 29, 72, 0.05); }
+.act-card.act-card-warn { border-left: 4px solid #dc2626; background: rgba(220, 38, 38, 0.08); }
+html[data-theme="dark"] .act-card.act-card-sell { background: rgba(245, 158, 11, 0.14); }
+html[data-theme="dark"] .act-card.act-card-buy { background: rgba(244, 63, 94, 0.11); }
+html[data-theme="dark"] .act-card.act-card-warn { background: rgba(239, 68, 68, 0.14); }
 .act-card-top { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
 .act-card-px { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; }
 .act-card-px b { color: var(--text-primary); }
@@ -694,6 +733,10 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
   .metric-strip:not(.metric-4) .metric-cell:nth-child(5):last-child { grid-column: auto; }
   .metric-cell:last-child { border-right: none; }
   .ov-grid { grid-template-columns: 7fr 5fr; gap: 22px; align-items: start; }
+  .ov-pairs { gap: 20px; }
+  .ov-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: stretch; }
+  .ov-pair > .panel > .panel-body { max-height: 580px; overflow-y: auto; scrollbar-gutter: stable; }
+  .bento-grid > .side-stack { position: sticky; top: 20px; align-self: start; }
   .col-stack, .side-stack { gap: 20px; }
   .dual-split { grid-template-columns: 1fr 1fr; }
   .dual-cell { padding: 18px 22px; border-bottom: none; border-right: 1px solid var(--border-subtle); }
@@ -746,7 +789,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
     <div class="side-foot">
       <div class="foot-row">
         <span>数据源 3/5 · 风控 均衡</span>
-        <a class="up" href="open.html#audit">巡检 3</a>
+        <a class="up" href="open.html">巡检 3</a>
       </div>
       <div class="theme-seg" aria-label="明暗主题切换">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')"><svg class="th-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>浅色</span></button>
@@ -782,7 +825,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 08:21</span>
+          <span>更新 08:23</span>
           <span>·</span>
           <span>手机端只读</span>
         </div>
@@ -1079,10 +1122,22 @@ document.addEventListener('click', (e) => {
 });
 function setPoolCat(cat, btn) {
   currentCat = cat;
-  document.querySelectorAll('#poolSeg .seg-btn').forEach(b => b.classList.remove('active'));
-  if (btn) btn.classList.add('active');
+  document.querySelectorAll('#poolSeg .seg-btn').forEach(b => b.classList.toggle('active', btn ? b === btn : b.getAttribute('data-cat') === cat));
+  document.querySelectorAll('.strat-hub-card').forEach(c => c.classList.toggle('active', c.getAttribute('data-cat') === cat));
   filterPool();
 }
+function jumpPoolCat(cat) {
+  const btn = document.querySelector('#poolSeg .seg-btn[data-cat="' + cat + '"]');
+  setPoolCat(cat, btn);
+  const seg = document.getElementById('poolSeg');
+  if (seg) seg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+(function initPoolHash() {
+  if (!document.getElementById('poolSeg')) return;
+  const h = (location.hash || '').replace(/^#/, '');
+  const map = { scoops: 'scoop', breakouts: 'breakout', core: 'core', dividend: 'dividend', megacap: 'megacap', tail: 'tail' };
+  if (map[h]) setPoolCat(map[h], null);
+})();
 function filterPool() {
   const inp = document.getElementById('poolSearch');
   const q = ((inp || {}).value || '').trim().toLowerCase();
@@ -1173,13 +1228,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T08:21:58+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T08:23:52+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T08:21:58+08:00');
+    const ts = Date.parse('2027-01-02T08:23:52+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T08:21:58+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T08:23:52+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');

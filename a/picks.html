@@ -302,9 +302,47 @@ body {
    5. Bento Panels & Data Lists
    ========================================================================== */
 .ov-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.ov-pairs { display: flex; flex-direction: column; gap: 14px; }
+.ov-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; align-items: stretch; }
+.ov-pair > .panel { height: 100%; }
+.ov-pair > .panel > .panel-body { flex: 1; }
+.ov-pair > .panel > .dual-split { flex: 1; align-items: stretch; }
 .col-stack { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
 .bento-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .side-stack { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.strat-strip {
+  background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg);
+  padding: 12px 15px; margin-bottom: 14px; box-shadow: var(--shadow-sm);
+}
+.strat-strip-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 9px; font-size: var(--text-sm); }
+.strat-pill-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 720px) { .strat-pill-row { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1120px) { .strat-pill-row { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.strat-pill-link {
+  display: flex; justify-content: space-between; align-items: center; gap: 6px;
+  padding: 8px 10px; border-radius: var(--radius-sm); text-decoration: none;
+  background: var(--bg-elevated); border: 1px solid var(--border-subtle); color: var(--text-primary);
+  font-size: var(--text-xs); transition: border-color var(--duration-fast) var(--ease-out), background var(--duration-fast) var(--ease-out);
+}
+.strat-pill-link:hover { border-color: var(--border-strong); background: var(--bg-hover); }
+.strat-pill-link .sp-name { font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.strat-pill-link .sp-cnt { color: var(--text-muted); font-weight: 600; flex-shrink: 0; }
+.strat-hub-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+@media (min-width: 720px) { .strat-hub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1180px) { .strat-hub-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.strat-hub-card {
+  text-align: left; cursor: pointer; padding: 11px 13px; border-radius: var(--radius-md);
+  background: var(--bg-surface); border: 1px solid var(--border-subtle); color: var(--text-primary);
+  box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 4px;
+  transition: border-color var(--duration-fast) var(--ease-out), background var(--duration-fast) var(--ease-out);
+}
+.strat-hub-card:hover { border-color: var(--border-strong); background: var(--bg-elevated); }
+.strat-hub-card.active { border-color: var(--accent); background: var(--accent-soft); }
+.sh-top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.sh-title { font-size: var(--text-xs); font-weight: 700; color: var(--text-primary); }
+.sh-cnt { font-size: var(--text-xs); font-weight: 700; color: var(--blue); flex-shrink: 0; }
+.sh-sub { line-height: 1.4; }
+
 .panel {
   min-width: 0; background: var(--bg-surface); border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);
@@ -622,11 +660,12 @@ html[data-theme="dark"] .px-pos { background: rgba(129, 140, 248, 0.18); color: 
   padding: 10px 12px; border-radius: 9px; border: 1px solid var(--border-subtle);
   background: var(--bg-elevated); display: flex; flex-direction: column; gap: 5px;
 }
-.act-card-sell { border-left: 4px solid #d97706; background: rgba(217, 119, 6, 0.08); }
-.act-card-buy { border-left: 4px solid #e11d48; background: rgba(225, 29, 72, 0.05); }
-.act-card-warn { border-left: 4px solid #dc2626; background: rgba(220, 38, 38, 0.08); }
-html[data-theme="dark"] .act-card-sell { background: rgba(245, 158, 11, 0.14); }
-html[data-theme="dark"] .act-card-buy { background: rgba(244, 63, 94, 0.11); }
+.act-card.act-card-sell { border-left: 4px solid #d97706; background: rgba(217, 119, 6, 0.08); }
+.act-card.act-card-buy { border-left: 4px solid #e11d48; background: rgba(225, 29, 72, 0.05); }
+.act-card.act-card-warn { border-left: 4px solid #dc2626; background: rgba(220, 38, 38, 0.08); }
+html[data-theme="dark"] .act-card.act-card-sell { background: rgba(245, 158, 11, 0.14); }
+html[data-theme="dark"] .act-card.act-card-buy { background: rgba(244, 63, 94, 0.11); }
+html[data-theme="dark"] .act-card.act-card-warn { background: rgba(239, 68, 68, 0.14); }
 .act-card-top { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
 .act-card-px { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; }
 .act-card-px b { color: var(--text-primary); }
@@ -694,6 +733,10 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
   .metric-strip:not(.metric-4) .metric-cell:nth-child(5):last-child { grid-column: auto; }
   .metric-cell:last-child { border-right: none; }
   .ov-grid { grid-template-columns: 7fr 5fr; gap: 22px; align-items: start; }
+  .ov-pairs { gap: 20px; }
+  .ov-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: stretch; }
+  .ov-pair > .panel > .panel-body { max-height: 580px; overflow-y: auto; scrollbar-gutter: stable; }
+  .bento-grid > .side-stack { position: sticky; top: 20px; align-self: start; }
   .col-stack, .side-stack { gap: 20px; }
   .dual-split { grid-template-columns: 1fr 1fr; }
   .dual-cell { padding: 18px 22px; border-bottom: none; border-right: 1px solid var(--border-subtle); }
@@ -746,7 +789,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
     <div class="side-foot">
       <div class="foot-row">
         <span>数据源 3/5 · 风控 均衡</span>
-        <a class="up" href="open.html#audit">巡检 3</a>
+        <a class="up" href="open.html">巡检 3</a>
       </div>
       <div class="theme-seg" aria-label="明暗主题切换">
         <button type="button" data-set-theme="light" class="active" onclick="setTheme('light')"><svg class="th-ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span>浅色</span></button>
@@ -777,43 +820,48 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
       <div class="page-header">
         <div>
           <h1>4日精选池</h1>
-          <p>四路策略精选（主线回踩 / 低位突破 / 缠论量价 / 红利长仓波段）、政策催化与富途自选对照</p>
+          <p>六大策略合并二级页：主线回踩 / 低位突破 / 缠论量价 / 红利长仓波段 / 大中军试跑 / 尾盘抢筹</p>
         </div>
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 08:21</span>
+          <span>更新 08:23</span>
           <span>·</span>
           <span>手机端只读</span>
         </div>
       </div>
 
       
+    <section class="strat-hub-grid" aria-label="六大策略总览">
+      <button type="button" class="strat-hub-card" data-cat="scoop" onclick="jumpPoolCat('scoop')"><div class="sh-top"><span class="sh-title">策略一 · 主线回踩</span><span class="sh-cnt tnum">3 只</span></div><div class="sh-sub muted micro">主线中军回踩MA10 / 龙头带后排</div></button><button type="button" class="strat-hub-card" data-cat="breakout" onclick="jumpPoolCat('breakout')"><div class="sh-top"><span class="sh-title">策略二 · 低位突破</span><span class="sh-cnt tnum">0 只</span></div><div class="sh-sub muted micro">近3月低位放量破20日高</div></button><button type="button" class="strat-hub-card" data-cat="core" onclick="jumpPoolCat('core')"><div class="sh-top"><span class="sh-title">策略三 · 缠论量价</span><span class="sh-cnt tnum">0 只</span></div><div class="sh-sub muted micro">缠论日线/30分买点 + 量能确认</div></button><button type="button" class="strat-hub-card" data-cat="dividend" onclick="jumpPoolCat('dividend')"><div class="sh-top"><span class="sh-title">策略四 · 红利长仓波段</span><span class="sh-cnt tnum">8 只</span></div><div class="sh-sub muted micro">70%底仓 + 30%低吸高抛机动仓</div></button><button type="button" class="strat-hub-card" data-cat="megacap" onclick="jumpPoolCat('megacap')"><div class="sh-top"><span class="sh-title">策略五 · 大中军试跑</span><span class="sh-cnt tnum">9 只</span></div><div class="sh-sub muted micro">全市场大中军放量启动 · 只看不买</div></button><button type="button" class="strat-hub-card" data-cat="tail" onclick="jumpPoolCat('tail')"><div class="sh-top"><span class="sh-title">策略六 · 尾盘抢筹</span><span class="sh-cnt tnum">0 只</span></div><div class="sh-sub muted micro">14:36/14:42/14:50 放量贴高稳定版</div></button>
+    </section>
+
     <div class="bento-grid">
       <section class="panel span-8">
         <div class="panel-head">
           <div class="panel-title">
             <span>4日策略精选池</span>
-            <span class="muted micro tnum">适用 2027-01-04 · 2026-12-31 收盘 · 正式四路 11 只（主线回踩 3 · 低位突破 0 · 缠论量价 0 · 红利长仓 8）· 影子大中军 9 · 备选 8 · 全部 19</span>
+            <span class="muted micro tnum">适用 2027-01-04 · 2026-12-31 收盘 · 主线回踩 3 · 低位突破 0 · 缠论量价 0 · 红利长仓 8（旧日参考） · 大中军试跑 9 · 尾盘抢筹 0 · 备选 8</span>
           </div>
           <div class="search-box">
             <svg class="s-ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
             <input id="poolSearch" type="search" placeholder="筛选代码/名称/板块 (/)" oninput="filterPool()">
           </div>
         </div>
-        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-ok">3项策略均已更新至 12-31 收盘</span><span class="muted micro tnum">更新于 08:21 · 下次 01-04 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-ok">已更 12-31(0只)</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-ok">已更 12-31</span></span></div></div>
+        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-ok">3项策略均已更新至 12-31 收盘</span><span class="muted micro tnum">更新于 08:23 · 下次 01-04 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-ok">已更 12-31(0只)</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-ok">已更 12-31</span></span></div></div>
         <div class="panel-body">
           <div class="pool-controls">
             <div class="seg-group" id="poolSeg">
-              <button type="button" class="seg-btn active" onclick="setPoolCat('all',this)">全部 (19 · 正式11+备选8)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('scoop',this)">策略一 · 主线回踩 (3)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('breakout',this)">策略二 · 低位突破 (0)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('core',this)">策略三 · 缠论量价 (0)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('dividend',this)">策略四 · 红利长仓波段 (8)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('megacap',this)">策略五 · 大中军影子 (9)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('swing',this)">波段持有 · 数天–数周 (16)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('reserve',this)">备选观察池 (8)</button>
-              <button type="button" class="seg-btn" onclick="setPoolCat('pending',this)">待收盘确认 (0)</button>
+              <button type="button" class="seg-btn active" data-cat="all" onclick="setPoolCat('all',this)">全部 (28)</button>
+              <button type="button" class="seg-btn" data-cat="scoop" onclick="setPoolCat('scoop',this)">策略一 · 主线回踩 (3)</button>
+              <button type="button" class="seg-btn" data-cat="breakout" onclick="setPoolCat('breakout',this)">策略二 · 低位突破 (0)</button>
+              <button type="button" class="seg-btn" data-cat="core" onclick="setPoolCat('core',this)">策略三 · 缠论量价 (0)</button>
+              <button type="button" class="seg-btn" data-cat="dividend" onclick="setPoolCat('dividend',this)">策略四 · 红利波段 (8)</button>
+              <button type="button" class="seg-btn" data-cat="megacap" onclick="setPoolCat('megacap',this)">策略五 · 大中军试跑 (9)</button>
+              <button type="button" class="seg-btn" data-cat="tail" onclick="setPoolCat('tail',this)">策略六 · 尾盘抢筹 (0)</button>
+              <button type="button" class="seg-btn" data-cat="swing" onclick="setPoolCat('swing',this)">波段持有 · 数天–数周 (16)</button>
+              <button type="button" class="seg-btn" data-cat="reserve" onclick="setPoolCat('reserve',this)">备选观察池 (8)</button>
+              <button type="button" class="seg-btn" data-cat="pending" onclick="setPoolCat('pending',this)">待收盘确认 (0)</button>
             </div>
             <span class="muted micro">点击代码即复制 6 位数字</span>
           </div>
@@ -880,7 +928,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="pool-section-lbl"><span>策略二 · 低位放量突破 <span class="chip chip-ok">已更 12-31(0只)</span>（非涨停 · 近3月低位≤45% · 放量≥1.8倍破20日高 · 次日触发-8%止损）</span><span class="tnum">0 只</span></div>
             <div class="ticker-list"><div class="empty-box">当前为空 · 宁缺毋滥，允许 0 只</div></div>
           </div>
-          <div class="pool-block" data-block="core">
+          <div class="pool-block" id="core" data-block="core">
             <div class="pool-section-lbl"><span>策略三 · 缠论量价优选 <span class="chip chip-ok">已更 12-31</span>（缠论日线/30分买点 + 必须对齐最新交易日并通过量能门控 · 最多3只）</span><span class="tnum">0 只</span></div>
             <div class="ticker-list"><div class="empty-box">当前为空 · 宁缺毋滥，允许 0 只</div></div>
           </div>
@@ -1067,6 +1115,10 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
           <div class="pool-block" id="megacap" data-block="megacap">
             <div class="pool-section-lbl"><span>策略五 · 全市场大中军放量启动 <span class="chip chip-muted">试跑观察 · 只看不买</span>（沪深 5,219 只扫描 · 北交所暂未覆盖 · 仅记录跟踪，不入正式买入与模拟盘）</span><span class="tnum">9 只</span></div>
             <div class="ticker-list"><article class="ticker-row" data-cat="megacap" data-search="盛屯矿业 600711 工业金属"><div class="ticker-main"><span class="ticker-rank tnum">#1</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">盛屯矿业</span><button type="button" class="code-btn" data-copy="600711">600711</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·85分</span><span class="tnum fw-600 up">+8.73%</span><span class=muted>工业金属</span></div><div class="row-sub muted tnum">现价 8.22 · 成交 14.1亿 · 量比 4.07x · 换手 5.6% · 流值 254亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 7.64</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中兴通讯 000063 通信设备"><div class="ticker-main"><span class="ticker-rank tnum">#2</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中兴通讯</span><button type="button" class="code-btn" data-copy="000063">000063</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·83分</span><span class="tnum fw-600 up">+4.41%</span><span class=muted>通信设备</span></div><div class="row-sub muted tnum">现价 28.19 · 成交 26.7亿 · 量比 2.69x · 换手 2.4% · 流值 1135亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 26.67</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="铜陵有色 000630 工业金属"><div class="ticker-main"><span class="ticker-rank tnum">#3</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">铜陵有色</span><button type="button" class="code-btn" data-copy="000630">000630</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·82分</span><span class="tnum fw-600 up">+7.75%</span><span class=muted>工业金属</span></div><div class="row-sub muted tnum">现价 4.59 · 成交 16.4亿 · 量比 3.96x · 换手 3.3% · 流值 512亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 4.27</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="浪潮信息 000977 计算机设备"><div class="ticker-main"><span class="ticker-rank tnum">#4</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">浪潮信息</span><button type="button" class="code-btn" data-copy="000977">000977</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+4.11%</span><span class=muted>计算机设备</span></div><div class="row-sub muted tnum">现价 46.58 · 成交 25.4亿 · 量比 2.00x · 换手 3.8% · 流值 683亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 44.11</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="科大讯飞 002230 软件开发"><div class="ticker-main"><span class="ticker-rank tnum">#5</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">科大讯飞</span><button type="button" class="code-btn" data-copy="002230">002230</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+5.32%</span><span class=muted>软件开发</span></div><div class="row-sub muted tnum">现价 36.99 · 成交 19.2亿 · 量比 1.94x · 换手 2.3% · 流值 841亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 34.90</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="紫光国微 002049 半导体"><div class="ticker-main"><span class="ticker-rank tnum">#6</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">紫光国微</span><button type="button" class="code-btn" data-copy="002049">002049</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.15%</span><span class=muted>半导体</span></div><div class="row-sub muted tnum">现价 56.58 · 成交 18.3亿 · 量比 1.94x · 换手 3.9% · 流值 477亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 52.68</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中国软件 600536 it服务ⅱ"><div class="ticker-main"><span class="ticker-rank tnum">#7</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中国软件</span><button type="button" class="code-btn" data-copy="600536">600536</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.89%</span><span class=muted>IT服务Ⅱ</span></div><div class="row-sub muted tnum">现价 33.20 · 成交 16.0亿 · 量比 2.07x · 换手 5.8% · 流值 280亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 30.89</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="鼎捷数智 300378 软件开发"><div class="ticker-main"><span class="ticker-rank tnum">#8</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">鼎捷数智</span><button type="button" class="code-btn" data-copy="300378">300378</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+13.67%</span><span class=muted>软件开发</span></div><div class="row-sub muted tnum">现价 41.16 · 成交 13.3亿 · 量比 1.80x · 换手 12.6% · 流值 111亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 38.28</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中矿资源 002738 小金属"><div class="ticker-main"><span class="ticker-rank tnum">#9</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中矿资源</span><button type="button" class="code-btn" data-copy="002738">002738</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.71%</span><span class=muted>小金属</span></div><div class="row-sub muted tnum">现价 34.50 · 成交 12.6亿 · 量比 2.05x · 换手 5.2% · 流值 245亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 32.09</span></div></div></article></div>
+          </div>
+          <div class="pool-block" id="tail" data-block="tail">
+            <div class="pool-section-lbl"><span>策略六 · 尾盘抢筹稳定版（14:36 / 14:42 / 14:50 稳定扫描）</span><span class="tnum">0 只</span></div>
+            <div class="empty-box">4日 14:36 / 14:42 / 14:50 自动扫描尾盘放量贴高抢筹（成交≥2亿、未涨停、14:30后翻红放量且距高≤1.6%），同板块限1只，变化时自动推送手机</div>
           </div>
           <div class="pool-block" data-block="reserve">
             <div class="pool-section-lbl"><span>备选观察池（有缠论买点但量能不足/缩量阴跌/缓存未对齐/或688科创板 · 暂不推荐）</span><span class="tnum">8 只</span></div>
@@ -1269,10 +1321,22 @@ document.addEventListener('click', (e) => {
 });
 function setPoolCat(cat, btn) {
   currentCat = cat;
-  document.querySelectorAll('#poolSeg .seg-btn').forEach(b => b.classList.remove('active'));
-  if (btn) btn.classList.add('active');
+  document.querySelectorAll('#poolSeg .seg-btn').forEach(b => b.classList.toggle('active', btn ? b === btn : b.getAttribute('data-cat') === cat));
+  document.querySelectorAll('.strat-hub-card').forEach(c => c.classList.toggle('active', c.getAttribute('data-cat') === cat));
   filterPool();
 }
+function jumpPoolCat(cat) {
+  const btn = document.querySelector('#poolSeg .seg-btn[data-cat="' + cat + '"]');
+  setPoolCat(cat, btn);
+  const seg = document.getElementById('poolSeg');
+  if (seg) seg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+(function initPoolHash() {
+  if (!document.getElementById('poolSeg')) return;
+  const h = (location.hash || '').replace(/^#/, '');
+  const map = { scoops: 'scoop', breakouts: 'breakout', core: 'core', dividend: 'dividend', megacap: 'megacap', tail: 'tail' };
+  if (map[h]) setPoolCat(map[h], null);
+})();
 function filterPool() {
   const inp = document.getElementById('poolSearch');
   const q = ((inp || {}).value || '').trim().toLowerCase();
@@ -1363,13 +1427,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T08:21:58+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T08:23:52+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T08:21:58+08:00');
+    const ts = Date.parse('2027-01-02T08:23:52+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T08:21:58+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T08:23:52+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
