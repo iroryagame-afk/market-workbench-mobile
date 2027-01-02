@@ -1,0 +1,47 @@
+name: Preserve visual theme
+
+on:
+  push:
+    branches:
+      - gh-pages
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preserve-visual-theme-gh-pages
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    if: github.repository == 'iroryagame-afk/market-workbench-mobile'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out gh-pages
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          fetch-depth: 0
+
+      - name: Restore visual references after generated data updates
+        env:
+          VISUAL_COMMIT: 8698098616fcd421a79e9de3e3bb6a1c1faef59e
+        run: |
+          set -euo pipefail
+          if grep -q 'report-theme.css' index.html \
+            && grep -q 'data-hero-style="c"' a/index.html \
+            && [ "$(grep -c '<select data-hero-style-select' us/index.html)" -eq 2 ]; then
+            echo "Visual theme is intact; no repair needed."
+            exit 0
+          fi
+
+          git show "$VISUAL_COMMIT" -- '*.html' > "$RUNNER_TEMP/visual-theme.patch"
+          git apply --check "$RUNNER_TEMP/visual-theme.patch"
+          git apply "$RUNNER_TEMP/visual-theme.patch"
+
+          git config user.name "market-workbench-visual-bot"
+          git config user.email "noreply@users.noreply.github.com"
+          git add -- '*.html'
+          git commit -m "fix: restore visual theme after data update"
+          git push origin HEAD:gh-pages
