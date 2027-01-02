@@ -3,7 +3,7 @@
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
   "public_event_picks": {
     "status": "ok",
-    "published": "2027-01-02 19:22",
+    "published": "2027-01-02 20:27",
     "slots": [
       {
         "kind": "cn",
@@ -52,9 +52,9 @@
       {
         "kind": "hour",
         "kind_label": "小时监控",
-        "slot": "2027-01-02 19:00",
+        "slot": "2027-01-02 20:00",
         "state": "当日场次",
-        "asof_hm": "19:22:29",
+        "asof_hm": "20:27:14",
         "count_label": "小时静默",
         "candidates": []
       }
@@ -74,9 +74,9 @@
         "level_reason": "近 24 小时新发实质冲击 · 板块/ETF 优先跟踪",
         "last_material_escalation_at": "2027-01-02 16:35",
         "major_time": "2027-01-02 16:35",
-        "latest_time": "2027-01-02 18:56",
-        "latest_step": "1月2日伊方据报重提海底通信设施，阿巴丹炼厂遇袭，生产损失待核",
-        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9095616.d.html",
+        "latest_time": "2027-01-02 20:10",
+        "latest_step": "1月2日伊朗国家石化公司通报阿巴丹、卡伦、班达尔伊玛目及拉齐部分设施受击",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6104380.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
         "active_themes": [
@@ -128,7 +128,8 @@
           "damage": [
             "炼油受损不直接等于原油减产",
             "行业前史显示Karoon今年之前已在2026年6月受损，MDI、TDI名义产能各4万吨/年",
-            "未核本轮前开工、受损装置和实际出口，不将名义产能计为新增缺口"
+            "未核本轮前开工、受损装置和实际出口，不将名义产能计为新增缺口",
+            "拉齐有化肥和原料业务，若合成氨或硫供应实际受损，进口依赖型磷肥厂成本或升，非海湾氮肥可能承接替代需求"
           ],
           "watch": [
             "A股 云天化（600096）有尿素业务，磷肥又依赖外购硫磺，成本风险可能抵消收益",
@@ -154,9 +155,9 @@
             "is_latest": false
           },
           {
-            "time_str": "18:56",
-            "step": "1月2日伊方据报重提海底通信设施，阿巴丹炼厂遇袭，生产损失待核",
-            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9095616.d.html",
+            "time_str": "20:10",
+            "step": "1月2日伊朗国家石化公司通报阿巴丹、卡伦、班达尔伊玛目及拉齐部分设施受击",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6104380.d.html",
             "host": "finance.sina.cn",
             "is_major": false,
             "is_latest": true
@@ -1095,7 +1096,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T20:24:46+08:00",
+  "generated_at": "2027-01-02T20:29:02+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1573,7 +1574,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "20:24",
+      "updated_hm": "20:29",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4145,7 +4146,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T19:22:29+08:00",
+    "published": "2027-01-02T20:27:14+08:00",
     "count": 8,
     "items": [
       {
@@ -4313,16 +4314,16 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T19:22:29+08:00",
+    "global_news_published": "2027-01-02T20:27:14+08:00",
     "global_news": [
       {
         "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：**油品及化工** 17时已经通报苏哈尔撤船与卡塔尔工业港暂停作业的报道",
-        "detail": "卡塔尔交通部呼吁暂停海上活动，2027-01-02 18:33:59+08:00 公开，2027-01-02 18:34:16+08:00 采集 https://finance.sina.cn/7x24/2027-01-02/detai…",
-        "step": "1月2日伊方据报重提海底通信设施，阿巴丹炼厂遇袭，生产损失待核",
-        "time": "2027-01-02T18:56:46+08:00",
+        "headline": "霍尔木兹海峡油轮通航风险：**核验及时间轴** 13时已提示油轮靠泊限制，17时已提示苏哈尔撤船与卡塔尔工业港停作业，19时已记卡伦、班达尔伊玛目等遭袭",
+        "detail": "伊方称将回应炼化设施遇袭，2027-01-02 19:53:59+08:00 公开，2027-01-02 19:55:24+08:00 采集 https://finance.sina.cn/7x24/2027-01-02/detail-…",
+        "step": "1月2日伊朗国家石化公司通报阿巴丹、卡伦、班达尔伊玛目及拉齐部分设施受击",
+        "time": "2027-01-02T20:10:49+08:00",
         "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9095616.d.html"
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6104380.d.html"
       },
       {
         "topic": "伊朗克尔曼铜矿及钛厂遇袭报道",
@@ -5613,8 +5614,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 20:24",
-      "updated": "2027-01-02T20:24:46+08:00",
+      "asof": "2027-01-02 20:29",
+      "updated": "2027-01-02T20:29:02+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
