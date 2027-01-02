@@ -3,7 +3,7 @@
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
   "public_event_picks": {
     "status": "ok",
-    "published": "2027-01-02 11:13",
+    "published": "2027-01-02 12:15",
     "slots": [
       {
         "kind": "cn",
@@ -52,9 +52,9 @@
       {
         "kind": "hour",
         "kind_label": "小时监控",
-        "slot": "2027-01-02 11:00",
+        "slot": "2027-01-02 12:00",
         "state": "当日场次",
-        "asof_hm": "11:13:42",
+        "asof_hm": "12:15:55",
         "count_label": "小时静默",
         "candidates": []
       }
@@ -129,7 +129,7 @@
         "type_label": "关税与反制",
         "is_systemic": true,
         "is_reversed": false,
-        "within_24h": true,
+        "within_24h": false,
         "major_time": "2027-01-01 12:00",
         "latest_time": "2027-01-01 12:00",
         "latest_step": "",
@@ -280,7 +280,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T11:57:26+08:00",
+  "generated_at": "2027-01-02T12:17:43+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -556,9 +556,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 11:52:39",
+    "at": "2027-01-02 12:12:55",
     "p0_count": 3,
-    "other_count": 57
+    "other_count": 56
   },
   "market_temp": {
     "status": "ok",
@@ -758,7 +758,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "11:57",
+      "updated_hm": "12:17",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -3213,7 +3213,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T11:13:42+08:00",
+    "published": "2027-01-02T12:15:55+08:00",
     "count": 7,
     "items": [
       {
@@ -3398,16 +3398,52 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T11:13:42+08:00",
+    "global_news_published": "2027-01-02T12:15:55+08:00",
     "global_news": [
       {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
+        "topic": "谷歌Pixel 11系列零售调价",
+        "headline": "谷歌Pixel 11系列零售调价：美区部分高容量版本涨价最高350美元",
         "detail": "",
-        "step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
-        "time": "2027-01-02T11:08:12+08:00",
+        "step": "美区部分高容量版本涨价最高350美元",
+        "time": "2027-01-02T00:49:00+08:00",
         "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html"
+        "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/?extended-comments=1"
+      },
+      {
+        "topic": "上海南港储能柜出口与阿曼交付",
+        "headline": "上海南港储能柜出口与阿曼交付：南港披露全年1008台及阳光电源190台装船",
+        "detail": "",
+        "step": "南港披露全年1008台及阳光电源190台装船",
+        "time": "2027-01-01T18:33:25+08:00",
+        "major": false,
+        "url": "https://www.kankanews.com/detail/ebyjZ4aLqy3"
+      },
+      {
+        "topic": "江苏消费品以旧换新执行",
+        "headline": "江苏消费品以旧换新执行：江苏报道沿用清洁机器人及厨卫补助和新能源乘用车皮卡分档",
+        "detail": "",
+        "step": "江苏报道沿用清洁机器人及厨卫补助和新能源乘用车皮卡分档",
+        "time": "2027-01-02T11:53:02+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202701023969954617.html"
+      },
+      {
+        "topic": "中国航信机场离港系统国产替代",
+        "headline": "中国航信机场离港系统国产替代：北京首都机场40家航司离港平台切换至国产ASCII",
+        "detail": "",
+        "step": "北京首都机场40家航司离港平台切换至国产ASCII",
+        "time": "2027-01-02T11:33:00+08:00",
+        "major": false,
+        "url": "https://finance.eastmoney.com/a/202701023969952730.html"
+      },
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：阿联酋航空官网确认暂停迪拜始发值机，部分航班受扰及伊朗铁路停运报道",
+        "detail": "",
+        "step": "阿联酋航空官网确认暂停迪拜始发值机，部分航班受扰及伊朗铁路停运报道",
+        "time": "2027-01-02T07:01:00+08:00",
+        "major": false,
+        "url": "https://www.emirates.com/english/help/travel-updates/"
       },
       {
         "topic": "网络交易小程序平台合规经营指引",
@@ -3471,42 +3507,6 @@
         "time": "2027-01-02T00:03:31+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhekcv9599249.d.html"
-      },
-      {
-        "topic": "米其林网络安全事件与轮胎交付风险",
-        "headline": "米其林网络安全事件与轮胎交付风险：北京时间1月1日22:15 GlobeNewswire公告列表，22:20:53采集，原文页未能复取",
-        "detail": "22:28:40新浪转述部分应用可能中断，未核实停产或延迟交货；公告入口 转述 首次观察",
-        "step": "米其林披露网络安全事件及防护措施可能影响服务",
-        "time": "2027-01-01T22:15:00+08:00",
-        "major": false,
-        "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html"
-      },
-      {
-        "topic": "中国移动平头哥服务器集采",
-        "headline": "中国移动平头哥服务器集采：12月30日资格预审公告，首发分秒未核",
-        "detail": "北京时间12月31日20:02:23财新页面时间，1月1日17:36:56转载，17:55:18采集转载，本轮补核不续期；财新及IT之家报道中国移动拟采购1375台搭载平头哥PPU1.5的服务器，共11000张卡",
-        "step": "1375台服务器资格预审",
-        "time": "2026-12-31T20:02:23+08:00",
-        "major": false,
-        "url": "https://www.caixin.com/2026-12-31/102521139.html"
-      },
-      {
-        "topic": "比亚迪年度销量与海外交付",
-        "headline": "比亚迪年度销量与海外交付：北京时间1月1日17:14:37报道，17:15:48采集",
-        "detail": "李云飞称全年销量超460万辆，海外超180万辆，同比增长76.5%；11月管理层预期已达180万辆",
-        "step": "2026年海外销量超过180万辆",
-        "time": "2027-01-01T17:14:37+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcthh0370324.d.html"
-      },
-      {
-        "topic": "泰国电动车消费税与本地生产替代",
-        "headline": "泰国电动车消费税与本地生产替代：北京时间1月1日16:34:54报道，16:35:43采集同题新浪快讯，16:41:50采集东财",
-        "detail": "泰国新税制今日生效，当地报价显示进口Model Y最高涨90万泰铢；规则解读显示35%为不满足条件时的税率，不适用于所有车型",
-        "step": "新税制生效特斯拉泰国调价",
-        "time": "2027-01-01T16:34:54+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202701013969849797.html"
       }
     ]
   },
@@ -4634,8 +4634,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 11:57",
-      "updated": "2027-01-02T11:57:25+08:00",
+      "asof": "2027-01-02 12:17",
+      "updated": "2027-01-02T12:17:41+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
