@@ -27,15 +27,17 @@ jobs:
       - name: Restore visual references after generated data updates
         env:
           VISUAL_COMMIT: 8698098616fcd421a79e9de3e3bb6a1c1faef59e
+          ASSET_VISUAL_COMMIT: 67484d8c8f9fbf7b467b5992c8010685f4cb6b8e
         run: |
           set -euo pipefail
           repaired=0
 
           repair_file() {
             local file="$1"
+            local source="${2:-$VISUAL_COMMIT}"
             local patch="$RUNNER_TEMP/$(echo "$file" | tr '/' '-').patch"
             echo "Restoring visual layer: $file"
-            git show "$VISUAL_COMMIT" -- "$file" > "$patch"
+            git show "$source" -- "$file" > "$patch"
             git apply --3way "$patch"
             repaired=1
           }
@@ -52,6 +54,13 @@ jobs:
             repair_file us/index.html
           fi
 
+          if ! grep -q 'report-landing' assets/report-theme.css; then
+            repair_file assets/report-theme.css "$ASSET_VISUAL_COMMIT"
+          fi
+          if ! grep -q 'isLanding' assets/report-theme.js; then
+            repair_file assets/report-theme.js "$ASSET_VISUAL_COMMIT"
+          fi
+
           if [ "$repaired" -eq 0 ]; then
             echo "Visual theme is intact; no repair needed."
             exit 0
@@ -59,6 +68,6 @@ jobs:
 
           git config user.name "market-workbench-visual-bot"
           git config user.email "noreply@users.noreply.github.com"
-          git add -- '*.html'
+          git add -- '*.html' assets/report-theme.css assets/report-theme.js
           git commit -m "fix: restore visual theme after data update"
           git push origin HEAD:gh-pages
