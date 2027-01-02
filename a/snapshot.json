@@ -82,7 +82,7 @@
             "未见可核撤单、转单或明确承运受益人，运价上行与船舶停航风险相抵"
           ],
           "damage": [
-            "中国国航 601111和国泰航空 00293面临燃油成本压力，取决于对冲及票价转嫁",
+            "中国国航 601111面临燃油成本压力，取决于对冲及票价转嫁",
             "未证实具体能源设施受损"
           ],
           "watch": [],
@@ -268,7 +268,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T15:47:49+08:00",
+  "generated_at": "2027-01-02T15:52:03+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -544,7 +544,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 15:45:49",
+    "at": "2027-01-02 15:50:52",
     "p0_count": 3,
     "other_count": 57
   },
@@ -746,7 +746,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "15:47",
+      "updated_hm": "15:52",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1580,15 +1580,15 @@
         "policy_catalysts": [
           {
             "theme": "量子与网络安全",
-            "headline": "加拿大政府劝民众备现金，单周纸币增量创纪录：据彭博社12月30日报道，在加拿大政府发布一系列网络安全风险警告、包括建议加拿大人持有现金储备后，加",
-            "time": "2026-12-31T09:51:24+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313968983057.html"
-          },
-          {
-            "theme": "量子与网络安全",
             "headline": "多家支付机构密集收到风险提示 要求关注AI网络攻击风险：财联社记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全",
             "time": "2026-12-31T13:27:17+08:00",
             "url": "https://finance.eastmoney.com/a/202612313969074313.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "A股三大指数午后持续拉升 沪指重回3600点：A股三大指数午后持续拉升，沪指涨0.5%，重新站上3600点，深证成指涨1.21%，创业板指涨0.",
+            "time": "2026-12-31T13:55:33+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969102629.html"
           }
         ]
       },
@@ -1689,15 +1689,15 @@
         "policy_catalysts": [
           {
             "theme": "量子与网络安全",
-            "headline": "加拿大政府劝民众备现金，单周纸币增量创纪录：据彭博社12月30日报道，在加拿大政府发布一系列网络安全风险警告、包括建议加拿大人持有现金储备后，加",
-            "time": "2026-12-31T09:51:24+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313968983057.html"
-          },
-          {
-            "theme": "量子与网络安全",
             "headline": "多家支付机构密集收到风险提示 要求关注AI网络攻击风险：财联社记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全",
             "time": "2026-12-31T13:27:17+08:00",
             "url": "https://finance.eastmoney.com/a/202612313969074313.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "A股三大指数午后持续拉升 沪指重回3600点：A股三大指数午后持续拉升，沪指涨0.5%，重新站上3600点，深证成指涨1.21%，创业板指涨0.",
+            "time": "2026-12-31T13:55:33+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969102629.html"
           }
         ]
       },
@@ -3366,9 +3366,9 @@
       {
         "theme": "量子与网络安全",
         "polarity": "bullish",
-        "headline": "加拿大政府劝民众备现金，单周纸币增量创纪录：据彭博社12月30日报道，在加拿大政府发布一系列网络安全风险警告、包括建议加拿大人持有现金储备后，加拿大实物货币供应出现有记录以来单周最大增幅。",
-        "time": "2026-12-31T09:51:24+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313968983057.html",
+        "headline": "多家支付机构密集收到风险提示 要求关注AI网络攻击风险：财联社记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全风险提醒。其中，部分地区已通知辖内机构召开相关会",
+        "time": "2026-12-31T13:27:17+08:00",
+        "url": "https://finance.eastmoney.com/a/202612313969074313.html",
         "sectors": [
           "量子科技",
           "网络安全",
@@ -4707,8 +4707,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 15:47",
-      "updated": "2027-01-02T15:47:22+08:00",
+      "asof": "2027-01-02 15:52",
+      "updated": "2027-01-02T15:52:02+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
@@ -4749,8 +4749,124 @@
       ],
       "sim_strategies": [],
       "sim_open_items": [],
-      "sim_pending": [],
+      "sim_pending": [
+        {
+          "signal_day": "2026-12-31",
+          "target_fill_day": "2027-01-04",
+          "rule_version": "v3",
+          "code": "SZ.002131",
+          "name": "利欧股份",
+          "score": 94.0,
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "status": "待 2027-01-04 开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "target_fill_day": "2027-01-04",
+          "rule_version": "v3",
+          "code": "SH.600343",
+          "name": "航天动力",
+          "score": 91.6,
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "status": "待 2027-01-04 开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "target_fill_day": "2027-01-04",
+          "rule_version": "v3",
+          "code": "SZ.000617",
+          "name": "中油资本",
+          "score": 88.0,
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "status": "待 2027-01-04 开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "target_fill_day": "2027-01-04",
+          "rule_version": "v3",
+          "code": "SZ.300102",
+          "name": "乾照光电",
+          "score": 88.0,
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "status": "待 2027-01-04 开盘撮合"
+        },
+        {
+          "signal_day": "2026-12-31",
+          "target_fill_day": "2027-01-04",
+          "rule_version": "v3",
+          "code": "SZ.000062",
+          "name": "深圳华强",
+          "score": 83.6,
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "status": "待 2027-01-04 开盘撮合"
+        }
+      ],
       "sim_trade_log": [
+        {
+          "signal_at": "2026-12-31 15:05",
+          "code": "SZ.000062",
+          "name": "深圳华强",
+          "side": "计划买入",
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "event_type": "order_queued",
+          "fill_status": "queued",
+          "result": "已挂单 · 待 2027-01-04 开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-31 15:05",
+          "code": "SZ.300102",
+          "name": "乾照光电",
+          "side": "计划买入",
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "event_type": "order_queued",
+          "fill_status": "queued",
+          "result": "已挂单 · 待 2027-01-04 开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-31 15:05",
+          "code": "SZ.000617",
+          "name": "中油资本",
+          "side": "计划买入",
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "event_type": "order_queued",
+          "fill_status": "queued",
+          "result": "已挂单 · 待 2027-01-04 开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-31 15:05",
+          "code": "SH.600343",
+          "name": "航天动力",
+          "side": "计划买入",
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "event_type": "order_queued",
+          "fill_status": "queued",
+          "result": "已挂单 · 待 2027-01-04 开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
+        {
+          "signal_at": "2026-12-31 15:05",
+          "code": "SZ.002131",
+          "name": "利欧股份",
+          "side": "计划买入",
+          "source": "策略三·缠论一买底背驰→日线二买",
+          "event_type": "order_queued",
+          "fill_status": "queued",
+          "result": "已挂单 · 待 2027-01-04 开盘撮合",
+          "fill_px": null,
+          "lot_units": 0,
+          "sim_pnl": null
+        },
         {
           "signal_at": "2026-12-31 15:47",
           "code": "MIGRATION",
