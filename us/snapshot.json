@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T18:13:41+08:00",
-  "ny_time": "2027-01-02 05:13 ET",
+  "generated_at": "2027-01-02T18:32:20+08:00",
+  "ny_time": "2027-01-02 05:32 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 2218.7,
+      "age_min": 2237.3,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T18:13:41+08:00",
-    "valid_until": "2027-01-02T19:13:41+08:00"
+    "evaluated_at": "2027-01-02T18:32:20+08:00",
+    "valid_until": "2027-01-02T19:32:20+08:00"
   },
   "indices": [
     {
@@ -2245,7 +2245,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "18:13",
+    "updated_at_bj": "18:32",
     "phase": "closed",
     "phase_label": "休市静默",
     "counts": {
@@ -3922,7 +3922,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 18:13",
+      "checked_at": "2027-01-02 18:32",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4454,9 +4454,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 18:13",
-    "brief_date": "01-02 18:13",
-    "brief_age_hours": 0.0,
+    "session_label": "实时事件池 · 更新 01-02 18:16",
+    "brief_date": "01-02 18:16",
+    "brief_age_hours": 0.3,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4527,16 +4527,6 @@
         "name": "理想汽车"
       },
       {
-        "ticker": "XPEV",
-        "summary": "[01-01 11:32] 小鹏汽车季度交付：北京时间1月1日09:55:21快讯10:07公司英文稿12月60252辆，全年454897辆。第四季度170530辆，在原指引169000至174000辆内，比中点少970辆。海外全年超10万辆，未证实零部件新增订单。 未核到同口径市场一致预期。",
-        "time_label": "01-01 11:32",
-        "bias": "bull",
-        "bias_label": "偏多·待核",
-        "price": 9.3,
-        "change_pct": 1.64,
-        "name": "小鹏集团"
-      },
-      {
         "ticker": "TM",
         "summary": "[01-01 08:24] 美国对加拿大汽车关税与本土扩产激励：北京时间1月1日07:00:38报道卡尼称美方举措违反美墨加协定，属于加方立场，尚无正式反制清单。此前美国公布35%税率。24小时跟踪双方通知，7天看豁免与反制品类，30天核车企采购及钢铝铜来源，若协商暂缓则跨境成本冲击下修。 未核到明确受益标的。",
         "time_label": "01-01 08:24",
@@ -4589,152 +4579,12 @@
       "TSLA",
       "NIO",
       "LI",
-      "XPEV",
       "TM"
     ],
     "event_selection": {
       "status": "ok",
-      "published": "2027-01-02 17:20",
+      "published": "2027-01-02 18:16",
       "major_events": [
-        {
-          "event_id": "EVT-20261228-006",
-          "unlinked": false,
-          "topic": "霍尔木兹海峡油轮通航风险",
-          "headline": "1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
-          "type_label": "地缘冲击",
-          "is_systemic": true,
-          "is_reversed": false,
-          "within_24h": true,
-          "level": "L3",
-          "level_label": "L3 · 升级爆发",
-          "level_reason": "24小时内实质升级 · 事件L3不等于买后连涨，先看提前涨幅与跳空",
-          "escalation_age_hours": 1.63,
-          "last_material_escalation_at": "2027-01-02 16:35",
-          "major_time": "2027-01-02 16:35",
-          "latest_time": "2027-01-02 16:35",
-          "latest_step": "",
-          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
-          "source_host": "finance.sina.cn",
-          "formal_count": 0,
-          "sector_impact": {
-            "benefit": [
-              {
-                "theme": "crude_tanker",
-                "sector": "原油运费期货（条件性核心受益·极高波动）",
-                "etfs": [
-                  "BWET"
-                ],
-                "note": "原油运费期货属性、延迟发酵，历史首日后曾回撤 -21.5% 再拉升，严防情绪追高；若全面停装致货量枯竭或恢复护航通航则反转回落"
-              },
-              {
-                "theme": "crude_energy",
-                "sector": "原油现货（核心受益）",
-                "etfs": [
-                  "USO"
-                ],
-                "note": "直接锚定油价供应溢价（待实际装船与库存核验）"
-              },
-              {
-                "theme": "crude_energy",
-                "sector": "油气上游开采（次级受益）",
-                "etfs": [
-                  "XOP"
-                ],
-                "note": "上游弹性次于原油现货，关注油价持续性"
-              }
-            ],
-            "watch": [
-              {
-                "theme": "crude_energy",
-                "sector": "综合能源（次级观察）",
-                "etfs": [
-                  "XLE"
-                ],
-                "note": "含下游炼化与大盘贝塔，弹性弱于原油现货与纯上游"
-              },
-              {
-                "theme": "general_shipping",
-                "sector": "综合航运与船东股（高波分化观察）",
-                "etfs": [
-                  "BOAT"
-                ],
-                "note": "船东股票（FRO/STNG/BOAT）与原油运费期货历史上常严重背离，勿混同追涨"
-              },
-              {
-                "theme": "defense",
-                "sector": "国防军工（脉冲观察）",
-                "etfs": [
-                  "ITA"
-                ],
-                "note": "历史易首日兑现回落（2026-03 D1→D20 -13.7%），严防追高"
-              }
-            ],
-            "damage": [
-              {
-                "theme": "airlines",
-                "sector": "航空运输",
-                "etfs": [
-                  "JETS"
-                ],
-                "note": "局部航班恢复边际缓和，但持续航油成本仍承压（未整体反转）"
-              }
-            ],
-            "active_themes": [
-              "crude_tanker",
-              "crude_energy",
-              "general_shipping",
-              "airlines",
-              "defense"
-            ]
-          },
-          "impact": {
-            "benefit": [],
-            "damage": [
-              "航空绕飞增加成本",
-              "若船东或保险商暂停承保靠泊，亚洲炼厂可能转向沙特红海延布港或海湾以外油源，远程运输和航油成本随之上升",
-              "达美航空 US.DAL面临航油上涨压力，炼厂业务可能部分抵消",
-              "空运绕飞和保险成本可能上升，未核到油港停装、海峡新增封航、撤单或替代采购"
-            ],
-            "watch": [
-              "运输距离增加和可装货量下降方向相反",
-              "油轮运价可能上行，装货量也可能下降，船东净受益不确定",
-              "康菲石油 US.COP美国本土产量可能受益，但卡塔尔业务也有中断风险",
-              "航运净受益未知"
-            ],
-            "invalidate": [
-              "复航、补装或库存充裕都可能使替代采购落空",
-              "若安全支持延续、按计划装运或仅涉及军事目标，供应中断假设减弱",
-              "若实际装船稳定则持续减供逻辑弱化",
-              "若禁令撤回、出现豁免或装船正常，持续减供推演将明显削弱"
-            ]
-          },
-          "timeline": [
-            {
-              "time_str": "07:17",
-              "step": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
-              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9969068.d.html",
-              "host": "finance.sina.cn",
-              "is_major": true,
-              "is_latest": false
-            },
-            {
-              "time_str": "12:57",
-              "step": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
-              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
-              "host": "finance.sina.cn",
-              "is_major": true,
-              "is_latest": false
-            },
-            {
-              "time_str": "16:35",
-              "step": "1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
-              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
-              "host": "finance.sina.cn",
-              "is_major": true,
-              "is_latest": true
-            }
-          ]
-        },
         {
           "event_id": "EVT-20261231-015",
           "unlinked": false,
@@ -4747,7 +4597,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 30.22,
+          "escalation_age_hours": 30.53,
           "last_material_escalation_at": "2027-01-01 12:00",
           "major_time": "2027-01-01 12:00",
           "latest_time": "2027-01-01 12:00",
@@ -4805,7 +4655,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 36.73,
+          "escalation_age_hours": 37.04,
           "last_material_escalation_at": "2027-01-01 05:30",
           "major_time": "2027-01-01 05:30",
           "latest_time": "2027-01-01 05:30",
@@ -4863,7 +4713,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 37.15,
+          "escalation_age_hours": 37.46,
           "last_material_escalation_at": "2027-01-01 05:05",
           "major_time": "2027-01-01 05:05",
           "latest_time": "2027-01-01 05:05",
@@ -4914,7 +4764,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 43.48,
+          "escalation_age_hours": 43.79,
           "last_material_escalation_at": "2026-12-31 22:45",
           "major_time": "2026-12-31 22:45",
           "latest_time": "2026-12-31 22:45",
@@ -4952,6 +4802,67 @@
               "is_latest": true
             }
           ]
+        },
+        {
+          "event_id": "EVT-20261228-006",
+          "unlinked": false,
+          "topic": "霍尔木兹海峡油轮通航风险",
+          "headline": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
+          "type_label": "地缘冲击",
+          "is_systemic": true,
+          "is_reversed": true,
+          "within_24h": true,
+          "level": "L1",
+          "level_label": "L1 · 缓和证伪",
+          "level_reason": "核心前提已确认反转/缓和，原方向作废",
+          "escalation_age_hours": 1.94,
+          "last_material_escalation_at": "2027-01-02 16:35",
+          "major_time": "2027-01-02 16:35",
+          "latest_time": "2027-01-02 17:54",
+          "latest_step": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
+          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html",
+          "source_host": "finance.sina.cn",
+          "formal_count": 0,
+          "sector_impact": {
+            "benefit": [],
+            "watch": [],
+            "damage": [],
+            "active_themes": []
+          },
+          "impact": {
+            "benefit": [],
+            "damage": [],
+            "watch": [
+              "事件核心前提已反转或缓和（伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运），原方向与板块推演已作废"
+            ],
+            "invalidate": []
+          },
+          "timeline": [
+            {
+              "time_str": "12:57",
+              "step": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
+              "host": "finance.sina.cn",
+              "is_major": true,
+              "is_latest": false
+            },
+            {
+              "time_str": "16:35",
+              "step": "1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
+              "host": "finance.sina.cn",
+              "is_major": true,
+              "is_latest": false
+            },
+            {
+              "time_str": "17:54",
+              "step": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html",
+              "host": "finance.sina.cn",
+              "is_major": false,
+              "is_latest": true
+            }
+          ]
         }
       ],
       "slots": [
@@ -4967,10 +4878,10 @@
         {
           "kind": "hour",
           "kind_label": "小时监控",
-          "slot": "2027-01-02 17:00",
+          "slot": "2027-01-02 18:00",
           "state": "当日场次",
-          "asof_hm": "17:20:09",
-          "count_label": "已出报 · 无美股候选",
+          "asof_hm": "18:16:45",
+          "count_label": "小时静默",
           "candidates": []
         }
       ],
@@ -5031,7 +4942,7 @@
         }
       ],
       "perf_review": {
-        "asof": "01-02 17:31",
+        "asof": "01-02 18:31",
         "rows": [
           {
             "slot": "2026-12-31",
@@ -5080,8 +4991,8 @@
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
     "session_day": "2027-01-02",
-    "evaluated_at": "2027-01-02T18:13:41+08:00",
-    "valid_until": "2027-01-02T18:15:11+08:00",
+    "evaluated_at": "2027-01-02T18:32:20+08:00",
+    "valid_until": "2027-01-02T18:33:50+08:00",
     "baseline_revision": "2e0600090518",
     "macro_gate": {
       "passed": false,
@@ -5097,7 +5008,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_05:13"
+        "outside_regular_window:closed_05:32"
       ]
     },
     "macro_ref_gate": {
@@ -5138,7 +5049,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:13",
+          "outside_regular_window:closed_05:32",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -5169,7 +5080,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:13",
+          "outside_regular_window:closed_05:32",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5201,7 +5112,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:13",
+          "outside_regular_window:closed_05:32",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5234,7 +5145,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:13",
+          "outside_regular_window:closed_05:32",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -5267,7 +5178,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:13",
+          "outside_regular_window:closed_05:32",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5300,7 +5211,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:13",
+          "outside_regular_window:closed_05:32",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5334,7 +5245,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:13",
+          "outside_regular_window:closed_05:32",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5369,7 +5280,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:13",
+          "outside_regular_window:closed_05:32",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5883,7 +5794,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T18:13:22.056223+08:00",
+    "health_at": "2027-01-02T18:32:25.835840+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -6011,7 +5922,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T18:11:30+08:00",
+    "updated_at": "2027-01-02T18:32:08+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -6025,7 +5936,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 18:11",
+    "last_eval_bj": "2027-01-02 18:32",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -6066,6 +5977,48 @@
   },
   "news_wire": [
     {
+      "time": "01-02 17:54",
+      "title": "霍尔木兹海峡油轮通航风险：伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
+      "summary": "延续与范围核实｜本轮追踪单平台装载、区域供气及航线受限。未证实巴士拉全港停运，未核到新增跨境减供量；既有卡塔尔撤港和以方配给信息不重复预警",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-02 17:38",
+      "title": "欧盟AI训练版权与授权报酬：欧委会副主席被引述拟强化权利人议价能力，未见法定收费安排",
+      "summary": "立法意向跟踪｜欧盟此前已经征求意见，新增为媒体披露的谈判方向，未核到新法通过、强制付费标准或授权订单",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://www.ithome.com/1/050/976.htm",
+      "source_host": "www.ithome.com",
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-02 17:27",
+      "title": "小鹏汽车季度交付：1月2日何小鹏称元旦锁单同比显著增加，未公布数量和口径",
+      "summary": "前瞻观察｜何小鹏对元旦锁单和行业需求表态积极，缺分品牌及车型数据，不能据此上调交付预测",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9045229.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 2,
+      "entities": []
+    },
+    {
       "time": "01-02 16:35",
       "title": "霍尔木兹海峡油轮通航风险：1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
       "summary": "实质进展｜撤船和暂停港口作业的报道先于伊方所称限制时点，涉及跨海湾地区、跨货种装运。消息置信度中等，缺港口原函、实际流量与个股预期差，HOLD",
@@ -6074,8 +6027,8 @@
       "is_major": true,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 4,
       "entities": []
     },
@@ -6088,8 +6041,8 @@
       "is_major": false,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9137703.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 2,
       "entities": []
     },
@@ -6158,8 +6111,8 @@
       "is_major": false,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfi4735027.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 2,
       "entities": []
     },
@@ -6191,8 +6144,8 @@
       "is_major": false,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9189418.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 2,
       "entities": []
     },
@@ -6205,8 +6158,8 @@
       "is_major": true,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 4,
       "entities": [
         {
@@ -6270,8 +6223,8 @@
       "is_major": false,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 2,
       "entities": []
     },
@@ -6312,8 +6265,8 @@
       "is_major": false,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9340192.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 2,
       "entities": []
     },
@@ -6340,8 +6293,8 @@
       "is_major": false,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9290685.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 2,
       "entities": []
     },
@@ -6354,8 +6307,8 @@
       "is_major": true,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9969068.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 5,
       "entities": []
     },
@@ -6368,8 +6321,8 @@
       "is_major": false,
       "url": "https://www.emirates.com/english/help/travel-updates/",
       "source_host": "www.emirates.com",
-      "impact": "bear",
-      "impact_label": "利空",
+      "impact": "neutral",
+      "impact_label": "已反转·中性",
       "stars": 2,
       "entities": []
     },
@@ -6382,51 +6335,9 @@
       "is_major": true,
       "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzt5004838.d.html",
       "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 5,
-      "entities": []
-    },
-    {
-      "time": "01-02 06:20",
-      "title": "美国与古巴紧张局势：据报古巴东部部分空域限制延长至北京1月4日03时",
-      "summary": "北京时间06:20:17快讯",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzn3735783.d.html",
-      "source_host": "finance.sina.cn",
       "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-02 05:05",
-      "title": "俄乌假日停火与战俘交换：新年停火到期报道未见续期确认",
-      "summary": "北京时间1月2日05:05:10新浪快讯俄乌双方的新年停火正式结束",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutr9465868.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-02 05:04",
-      "title": "美国与古巴紧张局势：传美部署装备准备潜在第二轮对古打击",
-      "summary": "北京时间1月2日05:04:08新浪快讯报道：美国准备对古巴发动可能的第二轮打击，重申全面要求",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutq3839348.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 4,
+      "impact_label": "已反转·中性",
+      "stars": 5,
       "entities": []
     }
   ]
