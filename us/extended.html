@@ -565,7 +565,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 09:56 ｜ 美东 01-01 20:56</span>
+          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 10:11 ｜ 美东 01-01 21:11</span>
           <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" style="text-decoration:none" title="点击查看底部 8 路数据刷新红绿灯">数据红绿灯</a>
           <span>美股交易日 2026-12-31</span>
         </div>
@@ -864,7 +864,7 @@ html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background:
     
         <section class="panel" style="margin-bottom:20px">
           <div class="panel-head">
-            <div class="panel-title"><span>二、6 策略精选 · 盘外执行筛选</span><span class="chip chip-muted" id="dayPhaseChip">休市预备 · 下个交易日生效</span><span class="small muted">按买卖价差自动分档</span></div>
+            <div class="panel-title"><span>二、6 策略精选 · 盘外执行筛选</span><span class="chip chip-muted" id="dayPhaseChip">上一交易日定版 · 12-31</span><span class="small muted">按买卖价差自动分档</span></div>
             <span class="chip chip-muted">仅展示高流动性 Top 8</span>
           </div>
           <div class="ext-rule-bar"><span><strong>当前风控门槛</strong>：防守停开（SPY(723.41) 尚未站稳 MA21 确认位(723.52)）· 仅对买卖价差 ≤ 0.35% 且未涨透标的盘外限价买半仓，其余改挂正盘条件单免熬夜。</span></div>
@@ -1126,7 +1126,7 @@ function showToast(msg) {
 }
 window.__liveHeartbeatOk = false;
 window.__optValidUntilMs = NaN;
-window.__valveValidUntilMs = Date.parse("2027-01-02T10:56:32+08:00");
+window.__valveValidUntilMs = Date.parse("2027-01-02T11:11:38+08:00");
 window.__valveRiskBudgetPct = 0;
 window.__valveAllowBuyNow = false;
 window.__valveAllowCondOrder = false;
@@ -1714,7 +1714,7 @@ function showUsVaultLocked(errMsg, isExplicitLock) {
   if (hdr) hdr.style.display = 'none';
   if (vbar) vbar.style.display = '';
   if (lbtn) lbtn.style.display = 'none';
-  if (body) body.innerHTML = '<div class="empty-box">实盘持仓已加密保护，请在上方输入口令解锁（本机记住一次，后续自动显示）</div>';
+  if (body) body.innerHTML = '<div class="empty-box">实盘持仓已加密保护，请在上方输入口令解锁（默认仅本次会话有效，不明文存盘）</div>';
   if (errEl) { errEl.textContent = errMsg || ''; errEl.style.display = errMsg ? '' : 'none'; }
   setHealthItem('dh-holdings', 'warn', '已加密锁定', '等待口令解锁', '手机端加密保护中，解锁后显示持仓实时刷新时间');
 }
@@ -1739,7 +1739,7 @@ async function loadUsHoldings() {
   }
   if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
   let savedPass = '';
-  try { savedPass = localStorage.getItem(VAULT_LS_KEY) || ''; } catch (e) {}
+  try { savedPass = sessionStorage.getItem(VAULT_LS_KEY) || localStorage.getItem(VAULT_LS_KEY) || ''; } catch (e) {}
   if (!savedPass) { showUsVaultLocked('', true); return; }
   await _tryUnlockWithPass(savedPass, false);
 }
@@ -1758,12 +1758,18 @@ async function _tryUnlockWithPass(pass, manual) {
     if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
     const data = await decryptUsVault(blob, pass);
     if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
-    try { localStorage.setItem(VAULT_LS_KEY, pass); } catch (e) {}
+    const remEl = document.getElementById('usVaultRemember');
+    const persistLocal = !!(manual && remEl && remEl.checked);
+    try {
+      sessionStorage.setItem(VAULT_LS_KEY, pass);
+      if (persistLocal) localStorage.setItem(VAULT_LS_KEY, pass);
+      else if (manual) localStorage.removeItem(VAULT_LS_KEY);
+    } catch (e) {}
     renderUsHoldings(data, false);
-    if (manual) showToast('美股实盘体检已解锁并记住口令');
+    if (manual) showToast(persistLocal ? '美股实盘体检已解锁并记住口令' : '美股实盘体检已解锁（仅本次会话有效）');
   } catch (e) {
     if (gen !== window.__vaultLockGen || (e && e.name === 'AbortError')) return;
-    if (!manual) { try { localStorage.removeItem(VAULT_LS_KEY); } catch (ex) {} }
+    if (!manual) { try { sessionStorage.removeItem(VAULT_LS_KEY); localStorage.removeItem(VAULT_LS_KEY); } catch (ex) {} }
     showUsVaultLocked(manual ? '口令不正确，请重试' : '', false);
   }
 }
@@ -1776,9 +1782,11 @@ function unlockUsVault() {
 }
 function lockUsVault() {
   window.__vaultExplicitlyLocked = true;
-  try { localStorage.removeItem(VAULT_LS_KEY); } catch (e) {}
+  try { sessionStorage.removeItem(VAULT_LS_KEY); localStorage.removeItem(VAULT_LS_KEY); } catch (e) {}
   const inp = document.getElementById('usVaultInput');
   if (inp) inp.value = '';
+  const remEl = document.getElementById('usVaultRemember');
+  if (remEl) remEl.checked = false;
   showUsVaultLocked('', true);
   showToast('已锁定美股持仓体检');
 }
@@ -1820,7 +1828,8 @@ function applyLiveTick(tick) {
   const dpc = document.getElementById('dayPhaseChip');
   if (dpc) {
     if (isClosedPhase) {
-      dpc.textContent = '休市预备 · 下个交易日生效';
+      const prevMd = String((tick.ledger && tick.ledger.session_day) || tick.session_day || '').slice(5, 10);
+      dpc.textContent = prevMd ? ('上一交易日定版 · ' + prevMd) : '上一交易日定版';
       dpc.style.display = '';
     } else {
       dpc.style.display = 'none';
