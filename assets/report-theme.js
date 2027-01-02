@@ -18,8 +18,8 @@
   };
 
   var isUS = /\/us(?:\/|$)/.test(window.location.pathname);
-  var isAShare = /\/a\//.test(window.location.pathname);
-  var isLanding = !isAShare && !isUS && (/\/index\.html$/.test(window.location.pathname) || /\/$/.test(window.location.pathname));
+  var isLanding = !isUS && Boolean(document.getElementById('hubThemeBtn') || document.querySelector('main.main .hero'));
+  var isAShare = !isUS && !isLanding;
   var hasHeroStyles = isAShare || isLanding;
   var heroStorageKey = isAShare ? 'mw_a_hero_style_v1' : (isLanding ? 'mw_home_hero_style_v1' : 'mw_hero_style_v1');
 
@@ -41,7 +41,7 @@
   }
 
   window.setHeroStyle = function (style, updateUrl) {
-    var fallback = isAShare ? 'c' : 'a';
+    var fallback = hasHeroStyles ? 'c' : 'a';
     var next = (style === 'a' || style === 'b' || style === 'c') ? style : fallback;
     document.documentElement.setAttribute('data-hero-style', next);
     try { localStorage.setItem(heroStorageKey, next); } catch (e) {}

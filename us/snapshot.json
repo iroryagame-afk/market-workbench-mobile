@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T07:46:43+08:00",
-  "ny_time": "2027-01-01 18:46 ET",
+  "generated_at": "2027-01-02T08:19:11+08:00",
+  "ny_time": "2027-01-01 19:19 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1591.7,
+      "age_min": 1624.2,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T07:46:43+08:00",
-    "valid_until": "2027-01-02T08:46:43+08:00"
+    "evaluated_at": "2027-01-02T08:19:11+08:00",
+    "valid_until": "2027-01-02T09:19:11+08:00"
   },
   "indices": [
     {
@@ -2117,7 +2117,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "07:46",
+    "updated_at_bj": "08:19",
     "phase": "closed",
     "phase_label": "休市静默（元旦休市）",
     "counts": {
@@ -3277,7 +3277,11 @@
             "安全阀禁开仓"
           ],
           "futu_added": true,
-          "futu_rem_synced": false
+          "futu_rem_synced": false,
+          "strong_streak": 14,
+          "weak_streak": 0,
+          "last_bar_key": "2026-12-31 15:55",
+          "updated_at_bj": "2027-01-01T04:59:40+08:00"
         },
         {
           "ticker": "AMZN",
@@ -3313,7 +3317,11 @@
             "安全阀禁开仓"
           ],
           "futu_added": true,
-          "futu_rem_synced": false
+          "futu_rem_synced": false,
+          "strong_streak": 1,
+          "weak_streak": 0,
+          "last_bar_key": "2026-12-31 15:55",
+          "updated_at_bj": "2027-01-01T04:59:40+08:00"
         },
         {
           "ticker": "DHR",
@@ -3349,7 +3357,11 @@
             "安全阀禁开仓"
           ],
           "futu_added": false,
-          "futu_rem_synced": false
+          "futu_rem_synced": false,
+          "strong_streak": 0,
+          "weak_streak": 0,
+          "last_bar_key": "2026-12-31 15:55",
+          "updated_at_bj": "2027-01-01T04:59:40+08:00"
         },
         {
           "ticker": "APP",
@@ -3386,7 +3398,11 @@
             "过热防追高"
           ],
           "futu_added": false,
-          "futu_rem_synced": false
+          "futu_rem_synced": false,
+          "strong_streak": 34,
+          "weak_streak": 0,
+          "last_bar_key": "2026-12-31 15:55",
+          "updated_at_bj": "2027-01-01T04:59:40+08:00"
         },
         {
           "ticker": "XLE",
@@ -3422,7 +3438,11 @@
             "安全阀禁开仓"
           ],
           "futu_added": false,
-          "futu_rem_synced": false
+          "futu_rem_synced": false,
+          "strong_streak": 0,
+          "weak_streak": 0,
+          "last_bar_key": "2026-12-31 15:55",
+          "updated_at_bj": "2027-01-01T04:59:40+08:00"
         }
       ],
       "dropped_items": [],
@@ -3514,7 +3534,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 07:46",
+      "checked_at": "2027-01-02 08:19",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4046,9 +4066,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 06:54",
-    "brief_date": "01-02 06:54",
-    "brief_age_hours": 0.9,
+    "session_label": "实时事件池 · 更新 01-02 08:04",
+    "brief_date": "01-02 08:04",
+    "brief_age_hours": 0.2,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4167,6 +4187,7 @@
         "raw": "24小时：北京时间22:30常规开盘，重点核对SK海力士采购原件。31日03:00美联储会议纪要若强化紧缩预期，高估值科技股承压。"
       }
     ],
+    "macro_calendar_verified": false,
     "formal_tickers": [
       "FCX",
       "NRG"
@@ -4183,6 +4204,371 @@
       "XPEV",
       "TM"
     ]
+  },
+  "leverage_options": {
+    "schema_version": "us-opt-01/v1",
+    "session_day": "2027-01-01",
+    "evaluated_at": "2027-01-02T08:19:11+08:00",
+    "valid_until": "2027-01-02T08:20:41+08:00",
+    "baseline_revision": "64d48ce1f538",
+    "macro_gate": {
+      "passed": false,
+      "in_action_window": false,
+      "vix_price": 17.69,
+      "vix_ratio": 0.8934,
+      "vix_elevated_warn": false,
+      "reason_codes": [
+        "valve_not_attack:DEFENSIVE",
+        "risk_budget_not_100",
+        "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+        "calendar_uncovered",
+        "not_trading_day",
+        "vix_unavailable:offhours_ref",
+        "macro_calendar_unverified",
+        "outside_regular_window:closed_19:19"
+      ]
+    },
+    "macro_ref_gate": {
+      "passed": false,
+      "in_action_window": false,
+      "vix_price": 17.69,
+      "vix_ratio": 0.8934,
+      "vix_elevated_warn": false,
+      "reason_codes": [
+        "valve_not_attack:DEFENSIVE",
+        "risk_budget_not_100",
+        "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+        "calendar_uncovered",
+        "not_trading_day",
+        "vix_unavailable:offhours_ref",
+        "macro_calendar_unverified"
+      ]
+    },
+    "focus_cards": {
+      "GH": {
+        "ticker": "GH",
+        "eligible": false,
+        "setup_branch": "",
+        "stop_px": 159.58,
+        "disclaimer": "同一交易机会，三选一，不叠加。杠杆仓位按初始等敞口折算，实际亏损可能超过计划风险。",
+        "leveraged_etf_candidates": [],
+        "leveraged_disabled_reason": "",
+        "option_framework_allowed": false,
+        "option_framework": {
+          "allowed": false,
+          "disabled_reason": "未满足触发条件"
+        },
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "outside_regular_window:closed_19:19",
+          "baseline_not_buy_now",
+          "setup_branch_not_met",
+          "ledger_not_fresh_same_session",
+          "underlying_spread_gt_025pct",
+          "rvol_below_gate"
+        ]
+      },
+      "AMZN": {
+        "ticker": "AMZN",
+        "eligible": false,
+        "setup_branch": "",
+        "stop_px": 265.83,
+        "disclaimer": "同一交易机会，三选一，不叠加。杠杆仓位按初始等敞口折算，实际亏损可能超过计划风险。",
+        "leveraged_etf_candidates": [],
+        "leveraged_disabled_reason": "",
+        "option_framework_allowed": false,
+        "option_framework": {
+          "allowed": false,
+          "disabled_reason": "未满足触发条件"
+        },
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "outside_regular_window:closed_19:19",
+          "day_chg_out_of_range",
+          "baseline_not_buy_now",
+          "below_entry_trigger",
+          "setup_branch_not_met",
+          "ledger_not_fresh_same_session",
+          "unverified_completed_5m_bars",
+          "rvol_below_gate"
+        ]
+      },
+      "DHR": {
+        "ticker": "DHR",
+        "eligible": false,
+        "setup_branch": "",
+        "stop_px": 232.09,
+        "disclaimer": "同一交易机会，三选一，不叠加。杠杆仓位按初始等敞口折算，实际亏损可能超过计划风险。",
+        "leveraged_etf_candidates": [],
+        "leveraged_disabled_reason": "",
+        "option_framework_allowed": false,
+        "option_framework": {
+          "allowed": false,
+          "disabled_reason": "未满足触发条件"
+        },
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "outside_regular_window:closed_19:19",
+          "baseline_not_buy_now",
+          "below_entry_trigger",
+          "setup_branch_not_met",
+          "ledger_not_fresh_same_session",
+          "ledger_not_active:WAIT_RECLAIM",
+          "unverified_completed_5m_bars",
+          "underlying_spread_gt_025pct",
+          "rvol_below_gate"
+        ]
+      },
+      "APP": {
+        "ticker": "APP",
+        "eligible": false,
+        "setup_branch": "",
+        "stop_px": 442.69,
+        "disclaimer": "同一交易机会，三选一，不叠加。杠杆仓位按初始等敞口折算，实际亏损可能超过计划风险。",
+        "leveraged_etf_candidates": [],
+        "leveraged_disabled_reason": "",
+        "option_framework_allowed": false,
+        "option_framework": {
+          "allowed": false,
+          "disabled_reason": "未满足触发条件"
+        },
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "outside_regular_window:closed_19:19",
+          "stock_rs20_out_of_range",
+          "dist_ma21_out_of_range",
+          "baseline_not_buy_now",
+          "below_entry_trigger",
+          "setup_branch_not_met",
+          "ledger_not_fresh_same_session",
+          "rvol_below_gate"
+        ]
+      },
+      "XLE": {
+        "ticker": "XLE",
+        "eligible": false,
+        "setup_branch": "",
+        "stop_px": 59.24,
+        "disclaimer": "同一交易机会，三选一，不叠加。杠杆仓位按初始等敞口折算，实际亏损可能超过计划风险。",
+        "leveraged_etf_candidates": [],
+        "leveraged_disabled_reason": "",
+        "option_framework_allowed": false,
+        "option_framework": {
+          "allowed": false,
+          "disabled_reason": "未满足触发条件"
+        },
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "outside_regular_window:closed_19:19",
+          "baseline_not_buy_now",
+          "below_entry_trigger",
+          "setup_branch_not_met",
+          "ledger_not_fresh_same_session",
+          "ledger_not_active:WAIT_RECLAIM",
+          "unverified_completed_5m_bars",
+          "vwap_band_out_of_range",
+          "rvol_below_gate"
+        ]
+      },
+      "LMT": {
+        "ticker": "LMT",
+        "eligible": false,
+        "setup_branch": "",
+        "stop_px": 575.59,
+        "disclaimer": "同一交易机会，三选一，不叠加。杠杆仓位按初始等敞口折算，实际亏损可能超过计划风险。",
+        "leveraged_etf_candidates": [],
+        "leveraged_disabled_reason": "",
+        "option_framework_allowed": false,
+        "option_framework": {
+          "allowed": false,
+          "disabled_reason": "未满足触发条件"
+        },
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "outside_regular_window:closed_19:19",
+          "day_chg_out_of_range",
+          "baseline_not_buy_now",
+          "setup_branch_not_met",
+          "ledger_not_fresh_same_session",
+          "ledger_not_active:none",
+          "unverified_completed_5m_bars",
+          "missing_vwap",
+          "underlying_spread_gt_025pct",
+          "rvol_below_gate"
+        ]
+      },
+      "IOT": {
+        "ticker": "IOT",
+        "eligible": false,
+        "setup_branch": "",
+        "stop_px": 41.52,
+        "disclaimer": "同一交易机会，三选一，不叠加。杠杆仓位按初始等敞口折算，实际亏损可能超过计划风险。",
+        "leveraged_etf_candidates": [],
+        "leveraged_disabled_reason": "",
+        "option_framework_allowed": false,
+        "option_framework": {
+          "allowed": false,
+          "disabled_reason": "未满足触发条件"
+        },
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "outside_regular_window:closed_19:19",
+          "baseline_not_buy_now",
+          "below_entry_trigger",
+          "setup_branch_not_met",
+          "ledger_not_fresh_same_session",
+          "ledger_not_active:none",
+          "unverified_completed_5m_bars",
+          "missing_vwap",
+          "underlying_spread_gt_025pct",
+          "rvol_below_gate"
+        ]
+      },
+      "RTX": {
+        "ticker": "RTX",
+        "eligible": false,
+        "setup_branch": "",
+        "stop_px": 202.27,
+        "disclaimer": "同一交易机会，三选一，不叠加。杠杆仓位按初始等敞口折算，实际亏损可能超过计划风险。",
+        "leveraged_etf_candidates": [],
+        "leveraged_disabled_reason": "",
+        "option_framework_allowed": false,
+        "option_framework": {
+          "allowed": false,
+          "disabled_reason": "未满足触发条件"
+        },
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "outside_regular_window:closed_19:19",
+          "day_chg_out_of_range",
+          "baseline_not_buy_now",
+          "below_entry_trigger",
+          "setup_branch_not_met",
+          "ledger_not_fresh_same_session",
+          "ledger_not_active:none",
+          "unverified_completed_5m_bars",
+          "missing_vwap",
+          "underlying_spread_gt_025pct",
+          "rvol_below_gate"
+        ]
+      }
+    },
+    "theme_refs": {
+      "GDX": {
+        "ticker": "GDX",
+        "eligible": false,
+        "breakout_state": "confirmed_zone_ref",
+        "actionable_now": false,
+        "status_note": "仅正盘确认后参考，盘外禁用",
+        "stop_px": 70.56,
+        "leveraged_etf_candidates": [],
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "etf_not_strong",
+          "below_ma21",
+          "etf_rs20_out_of_range",
+          "dist_high20_out_of_range"
+        ]
+      },
+      "SMH": {
+        "ticker": "SMH",
+        "eligible": false,
+        "breakout_state": "confirmed_zone_ref",
+        "actionable_now": false,
+        "status_note": "仅正盘确认后参考，盘外禁用",
+        "stop_px": 405.18,
+        "leveraged_etf_candidates": [],
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "etf_not_strong",
+          "below_ma21",
+          "etf_rs20_out_of_range",
+          "dist_high20_out_of_range"
+        ]
+      },
+      "XBI": {
+        "ticker": "XBI",
+        "eligible": false,
+        "breakout_state": "confirmed_zone_ref",
+        "actionable_now": false,
+        "status_note": "仅正盘确认后参考，盘外禁用",
+        "stop_px": 142.89,
+        "leveraged_etf_candidates": [],
+        "reason_codes": [
+          "valve_not_attack:DEFENSIVE",
+          "risk_budget_not_100",
+          "exec_perm_denied:SPY(723.41) 尚未站稳 MA21 确认位(723.52)",
+          "calendar_uncovered",
+          "not_trading_day",
+          "vix_unavailable:offhours_ref",
+          "macro_calendar_unverified",
+          "etf_not_strong",
+          "below_ma21",
+          "etf_rs20_out_of_range",
+          "dist_high20_out_of_range"
+        ]
+      }
+    }
   },
   "cross_market": {
     "global_strip": [
@@ -4614,7 +5000,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T07:45:02.342222+08:00",
+    "health_at": "2027-01-02T08:18:03.881166+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -4632,7 +5018,7 @@
     "started_at": "2026-12-30",
     "track_a": {
       "name": "A 盘 · 正盘 30m 突破对照",
-      "rule": "自动同步 Shadow 正盘 30 分钟突破计分表现（每笔虚拟分配 $20,000）",
+      "rule": "自动同步 A盘对照 正盘 30 分钟突破计分表现（每笔虚拟分配 $20,000）",
       "initial_capital": 100000.0,
       "nav": 99694.43,
       "return_pct": -0.31,
@@ -4640,8 +5026,8 @@
       "sim_slots": [],
       "closed_trades": [
         {
-          "at_bj": "12-30 04:33",
-          "sort_ts": "2026-12-30 04:33:12",
+          "at_bj": "12-30 04:43",
+          "sort_ts": "2026-12-30 04:43:44",
           "track": "A盘",
           "ticker": "INTC",
           "action": "A盘·10m平仓",
@@ -4650,11 +5036,11 @@
           "exit_px": 57.52,
           "ret_pct": -0.52,
           "pnl_usd": -103.54,
-          "reason": "Shadow 30m上穿 57.76（美东 12-29 15:30，扣双边6bp）"
+          "reason": "A盘对照 30m上穿 57.76（美东 12-29 15:30，扣双边合计 0.06%）"
         },
         {
-          "at_bj": "12-30 04:02",
-          "sort_ts": "2026-12-30 04:02:10",
+          "at_bj": "12-30 04:12",
+          "sort_ts": "2026-12-30 04:12:41",
           "track": "A盘",
           "ticker": "TSLA",
           "action": "A盘·10m平仓",
@@ -4663,11 +5049,11 @@
           "exit_px": 383.56,
           "ret_pct": -0.17,
           "pnl_usd": -34.92,
-          "reason": "Shadow 30m上穿 383.79（美东 12-29 15:00，扣双边6bp）"
+          "reason": "A盘对照 30m上穿 383.79（美东 12-29 15:00，扣双边合计 0.06%）"
         },
         {
-          "at_bj": "12-30 02:03",
-          "sort_ts": "2026-12-30 02:03:14",
+          "at_bj": "12-30 02:13",
+          "sort_ts": "2026-12-30 02:13:36",
           "track": "A盘",
           "ticker": "AAPL",
           "action": "A盘·10m平仓",
@@ -4676,11 +5062,11 @@
           "exit_px": 343.02,
           "ret_pct": -0.03,
           "pnl_usd": -5.33,
-          "reason": "Shadow 30m上穿 342.7（美东 12-29 13:00，扣双边6bp）"
+          "reason": "A盘对照 30m上穿 342.7（美东 12-29 13:00，扣双边合计 0.06%）"
         },
         {
-          "at_bj": "12-30 00:31",
-          "sort_ts": "2026-12-30 00:31:40",
+          "at_bj": "12-30 00:42",
+          "sort_ts": "2026-12-30 00:42:13",
           "track": "A盘",
           "ticker": "AMZN",
           "action": "A盘·10m平仓",
@@ -4689,11 +5075,11 @@
           "exit_px": 273.08,
           "ret_pct": -0.16,
           "pnl_usd": -32.76,
-          "reason": "Shadow 30m上穿 273.17（美东 12-29 11:30，扣双边6bp）"
+          "reason": "A盘对照 30m上穿 273.17（美东 12-29 11:30，扣双边合计 0.06%）"
         },
         {
-          "at_bj": "12-30 00:01",
-          "sort_ts": "2026-12-30 00:01:40",
+          "at_bj": "12-30 00:12",
+          "sort_ts": "2026-12-30 00:12:11",
           "track": "A盘",
           "ticker": "MU",
           "action": "A盘·10m平仓",
@@ -4702,17 +5088,17 @@
           "exit_px": 728.41,
           "ret_pct": -0.65,
           "pnl_usd": -129.01,
-          "reason": "Shadow 30m上穿 732.29（美东 12-29 11:00，扣双边6bp）"
+          "reason": "A盘对照 30m上穿 732.29（美东 12-29 11:00，扣双边合计 0.06%）"
         }
       ],
       "closed_count": 5,
       "win_rate": 0.0,
-      "shadow_sync_note": "同步 Shadow(12-29..12-31)：触发 5 笔 · 计分 5 笔 · 均净收益 -0.31%"
+      "shadow_sync_note": "同步 A盘对照(12-29..12-31)：触发 5 笔 · 计分 5 笔 · 均净收益 -0.31%"
     },
     "track_b": {
       "name": "B 盘 · 板块先行波段（含 1x ETF）",
-      "rule": "6 策略精选 + 主线 1x ETF · 最多 5 槽（ATTACK $20k / CAUTIOUS $10k / DEFENSIVE 停开）· +6%卖半移保本 / -7%止损 / 峰值-10%止盈",
-      "backtest_ref": "3.2年回测 5槽复合 +290.9%（PF 1.54）",
+      "rule": "6 策略精选 + 主线 1x ETF · 最多 5 槽（正常进攻 $20k / 谨慎进攻 $10k / 防守停开）· +6%卖半移保本 / -7%止损 / 峰值-10%止盈",
+      "backtest_ref": "3.2年回测 5槽复合 +290.9%（盈利因子 1.54）",
       "initial_capital": 100000.0,
       "cash": 100000.0,
       "market_value": 0,
@@ -4742,7 +5128,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T07:46:08+08:00",
+    "updated_at": "2027-01-02T08:18:32+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -4756,7 +5142,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 07:46",
+    "last_eval_bj": "2027-01-02 08:18",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -4796,6 +5182,22 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-02 07:17",
+      "title": "霍尔木兹海峡油轮通航风险：特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
+      "summary": "北京时间1月2日07:17:50首次监测到特朗普确认打击的快讯，07:19:14采集。07:21:27以军报告伊朗来袭导弹，07:22:19采集。",
+      "tag": "重点事件",
+      "is_formal": false,
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 5,
+      "entities": [
+        {
+          "label": "油气/军工(XLE·ITA)",
+          "copy": ""
+        }
+      ]
+    },
     {
       "time": "01-02 06:37",
       "title": "霍尔木兹海峡油轮通航风险：德黑兰传出爆炸且知情人士称美方已展开新一轮打击",
@@ -5060,17 +5462,6 @@
           "copy": ""
         }
       ]
-    },
-    {
-      "time": "01-01 12:24",
-      "title": "西物院中性束离子源研发：最高加速电压122千伏及最高引出束流54安报道",
-      "summary": "北京时间1月1日12:24:35报道，12:24:58采集，研发实际时刻待核。",
-      "tag": "全球催化",
-      "is_formal": false,
-      "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 2,
-      "entities": []
     }
   ]
 }

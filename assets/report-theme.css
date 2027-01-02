@@ -306,7 +306,7 @@ img, canvas { max-width: 100%; }
 .pick-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
 .strat-kpi { background: var(--bg-surface); border-color: var(--border-subtle); border-left-color: var(--st-col); border-radius: 10px; }
 .strat-kpi:hover { background: var(--bg-elevated); }
-.plan-boxes, .act-card, .st-step, .ev-clock-box { background: var(--bg-elevated); border-color: var(--border-subtle); }
+.plan-boxes, .act-card:not(.act-card-buy):not(.act-card-sell):not(.act-card-warn), .st-step:not(.st-active), .ev-clock-box { background: var(--bg-elevated); border-color: var(--border-subtle); }
 .dual-cell:hover, .grid-row:hover { background: color-mix(in srgb, var(--bg-elevated) 72%, transparent); }
 
 /* Dense financial data */
@@ -412,8 +412,8 @@ html[data-theme="dark"] .theme-toggle:active .theme-thumb { transform: translate
 @media (max-width: 719px) {
   body.report-theme { font-size: 13px; }
   .mob-bar { padding-left: 12px; padding-right: 12px; gap: 6px; }
-  .mob-title { font-size: 13px; }
-  .mob-right { gap: 5px; }
+  .mob-title { min-width: 0; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mob-right { gap: 5px; flex-shrink: 0; }
   .page-wrap { padding: 12px 10px 36px; }
   .page-header.report-hero { gap: 16px; margin-bottom: 20px; padding: 25px 16px 20px; border-radius: 14px; }
   .page-header.report-hero::before { top: -7px; right: 7px; font-size: 9rem; }
@@ -444,6 +444,9 @@ html[data-theme="dark"] .theme-toggle:active .theme-thumb { transform: translate
   .mobile-dock { width: calc(100% - 16px); bottom: calc(8px + env(safe-area-inset-bottom)); }
   .mobile-dock a { font-size: 10px; }
   .toast { top: calc(12px + env(safe-area-inset-top)); right: 12px; left: 12px; text-align: center; }
+}
+@media (max-width: 430px) {
+  .theme-toggle-label { display: none; }
 }
 @media (max-width: 389px) {
   .mob-title { display: none; }
