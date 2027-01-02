@@ -871,7 +871,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T17:31:53+08:00",
+  "generated_at": "2027-01-02T17:41:06+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1147,7 +1147,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 17:27:06",
+    "at": "2027-01-02 17:37:15",
     "p0_count": 3,
     "other_count": 57
   },
@@ -1349,7 +1349,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "17:31",
+      "updated_hm": "17:41",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {

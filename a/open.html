@@ -581,10 +581,14 @@ body {
 .strat-bt-note { color: var(--text-muted); font-size: 11px; }
 .strat-empty { padding: 12px 15px; text-align: left; }
 .vol-lamp-foot {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 9px 15px; border-top: 1px solid var(--border-subtle); background: var(--bg-elevated);
+}
+.vol-lamp-foot-row {
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px;
-  padding: 8px 15px; border-top: 1px solid var(--border-subtle); background: var(--bg-elevated);
 }
 .vol-lamp-foot-l { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; }
+.vol-lamp-foot-exp { line-height: 1.5; }
 .vol-lamp-box {
   padding: 10px 12px; border-radius: var(--radius-md);
   background: var(--bg-elevated); border: 1px solid var(--border-subtle);
@@ -916,7 +920,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 17:31</span>
+          <span>更新 17:41</span>
           <span>·</span>
           <span>手机端只读</span>
         </div>
@@ -1519,13 +1523,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T17:31:53+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T17:41:06+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T17:31:53+08:00');
+    const ts = Date.parse('2027-01-02T17:41:06+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T17:31:53+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T17:41:06+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');

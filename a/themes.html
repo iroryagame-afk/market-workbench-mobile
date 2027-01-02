@@ -581,10 +581,14 @@ body {
 .strat-bt-note { color: var(--text-muted); font-size: 11px; }
 .strat-empty { padding: 12px 15px; text-align: left; }
 .vol-lamp-foot {
+  display: flex; flex-direction: column; gap: 4px;
+  padding: 9px 15px; border-top: 1px solid var(--border-subtle); background: var(--bg-elevated);
+}
+.vol-lamp-foot-row {
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px;
-  padding: 8px 15px; border-top: 1px solid var(--border-subtle); background: var(--bg-elevated);
 }
 .vol-lamp-foot-l { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; }
+.vol-lamp-foot-exp { line-height: 1.5; }
 .vol-lamp-box {
   padding: 10px 12px; border-radius: var(--radius-md);
   background: var(--bg-elevated); border: 1px solid var(--border-subtle);
@@ -916,7 +920,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 17:31</span>
+          <span>更新 17:41</span>
           <span>·</span>
           <span>手机端只读</span>
         </div>
@@ -973,12 +977,15 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
               <div class="ticker-title">
                 <b>沪深两市量能水位提示灯（不含北交所）</b>
                 <span class="chip chip-blue">缩量观察区（防假日缩量效应）</span>
-                <span class="muted micro tnum">截至 2026-12-31</span>
+                <span class="muted micro tnum">数据日 2026-12-31</span>
               </div>
-              <span class="muted micro tnum">当日 1.31 万亿 ｜ 5日均量 <b>1.22 万亿</b> / 近60日单日峰值 <b>2.32 万亿</b> (2026-11-30) → 水位 <b>52.4%</b>（萎缩 47.6%）</span>
+              <span class="micro tnum fw-600">截至 12-31 收盘：当日 1.31万亿 · 5日均 1.22万亿 ÷ 60日峰 2.32万亿（11-30） = 52.4%（萎缩 47.6%）</span>
+            </div>
+            <div class="micro" style="margin-top:5px;line-height:1.55;color:var(--text-secondary)">
+              解读：水位在 45%–55% 缩量观察区（尚未到 ≤45% 真正地量）；且 12-31 临近连续休市，节前观望易拉低成交额，勿误判地量抄底，仅作情绪参考（不影响风控总闸）。
             </div>
             <div class="muted micro" style="margin-top:4px;line-height:1.5">
-              判定口径：5日均量 ÷ 近60日单日峰值 ≤45% 为地量磨底提示、45%–55% 为缩量观察区、&gt;55% 为常规量能（严格对齐60个连续交易日）。仅作情绪温度参考，不覆盖沪指≥MA20开仓风控门控。 <b style="color:var(--warn)">临近连续休市（长假前2交易日），防假日假地量</b>
+              三档标准：5日均量 ÷ 近60日单日峰值 ≤45% 地量磨底提示 ｜ 45%–55% 缩量观察区 ｜ &gt;55% 常规量能（严格对齐60个连续交易日；长假前2交易日自动标“防假日假地量”降级）。
             </div>
           </div>
           <div class="table-wrap"><table class="etf-tbl"><thead><tr><th>#</th><th>行业 / 代表ETF</th><th class="num">10日上榜</th><th class="num">5日上榜</th><th class="num">当日</th><th class="num">5日累计</th><th class="num">10日累计</th><th class="num">20日量比</th><th class="num">收盘溢折价</th></tr></thead><tbody><tr><td class="tnum muted">1</td><td><b>油气开采</b> <span class="muted micro">油气ETF</span> <button type="button" class="code-btn" data-copy="159697">159697</button></td><td class="num tnum"><span class="chip chip-ok">6/10日</span></td><td class="num tnum">3/5日</td><td class="num tnum up">+0.72%</td><td class="num tnum up">+3.02%</td><td class="num tnum up">+3.96%</td><td class="num tnum up fw-600">1.55x</td><td class="num"><span class="tnum dn">-0.24%</span></td></tr><tr><td class="tnum muted">2</td><td><b>高股息红利</b> <span class="muted micro">红利ETF</span> <button type="button" class="code-btn" data-copy="510880">510880</button></td><td class="num tnum"><span class="chip chip-ok">6/10日</span></td><td class="num tnum">3/5日</td><td class="num tnum dn">-0.62%</td><td class="num tnum up">+1.76%</td><td class="num tnum up">+2.59%</td><td class="num tnum ">1.31x</td><td class="num"><span class="tnum up">+0.13%</span></td></tr><tr><td class="tnum muted">3</td><td><b>白酒</b> <span class="muted micro">酒ETF</span> <button type="button" class="code-btn" data-copy="512690">512690</button></td><td class="num tnum"><span class="chip chip-ok">5/10日</span></td><td class="num tnum">3/5日</td><td class="num tnum up">+0.21%</td><td class="num tnum up">+2.35%</td><td class="num tnum up">+3.23%</td><td class="num tnum ">0.57x</td><td class="num"><span class="tnum up">+0.06%</span></td></tr><tr><td class="tnum muted">4</td><td><b>银行</b> <span class="muted micro">银行ETF</span> <button type="button" class="code-btn" data-copy="512800">512800</button></td><td class="num tnum"><span class="chip chip-ok">5/10日</span></td><td class="num tnum">2/5日</td><td class="num tnum dn">-1.70%</td><td class="num tnum up">+1.76%</td><td class="num tnum up">+3.94%</td><td class="num tnum ">1.41x</td><td class="num"><span class="tnum up">+0.05%</span></td></tr><tr><td class="tnum muted">5</td><td><b>汽车整车</b> <span class="muted micro">汽车ETF</span> <button type="button" class="code-btn" data-copy="516110">516110</button></td><td class="num tnum"><span class="chip chip-ok">5/10日</span></td><td class="num tnum">2/5日</td><td class="num tnum up">+2.44%</td><td class="num tnum up">+1.30%</td><td class="num tnum up">+3.02%</td><td class="num tnum ">0.87x</td><td class="num"><span class="tnum dn">-0.18%</span></td></tr><tr><td class="tnum muted">6</td><td><b>煤炭</b> <span class="muted micro">煤炭ETF</span> <button type="button" class="code-btn" data-copy="515220">515220</button></td><td class="num tnum"><span class="chip chip-ok">5/10日</span></td><td class="num tnum">2/5日</td><td class="num tnum up">+0.93%</td><td class="num tnum up">+1.27%</td><td class="num tnum up">+0.50%</td><td class="num tnum ">0.59x</td><td class="num"><span class="tnum up">+0.11%</span></td></tr><tr><td class="tnum muted">7</td><td><b>国防军工</b> <span class="muted micro">军工ETF</span> <button type="button" class="code-btn" data-copy="512660">512660</button></td><td class="num tnum"><span class="chip chip-blue">4/10日</span></td><td class="num tnum">3/5日</td><td class="num tnum up">+2.96%</td><td class="num tnum up">+3.29%</td><td class="num tnum up">+1.99%</td><td class="num tnum ">1.09x</td><td class="num"><span class="tnum up">+0.11%</span></td></tr><tr><td class="tnum muted">8</td><td><b>计算机软件</b> <span class="muted micro">计算机ETF</span> <button type="button" class="code-btn" data-copy="512720">512720</button></td><td class="num tnum"><span class="chip chip-blue">4/10日</span></td><td class="num tnum">2/5日</td><td class="num tnum up">+5.60%</td><td class="num tnum up">+5.49%</td><td class="num tnum up">+5.28%</td><td class="num tnum up fw-600">1.72x</td><td class="num"><span class="tnum up">+0.19%</span></td></tr><tr><td class="tnum muted">9</td><td><b>人形机器人</b> <span class="muted micro">机器人ETF</span> <button type="button" class="code-btn" data-copy="562500">562500</button></td><td class="num tnum"><span class="chip chip-blue">4/10日</span></td><td class="num tnum">2/5日</td><td class="num tnum up">+4.05%</td><td class="num tnum dn">-2.39%</td><td class="num tnum up">+0.33%</td><td class="num tnum ">1.19x</td><td class="num"><span class="tnum dn">-0.03%</span></td></tr><tr><td class="tnum muted">10</td><td><b>主要消费</b> <span class="muted micro">消费ETF</span> <button type="button" class="code-btn" data-copy="159928">159928</button></td><td class="num tnum"><span class="chip chip-blue">4/10日</span></td><td class="num tnum">1/5日</td><td class="num tnum up">+0.41%</td><td class="num tnum up">+1.38%</td><td class="num tnum up">+1.38%</td><td class="num tnum ">0.84x</td><td class="num"><span class="tnum up">+0.10%</span></td></tr><tr><td class="tnum muted">11</td><td><b>锂电池</b> <span class="muted micro">电池ETF</span> <button type="button" class="code-btn" data-copy="159755">159755</button></td><td class="num tnum"><span class="chip chip-blue">3/10日</span></td><td class="num tnum">2/5日</td><td class="num tnum up">+1.44%</td><td class="num tnum up">+2.62%</td><td class="num tnum up">+1.00%</td><td class="num tnum up fw-600">1.53x</td><td class="num"><span class="tnum up">+0.03%</span></td></tr><tr><td class="tnum muted">12</td><td><b>人工智能</b> <span class="muted micro">人工智能ETF</span> <button type="button" class="code-btn" data-copy="159819">159819</button></td><td class="num tnum"><span class="chip chip-blue">3/10日</span></td><td class="num tnum">2/5日</td><td class="num tnum up">+2.75%</td><td class="num tnum up">+0.15%</td><td class="num tnum dn">-6.50%</td><td class="num tnum ">0.79x</td><td class="num"><span class="tnum up">+0.05%</span></td></tr><tr><td class="tnum muted">13</td><td><b>消费电子</b> <span class="muted micro">消费电子ETF</span> <button type="button" class="code-btn" data-copy="159732">159732</button></td><td class="num tnum"><span class="chip chip-blue">3/10日</span></td><td class="num tnum">2/5日</td><td class="num tnum up">+2.59%</td><td class="num tnum dn">-3.39%</td><td class="num tnum dn">-8.25%</td><td class="num tnum ">1.13x</td><td class="num"><span class="tnum up">+0.13%</span></td></tr><tr><td class="tnum muted">14</td><td><b>游戏传媒</b> <span class="muted micro">游戏ETF</span> <button type="button" class="code-btn" data-copy="159869">159869</button></td><td class="num tnum"><span class="chip chip-blue">3/10日</span></td><td class="num tnum">1/5日</td><td class="num tnum up">+2.70%</td><td class="num tnum dn">-1.30%</td><td class="num tnum up">+0.66%</td><td class="num tnum ">1.08x</td><td class="num"><span class="tnum up">+0.07%</span></td></tr><tr><td class="tnum muted">15</td><td><b>文化传媒</b> <span class="muted micro">传媒ETF</span> <button type="button" class="code-btn" data-copy="512980">512980</button></td><td class="num tnum"><span class="chip chip-blue">3/10日</span></td><td class="num tnum">1/5日</td><td class="num tnum up">+2.64%</td><td class="num tnum dn">-2.51%</td><td class="num tnum dn">-0.54%</td><td class="num tnum ">0.86x</td><td class="num"><span class="tnum up">+0.24%</span></td></tr></tbody></table></div>
@@ -1352,13 +1359,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T17:31:53+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T17:41:06+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T17:31:53+08:00');
+    const ts = Date.parse('2027-01-02T17:41:06+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T17:31:53+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T17:41:06+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
