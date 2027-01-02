@@ -826,7 +826,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T19:01:50+08:00",
+  "generated_at": "2027-01-02T19:03:43+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -843,8 +843,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-02 05:32 ET",
-    "updated_at": "2027-01-02T18:32:20+08:00"
+    "ny_time": "2027-01-02 06:03 ET",
+    "updated_at": "2027-01-02T19:03:15+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -1102,7 +1102,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 18:58:05",
+    "at": "2027-01-02 19:03:09",
     "p0_count": 3,
     "other_count": 57
   },
@@ -1304,7 +1304,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "19:01",
+      "updated_hm": "19:03",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -2017,6 +2017,15 @@
         "pct_chg": 7.91,
         "limit_up_count": 5,
         "constituent_count": 44,
+        "days_in_10d": 4,
+        "hist_window_days": 10,
+        "recent_days": [
+          "12-31",
+          "12-29",
+          "12-24",
+          "12-21"
+        ],
+        "persistence_tier": "持续活跃",
         "dragons": [
           {
             "code": "SZ.003029",
@@ -2156,6 +2165,14 @@
         "pct_chg": 7.61,
         "limit_up_count": 6,
         "constituent_count": 31,
+        "days_in_10d": 3,
+        "hist_window_days": 10,
+        "recent_days": [
+          "12-31",
+          "12-29",
+          "12-21"
+        ],
+        "persistence_tier": "反复发酵",
         "dragons": [
           {
             "code": "SH.600571",
@@ -2265,6 +2282,15 @@
         "pct_chg": 6.96,
         "limit_up_count": 6,
         "constituent_count": 61,
+        "days_in_10d": 4,
+        "hist_window_days": 10,
+        "recent_days": [
+          "12-31",
+          "12-29",
+          "12-24",
+          "12-21"
+        ],
+        "persistence_tier": "持续活跃",
         "dragons": [
           {
             "code": "SH.600850",
@@ -2416,6 +2442,12 @@
         "pct_chg": 6.44,
         "limit_up_count": 13,
         "constituent_count": 118,
+        "days_in_10d": 1,
+        "hist_window_days": 10,
+        "recent_days": [
+          "12-31"
+        ],
+        "persistence_tier": "首日新进",
         "dragons": [
           {
             "code": "SZ.000938",
@@ -2559,6 +2591,13 @@
         "pct_chg": 5.85,
         "limit_up_count": 10,
         "constituent_count": 111,
+        "days_in_10d": 2,
+        "hist_window_days": 10,
+        "recent_days": [
+          "12-31",
+          "12-29"
+        ],
+        "persistence_tier": "反复发酵",
         "dragons": [
           {
             "code": "SH.688031",
@@ -2708,6 +2747,14 @@
         "pct_chg": 8.14,
         "limit_up_count": 4,
         "constituent_count": 20,
+        "days_in_10d": 3,
+        "hist_window_days": 10,
+        "recent_days": [
+          "12-31",
+          "12-29",
+          "12-25"
+        ],
+        "persistence_tier": "反复发酵",
         "dragons": [
           {
             "code": "SH.688030",
@@ -2814,6 +2861,13 @@
         "pct_chg": 8.06,
         "limit_up_count": 3,
         "constituent_count": 14,
+        "days_in_10d": 2,
+        "hist_window_days": 10,
+        "recent_days": [
+          "12-31",
+          "12-21"
+        ],
+        "persistence_tier": "反复发酵",
         "dragons": [],
         "cores": [
           {
@@ -2909,6 +2963,14 @@
         "pct_chg": 6.99,
         "limit_up_count": 2,
         "constituent_count": 46,
+        "days_in_10d": 3,
+        "hist_window_days": 10,
+        "recent_days": [
+          "12-31",
+          "12-29",
+          "12-21"
+        ],
+        "persistence_tier": "反复发酵",
         "dragons": [
           {
             "code": "SH.688435",
@@ -5249,8 +5311,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 19:01",
-      "updated": "2027-01-02T19:01:50+08:00",
+      "asof": "2027-01-02 19:03",
+      "updated": "2027-01-02T19:03:43+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
