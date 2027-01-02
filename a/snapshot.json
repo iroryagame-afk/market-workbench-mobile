@@ -3,7 +3,7 @@
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
   "public_event_picks": {
     "status": "ok",
-    "published": "2027-01-02 10:19",
+    "published": "2027-01-02 11:13",
     "slots": [
       {
         "kind": "cn",
@@ -52,9 +52,9 @@
       {
         "kind": "hour",
         "kind_label": "小时监控",
-        "slot": "2027-01-02 10:00",
+        "slot": "2027-01-02 11:00",
         "state": "当日场次",
-        "asof_hm": "10:19:39",
+        "asof_hm": "11:13:42",
         "count_label": "小时静默",
         "candidates": []
       }
@@ -70,16 +70,21 @@
         "is_reversed": false,
         "within_24h": true,
         "major_time": "2027-01-02 07:17",
-        "latest_time": "2027-01-02 09:59",
-        "latest_step": "伊媒称前核谈判代表贾利利身亡及科威特军方说明拦截",
-        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9340192.d.html",
+        "latest_time": "2027-01-02 11:08",
+        "latest_step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
         "impact": {
           "benefit": [],
           "damage": [],
-          "watch": [],
-          "invalidate": []
+          "watch": [
+            "A股暂无可核实直接受益或受损映射"
+          ],
+          "invalidate": [
+            "复航且出口稳定则持续冲击减弱",
+            "若打击限于军事目标且航运恢复，持续供应冲击假设失效"
+          ]
         },
         "timeline": [
           {
@@ -99,9 +104,9 @@
             "is_latest": false
           },
           {
-            "time_str": "09:59",
-            "step": "伊媒称前核谈判代表贾利利身亡及科威特军方说明拦截",
-            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9340192.d.html",
+            "time_str": "11:08",
+            "step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
             "host": "finance.sina.cn",
             "is_major": false,
             "is_latest": true
@@ -126,8 +131,15 @@
         "impact": {
           "benefit": [],
           "damage": [],
-          "watch": [],
-          "invalidate": []
+          "watch": [
+            "具体对象、产品、税率和实施日期尚未公布，暂不把任何一家企业列为受益股",
+            "比亚迪（002594）可能在国内同价位车型竞争中受益，但自身赴美准入也受限",
+            "上汽集团（600104）与通用有合资业务，须核实本地生产是否涉及",
+            "宁德时代（300750）未见电芯禁售或新订单证据"
+          ],
+          "invalidate": [
+            "若措施范围有限、设过渡期或双方协商缓和，替代需求可能不出现"
+          ]
         },
         "timeline": [
           {
@@ -166,8 +178,12 @@
         "impact": {
           "benefit": [],
           "damage": [],
-          "watch": [],
-          "invalidate": []
+          "watch": [
+            "A股暂无可核实直接受益或受损映射"
+          ],
+          "invalidate": [
+            "若豁免扩大、税基较小或谈判改变执行条件，成本冲击将减弱"
+          ]
         },
         "timeline": [
           {
@@ -198,7 +214,9 @@
         "impact": {
           "benefit": [],
           "damage": [],
-          "watch": [],
+          "watch": [
+            "A股暂无可核实直接受益或受损映射"
+          ],
           "invalidate": []
         },
         "timeline": [
@@ -228,10 +246,18 @@
         "source_host": "www.dfc.gov",
         "formal_count": 0,
         "impact": {
-          "benefit": [],
-          "damage": [],
-          "watch": [],
-          "invalidate": []
+          "benefit": [
+            "燃料用户受益"
+          ],
+          "damage": [
+            "向欧洲出口柴油的炼厂可能承压"
+          ],
+          "watch": [
+            "A股暂无可核实直接受益或受损映射"
+          ],
+          "invalidate": [
+            "审批失败、资产被接管或原料替换成本上升均可能阻断传导"
+          ]
         },
         "timeline": [
           {
@@ -246,7 +272,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T10:55:58+08:00",
+  "generated_at": "2027-01-02T11:14:15+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -522,7 +548,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 10:51:51",
+    "at": "2027-01-02 11:12:07",
     "p0_count": 3,
     "other_count": 56
   },
@@ -724,7 +750,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "10:55",
+      "updated_hm": "11:14",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -3179,7 +3205,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T10:19:39+08:00",
+    "published": "2027-01-02T11:13:42+08:00",
     "count": 7,
     "items": [
       {
@@ -3364,16 +3390,25 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T10:19:39+08:00",
+    "global_news_published": "2027-01-02T11:13:42+08:00",
     "global_news": [
       {
         "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：伊媒称前核谈判代表贾利利身亡及科威特军方说明拦截",
+        "headline": "霍尔木兹海峡油轮通航风险：伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
         "detail": "",
-        "step": "伊媒称前核谈判代表贾利利身亡及科威特军方说明拦截",
-        "time": "2027-01-02T09:59:08+08:00",
+        "step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
+        "time": "2027-01-02T11:08:12+08:00",
         "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9340192.d.html"
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html"
+      },
+      {
+        "topic": "网络交易小程序平台合规经营指引",
+        "headline": "网络交易小程序平台合规经营指引：三部门印发报道明确经营者信息至少每六个月更新核验",
+        "detail": "",
+        "step": "三部门印发报道明确经营者信息至少每六个月更新核验",
+        "time": "2027-01-02T10:30:31+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrp4863822.d.html"
       },
       {
         "topic": "亿纬锂能2026年度业绩预告",
@@ -3464,15 +3499,6 @@
         "time": "2027-01-01T16:34:54+08:00",
         "major": false,
         "url": "https://finance.eastmoney.com/a/202701013969849797.html"
-      },
-      {
-        "topic": "消费级存储芯片合约价格",
-        "headline": "消费级存储芯片合约价格：北京时间1月1日09:56:51早间报道，09:59:25采集，本轮补核",
-        "detail": "原数据12月31日发布，具体时分未核；韩媒转述DRAMeXchange，PC DDR4 8Gb固定价28美元持平，模组用DDR5 16Gb从51降至46美元",
-        "step": "十二月PC DDR4持平及模组用DDR5下跌9.8%",
-        "time": "2027-01-01T09:56:51+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202701013969814616.html"
       }
     ]
   },
@@ -4600,8 +4626,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 10:55",
-      "updated": "2027-01-02T10:55:57+08:00",
+      "asof": "2027-01-02 11:14",
+      "updated": "2027-01-02T11:14:13+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
