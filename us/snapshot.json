@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T13:59:46+08:00",
-  "ny_time": "2027-01-02 00:59 ET",
+  "generated_at": "2027-01-02T14:30:30+08:00",
+  "ny_time": "2027-01-02 01:30 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1964.8,
+      "age_min": 1995.5,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T13:59:46+08:00",
-    "valid_until": "2027-01-02T14:59:46+08:00"
+    "evaluated_at": "2027-01-02T14:30:30+08:00",
+    "valid_until": "2027-01-02T15:30:30+08:00"
   },
   "indices": [
     {
@@ -2245,7 +2245,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "13:59",
+    "updated_at_bj": "14:30",
     "phase": "closed",
     "phase_label": "休市静默",
     "counts": {
@@ -3868,7 +3868,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 13:59",
+      "checked_at": "2027-01-02 14:30",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4400,9 +4400,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 13:20",
-    "brief_date": "01-02 13:20",
-    "brief_age_hours": 0.7,
+    "session_label": "实时事件池 · 更新 01-02 14:20",
+    "brief_date": "01-02 14:20",
+    "brief_age_hours": 0.2,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4540,7 +4540,7 @@
     ],
     "event_selection": {
       "status": "ok",
-      "published": "2027-01-02 13:21",
+      "published": "2027-01-02 14:21",
       "major_events": [
         {
           "event_id": "EVT-20261228-006",
@@ -4552,9 +4552,9 @@
           "is_reversed": false,
           "within_24h": true,
           "major_time": "2027-01-02 12:57",
-          "latest_time": "2027-01-02 12:57",
-          "latest_step": "",
-          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
+          "latest_time": "2027-01-02 13:31",
+          "latest_step": "海军强调违规装载点风险，迪拜离港逐步恢复并保留取消清单",
+          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9189418.d.html",
           "source_host": "finance.sina.cn",
           "formal_count": 0,
           "impact": {
@@ -4566,14 +4566,6 @@
             "invalidate": []
           },
           "timeline": [
-            {
-              "time_str": "06:37",
-              "step": "德黑兰传出爆炸且知情人士称美方已展开新一轮打击",
-              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzt5004838.d.html",
-              "host": "finance.sina.cn",
-              "is_major": true,
-              "is_latest": false
-            },
             {
               "time_str": "07:17",
               "step": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
@@ -4588,6 +4580,14 @@
               "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
               "host": "finance.sina.cn",
               "is_major": true,
+              "is_latest": false
+            },
+            {
+              "time_str": "13:31",
+              "step": "海军强调违规装载点风险，迪拜离港逐步恢复并保留取消清单",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9189418.d.html",
+              "host": "finance.sina.cn",
+              "is_major": false,
               "is_latest": true
             }
           ]
@@ -4830,10 +4830,10 @@
         {
           "kind": "hour",
           "kind_label": "小时监控",
-          "slot": "2027-01-02 13:00",
+          "slot": "2027-01-02 14:00",
           "state": "当日场次",
-          "asof_hm": "13:20:47",
-          "count_label": "已出报 · 无美股候选",
+          "asof_hm": "14:21:04",
+          "count_label": "小时静默",
           "candidates": []
         }
       ],
@@ -4894,7 +4894,7 @@
         }
       ],
       "perf_review": {
-        "asof": "01-02 13:28",
+        "asof": "01-02 14:29",
         "rows": [
           {
             "slot": "2026-12-31",
@@ -4943,8 +4943,8 @@
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
     "session_day": "2027-01-02",
-    "evaluated_at": "2027-01-02T13:59:46+08:00",
-    "valid_until": "2027-01-02T14:01:16+08:00",
+    "evaluated_at": "2027-01-02T14:30:30+08:00",
+    "valid_until": "2027-01-02T14:32:00+08:00",
     "baseline_revision": "68c800748198",
     "macro_gate": {
       "passed": false,
@@ -4960,7 +4960,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_00:59"
+        "outside_regular_window:closed_01:30"
       ]
     },
     "macro_ref_gate": {
@@ -5001,7 +5001,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_00:59",
+          "outside_regular_window:closed_01:30",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -5032,7 +5032,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_00:59",
+          "outside_regular_window:closed_01:30",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5064,7 +5064,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_00:59",
+          "outside_regular_window:closed_01:30",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5097,7 +5097,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_00:59",
+          "outside_regular_window:closed_01:30",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -5130,7 +5130,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_00:59",
+          "outside_regular_window:closed_01:30",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5163,7 +5163,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_00:59",
+          "outside_regular_window:closed_01:30",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5197,7 +5197,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_00:59",
+          "outside_regular_window:closed_01:30",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5231,7 +5231,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_00:59",
+          "outside_regular_window:closed_01:30",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5745,7 +5745,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T13:59:33.350462+08:00",
+    "health_at": "2027-01-02T14:29:39.314248+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -5873,7 +5873,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T13:59:38+08:00",
+    "updated_at": "2027-01-02T14:30:23+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -5887,7 +5887,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 13:59",
+    "last_eval_bj": "2027-01-02 14:30",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -5927,6 +5927,39 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-02 14:07",
+      "title": "伊朗克尔曼铜矿及钛厂遇袭报道：媒体称一座铜矿及一家钛厂遇袭，生产影响未核",
+      "summary": "媒体快讯于2027-01-02 14:07:17+08:00 发布，2027-01-02 14:08:40+仅有伊媒转述",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9785191.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 3,
+      "entities": [
+        {
+          "label": "COPX 铜矿",
+          "copy": "COPX"
+        }
+      ]
+    },
+    {
+      "time": "01-02 13:31",
+      "title": "霍尔木兹海峡油轮通航风险：海军强调违规装载点风险，迪拜离港逐步恢复并保留取消清单",
+      "summary": "新浪转述海军说法于2027-01-02 13:31:35+08:00 可见，2027-01-02 13:34:21+强调直接针对违规船只的装货地点。新华社转述于2027-01-02 13:38:56+08:00 可见，2027-01-02 13:40:31+表述包含船只及装载点。两者均指伊方警告，未见原文确认把此前公布的21:30靠泊限制提前，亦未证实实际打击油轮或码头",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9189418.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-02 12:57",
       "title": "霍尔木兹海峡油轮通航风险：伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
@@ -6003,6 +6036,20 @@
       "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-02 10:47",
+      "title": "天津海晶盐渔光储项目全容量并网：1000兆瓦海晶电站全容量并网报道，年均发电量预计16亿千瓦时",
+      "summary": "人民网北京时间1月2日10:47已报道，原文精确至分钟，机器字段秒位为占位。央视快讯2027-01-02 14:09:21+08:00 发布，2027-01-02 14:11:49+并网具体时点待核",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.people.com.cn/n1/2027/0102/c1004-40862258.html",
+      "source_host": "finance.people.com.cn",
+      "impact": "neutral",
+      "impact_label": "中性",
       "stars": 2,
       "entities": []
     },
@@ -6250,53 +6297,6 @@
       "is_major": false,
       "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/?extended-comments=1",
       "source_host": "9to5google.com",
-      "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-02 00:03",
-      "title": "美国众议院先进模型开发暂停倡议传闻：市场消息称杰弗里斯呼吁暂停先进模型开发待核",
-      "summary": "北京时间1月2日00:03:31新浪市场消息未核得讲话原文或正式提案",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhekcv9599249.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-01 23:26",
-      "title": "美国与古巴紧张局势：古方官员据报认可无人机照片并称用途为防御",
-      "summary": "北京时间1月1日23:26:51新浪转述古方认可照片，23:27:13续称防御用途未取得古方原文，按待核处理",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhekcv9585130.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
-        }
-      ]
-    },
-    {
-      "time": "01-01 22:15",
-      "title": "米其林网络安全事件与轮胎交付风险：米其林披露网络安全事件及防护措施可能影响服务",
-      "summary": "北京时间1月1日22:15 GlobeNewswire公告列表原文页未能复取。22:28:40新浪转述部分应用可能中断，未核实停产或延迟交货",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3429004/0/en/michelin-information-concerning-a-cybersecurity-incident.html",
-      "source_host": "www.globenewswire.com",
       "impact": "neutral",
       "impact_label": "中性",
       "stars": 2,
