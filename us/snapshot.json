@@ -4456,7 +4456,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-02 19:22",
     "brief_date": "01-02 19:22",
-    "brief_age_hours": 0.7,
+    "brief_age_hours": 0.8,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4469,8 +4469,7 @@
         "confidence": "85分·PASS",
         "time_label": "12-31 11:52",
         "price": 56.3,
-        "change_pct": 12.53,
-        "name": "麦克莫兰铜金"
+        "change_pct": 12.53
       },
       {
         "ticker": "NRG",
@@ -4481,8 +4480,7 @@
         "confidence": "79分·PASS",
         "time_label": "12-30 23:35",
         "price": 104.87,
-        "change_pct": -1.75,
-        "name": "NRG Energy"
+        "change_pct": -1.75
       }
     ],
     "watch_leads": [
@@ -4493,8 +4491,7 @@
         "bias": "bull",
         "bias_label": "偏多·待核",
         "price": 82.19,
-        "change_pct": 0.75,
-        "name": "阿里巴巴"
+        "change_pct": 0.75
       },
       {
         "ticker": "TSLA",
@@ -4503,8 +4500,7 @@
         "bias": "bear",
         "bias_label": "偏空·待核",
         "price": 389.99,
-        "change_pct": 0.63,
-        "name": "特斯拉"
+        "change_pct": 0.63
       },
       {
         "ticker": "NIO",
@@ -4513,8 +4509,7 @@
         "bias": "bull",
         "bias_label": "偏多·待核",
         "price": 2.53,
-        "change_pct": 1.2,
-        "name": "蔚来"
+        "change_pct": 1.2
       },
       {
         "ticker": "LI",
@@ -4523,8 +4518,7 @@
         "bias": "bull",
         "bias_label": "偏多·待核",
         "price": 12.41,
-        "change_pct": 2.39,
-        "name": "理想汽车"
+        "change_pct": 2.39
       },
       {
         "ticker": "TM",
@@ -4533,8 +4527,7 @@
         "bias": "bear",
         "bias_label": "偏空·待核",
         "price": 222.23,
-        "change_pct": -0.09,
-        "name": "丰田汽车"
+        "change_pct": -0.09
       }
     ],
     "risk_vetoes": [
@@ -4543,16 +4536,14 @@
         "reason": "[01-01 06:23] Oculis干眼症注册试验未达终点：Oculis（美股 OCS）干眼症药物关键试验失败，盘后跌约16.5%。公司将研发资源转向神经眼科。本轮为风险预警，无可靠受益候选 首次公布结果｜北京时间2027年1月1日05:05公告Oculis干眼症注册试验PREDICT-1未达到主要及关键次要终点。",
         "time_label": "01-01 06:23",
         "price": 7.82,
-        "change_pct": -1.64,
-        "name": "Oculis"
+        "change_pct": -1.64
       },
       {
         "ticker": "DDOG",
         "reason": "[01-01 05:22] Datadog合作伙伴数据安全事件：北京时间1月1日04:04:05报道此前媒体披露合作伙伴数据风险，发言人称少数伙伴账户受影响。04:04:14发言人后续回应称问题已修复，其他系统和客户未受影响。广泛流失风险下修，非独立审计，未见新增订单。",
         "time_label": "01-01 05:22",
         "price": 200.73,
-        "change_pct": -0.84,
-        "name": "Datadog"
+        "change_pct": -0.84
       }
     ],
     "macro_clock": [
@@ -4597,7 +4588,7 @@
           "level": "L3",
           "level_label": "L3 · 升级爆发",
           "level_reason": "24小时内实质升级 · 事件L3不等于买后连涨，先看提前涨幅与跳空",
-          "escalation_age_hours": 3.49,
+          "escalation_age_hours": 3.6,
           "last_material_escalation_at": "2027-01-02 16:35",
           "major_time": "2027-01-02 16:35",
           "latest_time": "2027-01-02 18:56",
@@ -4736,7 +4727,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 32.08,
+          "escalation_age_hours": 32.19,
           "last_material_escalation_at": "2027-01-01 12:00",
           "major_time": "2027-01-01 12:00",
           "latest_time": "2027-01-01 12:00",
@@ -4794,7 +4785,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 38.59,
+          "escalation_age_hours": 38.7,
           "last_material_escalation_at": "2027-01-01 05:30",
           "major_time": "2027-01-01 05:30",
           "latest_time": "2027-01-01 05:30",
@@ -4852,7 +4843,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 39.0,
+          "escalation_age_hours": 39.11,
           "last_material_escalation_at": "2027-01-01 05:05",
           "major_time": "2027-01-01 05:05",
           "latest_time": "2027-01-01 05:05",
@@ -4903,7 +4894,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 45.34,
+          "escalation_age_hours": 45.45,
           "last_material_escalation_at": "2026-12-31 22:45",
           "major_time": "2026-12-31 22:45",
           "latest_time": "2026-12-31 22:45",
@@ -6686,5 +6677,9 @@
       "entities": []
     }
   ],
-  "business_digest": "bdca8f532bceeca01a5a78a8a1c5bde0"
+  "business_digest": "bdca8f532bceeca01a5a78a8a1c5bde0",
+  "display_meta": {
+    "mode": "display_only_events",
+    "events_refreshed_at": "2027-01-02T20:11:46+08:00"
+  }
 }
