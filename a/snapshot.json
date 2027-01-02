@@ -3,7 +3,7 @@
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
   "public_event_picks": {
     "status": "ok",
-    "published": "2027-01-02 18:16",
+    "published": "2027-01-02 19:22",
     "slots": [
       {
         "kind": "cn",
@@ -52,9 +52,9 @@
       {
         "kind": "hour",
         "kind_label": "小时监控",
-        "slot": "2027-01-02 18:00",
+        "slot": "2027-01-02 19:00",
         "state": "当日场次",
-        "asof_hm": "18:16:45",
+        "asof_hm": "19:22:29",
         "count_label": "小时静默",
         "candidates": []
       }
@@ -74,9 +74,9 @@
         "level_reason": "近 24 小时新发实质冲击 · 板块/ETF 优先跟踪",
         "last_material_escalation_at": "2027-01-02 16:35",
         "major_time": "2027-01-02 16:35",
-        "latest_time": "2027-01-02 17:54",
-        "latest_step": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
-        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html",
+        "latest_time": "2027-01-02 18:56",
+        "latest_step": "1月2日伊方据报重提海底通信设施，阿巴丹炼厂遇袭，生产损失待核",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9095616.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
         "active_themes": [
@@ -122,10 +122,17 @@
           ]
         },
         "impact": {
-          "benefit": [],
-          "damage": [],
+          "benefit": [
+            "若未停产、已经停产且无新增损失、流量稳定或替代供给充足，新增受益逻辑不成立"
+          ],
+          "damage": [
+            "炼油受损不直接等于原油减产",
+            "行业前史显示Karoon今年之前已在2026年6月受损，MDI、TDI名义产能各4万吨/年",
+            "未核本轮前开工、受损装置和实际出口，不将名义产能计为新增缺口"
+          ],
           "watch": [
-            "A股 云天化（600096）有尿素业务，磷肥又依赖外购硫磺，成本风险可能抵消收益"
+            "A股 云天化（600096）有尿素业务，磷肥又依赖外购硫磺，成本风险可能抵消收益",
+            "万华化学有同类产品和规模优势，但缺转单、可用产能与运费后利润证据，不能推定受益"
           ],
           "invalidate": []
         },
@@ -147,9 +154,9 @@
             "is_latest": false
           },
           {
-            "time_str": "17:54",
-            "step": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
-            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html",
+            "time_str": "18:56",
+            "step": "1月2日伊方据报重提海底通信设施，阿巴丹炼厂遇袭，生产损失待核",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9095616.d.html",
             "host": "finance.sina.cn",
             "is_major": false,
             "is_latest": true
@@ -1088,7 +1095,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T19:14:37+08:00",
+  "generated_at": "2027-01-02T19:22:51+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1364,8 +1371,8 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 19:13:16",
-    "p0_count": 4,
+    "at": "2027-01-02 19:18:19",
+    "p0_count": 3,
     "other_count": 57
   },
   "market_temp": {
@@ -1566,7 +1573,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "19:14",
+      "updated_hm": "19:22",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4077,7 +4084,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T18:16:45+08:00",
+    "published": "2027-01-02T19:22:29+08:00",
     "count": 8,
     "items": [
       {
@@ -4273,16 +4280,34 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T18:16:45+08:00",
+    "global_news_published": "2027-01-02T19:22:29+08:00",
     "global_news": [
       {
         "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：**原油与承运** - 17时已报苏哈尔与卡塔尔港口调度变化",
-        "detail": "路透转引进一步支持拉斯拉凡和梅赛义德撤船说法，沿用原时点；没有据此重算卡塔尔减产",
-        "step": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
-        "time": "2027-01-02T17:54:02+08:00",
+        "headline": "霍尔木兹海峡油轮通航风险：**油品及化工** 17时已经通报苏哈尔撤船与卡塔尔工业港暂停作业的报道",
+        "detail": "卡塔尔交通部呼吁暂停海上活动，2027-01-02 18:33:59+08:00 公开，2027-01-02 18:34:16+08:00 采集 https://finance.sina.cn/7x24/2027-01-02/detai…",
+        "step": "1月2日伊方据报重提海底通信设施，阿巴丹炼厂遇袭，生产损失待核",
+        "time": "2027-01-02T18:56:46+08:00",
         "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html"
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9095616.d.html"
+      },
+      {
+        "topic": "伊朗克尔曼铜矿及钛厂遇袭报道",
+        "headline": "伊朗克尔曼铜矿及钛厂遇袭报道：新华社 2027-01-02 16:13:47+08:00 引述伊方声明，点名贾贾尔姆铝厂、哈图纳巴德铜厂",
+        "detail": "19时轮次联网追溯，登记时间见本版，首次采集精确秒数未核；当地省长说法转述称贾贾尔姆氧化铝公司两座生产车间受损",
+        "step": "补核贾贾尔姆铝厂与哈图纳巴德铜厂名称及车间受损说法",
+        "time": "2027-01-02T16:13:47+08:00",
+        "major": false,
+        "url": "https://www.xinhuanet.com/20270102/251ffd49a95347ec9f10f9f2d862449e/c.html"
+      },
+      {
+        "topic": "广汽集团年度出口与海外经营",
+        "headline": "广汽集团年度出口与海外经营：公司英文稿 2027-01-02 18:36:00+08:00 公开，2027-01-02 18:40:26+08:00 采集 https:…",
+        "detail": "同稿转载载明连续12个月增长；新闻稿完整网页未取得，不将转载视作独立背书，最早公开时间待核",
+        "step": "广汽披露2026年出口274660辆，同比增长112%",
+        "time": "2027-01-02T18:36:00+08:00",
+        "major": false,
+        "url": "https://www.prnewswire.com/news-releases/gac-advances-its-global-expansion-in-2026-reaching-new-milestones-302977281.html"
       },
       {
         "topic": "欧盟AI训练版权与授权报酬",
@@ -4310,15 +4335,6 @@
         "time": "2027-01-02T15:57:42+08:00",
         "major": false,
         "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0614222.d.html"
-      },
-      {
-        "topic": "伊朗克尔曼铜矿及钛厂遇袭报道",
-        "headline": "伊朗克尔曼铜矿及钛厂遇袭报道：原文核验：界面转引央视国际时讯页面标注1月2日15时21分，未列秒",
-        "detail": "新浪转引同一来源，2027-01-02 15:27:18+08:00 公开，2027-01-02 15:30:01+08:00 采集 https://finance.sina.cn/7x24/2027-01-02/detail-inkh…",
-        "step": "1月2日新增铝厂、铜冶炼厂和电力设施遇袭报道，生产损失未核",
-        "time": "2027-01-02T15:27:18+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0598282.d.html"
       },
       {
         "topic": "韩国汽油限价退出",
@@ -4373,15 +4389,6 @@
         "time": "2027-01-02T00:49:00+08:00",
         "major": false,
         "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/?extended-comments=1"
-      },
-      {
-        "topic": "上海南港储能柜出口与阿曼交付",
-        "headline": "上海南港储能柜出口与阿曼交付：南港披露全年1008台及阳光电源190台装船",
-        "detail": "",
-        "step": "南港披露全年1008台及阳光电源190台装船",
-        "time": "2027-01-01T18:33:25+08:00",
-        "major": false,
-        "url": "https://www.kankanews.com/detail/ebyjZ4aLqy3"
       }
     ]
   },
@@ -5573,8 +5580,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 19:14",
-      "updated": "2027-01-02T19:14:37+08:00",
+      "asof": "2027-01-02 19:22",
+      "updated": "2027-01-02T19:22:51+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
