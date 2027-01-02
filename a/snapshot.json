@@ -151,14 +151,6 @@
         },
         "timeline": [
           {
-            "time_str": "12-31 12:30",
-            "step": "HR8730送签后路透及BBC报道签署",
-            "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
-            "host": "www.govinfo.gov",
-            "is_major": true,
-            "is_latest": false
-          },
-          {
             "time_str": "01-01 12:00",
             "step": "中方明确将采取反制并适时公布措施",
             "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4253091.d.html",
@@ -280,7 +272,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T12:28:34+08:00",
+  "generated_at": "2027-01-02T12:58:44+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -297,8 +289,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-01 23:27 ET",
-    "updated_at": "2027-01-02T12:27:48+08:00"
+    "ny_time": "2027-01-01 23:58 ET",
+    "updated_at": "2027-01-02T12:58:29+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -556,7 +548,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 12:28:07",
+    "at": "2027-01-02 12:58:34",
     "p0_count": 3,
     "other_count": 58
   },
@@ -758,7 +750,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "12:28",
+      "updated_hm": "12:58",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4634,8 +4626,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 12:28",
-      "updated": "2027-01-02T12:28:32+08:00",
+      "asof": "2027-01-02 12:58",
+      "updated": "2027-01-02T12:58:43+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
