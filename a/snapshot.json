@@ -3,7 +3,7 @@
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
   "public_event_picks": {
     "status": "ok",
-    "published": "2027-01-02 17:20",
+    "published": "2027-01-02 18:16",
     "slots": [
       {
         "kind": "cn",
@@ -52,10 +52,10 @@
       {
         "kind": "hour",
         "kind_label": "小时监控",
-        "slot": "2027-01-02 17:00",
+        "slot": "2027-01-02 18:00",
         "state": "当日场次",
-        "asof_hm": "17:20:09",
-        "count_label": "已出报 · 无A股候选",
+        "asof_hm": "18:16:45",
+        "count_label": "小时静默",
         "candidates": []
       }
     ],
@@ -74,9 +74,9 @@
         "level_reason": "近 24 小时新发实质冲击 · 板块/ETF 优先跟踪",
         "last_material_escalation_at": "2027-01-02 16:35",
         "major_time": "2027-01-02 16:35",
-        "latest_time": "2027-01-02 16:35",
-        "latest_step": "",
-        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
+        "latest_time": "2027-01-02 17:54",
+        "latest_step": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
         "active_themes": [
@@ -131,14 +131,6 @@
         },
         "timeline": [
           {
-            "time_str": "07:17",
-            "step": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
-            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9969068.d.html",
-            "host": "finance.sina.cn",
-            "is_major": true,
-            "is_latest": false
-          },
-          {
             "time_str": "12:57",
             "step": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
             "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
@@ -152,6 +144,14 @@
             "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
             "host": "finance.sina.cn",
             "is_major": true,
+            "is_latest": false
+          },
+          {
+            "time_str": "17:54",
+            "step": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html",
+            "host": "finance.sina.cn",
+            "is_major": false,
             "is_latest": true
           }
         ]
@@ -966,7 +966,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T18:13:15+08:00",
+  "generated_at": "2027-01-02T18:17:29+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -983,8 +983,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-02 05:01 ET",
-    "updated_at": "2027-01-02T18:01:24+08:00"
+    "ny_time": "2027-01-02 05:13 ET",
+    "updated_at": "2027-01-02T18:13:41+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -1444,7 +1444,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "18:13",
+      "updated_hm": "18:17",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -3899,7 +3899,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T17:20:39+08:00",
+    "published": "2027-01-02T18:16:45+08:00",
     "count": 8,
     "items": [
       {
@@ -4100,16 +4100,34 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T17:20:39+08:00",
+    "global_news_published": "2027-01-02T18:16:45+08:00",
     "global_news": [
       {
         "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：**海湾航运风险从口头警告推进到撤船指令",
-        "detail": "** 阿曼苏哈尔港据报要求船只离港，卡塔尔能源两座工业港据报暂停作业；重点核查液化天然气（LNG）、尿素和硫磺能否按期装船",
-        "step": "1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
-        "time": "2027-01-02T16:35:52+08:00",
-        "major": true,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html"
+        "headline": "霍尔木兹海峡油轮通航风险：**原油与承运** - 17时已报苏哈尔与卡塔尔港口调度变化",
+        "detail": "路透转引进一步支持拉斯拉凡和梅赛义德撤船说法，沿用原时点；没有据此重算卡塔尔减产",
+        "step": "伊拉克巴士拉附近单平台据报暂停装载，以色列部分海上气田临时停运",
+        "time": "2027-01-02T17:54:02+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9642559.d.html"
+      },
+      {
+        "topic": "欧盟AI训练版权与授权报酬",
+        "headline": "欧盟AI训练版权与授权报酬：欧洲议会2026年3月已表达版权保护诉求",
+        "detail": "欧委会9月启动咨询，延至11月10日；1月2日外媒摘要页面标注北京时间14时01分，仅到分钟",
+        "step": "欧委会副主席被引述拟强化权利人议价能力，未见法定收费安排",
+        "time": "2027-01-02T17:38:37+08:00",
+        "major": false,
+        "url": "https://www.ithome.com/1/050/976.htm"
+      },
+      {
+        "topic": "小鹏汽车季度交付",
+        "headline": "小鹏汽车季度交付：公司披露显示上季交付170530辆，仍在原指引内",
+        "detail": "新增为新浪转述，2027-01-02 17:27:48+08:00 公开，2027-01-02 17:30:41+08:00 采集 https://finance.sina.cn/7x24/2027-01-02/detail-inkhh…",
+        "step": "1月2日何小鹏称元旦锁单同比显著增加，未公布数量和口径",
+        "time": "2027-01-02T17:27:48+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9045229.d.html"
       },
       {
         "topic": "俄乌假日停火与战俘交换",
@@ -4191,24 +4209,6 @@
         "time": "2027-01-01T18:33:25+08:00",
         "major": false,
         "url": "https://www.kankanews.com/detail/ebyjZ4aLqy3"
-      },
-      {
-        "topic": "江苏消费品以旧换新执行",
-        "headline": "江苏消费品以旧换新执行：江苏报道沿用清洁机器人及厨卫补助和新能源乘用车皮卡分档",
-        "detail": "",
-        "step": "江苏报道沿用清洁机器人及厨卫补助和新能源乘用车皮卡分档",
-        "time": "2027-01-02T11:53:02+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202701023969954617.html"
-      },
-      {
-        "topic": "中国航信机场离港系统国产替代",
-        "headline": "中国航信机场离港系统国产替代：北京首都机场40家航司离港平台切换至国产ASCII",
-        "detail": "",
-        "step": "北京首都机场40家航司离港平台切换至国产ASCII",
-        "time": "2027-01-02T11:33:00+08:00",
-        "major": false,
-        "url": "https://finance.eastmoney.com/a/202701023969952730.html"
       }
     ]
   },
@@ -5400,8 +5400,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 18:13",
-      "updated": "2027-01-02T18:13:14+08:00",
+      "asof": "2027-01-02 18:17",
+      "updated": "2027-01-02T18:17:29+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
