@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T17:30:04+08:00",
-  "ny_time": "2027-01-02 04:30 ET",
+  "generated_at": "2027-01-02T17:57:02+08:00",
+  "ny_time": "2027-01-02 04:57 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 2175.1,
+      "age_min": 2202.0,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T17:30:04+08:00",
-    "valid_until": "2027-01-02T18:30:04+08:00"
+    "evaluated_at": "2027-01-02T17:57:02+08:00",
+    "valid_until": "2027-01-02T18:57:02+08:00"
   },
   "indices": [
     {
@@ -2245,7 +2245,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "17:30",
+    "updated_at_bj": "17:57",
     "phase": "closed",
     "phase_label": "休市静默",
     "counts": {
@@ -3922,7 +3922,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 17:30",
+      "checked_at": "2027-01-02 17:57",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4456,7 +4456,7 @@
     "available": true,
     "session_label": "实时事件池 · 更新 01-02 17:19",
     "brief_date": "01-02 17:19",
-    "brief_age_hours": 0.2,
+    "brief_age_hours": 0.6,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4605,17 +4605,94 @@
           "is_systemic": true,
           "is_reversed": false,
           "within_24h": true,
+          "level": "L3",
+          "level_label": "L3 · 升级爆发",
+          "level_reason": "24小时内实质升级 · 板块与代表ETF优先跟踪",
+          "escalation_age_hours": 1.35,
+          "last_material_escalation_at": "2027-01-02 16:35",
           "major_time": "2027-01-02 16:35",
           "latest_time": "2027-01-02 16:35",
           "latest_step": "",
           "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
           "source_host": "finance.sina.cn",
           "formal_count": 0,
+          "sector_impact": {
+            "benefit": [
+              {
+                "theme": "crude_tanker",
+                "sector": "原油油轮与运价（条件性受益·高波核心关注）",
+                "etfs": [
+                  "BWET"
+                ],
+                "note": "运保费飙升与绕航拉长吨海里弹性强；若全面停装致货量枯竭或恢复护航通航则反转回落"
+              },
+              {
+                "theme": "crude_energy",
+                "sector": "原油与上游能源",
+                "etfs": [
+                  "USO",
+                  "XLE",
+                  "XOP"
+                ],
+                "note": "供应扰动或非海湾溢价传导（待实际装船与库存核验）"
+              },
+              {
+                "theme": "defense",
+                "sector": "国防军工",
+                "etfs": [
+                  "ITA"
+                ],
+                "note": "军事打击/导弹与防空升级催化（观察持续性）"
+              }
+            ],
+            "watch": [
+              {
+                "theme": "general_shipping",
+                "sector": "综合航运",
+                "etfs": [
+                  "BOAT"
+                ],
+                "note": "绕航延航与货量变化并存，船东净受益待核"
+              }
+            ],
+            "damage": [
+              {
+                "theme": "airlines",
+                "sector": "航空运输",
+                "etfs": [
+                  "JETS"
+                ],
+                "note": "局部航班恢复边际缓和，仍受绕飞与航油成本承压"
+              }
+            ],
+            "active_themes": [
+              "crude_tanker",
+              "general_shipping",
+              "crude_energy",
+              "airlines",
+              "defense"
+            ]
+          },
           "impact": {
             "benefit": [],
-            "damage": [],
-            "watch": [],
-            "invalidate": []
+            "damage": [
+              "航空绕飞增加成本",
+              "若船东或保险商暂停承保靠泊，亚洲炼厂可能转向沙特红海延布港或海湾以外油源，远程运输和航油成本随之上升",
+              "达美航空 US.DAL面临航油上涨压力，炼厂业务可能部分抵消",
+              "空运绕飞和保险成本可能上升，未核到油港停装、海峡新增封航、撤单或替代采购"
+            ],
+            "watch": [
+              "运输距离增加和可装货量下降方向相反",
+              "油轮运价可能上行，装货量也可能下降，船东净受益不确定",
+              "康菲石油 US.COP美国本土产量可能受益，但卡塔尔业务也有中断风险",
+              "航运净受益未知"
+            ],
+            "invalidate": [
+              "复航、补装或库存充裕都可能使替代采购落空",
+              "若安全支持延续、按计划装运或仅涉及军事目标，供应中断假设减弱",
+              "若实际装船稳定则持续减供逻辑弱化",
+              "若禁令撤回、出现豁免或装船正常，持续减供推演将明显削弱"
+            ]
           },
           "timeline": [
             {
@@ -4653,12 +4730,32 @@
           "is_systemic": true,
           "is_reversed": false,
           "within_24h": false,
+          "level": "L2",
+          "level_label": "L2 · 僵持核验",
+          "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
+          "escalation_age_hours": 29.95,
+          "last_material_escalation_at": "2027-01-01 12:00",
           "major_time": "2027-01-01 12:00",
           "latest_time": "2027-01-01 12:00",
           "latest_step": "",
           "source_url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4253091.d.html",
           "source_host": "finance.sina.cn",
           "formal_count": 0,
+          "sector_impact": {
+            "benefit": [],
+            "watch": [],
+            "damage": [
+              {
+                "theme": "auto_tariff",
+                "sector": "汽车与零部件板块",
+                "etfs": [],
+                "note": "跨境关税与供应链合规成本压力（暂不强配宽泛ETF）"
+              }
+            ],
+            "active_themes": [
+              "auto_tariff"
+            ]
+          },
           "impact": {
             "benefit": [],
             "damage": [
@@ -4691,12 +4788,32 @@
           "is_systemic": true,
           "is_reversed": false,
           "within_24h": false,
+          "level": "L2",
+          "level_label": "L2 · 僵持核验",
+          "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
+          "escalation_age_hours": 36.45,
+          "last_material_escalation_at": "2027-01-01 05:30",
           "major_time": "2027-01-01 05:30",
           "latest_time": "2027-01-01 05:30",
           "latest_step": "",
           "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
           "source_host": "www.whitehouse.gov",
           "formal_count": 0,
+          "sector_impact": {
+            "benefit": [],
+            "watch": [],
+            "damage": [
+              {
+                "theme": "auto_tariff",
+                "sector": "汽车与零部件板块",
+                "etfs": [],
+                "note": "跨境关税与供应链合规成本压力（暂不强配宽泛ETF）"
+              }
+            ],
+            "active_themes": [
+              "auto_tariff"
+            ]
+          },
           "impact": {
             "benefit": [],
             "damage": [
@@ -4725,16 +4842,27 @@
           "unlinked": false,
           "topic": "Oculis干眼症PREDICT-1注册试验",
           "headline": "Licaminlimab主要与关键次要终点均未达到",
-          "type_label": "重大事件",
+          "type_label": "重大公司事件",
           "is_systemic": false,
           "is_reversed": false,
           "within_24h": false,
+          "level": "L2",
+          "level_label": "L2 · 僵持核验",
+          "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
+          "escalation_age_hours": 36.87,
+          "last_material_escalation_at": "2027-01-01 05:05",
           "major_time": "2027-01-01 05:05",
           "latest_time": "2027-01-01 05:05",
           "latest_step": "",
           "source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
           "source_host": "www.globenewswire.com",
           "formal_count": 0,
+          "sector_impact": {
+            "benefit": [],
+            "watch": [],
+            "damage": [],
+            "active_themes": []
+          },
           "impact": {
             "benefit": [],
             "damage": [
@@ -4765,16 +4893,27 @@
           "unlinked": true,
           "topic": "卢克石油境外资产出售",
           "headline": "Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
-          "type_label": "重大事件",
+          "type_label": "重大公司事件",
           "is_systemic": false,
           "is_reversed": false,
           "within_24h": false,
+          "level": "L2",
+          "level_label": "L2 · 僵持核验",
+          "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
+          "escalation_age_hours": 43.2,
+          "last_material_escalation_at": "2026-12-31 22:45",
           "major_time": "2026-12-31 22:45",
           "latest_time": "2026-12-31 22:45",
           "latest_step": "",
           "source_url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
           "source_host": "www.dfc.gov",
           "formal_count": 0,
+          "sector_impact": {
+            "benefit": [],
+            "watch": [],
+            "damage": [],
+            "active_themes": []
+          },
           "impact": {
             "benefit": [
               "若交割后恢复满负荷并供应非俄来源的柴油等燃料，欧洲进口需求和柴油溢价可能下降，燃料用户受益"
@@ -4878,7 +5017,7 @@
         }
       ],
       "perf_review": {
-        "asof": "01-02 16:31",
+        "asof": "01-02 17:31",
         "rows": [
           {
             "slot": "2026-12-31",
@@ -4927,8 +5066,8 @@
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
     "session_day": "2027-01-02",
-    "evaluated_at": "2027-01-02T17:30:04+08:00",
-    "valid_until": "2027-01-02T17:31:34+08:00",
+    "evaluated_at": "2027-01-02T17:57:02+08:00",
+    "valid_until": "2027-01-02T17:58:32+08:00",
     "baseline_revision": "2e0600090518",
     "macro_gate": {
       "passed": false,
@@ -4944,7 +5083,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_04:30"
+        "outside_regular_window:closed_04:57"
       ]
     },
     "macro_ref_gate": {
@@ -4985,7 +5124,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:30",
+          "outside_regular_window:closed_04:57",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -5016,7 +5155,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:30",
+          "outside_regular_window:closed_04:57",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5048,7 +5187,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:30",
+          "outside_regular_window:closed_04:57",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5081,7 +5220,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:30",
+          "outside_regular_window:closed_04:57",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -5114,7 +5253,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:30",
+          "outside_regular_window:closed_04:57",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5147,7 +5286,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:30",
+          "outside_regular_window:closed_04:57",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5181,7 +5320,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:30",
+          "outside_regular_window:closed_04:57",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5216,7 +5355,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_04:30",
+          "outside_regular_window:closed_04:57",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5730,7 +5869,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T17:30:13.592750+08:00",
+    "health_at": "2027-01-02T17:56:18.701345+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -5858,7 +5997,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T17:29:58+08:00",
+    "updated_at": "2027-01-02T17:55:49+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -5872,7 +6011,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 17:29",
+    "last_eval_bj": "2027-01-02 17:55",
     "b_candidates_next": [
       {
         "code": "SKYY",
