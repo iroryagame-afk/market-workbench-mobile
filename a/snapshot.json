@@ -80,9 +80,9 @@
         "source_host": "finance.sina.cn",
         "formal_count": 0,
         "active_themes": [
+          "tanker",
           "oil",
           "military",
-          "tanker",
           "aviation"
         ],
         "sector_ladder": {
@@ -92,14 +92,7 @@
               "sector": "石油天然气",
               "etf_code": "SZ.159697",
               "etf_name": "油气ETF",
-              "note": "需油价持续走强及供应受限兑现"
-            },
-            {
-              "theme": "military",
-              "sector": "国防军工",
-              "etf_code": "SH.512660",
-              "etf_name": "军工ETF",
-              "note": "需实质军事升级催化，防脉冲回落"
+              "note": "历史易在 T+1～T+2 冲高衰减，严防短脉冲追高；需油价持续走强与供应受限兑现"
             }
           ],
           "watch": [
@@ -108,7 +101,14 @@
               "sector": "油运航运",
               "etf_code": "",
               "etf_name": "",
-              "note": "条件性受益 · 高波核心观察：运保费飙升与绕航弹性强，若全面停装致货量枯竭或恢复通航护航则回落（不强配宽泛交运ETF）"
+              "note": "条件性受益 · 高波核心观察：运保费与绕航弹性强，区分原油油运与船东股高波分化；全面停装或恢复通航护航则回落（不强配交运ETF）"
+            },
+            {
+              "theme": "military",
+              "sector": "国防军工",
+              "etf_code": "SH.512660",
+              "etf_name": "军工ETF",
+              "note": "脉冲观察：历史易首日兑现回落，防追高"
             }
           ],
           "damage": [
@@ -966,7 +966,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T18:03:00+08:00",
+  "generated_at": "2027-01-02T18:12:37+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1242,7 +1242,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 18:02:29",
+    "at": "2027-01-02 18:07:32",
     "p0_count": 3,
     "other_count": 57
   },
@@ -1444,7 +1444,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "18:03",
+      "updated_hm": "18:12",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
