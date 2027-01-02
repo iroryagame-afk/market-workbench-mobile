@@ -1095,7 +1095,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T20:05:56+08:00",
+  "generated_at": "2027-01-02T20:15:31+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1371,7 +1371,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 20:03:55",
+    "at": "2027-01-02 20:14:01",
     "p0_count": 3,
     "other_count": 57
   },
@@ -1573,7 +1573,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "20:05",
+      "updated_hm": "20:15",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1653,6 +1653,8 @@
         "grade": "A",
         "pos_pct": "单票 5%",
         "pos_split": "",
+        "falsification_note": "跌破防守位 9.39，或所属主线龙头走弱、其余成员停止跟随扩散",
+        "second_tranche_rule": "单笔轻仓低吸试错，主线走弱即放弃加仓",
         "score_breakdown": {
           "vol": 24,
           "struct": 20,
@@ -1708,6 +1710,8 @@
         "grade": "B+",
         "pos_pct": "单票 5%",
         "pos_split": "",
+        "falsification_note": "跌破防守位 19.31，或所属主线龙头走弱、其余成员停止跟随扩散",
+        "second_tranche_rule": "单笔轻仓低吸试错，主线走弱即放弃加仓",
         "score_breakdown": {
           "vol": 24,
           "struct": 20,
@@ -1764,6 +1768,8 @@
         "grade": "B+",
         "pos_pct": "单票 5%",
         "pos_split": "",
+        "falsification_note": "跌破防守位 9.42，或所属主线龙头走弱、其余成员停止跟随扩散",
+        "second_tranche_rule": "单笔轻仓低吸试错，主线走弱即放弃加仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 20,
@@ -1823,6 +1829,8 @@
         "grade": "B+",
         "pos_pct": "单票 5%",
         "pos_split": "",
+        "falsification_note": "有效跌破防守位 57.53 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -1878,6 +1886,8 @@
         "grade": "B+",
         "pos_pct": "单票 5%",
         "pos_split": "",
+        "falsification_note": "有效跌破防守位 359.00 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -1933,6 +1943,8 @@
         "grade": "B+",
         "pos_pct": "单票 5%",
         "pos_split": "",
+        "falsification_note": "有效跌破防守位 92.49 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -1988,6 +2000,8 @@
         "grade": "B+",
         "pos_pct": "单票 5%",
         "pos_split": "",
+        "falsification_note": "有效跌破防守位 32.05 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -2040,6 +2054,8 @@
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
+        "falsification_note": "有效跌破防守位 25.30 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -2090,6 +2106,8 @@
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
+        "falsification_note": "有效跌破防守位 41.21 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -2142,6 +2160,8 @@
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
+        "falsification_note": "有效跌破防守位 75.66 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -2195,6 +2215,8 @@
         "grade": "B",
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
+        "falsification_note": "有效跌破防守位 27.01 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
           "struct": 24,
@@ -2295,6 +2317,14 @@
           "12-21"
         ],
         "persistence_tier": "持续活跃",
+        "ex_dragon_total": 24,
+        "ex_dragon_quoted": 24,
+        "quote_coverage_pct": 100.0,
+        "ex_dragon_up_pct": 100.0,
+        "ex_dragon_median_pct": 7.01,
+        "ex_dragon_limit_ups": 3,
+        "diffusion_tier": "强扩散（合力）",
+        "is_isolated_spike": false,
         "dragons": [
           {
             "code": "SZ.003029",
@@ -2436,6 +2466,14 @@
           "12-21"
         ],
         "persistence_tier": "反复发酵",
+        "ex_dragon_total": 10,
+        "ex_dragon_quoted": 10,
+        "quote_coverage_pct": 100.0,
+        "ex_dragon_up_pct": 100.0,
+        "ex_dragon_median_pct": 11.28,
+        "ex_dragon_limit_ups": 4,
+        "diffusion_tier": "强扩散（合力）",
+        "is_isolated_spike": false,
         "dragons": [
           {
             "code": "SH.600571",
@@ -2548,6 +2586,14 @@
           "12-21"
         ],
         "persistence_tier": "持续活跃",
+        "ex_dragon_total": 23,
+        "ex_dragon_quoted": 23,
+        "quote_coverage_pct": 100.0,
+        "ex_dragon_up_pct": 95.7,
+        "ex_dragon_median_pct": 5.9,
+        "ex_dragon_limit_ups": 4,
+        "diffusion_tier": "强扩散（合力）",
+        "is_isolated_spike": false,
         "dragons": [
           {
             "code": "SH.600850",
@@ -2705,6 +2751,14 @@
           "12-31"
         ],
         "persistence_tier": "首日新进",
+        "ex_dragon_total": 124,
+        "ex_dragon_quoted": 124,
+        "quote_coverage_pct": 100.0,
+        "ex_dragon_up_pct": 99.2,
+        "ex_dragon_median_pct": 5.22,
+        "ex_dragon_limit_ups": 11,
+        "diffusion_tier": "强扩散（合力）",
+        "is_isolated_spike": false,
         "dragons": [
           {
             "code": "SZ.000938",
@@ -2855,6 +2909,14 @@
           "12-29"
         ],
         "persistence_tier": "反复发酵",
+        "ex_dragon_total": 102,
+        "ex_dragon_quoted": 102,
+        "quote_coverage_pct": 100.0,
+        "ex_dragon_up_pct": 98.0,
+        "ex_dragon_median_pct": 5.3,
+        "ex_dragon_limit_ups": 8,
+        "diffusion_tier": "强扩散（合力）",
+        "is_isolated_spike": false,
         "dragons": [
           {
             "code": "SH.688031",
@@ -3012,6 +3074,14 @@
           "12-25"
         ],
         "persistence_tier": "反复发酵",
+        "ex_dragon_total": 17,
+        "ex_dragon_quoted": 17,
+        "quote_coverage_pct": 100.0,
+        "ex_dragon_up_pct": 94.1,
+        "ex_dragon_median_pct": 5.9,
+        "ex_dragon_limit_ups": 2,
+        "diffusion_tier": "强扩散（合力）",
+        "is_isolated_spike": false,
         "dragons": [
           {
             "code": "SH.688030",
@@ -3125,6 +3195,14 @@
           "12-21"
         ],
         "persistence_tier": "反复发酵",
+        "ex_dragon_total": 14,
+        "ex_dragon_quoted": 14,
+        "quote_coverage_pct": 100.0,
+        "ex_dragon_up_pct": 92.9,
+        "ex_dragon_median_pct": 4.8,
+        "ex_dragon_limit_ups": 3,
+        "diffusion_tier": "强扩散（合力）",
+        "is_isolated_spike": false,
         "dragons": [],
         "cores": [
           {
@@ -3228,6 +3306,14 @@
           "12-21"
         ],
         "persistence_tier": "反复发酵",
+        "ex_dragon_total": 37,
+        "ex_dragon_quoted": 37,
+        "quote_coverage_pct": 100.0,
+        "ex_dragon_up_pct": 97.3,
+        "ex_dragon_median_pct": 6.71,
+        "ex_dragon_limit_ups": 1,
+        "diffusion_tier": "强扩散（合力）",
+        "is_isolated_spike": false,
         "dragons": [
           {
             "code": "SH.688435",
@@ -4413,7 +4499,7 @@
       "status": "ok",
       "scope": "新影子库（Phase 1 表结构已建，T+5 计算待 Phase 2；与现役分列）",
       "versions_recorded": 0,
-      "signals_recorded": 0,
+      "signals_recorded": 11,
       "completed_t5_outcomes": 0
     }
   },
