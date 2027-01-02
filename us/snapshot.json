@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T18:01:24+08:00",
-  "ny_time": "2027-01-02 05:01 ET",
+  "generated_at": "2027-01-02T18:13:41+08:00",
+  "ny_time": "2027-01-02 05:13 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 2206.4,
+      "age_min": 2218.7,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T18:01:24+08:00",
-    "valid_until": "2027-01-02T19:01:24+08:00"
+    "evaluated_at": "2027-01-02T18:13:41+08:00",
+    "valid_until": "2027-01-02T19:13:41+08:00"
   },
   "indices": [
     {
@@ -2245,7 +2245,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "18:01",
+    "updated_at_bj": "18:13",
     "phase": "closed",
     "phase_label": "休市静默",
     "counts": {
@@ -3922,7 +3922,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 18:01",
+      "checked_at": "2027-01-02 18:13",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4454,9 +4454,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 17:19",
-    "brief_date": "01-02 17:19",
-    "brief_age_hours": 0.7,
+    "session_label": "实时事件池 · 更新 01-02 18:13",
+    "brief_date": "01-02 18:13",
+    "brief_age_hours": 0.0,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4607,8 +4607,8 @@
           "within_24h": true,
           "level": "L3",
           "level_label": "L3 · 升级爆发",
-          "level_reason": "24小时内实质升级 · 板块与代表ETF优先跟踪",
-          "escalation_age_hours": 1.43,
+          "level_reason": "24小时内实质升级 · 事件L3不等于买后连涨，先看提前涨幅与跳空",
+          "escalation_age_hours": 1.63,
           "last_material_escalation_at": "2027-01-02 16:35",
           "major_time": "2027-01-02 16:35",
           "latest_time": "2027-01-02 16:35",
@@ -4620,39 +4620,53 @@
             "benefit": [
               {
                 "theme": "crude_tanker",
-                "sector": "原油油轮与运价（条件性受益·高波核心关注）",
+                "sector": "原油运费期货（条件性核心受益·极高波动）",
                 "etfs": [
                   "BWET"
                 ],
-                "note": "运保费飙升与绕航拉长吨海里弹性强；若全面停装致货量枯竭或恢复护航通航则反转回落"
+                "note": "原油运费期货属性、延迟发酵，历史首日后曾回撤 -21.5% 再拉升，严防情绪追高；若全面停装致货量枯竭或恢复护航通航则反转回落"
               },
               {
                 "theme": "crude_energy",
-                "sector": "原油与上游能源",
+                "sector": "原油现货（核心受益）",
                 "etfs": [
-                  "USO",
-                  "XLE",
-                  "XOP"
+                  "USO"
                 ],
-                "note": "供应扰动或非海湾溢价传导（待实际装船与库存核验）"
+                "note": "直接锚定油价供应溢价（待实际装船与库存核验）"
               },
               {
-                "theme": "defense",
-                "sector": "国防军工",
+                "theme": "crude_energy",
+                "sector": "油气上游开采（次级受益）",
                 "etfs": [
-                  "ITA"
+                  "XOP"
                 ],
-                "note": "军事打击/导弹与防空升级催化（观察持续性）"
+                "note": "上游弹性次于原油现货，关注油价持续性"
               }
             ],
             "watch": [
               {
+                "theme": "crude_energy",
+                "sector": "综合能源（次级观察）",
+                "etfs": [
+                  "XLE"
+                ],
+                "note": "含下游炼化与大盘贝塔，弹性弱于原油现货与纯上游"
+              },
+              {
                 "theme": "general_shipping",
-                "sector": "综合航运",
+                "sector": "综合航运与船东股（高波分化观察）",
                 "etfs": [
                   "BOAT"
                 ],
-                "note": "绕航延航与货量变化并存，船东净受益待核"
+                "note": "船东股票（FRO/STNG/BOAT）与原油运费期货历史上常严重背离，勿混同追涨"
+              },
+              {
+                "theme": "defense",
+                "sector": "国防军工（脉冲观察）",
+                "etfs": [
+                  "ITA"
+                ],
+                "note": "历史易首日兑现回落（2026-03 D1→D20 -13.7%），严防追高"
               }
             ],
             "damage": [
@@ -4662,13 +4676,13 @@
                 "etfs": [
                   "JETS"
                 ],
-                "note": "局部航班恢复边际缓和，仍受绕飞与航油成本承压"
+                "note": "局部航班恢复边际缓和，但持续航油成本仍承压（未整体反转）"
               }
             ],
             "active_themes": [
               "crude_tanker",
-              "general_shipping",
               "crude_energy",
+              "general_shipping",
               "airlines",
               "defense"
             ]
@@ -4733,7 +4747,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 30.02,
+          "escalation_age_hours": 30.22,
           "last_material_escalation_at": "2027-01-01 12:00",
           "major_time": "2027-01-01 12:00",
           "latest_time": "2027-01-01 12:00",
@@ -4791,7 +4805,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 36.52,
+          "escalation_age_hours": 36.73,
           "last_material_escalation_at": "2027-01-01 05:30",
           "major_time": "2027-01-01 05:30",
           "latest_time": "2027-01-01 05:30",
@@ -4849,7 +4863,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 36.94,
+          "escalation_age_hours": 37.15,
           "last_material_escalation_at": "2027-01-01 05:05",
           "major_time": "2027-01-01 05:05",
           "latest_time": "2027-01-01 05:05",
@@ -4900,7 +4914,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 43.27,
+          "escalation_age_hours": 43.48,
           "last_material_escalation_at": "2026-12-31 22:45",
           "major_time": "2026-12-31 22:45",
           "latest_time": "2026-12-31 22:45",
@@ -5066,8 +5080,8 @@
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
     "session_day": "2027-01-02",
-    "evaluated_at": "2027-01-02T18:01:24+08:00",
-    "valid_until": "2027-01-02T18:02:54+08:00",
+    "evaluated_at": "2027-01-02T18:13:41+08:00",
+    "valid_until": "2027-01-02T18:15:11+08:00",
     "baseline_revision": "2e0600090518",
     "macro_gate": {
       "passed": false,
@@ -5083,7 +5097,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_05:01"
+        "outside_regular_window:closed_05:13"
       ]
     },
     "macro_ref_gate": {
@@ -5124,7 +5138,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:01",
+          "outside_regular_window:closed_05:13",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -5155,7 +5169,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:01",
+          "outside_regular_window:closed_05:13",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5187,7 +5201,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:01",
+          "outside_regular_window:closed_05:13",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5220,7 +5234,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:01",
+          "outside_regular_window:closed_05:13",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -5253,7 +5267,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:01",
+          "outside_regular_window:closed_05:13",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5286,7 +5300,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:01",
+          "outside_regular_window:closed_05:13",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5320,7 +5334,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:01",
+          "outside_regular_window:closed_05:13",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5355,7 +5369,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_05:01",
+          "outside_regular_window:closed_05:13",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5869,7 +5883,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T18:01:19.692413+08:00",
+    "health_at": "2027-01-02T18:13:22.056223+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -5997,7 +6011,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T18:00:58+08:00",
+    "updated_at": "2027-01-02T18:11:30+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -6011,7 +6025,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 18:00",
+    "last_eval_bj": "2027-01-02 18:11",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -6091,12 +6105,7 @@
       "impact": "bear",
       "impact_label": "利空",
       "stars": 4,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
-        }
-      ]
+      "entities": []
     },
     {
       "time": "01-02 15:27",
@@ -6348,12 +6357,7 @@
       "impact": "bear",
       "impact_label": "利空",
       "stars": 5,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
-        }
-      ]
+      "entities": []
     },
     {
       "time": "01-02 07:01",
@@ -6381,12 +6385,7 @@
       "impact": "bear",
       "impact_label": "利空",
       "stars": 5,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
-        }
-      ]
+      "entities": []
     },
     {
       "time": "01-02 06:20",
@@ -6399,13 +6398,8 @@
       "source_host": "finance.sina.cn",
       "impact": "neutral",
       "impact_label": "中性",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
-        }
-      ]
+      "stars": 2,
+      "entities": []
     },
     {
       "time": "01-02 05:05",
@@ -6433,12 +6427,7 @@
       "impact": "bear",
       "impact_label": "利空",
       "stars": 4,
-      "entities": [
-        {
-          "label": "油气/军工(XLE·ITA)",
-          "copy": ""
-        }
-      ]
+      "entities": []
     }
   ]
 }
