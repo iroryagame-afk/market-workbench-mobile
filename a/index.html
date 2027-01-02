@@ -895,7 +895,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 11:18</span>
+          <span>更新 11:26</span>
           <span>·</span>
           <span>手机端只读</span>
         </div>
@@ -953,7 +953,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             </div>
             <a class="more-link" href="picks.html">查看全部六大策略 →</a>
           </div>
-          <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-ok">3项策略均已更新至 12-31 收盘</span><span class="muted micro tnum">更新于 11:18 · 下次 01-04 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-ok">已更 12-31(0只)</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-ok">已更 12-31</span></span></div></div>
+          <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-ok">3项策略均已更新至 12-31 收盘</span><span class="muted micro tnum">更新于 11:26 · 下次 01-04 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-ok">已更 12-31(0只)</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-ok">已更 12-31</span></span></div></div>
           <div class="panel-body flush-y">
             <div class="ticker-list">
         <article class="ticker-row row-alert-buy" data-group="recommended" data-horizon="short" data-search="sz.300166 300166 东方国信 电子身份证 it服务概念 华为欧拉 政策/新闻催化(ai算力与国产芯片)：捷成股份发布自研ai视频创作引擎chatpv 3.0：据捷成股份消息，12月 龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.62% 成交 5.2 亿 · 拒绝追高尾巴 短线 · 1–3天 回踩买区 a">
@@ -1162,13 +1162,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T11:18:31+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T11:26:06+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T11:18:31+08:00');
+    const ts = Date.parse('2027-01-02T11:26:06+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T11:18:31+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T11:26:06+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
