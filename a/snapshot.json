@@ -69,19 +69,64 @@
         "is_systemic": true,
         "is_reversed": false,
         "within_24h": true,
+        "level": "L3",
+        "level_label": "升级爆发",
+        "level_reason": "近 24 小时新发实质冲击 · 板块/ETF 优先跟踪",
+        "last_material_escalation_at": "2027-01-02 16:35",
         "major_time": "2027-01-02 16:35",
         "latest_time": "2027-01-02 16:35",
         "latest_step": "",
         "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0636556.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
+        "active_themes": [
+          "oil",
+          "military",
+          "tanker",
+          "aviation"
+        ],
+        "sector_ladder": {
+          "benefit": [
+            {
+              "theme": "oil",
+              "sector": "石油天然气",
+              "etf_code": "SZ.159697",
+              "etf_name": "油气ETF",
+              "note": "需油价持续走强及供应受限兑现"
+            },
+            {
+              "theme": "military",
+              "sector": "国防军工",
+              "etf_code": "SH.512660",
+              "etf_name": "军工ETF",
+              "note": "需实质军事升级催化，防脉冲回落"
+            }
+          ],
+          "watch": [
+            {
+              "theme": "tanker",
+              "sector": "油运航运",
+              "etf_code": "",
+              "etf_name": "",
+              "note": "条件性受益 · 高波核心观察：运保费飙升与绕航弹性强，若全面停装致货量枯竭或恢复通航护航则回落（不强配宽泛交运ETF）"
+            }
+          ],
+          "damage": [
+            {
+              "theme": "aviation",
+              "sector": "航空机场",
+              "etf_code": "",
+              "etf_name": "",
+              "note": "无强配ETF，仅看板块；受领空绕飞、航班取消与航油成本抬升双重压制"
+            }
+          ]
+        },
         "impact": {
           "benefit": [],
-          "damage": [
-            "北美氮肥产能有替代空间，但公司此前已预期中东供应偏低，须看到新增询价及尿素售价相对天然气成本上升",
+          "damage": [],
+          "watch": [
             "A股 云天化（600096）有尿素业务，磷肥又依赖外购硫磺，成本风险可能抵消收益"
           ],
-          "watch": [],
           "invalidate": []
         },
         "timeline": [
@@ -120,12 +165,32 @@
         "is_systemic": true,
         "is_reversed": false,
         "within_24h": false,
+        "level": "L2",
+        "level_label": "僵持核验",
+        "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
+        "last_material_escalation_at": "2027-01-01 12:00",
         "major_time": "2027-01-01 12:00",
         "latest_time": "2027-01-01 12:00",
         "latest_step": "",
         "source_url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4253091.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
+        "active_themes": [
+          "auto"
+        ],
+        "sector_ladder": {
+          "benefit": [],
+          "watch": [
+            {
+              "theme": "auto",
+              "sector": "汽车与零部件",
+              "etf_code": "SH.516110",
+              "etf_name": "汽车ETF",
+              "note": "跨境准入与反制细则未落，双向波动观察"
+            }
+          ],
+          "damage": []
+        },
         "impact": {
           "benefit": [],
           "damage": [],
@@ -159,12 +224,22 @@
         "is_systemic": true,
         "is_reversed": false,
         "within_24h": false,
+        "level": "L2",
+        "level_label": "僵持核验",
+        "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
+        "last_material_escalation_at": "2027-01-01 05:30",
         "major_time": "2027-01-01 05:30",
         "latest_time": "2027-01-01 05:30",
         "latest_step": "",
         "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
         "source_host": "www.whitehouse.gov",
         "formal_count": 0,
+        "active_themes": [],
+        "sector_ladder": {
+          "benefit": [],
+          "watch": [],
+          "damage": []
+        },
         "impact": {
           "benefit": [],
           "damage": [],
@@ -191,16 +266,26 @@
         "unlinked": false,
         "topic": "Oculis干眼症PREDICT-1注册试验",
         "headline": "Licaminlimab主要与关键次要终点均未达到",
-        "type_label": "重大事件",
+        "type_label": "公司重大进展",
         "is_systemic": false,
         "is_reversed": false,
         "within_24h": false,
+        "level": "L2",
+        "level_label": "僵持核验",
+        "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
+        "last_material_escalation_at": "2027-01-01 05:05",
         "major_time": "2027-01-01 05:05",
         "latest_time": "2027-01-01 05:05",
         "latest_step": "",
         "source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
         "source_host": "www.globenewswire.com",
         "formal_count": 0,
+        "active_themes": [],
+        "sector_ladder": {
+          "benefit": [],
+          "watch": [],
+          "damage": []
+        },
         "impact": {
           "benefit": [],
           "damage": [],
@@ -225,16 +310,26 @@
         "unlinked": true,
         "topic": "卢克石油境外资产出售",
         "headline": "Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
-        "type_label": "重大事件",
+        "type_label": "公司重大进展",
         "is_systemic": false,
         "is_reversed": false,
         "within_24h": false,
+        "level": "L2",
+        "level_label": "僵持核验",
+        "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
+        "last_material_escalation_at": "2026-12-31 22:45",
         "major_time": "2026-12-31 22:45",
         "latest_time": "2026-12-31 22:45",
         "latest_step": "",
         "source_url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
         "source_host": "www.dfc.gov",
         "formal_count": 0,
+        "active_themes": [],
+        "sector_ladder": {
+          "benefit": [],
+          "watch": [],
+          "damage": []
+        },
         "impact": {
           "benefit": [
             "燃料用户受益"
@@ -871,7 +966,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T17:42:07+08:00",
+  "generated_at": "2027-01-02T17:53:48+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1147,7 +1242,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 17:37:15",
+    "at": "2027-01-02 17:52:23",
     "p0_count": 3,
     "other_count": 57
   },
@@ -1349,7 +1444,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "17:42",
+      "updated_hm": "17:53",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
