@@ -29,16 +29,33 @@ jobs:
           VISUAL_COMMIT: 8698098616fcd421a79e9de3e3bb6a1c1faef59e
         run: |
           set -euo pipefail
-          if grep -q 'report-theme.css' index.html \
-            && grep -q 'data-hero-style="c"' a/index.html \
-            && [ "$(grep -c '<select data-hero-style-select' us/index.html)" -eq 2 ]; then
+          repaired=0
+
+          repair_file() {
+            local file="$1"
+            local patch="$RUNNER_TEMP/$(echo "$file" | tr '/' '-').patch"
+            echo "Restoring visual layer: $file"
+            git show "$VISUAL_COMMIT" -- "$file" > "$patch"
+            git apply --3way "$patch"
+            repaired=1
+          }
+
+          for file in index.html a/*.html us/extended.html us/news.html us/paper.html us/picks.html us/themes.html; do
+            if ! grep -q 'report-theme.css' "$file" \
+              || ! grep -q 'report-theme.js' "$file" \
+              || { [[ "$file" == index.html || "$file" == a/*.html ]] && ! grep -q 'data-hero-style="c"' "$file"; }; then
+              repair_file "$file"
+            fi
+          done
+
+          if [ "$(grep -c '<select data-hero-style-select' us/index.html)" -ne 2 ]; then
+            repair_file us/index.html
+          fi
+
+          if [ "$repaired" -eq 0 ]; then
             echo "Visual theme is intact; no repair needed."
             exit 0
           fi
-
-          git show "$VISUAL_COMMIT" -- '*.html' > "$RUNNER_TEMP/visual-theme.patch"
-          git apply --check "$RUNNER_TEMP/visual-theme.patch"
-          git apply "$RUNNER_TEMP/visual-theme.patch"
 
           git config user.name "market-workbench-visual-bot"
           git config user.email "noreply@users.noreply.github.com"
