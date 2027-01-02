@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T21:07:23+08:00",
-  "ny_time": "2027-01-02 08:07 ET",
+  "generated_at": "2027-01-02T21:38:33+08:00",
+  "ny_time": "2027-01-02 08:38 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 2392.4,
+      "age_min": 2423.5,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T21:07:23+08:00",
-    "valid_until": "2027-01-02T22:07:23+08:00"
+    "evaluated_at": "2027-01-02T21:38:33+08:00",
+    "valid_until": "2027-01-02T22:38:33+08:00"
   },
   "indices": [
     {
@@ -2245,7 +2245,7 @@
   "active_discovery": {
     "scanned_total": 236,
     "matched_total": 13,
-    "updated_at_bj": "21:07",
+    "updated_at_bj": "21:38",
     "phase": "closed",
     "phase_label": "休市静默",
     "counts": {
@@ -3922,7 +3922,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 21:07",
+      "checked_at": "2027-01-02 21:38",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4454,9 +4454,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 20:27",
-    "brief_date": "01-02 20:27",
-    "brief_age_hours": 0.7,
+    "session_label": "实时事件池 · 更新 01-02 21:28",
+    "brief_date": "01-02 21:28",
+    "brief_age_hours": 0.2,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4572,13 +4572,13 @@
     ],
     "event_selection": {
       "status": "ok",
-      "published": "2027-01-02 20:27",
+      "published": "2027-01-02 21:28",
       "major_events": [
         {
           "event_id": "EVT-20261228-006",
           "unlinked": false,
           "topic": "霍尔木兹海峡油轮通航风险",
-          "headline": "1月2日苏哈尔港据报要求撤船，卡塔尔能源两工业港据报暂停作业",
+          "headline": "1月2日伊方要求两湾油轮限时离码头20海里，随后自称打击沙特和阿联酋石化设施",
           "type_label": "地缘冲击",
           "is_systemic": true,
           "is_reversed": false,
@@ -4586,12 +4586,12 @@
           "level": "L3",
           "level_label": "L3 · 升级爆发",
           "level_reason": "24小时内实质升级 · 事件L3不等于买后连涨，先看提前涨幅与跳空",
-          "escalation_age_hours": 4.53,
-          "last_material_escalation_at": "2027-01-02 16:35",
-          "major_time": "2027-01-02 16:35",
-          "latest_time": "2027-01-02 20:10",
-          "latest_step": "1月2日伊朗国家石化公司通报阿巴丹、卡伦、班达尔伊玛目及拉齐部分设施受击",
-          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6104380.d.html",
+          "escalation_age_hours": 0.59,
+          "last_material_escalation_at": "2027-01-02 21:02",
+          "major_time": "2027-01-02 21:02",
+          "latest_time": "2027-01-02 21:02",
+          "latest_step": "",
+          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0503903.d.html",
           "source_host": "finance.sina.cn",
           "formal_count": 0,
           "sector_impact": {
@@ -4680,10 +4680,10 @@
               "航运净受益未知"
             ],
             "invalidate": [
+              "若迅速恢复补装、库存足以周转，替代采购逻辑将减弱",
               "若未损及生产线、转运恢复或库存足够，替代逻辑减弱",
               "复航、补装或库存充裕都可能使替代采购落空",
-              "若安全支持延续、按计划装运或仅涉及军事目标，供应中断假设减弱",
-              "若实际装船稳定则持续减供逻辑弱化"
+              "若安全支持延续、按计划装运或仅涉及军事目标，供应中断假设减弱"
             ]
           },
           "timeline": [
@@ -4704,11 +4704,11 @@
               "is_latest": false
             },
             {
-              "time_str": "20:10",
-              "step": "1月2日伊朗国家石化公司通报阿巴丹、卡伦、班达尔伊玛目及拉齐部分设施受击",
-              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvh6104380.d.html",
+              "time_str": "21:02",
+              "step": "1月2日伊方要求两湾油轮限时离码头20海里，随后自称打击沙特和阿联酋石化设施",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0503903.d.html",
               "host": "finance.sina.cn",
-              "is_major": false,
+              "is_major": true,
               "is_latest": true
             }
           ]
@@ -4725,7 +4725,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 33.12,
+          "escalation_age_hours": 33.64,
           "last_material_escalation_at": "2027-01-01 12:00",
           "major_time": "2027-01-01 12:00",
           "latest_time": "2027-01-01 12:00",
@@ -4783,7 +4783,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 39.62,
+          "escalation_age_hours": 40.14,
           "last_material_escalation_at": "2027-01-01 05:30",
           "major_time": "2027-01-01 05:30",
           "latest_time": "2027-01-01 05:30",
@@ -4841,7 +4841,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 40.04,
+          "escalation_age_hours": 40.56,
           "last_material_escalation_at": "2027-01-01 05:05",
           "major_time": "2027-01-01 05:05",
           "latest_time": "2027-01-01 05:05",
@@ -4892,7 +4892,7 @@
           "level": "L2",
           "level_label": "L2 · 僵持核验",
           "level_reason": "已过首波脉冲 · 待事实兑现，禁情绪追高",
-          "escalation_age_hours": 46.37,
+          "escalation_age_hours": 46.89,
           "last_material_escalation_at": "2026-12-31 22:45",
           "major_time": "2026-12-31 22:45",
           "latest_time": "2026-12-31 22:45",
@@ -4936,14 +4936,14 @@
         "schema_version": "geo_second_wave_v1",
         "updated_at_bj": "2027-01-02 18:58",
         "display_state": "normal",
-        "expires_at_epoch": 1799051752,
+        "expires_at_epoch": 1799052802,
         "source_event": {
           "event_id": "EVT-20261228-006",
           "version": "v34",
           "headline": "阿曼苏哈尔港要求撤船、卡塔尔拉斯拉凡与梅赛义德两港暂停作业、以色列宣布天然气紧急状态临停部分海上气田；今晚21:30油轮靠泊禁令与22:00美方发布会待验",
           "credibility_gate": "HOLD",
           "lifecycle_note": "严格遵守v2.2 24h/48h生命周期，不因二阶推演或跨市场开盘人为续命",
-          "effective_anchor_bj": "2027-01-02 16:35"
+          "effective_anchor_bj": "2027-01-02 16:53"
         },
         "regime": {
           "code": "UNCERTAIN",
@@ -5207,10 +5207,10 @@
         {
           "kind": "hour",
           "kind_label": "小时监控",
-          "slot": "2027-01-02 20:00",
+          "slot": "2027-01-02 21:00",
           "state": "当日场次",
-          "asof_hm": "20:27:14",
-          "count_label": "小时静默",
+          "asof_hm": "21:28:42",
+          "count_label": "已出报 · 无美股候选",
           "candidates": []
         }
       ],
@@ -5271,7 +5271,7 @@
         }
       ],
       "perf_review": {
-        "asof": "01-02 20:33",
+        "asof": "01-02 21:34",
         "rows": [
           {
             "slot": "2026-12-31",
@@ -5320,8 +5320,8 @@
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
     "session_day": "2027-01-02",
-    "evaluated_at": "2027-01-02T21:07:23+08:00",
-    "valid_until": "2027-01-02T21:08:53+08:00",
+    "evaluated_at": "2027-01-02T21:38:33+08:00",
+    "valid_until": "2027-01-02T21:40:03+08:00",
     "baseline_revision": "2e0600090518",
     "macro_gate": {
       "passed": false,
@@ -5337,7 +5337,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_08:07"
+        "outside_regular_window:closed_08:38"
       ]
     },
     "macro_ref_gate": {
@@ -5378,7 +5378,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_08:07",
+          "outside_regular_window:closed_08:38",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -5409,7 +5409,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_08:07",
+          "outside_regular_window:closed_08:38",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5441,7 +5441,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_08:07",
+          "outside_regular_window:closed_08:38",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5474,7 +5474,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_08:07",
+          "outside_regular_window:closed_08:38",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -5507,7 +5507,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_08:07",
+          "outside_regular_window:closed_08:38",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5540,7 +5540,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_08:07",
+          "outside_regular_window:closed_08:38",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5574,7 +5574,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_08:07",
+          "outside_regular_window:closed_08:38",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5609,7 +5609,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_08:07",
+          "outside_regular_window:closed_08:38",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -6123,7 +6123,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T21:06:52.279327+08:00",
+    "health_at": "2027-01-02T21:37:58.522448+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -6251,7 +6251,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T21:07:12+08:00",
+    "updated_at": "2027-01-02T21:38:21+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -6265,7 +6265,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 21:07",
+    "last_eval_bj": "2027-01-02 21:38",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -6305,6 +6305,34 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-02 21:02",
+      "title": "霍尔木兹海峡油轮通航风险：1月2日伊方要求两湾油轮限时离码头20海里，随后自称打击沙特和阿联酋石化设施",
+      "summary": "升级｜新增限时撤离距离要求。海峡关闭为伊方说法，阿曼及伊拉克停装范围、石化设施实际受损均待核",
+      "tag": "重点事件",
+      "is_formal": false,
+      "is_major": true,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvf0503903.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 5,
+      "entities": []
+    },
+    {
+      "time": "01-02 20:54",
+      "title": "扎波罗热核电站外部供电：1月2日年内首次外部供电中断，四台应急柴油发电机启动",
+      "summary": "跟踪｜失去外部供电曾多次发生，暂无新增电力销售损失或设备采购证据",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhhvc4653796.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "bull",
+      "impact_label": "利好",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-02 20:10",
       "title": "霍尔木兹海峡油轮通航风险：1月2日伊朗国家石化公司通报阿巴丹、卡伦、班达尔伊玛目及拉齐部分设施受击",
@@ -6645,35 +6673,7 @@
       "impact_label": "中性",
       "stars": 2,
       "entities": []
-    },
-    {
-      "time": "01-02 09:59",
-      "title": "霍尔木兹海峡油轮通航风险：伊媒称前核谈判代表贾利利身亡及科威特军方说明拦截",
-      "summary": "09:59:08为北京时间报道可见时刻跨轮复核。贾利利系前核谈判代表，伊媒消息待独立核实，不等于最高领袖身亡。10:09新华社转述科威特军方说明，09:35已经出现相关威胁快讯",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9340192.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "bear",
-      "impact_label": "利空",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-02 09:44",
-      "title": "霍尔木兹海峡油轮通航风险：沙特称拦截五枚飞向哈尔吉的伊朗弹道导弹",
-      "summary": "预警后补充拦截数量，时间为快讯公开，军方首发及实际拦截时刻未知",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffit0816173.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "neutral",
-      "impact_label": "中性",
-      "stars": 2,
-      "entities": []
     }
   ],
-  "business_digest": "66f5e41d1277e97102ddf8ee4bfe4d91"
+  "business_digest": "696f9d70f5d0dc9b9054becfbc0b32dc"
 }
