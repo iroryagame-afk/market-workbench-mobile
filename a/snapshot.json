@@ -826,7 +826,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T18:45:34+08:00",
+  "generated_at": "2027-01-02T19:00:10+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1102,7 +1102,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 18:42:56",
+    "at": "2027-01-02 18:58:05",
     "p0_count": 3,
     "other_count": 57
   },
@@ -1304,7 +1304,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "18:45",
+      "updated_hm": "19:00",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1352,7 +1352,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
           "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.62%",
           "成交 5.2 亿 · 拒绝追高尾巴"
         ],
@@ -1463,7 +1463,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
           "龙头 电科数字(2连板高标) 封板带动 · 未封板 +6.48%",
           "成交 4.2 亿 · 拒绝追高尾巴"
         ],
@@ -1523,7 +1523,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
           "缠论day 笔二买（已确认）"
         ],
         "horizon_code": "swing",
@@ -1578,7 +1578,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
           "缠论day 笔一买（已确认）"
         ],
         "horizon_code": "swing",
@@ -1633,7 +1633,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
           "缠论day 笔一买（已确认）"
         ],
         "horizon_code": "swing",
@@ -1688,7 +1688,7 @@
         "asof_verified": true,
         "shadow_only_reason": null,
         "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月",
+          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
           "缠论day 笔一买（已确认）"
         ],
         "horizon_code": "swing",
@@ -2547,12 +2547,6 @@
         "policy_catalysts": [
           {
             "theme": "AI算力与国产芯片",
-            "headline": "捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月30日，捷成股份正式发布自研AI视频创作引擎ChatPV 3.0，并",
-            "time": "2026-12-31T12:49:00+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969057548.html"
-          },
-          {
-            "theme": "AI算力与国产芯片",
             "headline": "三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径(H",
             "time": "2026-12-31T14:30:25+08:00",
             "url": "https://finance.eastmoney.com/a/202612313969129670.html"
@@ -2696,15 +2690,15 @@
         "policy_catalysts": [
           {
             "theme": "AI算力与国产芯片",
-            "headline": "捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月30日，捷成股份正式发布自研AI视频创作引擎ChatPV 3.0，并",
-            "time": "2026-12-31T12:49:00+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969057548.html"
-          },
-          {
-            "theme": "AI算力与国产芯片",
             "headline": "三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径(H",
             "time": "2026-12-31T14:30:25+08:00",
             "url": "https://finance.eastmoney.com/a/202612313969129670.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "多家支付机构密集收到风险提示 要求关注AI网络攻击风险：财联社记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全",
+            "time": "2026-12-31T13:27:17+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969074313.html"
           }
         ]
       },
@@ -3006,15 +3000,15 @@
         "policy_catalysts": [
           {
             "theme": "AI算力与国产芯片",
-            "headline": "捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月30日，捷成股份正式发布自研AI视频创作引擎ChatPV 3.0，并",
-            "time": "2026-12-31T12:49:00+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969057548.html"
-          },
-          {
-            "theme": "AI算力与国产芯片",
             "headline": "三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径(H",
             "time": "2026-12-31T14:30:25+08:00",
             "url": "https://finance.eastmoney.com/a/202612313969129670.html"
+          },
+          {
+            "theme": "量子与网络安全",
+            "headline": "多家支付机构密集收到风险提示 要求关注AI网络攻击风险：财联社记者从华北、华东、华南地区多家支付机构获悉，近期支付机构密集收到不同部门的网络安全",
+            "time": "2026-12-31T13:27:17+08:00",
+            "url": "https://finance.eastmoney.com/a/202612313969074313.html"
           }
         ]
       }
@@ -3801,40 +3795,6 @@
         ]
       },
       {
-        "theme": "AI算力与国产芯片",
-        "polarity": "bullish",
-        "headline": "捷成股份发布自研AI视频创作引擎ChatPV 3.0：据捷成股份消息，12月30日，捷成股份正式发布自研AI视频创作引擎ChatPV 3.0，并携手华为视频、迭代影视共同启动“AI精品剧场”，",
-        "time": "2026-12-31T12:49:00+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313969057548.html",
-        "sectors": [
-          "AI算力",
-          "半导体芯片",
-          "通信设备"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.300166",
-            "name": "东方国信",
-            "bucket": "主线回踩"
-          },
-          {
-            "code": "SZ.300608",
-            "name": "思特奇",
-            "bucket": "主线回踩"
-          },
-          {
-            "code": "SZ.000988",
-            "name": "华工科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300308",
-            "name": "中际旭创",
-            "bucket": "备选池"
-          }
-        ]
-      },
-      {
         "theme": "中字头与央企政策",
         "polarity": "bullish",
         "headline": "6万亿化债收官：地方省4000多亿利息 助力隐性债务清零：随着北京市财政局今年底成功发行8.21亿元再融资专项债券，用于置换存量隐性债务，为期三年总额6万亿元的隐性债务置换计划全部完成。这是地",
@@ -3922,6 +3882,35 @@
         "headline": "A股三大指数午后持续拉升 沪指重回3600点：A股三大指数午后持续拉升，沪指涨0.5%，重新站上3600点，深证成指涨1.21%，创业板指涨0.77%。网络安全板块大涨掀涨停潮，贵金属、工业金",
         "time": "2026-12-31T13:55:33+08:00",
         "url": "https://finance.eastmoney.com/a/202612313969102629.html",
+        "sectors": [
+          "量子科技",
+          "网络安全",
+          "数字安全"
+        ],
+        "matched_stocks": [
+          {
+            "code": "SZ.003029",
+            "name": "吉大正元",
+            "bucket": "主线龙头"
+          },
+          {
+            "code": "SZ.000948",
+            "name": "南天信息",
+            "bucket": "主线龙头"
+          },
+          {
+            "code": "SH.600536",
+            "name": "SH.600536",
+            "bucket": "主线中军"
+          }
+        ]
+      },
+      {
+        "theme": "量子与网络安全",
+        "polarity": "bullish",
+        "headline": "国雄资本姚尚坤：2027年将聚焦AI应用与量子计算：12月31日，国雄资本董事长姚尚坤在新年贺词中表示，2027年将重点布局人工智能应用、量子计算等领域。他认为，AI可提升企业治理效率，但战略",
+        "time": "2026-12-31T14:05:15+08:00",
+        "url": "https://finance.eastmoney.com/a/202612313969109949.html",
         "sectors": [
           "量子科技",
           "网络安全",
