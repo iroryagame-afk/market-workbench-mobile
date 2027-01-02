@@ -3,7 +3,7 @@
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
   "public_event_picks": {
     "status": "ok",
-    "published": "2027-01-02 13:21",
+    "published": "2027-01-02 14:21",
     "slots": [
       {
         "kind": "cn",
@@ -52,10 +52,10 @@
       {
         "kind": "hour",
         "kind_label": "小时监控",
-        "slot": "2027-01-02 13:00",
+        "slot": "2027-01-02 14:00",
         "state": "当日场次",
-        "asof_hm": "13:20:47",
-        "count_label": "已出报 · 无A股候选",
+        "asof_hm": "14:21:04",
+        "count_label": "小时静默",
         "candidates": []
       }
     ],
@@ -70,9 +70,9 @@
         "is_reversed": false,
         "within_24h": true,
         "major_time": "2027-01-02 12:57",
-        "latest_time": "2027-01-02 12:57",
-        "latest_step": "",
-        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
+        "latest_time": "2027-01-02 13:31",
+        "latest_step": "海军强调违规装载点风险，迪拜离港逐步恢复并保留取消清单",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9189418.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
         "impact": {
@@ -89,14 +89,6 @@
         },
         "timeline": [
           {
-            "time_str": "06:37",
-            "step": "德黑兰传出爆炸且知情人士称美方已展开新一轮打击",
-            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzt5004838.d.html",
-            "host": "finance.sina.cn",
-            "is_major": true,
-            "is_latest": false
-          },
-          {
             "time_str": "07:17",
             "step": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
             "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9969068.d.html",
@@ -110,6 +102,14 @@
             "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
             "host": "finance.sina.cn",
             "is_major": true,
+            "is_latest": false
+          },
+          {
+            "time_str": "13:31",
+            "step": "海军强调违规装载点风险，迪拜离港逐步恢复并保留取消清单",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9189418.d.html",
+            "host": "finance.sina.cn",
+            "is_major": false,
             "is_latest": true
           }
         ]
@@ -265,7 +265,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T14:01:48+08:00",
+  "generated_at": "2027-01-02T14:22:05+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -541,7 +541,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 13:59:24",
+    "at": "2027-01-02 14:19:41",
     "p0_count": 3,
     "other_count": 57
   },
@@ -743,7 +743,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "14:01",
+      "updated_hm": "14:22",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -3198,8 +3198,8 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T13:21:25+08:00",
-    "count": 7,
+    "published": "2027-01-02T14:21:04+08:00",
+    "count": 8,
     "items": [
       {
         "theme": "中字头与央企政策",
@@ -3378,13 +3378,69 @@
             "bucket": "备选池"
           }
         ]
+      },
+      {
+        "theme": "公告风险避雷",
+        "polarity": "risk",
+        "headline": "霍尔木兹海峡油轮通航风险：海军强调违规装载点风险，迪拜离港逐步恢复并保留取消清单",
+        "time": "2027-01-02T13:31:35+08:00",
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9189418.d.html",
+        "sectors": [
+          "个股风险"
+        ],
+        "matched_stocks": []
       }
     ]
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T13:21:25+08:00",
+    "global_news_published": "2027-01-02T14:21:04+08:00",
     "global_news": [
+      {
+        "topic": "天津海晶盐渔光储项目全容量并网",
+        "headline": "天津海晶盐渔光储项目全容量并网：国电电力工程进展已有年底并网预期",
+        "detail": "本次为投运验证，实际收入受权益比例、电价与利用小时约束；涉及N型组件、储能、耐腐蚀铝铜稀土合金、无人船与机器人巡检",
+        "step": "1000兆瓦海晶电站全容量并网报道，年均发电量预计16亿千瓦时",
+        "time": "2027-01-02T10:47:00+08:00",
+        "major": false,
+        "url": "https://finance.people.com.cn/n1/2027/0102/c1004-40862258.html"
+      },
+      {
+        "topic": "伊朗克尔曼铜矿及钛厂遇袭报道",
+        "headline": "伊朗克尔曼铜矿及钛厂遇袭报道：设施名称、铜矿产能、钛产品种类、受损程度和停工期限均未确认",
+        "detail": "不推定特定大型矿山停产，不把钛厂等同于海绵钛或钛白粉厂；若出口订单被取消，买方可能改采其他地区矿源或消耗库存，只有实际缺口才可能传导至冶炼加工费和替代供应商",
+        "step": "媒体称一座铜矿及一家钛厂遇袭，生产影响未核",
+        "time": "2027-01-02T14:07:17+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9785191.d.html"
+      },
+      {
+        "topic": "加州青少年社交媒体法司法审查",
+        "headline": "加州青少年社交媒体法司法审查：北加州联邦地区法院驳回谷歌、Meta及TikTok阻止AB1709按1月1日原计划生效的初步禁令申请，涉及未满16岁用户的成瘾性个性化信息流…",
+        "detail": "与AB56警示标签案区分；路透报道提到上诉计划",
+        "step": "加州司法部说明AB1709初步禁令被拒及未满16岁功能限制",
+        "time": "2026-12-31T06:41:31+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvq4798733.d.html"
+      },
+      {
+        "topic": "美国众议院先进模型开发暂停倡议传闻",
+        "headline": "美国众议院先进模型开发暂停倡议传闻：路透转引金融时报采访支持暂停倡议，未有强制措施",
+        "detail": "",
+        "step": "路透转引金融时报采访支持暂停倡议，未有强制措施",
+        "time": "2027-01-02T00:03:31+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhekcv9599249.d.html"
+      },
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：英国海事通告003-27提示可能发生导航和通信干扰，建议谨慎航行",
+        "detail": "AIS信号减少不足以证明封航，须交叉核港口装船量；阿联酋航空当地1月2日09:50更新，北京时间13:50，称逐步恢复迪拜离港且列出巴林、科威特、安曼等取消航班",
+        "step": "海军强调违规装载点风险，迪拜离港逐步恢复并保留取消清单",
+        "time": "2027-01-02T13:31:35+08:00",
+        "major": false,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9189418.d.html"
+      },
       {
         "topic": "龙芯3B6600研发及商业化",
         "headline": "龙芯3B6600研发及商业化：回片后公开展示及性能主张",
@@ -3393,15 +3449,6 @@
         "time": "2027-01-02T12:05:36+08:00",
         "major": false,
         "url": "https://www.ithome.com/1/050/931.htm"
-      },
-      {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：全球重大资讯监控｜2027年1月2日13时（北京时间） **伊朗革命卫队据报宣布，今晚21:30起禁止油轮停靠波斯湾及阿曼湾石油码头，并威胁…",
-        "detail": "** 风险已从海峡通行扩大到装船环节，尤其要看阿联酋富查伊拉；尚未证实码头停装、原油减产或海峡全面封航",
-        "step": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
-        "time": "2027-01-02T12:57:21+08:00",
-        "major": true,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html"
       },
       {
         "topic": "谷歌Pixel 11系列零售调价",
@@ -3456,42 +3503,6 @@
         "time": "2026-12-31T17:44:18+08:00",
         "major": false,
         "url": "https://pdf.dfcfw.com/pdf/H2_AN202612311833518772_1.pdf"
-      },
-      {
-        "topic": "光智科技向Coherent供应六英寸磷化铟衬底",
-        "headline": "光智科技向Coherent供应六英寸磷化铟衬底：北京时间12月31日15:48:04法律意见书列表，15:52采集，15:48:26合同快讯，15:53采集",
-        "detail": "1月2日08时盘前反查首次正式识别，前次漏判，不回填；光智科技｜11月意向公告已披露不低于6.01亿美元",
-        "step": "三年6.01亿美元正式协议并收到2027年部分订单及部分预付款",
-        "time": "2026-12-31T15:48:26+08:00",
-        "major": true,
-        "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12797614&stockid=300489"
-      },
-      {
-        "topic": "美国与古巴紧张局势",
-        "headline": "美国与古巴紧张局势：据报FAA延长古巴东部指定空域限制，适用特定运营人与人员，非全境禁航",
-        "detail": "未核原通告；24小时查范围，7天核1月4日03时是否解除，30天看航班绕行",
-        "step": "据报古巴东部部分空域限制延长至北京1月4日03时",
-        "time": "2027-01-02T06:20:17+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzn3735783.d.html"
-      },
-      {
-        "topic": "俄乌假日停火与战俘交换",
-        "headline": "俄乌假日停火与战俘交换：北京时间1月2日05:05:10新浪快讯，05:07:58采集",
-        "detail": "俄乌双方的新年停火正式结束；美联社此前报道短暂停火及双方指控违规",
-        "step": "新年停火到期报道未见续期确认",
-        "time": "2027-01-02T05:05:10+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheutr9465868.d.html"
-      },
-      {
-        "topic": "Opendoor产权服务平台Rails",
-        "headline": "Opendoor产权服务平台Rails：北京时间1月2日02:00公司公告列表，02:05:47采集",
-        "detail": "从自用技术向第三方产权服务拓展；发布不代表收入，若外部客户采用，OPEN可能增加按交易收费收入，传统人工流程承压",
-        "step": "Rails面向企业和开发者发布",
-        "time": "2027-01-02T02:00:00+08:00",
-        "major": false,
-        "url": "https://www.globenewswire.com/news-release/2027/01/01/3429019/0/en/opendoor-launches-rails-the-ai-infrastructure-for-title-for-enterprises-and-developers.html"
       }
     ]
   },
@@ -4619,8 +4630,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 14:01",
-      "updated": "2027-01-02T14:01:47+08:00",
+      "asof": "2027-01-02 14:22",
+      "updated": "2027-01-02T14:22:03+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
