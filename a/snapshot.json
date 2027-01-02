@@ -280,7 +280,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T12:28:05+08:00",
+  "generated_at": "2027-01-02T12:28:34+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -556,9 +556,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 12:23:03",
+    "at": "2027-01-02 12:28:07",
     "p0_count": 3,
-    "other_count": 57
+    "other_count": 58
   },
   "market_temp": {
     "status": "ok",
@@ -4635,7 +4635,7 @@
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
       "asof": "2027-01-02 12:28",
-      "updated": "2027-01-02T12:28:03+08:00",
+      "updated": "2027-01-02T12:28:32+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
