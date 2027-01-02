@@ -58,9 +58,227 @@
         "count_label": "小时静默",
         "candidates": []
       }
+    ],
+    "major_events": [
+      {
+        "event_id": "EVT-20261228-006",
+        "unlinked": false,
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
+        "type_label": "地缘冲击",
+        "is_systemic": true,
+        "is_reversed": false,
+        "within_24h": true,
+        "major_time": "2027-01-02 07:17",
+        "latest_time": "2027-01-02 08:27",
+        "latest_step": "伊拉克关闭领空扩大区域航空限制",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9290685.d.html",
+        "source_host": "finance.sina.cn",
+        "formal_count": 0,
+        "impact": {
+          "benefit": [],
+          "damage": [],
+          "watch": [],
+          "invalidate": []
+        },
+        "timeline": [
+          {
+            "time_str": "06:37",
+            "step": "德黑兰传出爆炸且知情人士称美方已展开新一轮打击",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzt5004838.d.html",
+            "host": "finance.sina.cn",
+            "is_major": true,
+            "is_latest": false
+          },
+          {
+            "time_str": "07:17",
+            "step": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9969068.d.html",
+            "host": "finance.sina.cn",
+            "is_major": true,
+            "is_latest": false
+          },
+          {
+            "time_str": "08:27",
+            "step": "伊拉克关闭领空扩大区域航空限制",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9290685.d.html",
+            "host": "finance.sina.cn",
+            "is_major": false,
+            "is_latest": true
+          }
+        ]
+      },
+      {
+        "event_id": "EVT-20261231-015",
+        "unlinked": false,
+        "topic": "美国联网汽车安全立法与供应链准入",
+        "headline": "中方明确将采取反制并适时公布措施",
+        "type_label": "关税与反制",
+        "is_systemic": true,
+        "is_reversed": false,
+        "within_24h": true,
+        "major_time": "2027-01-01 12:00",
+        "latest_time": "2027-01-01 12:00",
+        "latest_step": "",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4253091.d.html",
+        "source_host": "finance.sina.cn",
+        "formal_count": 0,
+        "impact": {
+          "benefit": [],
+          "damage": [],
+          "watch": [],
+          "invalidate": []
+        },
+        "timeline": [
+          {
+            "time_str": "12-31 12:30",
+            "step": "HR8730送签后路透及BBC报道签署",
+            "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+            "host": "www.govinfo.gov",
+            "is_major": true,
+            "is_latest": false
+          },
+          {
+            "time_str": "01-01 12:00",
+            "step": "中方明确将采取反制并适时公布措施",
+            "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4253091.d.html",
+            "host": "finance.sina.cn",
+            "is_major": true,
+            "is_latest": true
+          }
+        ]
+      },
+      {
+        "event_id": "EVT-20270101-006",
+        "unlinked": false,
+        "topic": "美国对加拿大汽车关税与本土扩产激励",
+        "headline": "加拿大乘用车及核心件35%与扩产优惠分文确认",
+        "type_label": "关税与反制",
+        "is_systemic": true,
+        "is_reversed": false,
+        "within_24h": false,
+        "major_time": "2027-01-01 05:30",
+        "latest_time": "2027-01-01 05:30",
+        "latest_step": "",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+        "source_host": "www.whitehouse.gov",
+        "formal_count": 0,
+        "impact": {
+          "benefit": [],
+          "damage": [],
+          "watch": [],
+          "invalidate": []
+        },
+        "timeline": [
+          {
+            "time_str": "01-01 05:30",
+            "step": "加拿大乘用车及核心件35%与扩产优惠分文确认",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+            "host": "www.whitehouse.gov",
+            "is_major": true,
+            "is_latest": true
+          }
+        ]
+      },
+      {
+        "event_id": "EVT-20261231-010",
+        "unlinked": false,
+        "topic": "美国精炼铜进口关税",
+        "headline": "白宫确认2027年15%及2028年30%",
+        "type_label": "关税与反制",
+        "is_systemic": true,
+        "is_reversed": false,
+        "within_24h": false,
+        "major_time": "2026-12-31 10:39",
+        "latest_time": "2026-12-31 10:39",
+        "latest_step": "",
+        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+        "source_host": "www.whitehouse.gov",
+        "formal_count": 1,
+        "impact": {
+          "benefit": [],
+          "damage": [],
+          "watch": [],
+          "invalidate": []
+        },
+        "timeline": [
+          {
+            "time_str": "12-31 10:39",
+            "step": "白宫确认2027年15%及2028年30%",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "host": "www.whitehouse.gov",
+            "is_major": true,
+            "is_latest": true
+          }
+        ]
+      },
+      {
+        "event_id": "EVT-20270101-005",
+        "unlinked": false,
+        "topic": "Oculis干眼症PREDICT-1注册试验",
+        "headline": "Licaminlimab主要与关键次要终点均未达到",
+        "type_label": "重大事件",
+        "is_systemic": false,
+        "is_reversed": false,
+        "within_24h": false,
+        "major_time": "2027-01-01 05:05",
+        "latest_time": "2027-01-01 05:05",
+        "latest_step": "",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+        "source_host": "www.globenewswire.com",
+        "formal_count": 0,
+        "impact": {
+          "benefit": [],
+          "damage": [],
+          "watch": [],
+          "invalidate": []
+        },
+        "timeline": [
+          {
+            "time_str": "01-01 05:05",
+            "step": "Licaminlimab主要与关键次要终点均未达到",
+            "url": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+            "host": "www.globenewswire.com",
+            "is_major": true,
+            "is_latest": true
+          }
+        ]
+      },
+      {
+        "event_id": "",
+        "unlinked": true,
+        "topic": "卢克石油境外资产出售",
+        "headline": "Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
+        "type_label": "重大事件",
+        "is_systemic": false,
+        "is_reversed": false,
+        "within_24h": false,
+        "major_time": "2026-12-31 22:45",
+        "latest_time": "2026-12-31 22:45",
+        "latest_step": "",
+        "source_url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
+        "source_host": "www.dfc.gov",
+        "formal_count": 0,
+        "impact": {
+          "benefit": [],
+          "damage": [],
+          "watch": [],
+          "invalidate": []
+        },
+        "timeline": [
+          {
+            "time_str": "12-31 22:45",
+            "step": "Eldridge财团达成收购LIG附条件协议，DFC披露估值100亿美元",
+            "url": "https://www.dfc.gov/media/press-releases/fact-sheet-us-led-consortium-reaches-historic-deal-acquire-russian-energy",
+            "host": "www.dfc.gov",
+            "is_major": true,
+            "is_latest": true
+          }
+        ]
+      }
     ]
   },
-  "generated_at": "2027-01-02T09:08:51+08:00",
+  "generated_at": "2027-01-02T09:14:37+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -336,7 +554,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 09:05:31",
+    "at": "2027-01-02 09:10:35",
     "p0_count": 3,
     "other_count": 56
   },
@@ -538,7 +756,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "09:08",
+      "updated_hm": "09:14",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4414,8 +4632,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 09:08",
-      "updated": "2027-01-02T09:08:50+08:00",
+      "asof": "2027-01-02 09:14",
+      "updated": "2027-01-02T09:14:36+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
