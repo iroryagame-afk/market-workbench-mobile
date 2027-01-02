@@ -349,6 +349,27 @@ th.num, td.num { text-align: right; }
 .drop-zone-empty { border-top: 1px dashed var(--border-subtle); background: color-mix(in srgb, var(--bg-elevated) 40%, transparent); padding: 9px 20px; }
 .g-drop { grid-template-columns: minmax(0, 1fr) 84px; gap: 10px; align-items: center; padding: 8px 0; opacity: 0.85; }
 .drop-code { text-decoration: line-through; opacity: 0.75; }
+.m-top-chips { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.div-slot:empty { display: none; }
+.struct-pill-confirmed { border: 1px solid #4f46e5; background: rgba(79, 70, 229, 0.11); color: #3730a3; font-weight: 600; }
+.struct-pill-nested { border: 1px dashed #d97706; background: rgba(217, 119, 6, 0.12); color: #b45309; font-weight: 600; }
+html[data-theme="dark"] .struct-pill-confirmed { border-color: #818cf8; background: rgba(99, 102, 241, 0.18); color: #c7d2fe; }
+html[data-theme="dark"] .struct-pill-nested { border-color: #fbbf24; background: rgba(245, 158, 11, 0.18); color: #fde68a; }
+.opt-alt-wrap { margin-top: 8px; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); background: var(--bg-elevated); padding: 8px 10px; }
+.opt-alt-wrap[hidden], .opt-ref-wrap[hidden] { display: none !important; }
+.opt-alt-sum { cursor: pointer; font-size: var(--text-xs); font-weight: 600; color: var(--blue); list-style: none; }
+.opt-alt-sum::-webkit-details-marker { display: none; }
+.opt-alt-sum::before { content: "▶ "; font-size: 10px; }
+.opt-alt-wrap[open] > .opt-alt-sum::before { content: "▼ "; }
+.opt-alt-disc { margin: 6px 0 8px; padding-bottom: 6px; border-bottom: 1px dashed var(--border-subtle); }
+.opt-alt-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
+@media (min-width: 900px) { .opt-alt-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.opt-col { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 8px; padding: 9px 10px; display: flex; flex-direction: column; gap: 4px; }
+.opt-col-hd { font-size: 11px; font-weight: 700; color: var(--text-secondary); letter-spacing: 0.02em; }
+.opt-lev-item { display: flex; flex-direction: column; gap: 3px; padding-top: 4px; border-top: 1px dashed var(--border-subtle); }
+.opt-lev-item:first-of-type { padding-top: 0; border-top: none; }
+.opt-ref-wrap { margin-top: 4px; }
+.opt-ref-wrap summary { cursor: pointer; color: var(--blue); font-weight: 600; }
 
 /* 5-Strategy Bento Matrix & Grouped Trade-Plan Cards (web-style-design Editorial Minimalism) */
 .strat-matrix { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -514,7 +535,7 @@ th.num, td.num { text-align: right; }
         </div>
         <div class="hdr-meta tnum">
           <span class="chip chip-muted" id="liveBadge">静态快照</span>
-          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 08:19 ｜ 美东 01-01 19:19</span>
+          <span class="tz-pair" id="tzClock" title="全站所有时间均为北京时间；右侧同步标出美东时间，方便对照盘前(09:30前)与闭市(16:00)">北京 01-02 08:50 ｜ 美东 01-01 19:50</span>
           <a class="chip chip-muted" id="hdrHealthPill" href="index.html#dataHealthPanel" style="text-decoration:none" title="点击查看底部 8 路数据刷新红绿灯">数据红绿灯</a>
           <span>美股交易日 2026-12-31</span>
         </div>
@@ -566,19 +587,140 @@ function showToast(msg) {
   clearTimeout(window.__tt);
   window.__tt = setTimeout(() => el.classList.remove('show'), 1400);
 }
-window.__valveValidUntilMs = Date.parse("2027-01-02T09:19:11+08:00");
-window.__valveAllowBuy = false;
-window.__valveBlockReason = false ? '' : '当前安全阀未允许新开仓';
-function syncBuyCopyButtons(blocked, reason) {
-  window.__valveBlockReason = blocked ? (reason || '当前安全阀暂停开仓') : '';
+window.__liveHeartbeatOk = false;
+window.__optValidUntilMs = NaN;
+window.__valveValidUntilMs = Date.parse("2027-01-02T09:50:49+08:00");
+window.__valveRiskBudgetPct = 0;
+window.__valveAllowBuyNow = false;
+window.__valveAllowCondOrder = false;
+window.__valveAllowOvernight = false;
+window.__valveAllowBuy = (false || false);
+window.__valveBlockReason = '正在核验实时安全阀心跳，暂缓复制买单';
+window.__lastLedgerInfo = null;
+
+function isBuyBtnAllowed(btn) {
+  if (window.__liveHeartbeatOk !== true) {
+    return { ok: false, dropped: false, reason: window.__valveBlockReason || '尚未收到有效实时安全阀心跳，暂缓复制买单' };
+  }
+  const nowMs = Date.now();
+  const validMs = window.__valveValidUntilMs;
+  const expired = !Number.isFinite(validMs) || (nowMs > validMs);
+  const staleLim = (window.__lastTickPhase === 'closed' ? 10 : 5) * 60 * 1000;
+  const staleTick = !Number.isFinite(window.__lastTickMs) || (nowMs - window.__lastTickMs > staleLim);
+  if (expired || staleTick) return { ok: false, dropped: false, reason: expired ? '安全阀已过期，暂停复制买单' : '实时心跳偏旧，暂停复制买单' };
+  const row = btn.closest('.grid-row, tr');
+  if (row && row.getAttribute('data-row-dropped') === '1') return { ok: false, dropped: true, reason: '该标的今日已弃看，禁止开仓' };
+  if (btn.getAttribute('data-row-blocked') === '1') return { ok: false, dropped: false, reason: '当前标的未满足盘中/风控门槛' };
+  if (!Number.isFinite(window.__valveRiskBudgetPct) || window.__valveRiskBudgetPct <= 0) {
+    return { ok: false, dropped: false, reason: window.__valveBlockReason || '当前风险预算为 0，暂停开仓' };
+  }
+  const kind = btn.getAttribute('data-buy-kind') || '';
+  const isOvernightPhase = (window.__lastTickPhase === 'overnight');
+  if (kind === 'buy_now') {
+    const ok = window.__valveAllowBuyNow && (!isOvernightPhase || window.__valveAllowOvernight);
+    return { ok: !!ok, dropped: false, reason: ok ? '' : (window.__valveBlockReason || '当前阶段禁止直接新开仓') };
+  }
+  if (kind === 'cond_order') {
+    const ok = !!window.__valveAllowCondOrder;
+    return { ok: ok, dropped: false, reason: ok ? '' : (window.__valveBlockReason || '当前安全阀禁止条件单开仓') };
+  }
+  if (kind === 'no_chase') {
+    const ok = window.__valveAllowBuyNow && (!isOvernightPhase || window.__valveAllowOvernight);
+    return { ok: !!ok, dropped: false, reason: ok ? '' : (window.__valveBlockReason || '已涨透且当前权限受限，暂停买单') };
+  }
+  return { ok: false, dropped: false, reason: '未知买单权限类型，已默认拦截' };
+}
+function syncBuyButtons(reasonOverride) {
+  if (reasonOverride) window.__valveBlockReason = reasonOverride;
   document.querySelectorAll('[data-buy-copy]').forEach(btn => {
     if (!btn.getAttribute('data-orig-label')) btn.setAttribute('data-orig-label', btn.textContent || '复制买单');
-    btn.disabled = !!blocked;
-    btn.style.opacity = blocked ? '0.45' : '';
-    btn.style.cursor = blocked ? 'not-allowed' : '';
-    btn.textContent = blocked ? '暂停开仓' : btn.getAttribute('data-orig-label');
-    btn.title = blocked ? window.__valveBlockReason : '';
+    const st = isBuyBtnAllowed(btn);
+    btn.style.display = st.dropped ? 'none' : '';
+    btn.disabled = !st.ok;
+    btn.style.opacity = st.ok ? '' : '0.45';
+    btn.style.cursor = st.ok ? '' : 'not-allowed';
+    btn.textContent = st.ok ? btn.getAttribute('data-orig-label') : (st.dropped ? '已弃看' : '暂停开仓');
+    btn.title = st.ok ? '' : (st.reason || '当前暂停开仓');
   });
+}
+function revokeAllLeverageOptions() {
+  window.__optValidUntilMs = NaN;
+  document.querySelectorAll('[data-opt-ticker], [data-opt-ref-ticker]').forEach(el => {
+    if ('open' in el) el.open = false;
+    el.hidden = true;
+  });
+}
+function syncLeverageOptions(tick) {
+  if (window.__liveHeartbeatOk !== true || !tick || !tick.leverage_options || typeof tick.leverage_options !== 'object') {
+    revokeAllLeverageOptions();
+    return;
+  }
+  const sv = tick.safety_valve;
+  const svValidMs = (sv && sv.valid_until) ? Date.parse(sv.valid_until) : NaN;
+  const svAttackOk = !!(
+    sv && typeof sv === 'object'
+    && sv.state === 'ATTACK'
+    && Number(sv.risk_budget_pct || 0) === 100
+    && Number.isFinite(svValidMs)
+    && (Date.now() <= svValidMs)
+  );
+  const lo = tick.leverage_options;
+  const vuMs = lo.valid_until ? Date.parse(lo.valid_until) : NaN;
+  const fresh = Number.isFinite(vuMs) && (Date.now() <= vuMs);
+  if (!svAttackOk || !fresh) {
+    revokeAllLeverageOptions();
+    return;
+  }
+  window.__optValidUntilMs = vuMs;
+  const sday = String(lo.session_day || '');
+  const rev = String(lo.baseline_revision || '');
+  const fMap = (lo.focus_eligible && typeof lo.focus_eligible === 'object') ? lo.focus_eligible : {};
+  const tMap = (lo.theme_ref_eligible && typeof lo.theme_ref_eligible === 'object') ? lo.theme_ref_eligible : {};
+  document.querySelectorAll('[data-opt-ticker]').forEach(el => {
+    const tk = el.getAttribute('data-opt-ticker') || '';
+    const row = el.closest('.grid-row, tr');
+    const dropped = !!(row && row.getAttribute('data-row-dropped') === '1');
+    const ok = !dropped && lo.macro_gate_passed === true && sday && rev && el.getAttribute('data-opt-sday') === sday && el.getAttribute('data-opt-rev') === rev && fMap[tk] === true;
+    if (!ok) { el.open = false; el.hidden = true; } else { el.hidden = false; }
+  });
+  document.querySelectorAll('[data-opt-ref-ticker]').forEach(el => {
+    const tk = el.getAttribute('data-opt-ref-ticker') || '';
+    const ok = sday && rev && el.getAttribute('data-opt-sday') === sday && el.getAttribute('data-opt-rev') === rev && tMap[tk] === true;
+    if (!ok) { el.open = false; el.hidden = true; } else { el.hidden = false; }
+  });
+}
+function updateLedgerHealthLight(ledger, phase, tickSessionDay, nyHmMin, tickNyHmStr) {
+  let nyMin = Number.isFinite(Number(nyHmMin)) ? Number(nyHmMin) : -1;
+  if (nyMin < 0 && typeof tickNyHmStr === 'string') {
+    const m = tickNyHmStr.match(/(\d{2}):(\d{2})/);
+    if (m) nyMin = Number(m[1]) * 60 + Number(m[2]);
+  }
+  if (!ledger || typeof ledger !== 'object') return;
+  window.__lastLedgerInfo = { ledger: ledger, phase: phase, session_day: tickSessionDay, ny_min: nyMin };
+  const sameDay = Boolean(tickSessionDay && ledger.session_day && ledger.session_day === tickSessionDay);
+  const updIso = String(ledger.updated_at_bj || '');
+  const updMs = updIso ? Date.parse(updIso) : NaN;
+  const updDisp = updIso ? ('北京 ' + updIso.replace('T', ' ').slice(5, 16)) : ('交易日 ' + (ledger.session_day || tickSessionDay || '—'));
+  const ageMin = Number.isFinite(updMs) ? ((Date.now() - updMs) / 60000) : null;
+  if (!ledger.available) {
+    if (phase === 'premarket' && nyMin >= (9 * 60 + 15)) {
+      setHealthItem('dh-ledger', 'bad', '缺失/未冻结', '交易日 ' + (tickSessionDay || '—'), '已过美东 09:15 盘前定版时点，今日基线尚未冻结，请检查守护进程');
+    } else if (phase === 'overnight' || phase === 'premarket') {
+      setHealthItem('dh-ledger', 'warn', '待盘前定版', '交易日 ' + (tickSessionDay || '—'), '当日基线将于美东 09:15 盘前定版冻结，开盘后每 5m 核验');
+    } else {
+      setHealthItem('dh-ledger', 'bad', '缺失/过期', '无可用账本', '盘中定版账本不可用，请检查守护进程');
+    }
+    return;
+  }
+  if (phase === 'regular') {
+    if (!sameDay || ageMin === null || ageMin > 15) {
+      setHealthItem('dh-ledger', 'bad', !sameDay ? '跨日偏旧' : '超15m未核', updDisp, !sameDay ? ('账本交易日(' + ledger.session_day + ')与当前交易日(' + tickSessionDay + ')不一致') : '正盘超 15 分钟未收到最新 5m 核验，请检查守护进程');
+    } else {
+      setHealthItem('dh-ledger', 'ok', '正盘核验中', updDisp, '正盘每 5m 核验均价与量比 · 交易日 ' + (ledger.session_day || ''));
+    }
+  } else {
+    setHealthItem('dh-ledger', 'warn', '非正盘静态', updDisp, '展示 ' + (ledger.session_day || '最新') + ' 定版终态，开盘后每 5m 刷新');
+  }
 }
 function updateTzClock() {
   const el = document.getElementById('tzClock');
@@ -631,8 +773,10 @@ function enforceValveFreshness() {
   const expired = !Number.isFinite(validMs) || (nowMs > validMs);
   const staleLim = (window.__lastTickPhase === 'closed' ? 10 : 5) * 60 * 1000;
   const staleTick = Number.isFinite(window.__lastTickMs) && (nowMs - window.__lastTickMs > staleLim);
-  if (expired || staleTick || !window.__valveAllowBuy) {
-    const why = expired ? '安全阀已过期，暂停复制买单' : (staleTick ? '实时心跳偏旧，暂停复制买单' : (window.__valveBlockReason || '安全阀防守/暂停'));
+  const optExpired = !Number.isFinite(window.__optValidUntilMs) || (nowMs > window.__optValidUntilMs);
+  if (expired || staleTick || window.__liveHeartbeatOk !== true) {
+    if (expired || staleTick) window.__liveHeartbeatOk = false;
+    const why = expired ? '安全阀已过期，暂停复制买单' : (staleTick ? '实时心跳偏旧，暂停复制买单' : (window.__valveBlockReason || '正在核验实时安全阀心跳，暂缓复制买单'));
     if (expired || staleTick) {
       const vChip = document.getElementById('valveChip');
       if (vChip) { vChip.textContent = '状态偏旧·暂停开仓'; vChip.className = 'chip chip-warn'; }
@@ -640,7 +784,15 @@ function enforceValveFreshness() {
       if (sFoot) sFoot.textContent = '安全阀 · 状态偏旧';
       if (expired) setHealthItem('dh-valve', 'bad', '已过期', '超过有效期', '安全阀已超过有效期，已自动锁定防守并拦截买单');
     }
-    syncBuyCopyButtons(true, why);
+    revokeAllLeverageOptions();
+    syncBuyButtons(why);
+  } else {
+    if (optExpired) revokeAllLeverageOptions();
+    syncBuyButtons();
+  }
+  if (window.__lastLedgerInfo) {
+    const li = window.__lastLedgerInfo;
+    updateLedgerHealthLight(li.ledger, li.phase, li.session_day, li.ny_min, '');
   }
 }
 document.addEventListener('click', (e) => {
@@ -648,14 +800,26 @@ document.addEventListener('click', (e) => {
   if (!btn) return;
   if (btn.hasAttribute('data-buy-copy')) {
     enforceValveFreshness();
-    if (btn.disabled || !window.__valveAllowBuy) {
-      showToast(window.__valveBlockReason || '当前暂停新开仓，已拦截买单复制');
+    const st = isBuyBtnAllowed(btn);
+    if (!st.ok) {
+      showToast(st.reason || '当前暂停新开仓，已拦截买单复制');
       return;
     }
   }
   const txt = btn.getAttribute('data-copy');
   if (navigator.clipboard && txt) navigator.clipboard.writeText(txt).then(() => showToast('已复制 ' + txt)).catch(() => {});
 });
+document.addEventListener('toggle', (e) => {
+  const d = e.target;
+  if (d && d.matches && (d.matches('[data-opt-ticker]') || d.matches('[data-opt-ref-ticker]')) && d.open) {
+    if (!window.__lastTickObj || !window.__lastTickObj.leverage_options) {
+      d.open = false;
+      d.hidden = true;
+    } else {
+      syncLeverageOptions(window.__lastTickObj);
+    }
+  }
+}, true);
 function filterThemes() {
   const q = ((document.getElementById('themeSearch') || {}).value || '').trim().toLowerCase();
   document.querySelectorAll('.theme-card').forEach(c => {
@@ -847,6 +1011,66 @@ function updateHoldingsHealthLight(data, isLocalMode) {
     setHealthItem('dh-holdings', 'ok', '正常', '北京 ' + holdTs, (isLocalMode ? '本地私有直连' : '云端加密解锁') + ' · ' + (closedMkt ? '休市每 15m 同步' : '每 60s 自动同步') + ' · ' + items.length + ' 只持仓');
   }
 }
+function buildStructChipHtml(ev) {
+  if (!ev || !ev.badge_text) return '';
+  const exp = Number(ev.expires_at || 0);
+  if (exp > 0 && (Date.now() / 1000) > exp) return '';
+  const cls = ev.is_nested ? 'chip struct-pill-nested' : 'chip struct-pill-confirmed';
+  const expAttr = exp > 0 ? (' data-struct-expires="' + Math.floor(exp) + '"') : '';
+  return '<span class="' + cls + '" title="' + escHtml(ev.fact_text || ev.badge_text) + '"' + expAttr + '>' + escHtml(ev.badge_text) + '</span>';
+}
+function clearStructBadges() {
+  const hc = document.getElementById('usHoldDivChip');
+  if (hc) { hc.textContent = ''; hc.style.display = 'none'; }
+  document.querySelectorAll('[data-struct-index-slot], [data-struct-focus-slot]').forEach(el => { el.innerHTML = ''; });
+}
+function mountStructBadges(cd) {
+  clearStructBadges();
+  if (!cd || typeof cd !== 'object') return;
+  const hMap = (cd.holdings_by_ticker && typeof cd.holdings_by_ticker === 'object') ? cd.holdings_by_ticker : {};
+  const iMap = (cd.indices_by_ticker && typeof cd.indices_by_ticker === 'object') ? cd.indices_by_ticker : {};
+  const fMap = (cd.focus_by_ticker && typeof cd.focus_by_ticker === 'object') ? cd.focus_by_ticker : {};
+  const nowSec = Date.now() / 1000;
+  let heldActive = 0;
+  Object.keys(hMap).forEach(tk => {
+    const ev = hMap[tk];
+    if (ev && (!ev.expires_at || nowSec <= Number(ev.expires_at))) heldActive++;
+  });
+  const hc = document.getElementById('usHoldDivChip');
+  if (hc && heldActive > 0) {
+    hc.textContent = '缠论背驰观察 ' + heldActive + ' 条';
+    hc.style.display = '';
+  }
+  document.querySelectorAll('[data-struct-index-slot]').forEach(el => {
+    const tk = el.getAttribute('data-struct-index-slot') || '';
+    const ev = iMap[tk];
+    if (ev && !ev.is_nested) el.innerHTML = buildStructChipHtml(ev);
+  });
+  document.querySelectorAll('[data-struct-focus-slot]').forEach(el => {
+    const tk = el.getAttribute('data-struct-focus-slot') || '';
+    const ev = fMap[tk];
+    if (ev && !ev.is_nested) el.innerHTML = buildStructChipHtml(ev);
+  });
+}
+function sweepStructBadges() {
+  const nowSec = Date.now() / 1000;
+  let removed = false;
+  document.querySelectorAll('[data-struct-expires]').forEach(el => {
+    const exp = Number(el.getAttribute('data-struct-expires') || 0);
+    if (exp > 0 && nowSec > exp) {
+      el.remove();
+      removed = true;
+    }
+  });
+  if (removed) {
+    const holdBadges = document.querySelectorAll('#usHoldBody [data-struct-expires]').length;
+    const hc = document.getElementById('usHoldDivChip');
+    if (hc) {
+      if (holdBadges > 0) { hc.textContent = '缠论背驰观察 ' + holdBadges + ' 条'; hc.style.display = ''; }
+      else { hc.textContent = ''; hc.style.display = 'none'; }
+    }
+  }
+}
 function renderUsHoldings(data, isLocalMode) {
   const panel = document.getElementById('usHoldingsPanel');
   if (!panel) return;
@@ -861,7 +1085,10 @@ function renderUsHoldings(data, isLocalMode) {
   window.__usHoldData = data;
   window.__usHoldLocal = !!isLocalMode;
   updateHoldingsHealthLight(data, isLocalMode);
+  const structObs = (data && typeof data.struct_obs === 'object') ? data.struct_obs : null;
+  const holdDivMap = (structObs && structObs.holdings_by_ticker && typeof structObs.holdings_by_ticker === 'object') ? structObs.holdings_by_ticker : {};
   if (!data || !data.available) {
+    clearStructBadges();
     if (chip) { chip.textContent = '待核验'; chip.className = 'chip chip-warn'; }
     if (hdr) hdr.style.display = 'none';
     if (body) body.innerHTML = '<div class="empty-box">' + escHtml((data && data.stale_reason) || '暂未读到美股实盘数据') + '</div>';
@@ -880,6 +1107,7 @@ function renderUsHoldings(data, isLocalMode) {
     meta.textContent = (data.stale ? '有待核验 · ' : '') + '更新 ' + hm;
   }
   if (!items.length) {
+    mountStructBadges(structObs);
     if (hdr) hdr.style.display = 'none';
     if (body) body.innerHTML = '<div class="empty-box">当前无美股实盘持仓</div>';
     return;
@@ -899,12 +1127,14 @@ function renderUsHoldings(data, isLocalMode) {
     const pnlAttr = x.is_option ? '' : (' data-hold-pnl="' + escHtml(x.ticker) + '" data-hold-cost="' + Number(x.cost || 0) + '" data-hold-side="' + escHtml(x.side) + '"');
     const qtyUnit = x.is_option ? '张' : '股';
     const pxDisp = x.is_option ? ('标的 ' + Number(x.price || 0).toFixed(2)) : Number(x.price || 0).toFixed(2);
+    const divBadge = (!x.is_option && holdDivMap[x.ticker]) ? buildStructChipHtml(holdDivMap[x.ticker]) : '';
     return '<div class="grid-row g-hold">'
       + '<div class="cell-main">'
       +   '<div class="cell-top">'
       +     '<button type="button" class="code-btn" data-copy="' + escHtml(x.ticker) + '">' + escHtml(x.ticker) + '</button>'
       +     '<span class="fw-600 truncate">' + escHtml(x.name) + '</span>'
       +     '<span class="chip chip-muted">' + escHtml(x.side) + ' ' + escHtml(x.qty) + qtyUnit + '</span>'
+      +     divBadge
       +   '</div>'
       +   '<div class="small muted tnum">成本 ' + Number(x.cost || 0).toFixed(2) + vwapTxt + ' · 日线:' + escHtml(x.chan_day) + ' / 30分:' + escHtml(x.chan_m30) + '</div>'
       +   '<div class="hold-mob-lvl tnum">减仓 ' + sup + ' · 止损 ' + stp + ' · 压力 ' + res + '</div>'
@@ -925,42 +1155,57 @@ function renderUsHoldings(data, isLocalMode) {
       + '</div>'
       + '</div>';
   }).join('');
+  mountStructBadges(structObs);
 }
-function showUsVaultLocked(errMsg) {
+function showUsVaultLocked(errMsg, isExplicitLock) {
+  window.__vaultLockGen = (window.__vaultLockGen || 0) + 1;
+  if (window.__vaultAbortCtrl) { try { window.__vaultAbortCtrl.abort(); } catch (e) {} window.__vaultAbortCtrl = null; }
+  window.__usHoldData = null;
+  window.__usHoldLocal = false;
+  clearStructBadges();
   const chip = document.getElementById('usHoldSummaryChip');
+  const meta = document.getElementById('usHoldMeta');
   const hdr = document.getElementById('usHoldHdr');
   const body = document.getElementById('usHoldBody');
   const vbar = document.getElementById('usVaultBar');
   const lbtn = document.getElementById('usVaultLockBtn');
   const errEl = document.getElementById('usVaultErr');
-  if (chip) { chip.textContent = '已加密锁定'; chip.className = 'chip chip-blue'; }
+  if (chip) { chip.textContent = isExplicitLock ? '已加密锁定' : '待核验/锁定'; chip.className = 'chip chip-blue'; }
+  if (meta) meta.textContent = '—';
   if (hdr) hdr.style.display = 'none';
   if (vbar) vbar.style.display = '';
   if (lbtn) lbtn.style.display = 'none';
   if (body) body.innerHTML = '<div class="empty-box">实盘持仓已加密保护，请在上方输入口令解锁（本机记住一次，后续自动显示）</div>';
   if (errEl) { errEl.textContent = errMsg || ''; errEl.style.display = errMsg ? '' : 'none'; }
-  setHealthItem('dh-holdings', 'warn', '已加密锁定', '等待口令解锁', '手机端 AES-256 加密保护中，解锁后显示持仓实时刷新时间');
+  setHealthItem('dh-holdings', 'warn', '已加密锁定', '等待口令解锁', '手机端加密保护中，解锁后显示持仓实时刷新时间');
 }
 window.__vaultLockGen = window.__vaultLockGen || 0;
 window.__vaultAbortCtrl = window.__vaultAbortCtrl || null;
+window.__vaultExplicitlyLocked = false;
 async function loadUsHoldings() {
   if (!document.getElementById('usHoldingsPanel')) return;
+  if (window.__vaultExplicitlyLocked) return;
   const gen = ++window.__vaultLockGen;
   if (LOCAL_CHECKUP_URL) {
     try {
       const r = await fetch(LOCAL_CHECKUP_URL + '?_t=' + Date.now(), { cache: 'no-store' });
-      if (gen !== window.__vaultLockGen) return;
-      if (r.ok) { renderUsHoldings(await r.json(), true); return; }
+      if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
+      if (r.ok) {
+        const localData = await r.json();
+        if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
+        renderUsHoldings(localData, true);
+        return;
+      }
     } catch (e) {}
   }
-  if (gen !== window.__vaultLockGen) return;
+  if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
   let savedPass = '';
   try { savedPass = localStorage.getItem(VAULT_LS_KEY) || ''; } catch (e) {}
-  if (!savedPass) { showUsVaultLocked(''); return; }
+  if (!savedPass) { showUsVaultLocked('', true); return; }
   await _tryUnlockWithPass(savedPass, false);
 }
 async function _tryUnlockWithPass(pass, manual) {
-  if (!window.crypto || !crypto.subtle) { showUsVaultLocked('当前浏览器环境不支持解密（需 HTTPS 或本机）'); return; }
+  if (!window.crypto || !crypto.subtle) { showUsVaultLocked('当前浏览器环境不支持解密（需 HTTPS 或本机）', false); return; }
   const gen = ++window.__vaultLockGen;
   if (window.__vaultAbortCtrl) { try { window.__vaultAbortCtrl.abort(); } catch (e) {} }
   const ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
@@ -968,36 +1213,34 @@ async function _tryUnlockWithPass(pass, manual) {
   try {
     const opts = ctrl ? { cache: 'no-store', signal: ctrl.signal } : { cache: 'no-store' };
     const r = await fetch(VAULT_URL + '?_t=' + Date.now(), opts);
-    if (gen !== window.__vaultLockGen) return;
-    if (!r.ok) { showUsVaultLocked('暂未拉到加密体检包，请稍后刷新'); return; }
+    if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
+    if (!r.ok) { showUsVaultLocked('暂未拉到加密体检包，请稍后刷新', false); return; }
     const blob = await r.json();
-    if (gen !== window.__vaultLockGen) return;
+    if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
     const data = await decryptUsVault(blob, pass);
-    if (gen !== window.__vaultLockGen) return;
+    if (gen !== window.__vaultLockGen || window.__vaultExplicitlyLocked) return;
     try { localStorage.setItem(VAULT_LS_KEY, pass); } catch (e) {}
     renderUsHoldings(data, false);
     if (manual) showToast('美股实盘体检已解锁并记住口令');
   } catch (e) {
     if (gen !== window.__vaultLockGen || (e && e.name === 'AbortError')) return;
     if (!manual) { try { localStorage.removeItem(VAULT_LS_KEY); } catch (ex) {} }
-    showUsVaultLocked(manual ? '口令不正确，请重试' : '');
+    showUsVaultLocked(manual ? '口令不正确，请重试' : '', false);
   }
 }
 function unlockUsVault() {
+  window.__vaultExplicitlyLocked = false;
   const inp = document.getElementById('usVaultInput');
   const pass = (inp && inp.value || '').trim();
-  if (!pass) { showUsVaultLocked('请输入口令'); return; }
+  if (!pass) { showUsVaultLocked('请输入口令', false); return; }
   _tryUnlockWithPass(pass, true);
 }
 function lockUsVault() {
-  window.__vaultLockGen = (window.__vaultLockGen || 0) + 1;
-  if (window.__vaultAbortCtrl) { try { window.__vaultAbortCtrl.abort(); } catch (e) {} window.__vaultAbortCtrl = null; }
-  window.__usHoldData = null;
-  window.__usHoldLocal = false;
+  window.__vaultExplicitlyLocked = true;
   try { localStorage.removeItem(VAULT_LS_KEY); } catch (e) {}
   const inp = document.getElementById('usVaultInput');
   if (inp) inp.value = '';
-  showUsVaultLocked('');
+  showUsVaultLocked('', true);
   showToast('已锁定美股持仓体检');
 }
 function fmtSignedPct(v) {
@@ -1006,15 +1249,27 @@ function fmtSignedPct(v) {
   return { txt: (n > 0 ? '+' : '') + n.toFixed(2) + '%', cls: n > 0 ? 'up' : (n < 0 ? 'dn' : 'neu') };
 }
 function applyLiveTick(tick) {
-  if (!tick || !tick.quotes) return;
+  if (!tick || !tick.quotes) {
+    window.__liveHeartbeatOk = false;
+    revokeAllLeverageOptions();
+    syncBuyButtons('实时行情数据异常，暂缓复制买单');
+    return;
+  }
   const tickMs = tick.at ? Date.parse(tick.at) : NaN;
-  if (Number.isFinite(tickMs) && window.__lastTickMs && tickMs < window.__lastTickMs) return;
-  if (Number.isFinite(tickMs)) window.__lastTickMs = tickMs;
+  if (!Number.isFinite(tickMs)) {
+    window.__liveHeartbeatOk = false;
+    revokeAllLeverageOptions();
+    syncBuyButtons('实时行情时间戳无效，暂缓复制买单');
+    return;
+  }
+  if (window.__lastTickMs && tickMs < window.__lastTickMs) return;
+  window.__lastTickMs = tickMs;
+  window.__lastTickObj = tick;
   const isClosedPhase = tick.phase === 'closed';
   window.__lastTickPhase = tick.phase || '';
   if (window.__usHoldData) updateHoldingsHealthLight(window.__usHoldData, window.__usHoldLocal);
   const staleLimitMs = (isClosedPhase ? 10 : 5) * 60 * 1000;
-  const isStale = Number.isFinite(tickMs) && (Date.now() - tickMs > staleLimitMs);
+  const isStale = (Date.now() - tickMs > staleLimitMs);
   const phaseShort = { overnight: '夜盘实时', premarket: '盘前实时', regular: '盘中实时', afterhours: '盘后实时', closed: '休市静态' };
   const pLbl = phaseShort[tick.phase] || '30s 实时';
   const badge = document.getElementById('liveBadge');
@@ -1042,25 +1297,37 @@ function applyLiveTick(tick) {
     setHealthItem('dh-tick', 'ok', '正常', '北京 ' + (tick.bj_hms || '—'), (isClosedPhase ? '休市期每 5m 心跳正常' : '每 30s 正常刷新') + ' · 当前阶段：' + pLbl);
   }
   if (!tick.safety_valve || typeof tick.safety_valve !== 'object' || !tick.safety_valve.state) {
+    window.__liveHeartbeatOk = false;
+    window.__valveRiskBudgetPct = 0;
+    window.__valveAllowBuyNow = false;
+    window.__valveAllowCondOrder = false;
+    window.__valveAllowOvernight = false;
     window.__valveAllowBuy = false;
     window.__valveValidUntilMs = NaN;
     const vChip = document.getElementById('valveChip');
     if (vChip) { vChip.textContent = '安全阀缺失·暂停'; vChip.className = 'chip chip-warn'; }
     const sFoot = document.getElementById('sideValveText');
     if (sFoot) sFoot.textContent = '安全阀 · 缺失核验';
-    syncBuyCopyButtons(true, '实时tick缺少新版安全阀，已暂停买单复制');
+    syncBuyButtons('实时tick缺少新版安全阀，已暂停买单复制');
+    revokeAllLeverageOptions();
     setHealthItem('dh-valve', 'bad', '缺失', '无状态', '实时 tick 缺少新版安全阀字段，已自动暂停开仓');
   } else {
     const sv = tick.safety_valve;
     const validMs = sv.valid_until ? Date.parse(sv.valid_until) : NaN;
     window.__valveValidUntilMs = validMs;
     const svExpired = isStale || !Number.isFinite(validMs) || (Date.now() > validMs);
-    const svAllow = !svExpired && (sv.state === 'ATTACK' || sv.state === 'CAUTIOUS') && (sv.allow_plan_cond_order === true || sv.allow_new_buy === true);
-    window.__valveAllowBuy = svAllow;
+    window.__liveHeartbeatOk = !svExpired;
+    const budgetPct = Number(sv.risk_budget_pct ?? 0);
+    const stateOk = (sv.state === 'ATTACK' || sv.state === 'CAUTIOUS') && budgetPct > 0;
+    window.__valveRiskBudgetPct = (!svExpired && stateOk) ? budgetPct : 0;
+    window.__valveAllowBuyNow = !svExpired && stateOk && (sv.allow_new_buy === true);
+    window.__valveAllowCondOrder = !svExpired && stateOk && (sv.allow_plan_cond_order === true);
+    window.__valveAllowOvernight = !svExpired && stateOk && (sv.allow_overnight_new === true);
+    window.__valveAllowBuy = window.__valveAllowBuyNow || window.__valveAllowCondOrder;
     const vChip = document.getElementById('valveChip');
     const vSub = document.getElementById('valveReasons');
     const sFoot = document.getElementById('sideValveText');
-    const effLabel = svExpired ? '状态偏旧·暂停开仓' : ((sv.short_label || sv.state || '未知') + ' · 预算' + (sv.risk_budget_pct ?? 0) + '%');
+    const effLabel = svExpired ? '状态偏旧·暂停开仓' : ((sv.short_label || sv.state || '未知') + ' · 预算' + budgetPct + '%');
     const effCls = svExpired ? 'chip chip-warn' : (sv.level === 'ok' ? 'chip chip-ok' : (sv.level === 'warn' ? 'chip chip-warn' : 'chip chip-danger'));
     if (vChip) {
       vChip.textContent = effLabel;
@@ -1089,7 +1356,7 @@ function applyLiveTick(tick) {
       if (svExpired) bits.unshift('状态已过期');
       vSub.textContent = bits.join(' · ');
     }
-    syncBuyCopyButtons(!svAllow, svExpired ? '安全阀已过期，暂停买单复制' : ((sv.reasons && sv.reasons[0]) || '当前安全阀暂停开仓'));
+    window.__valveBlockReason = svExpired ? '安全阀已过期，暂停买单复制' : ((sv.reasons && sv.reasons[0]) || '当前安全阀暂停开仓');
     const vx = sv.vix || {};
     const svT = String(sv.evaluated_at || '').replace('T', ' ').slice(5, 16) || (tick.bj_hms || '—');
     if (svExpired) {
@@ -1115,36 +1382,49 @@ function applyLiveTick(tick) {
     if (q && q.px !== undefined && Number.isFinite(ma) && ma > 0) {
       const abv = Number(q.px) > ma;
       if (code === 'SPY' && abv && svSpyOk === false) {
-        el.textContent = '待站稳 MA21';
+        el.textContent = '待站稳 21日线';
         el.className = 'chip chip-warn';
       } else {
-        el.textContent = abv ? '站上 MA21' : '跌破 MA21';
+        el.textContent = abv ? '站上 21日线' : '跌破 21日线';
         el.className = 'chip ' + (abv ? 'chip-ok' : 'chip-danger');
       }
     }
   });
-  if (tick.ledger && tick.ledger.items) {
-    document.querySelectorAll('[data-ledger-st]').forEach(el => {
-      const info = tick.ledger.items[el.getAttribute('data-ledger-st')];
-      if (info && info.lbl) {
-        el.textContent = info.lbl;
-        el.className = 'chip ' + (info.cls || 'chip-muted');
-        const row = el.closest('.focus-row, tr');
-        if (row) {
-          row.style.opacity = info.dropped ? '0.62' : '';
-          row.querySelectorAll('[data-buy-copy]').forEach(btn => {
-            btn.disabled = !!info.dropped;
-            if (info.dropped) btn.style.display = 'none';
-          });
+  if (tick.ledger) {
+    updateLedgerHealthLight(tick.ledger, tick.phase, tick.session_day, tick.ny_hm_min, tick.ny_hm);
+    const ledgerSameDay = Boolean(tick.session_day && tick.ledger.session_day && tick.ledger.session_day === tick.session_day);
+    if (ledgerSameDay && tick.ledger.items && typeof tick.ledger.items === 'object') {
+      const lItems = tick.ledger.items;
+      document.querySelectorAll('[data-ledger-st]').forEach(el => {
+        const tk = el.getAttribute('data-ledger-st');
+        const info = lItems[tk];
+        if (!info) return;
+        const isDropped = !!info.dropped;
+        const preserveOff = el.getAttribute('data-preserve-offhours') === '1';
+        if (isDropped) {
+          el.textContent = info.lbl || '已弃看';
+          el.className = 'chip ' + (info.cls || 'chip-danger');
+        } else if (info.lbl && (!preserveOff || tick.phase === 'regular')) {
+          el.textContent = info.lbl;
+          el.className = 'chip ' + (info.cls || 'chip-muted');
         }
-      }
-    });
-    if (tick.ledger.upd_hm) {
+      });
+      Object.keys(lItems).forEach(tk => {
+        const isDropped = !!(lItems[tk] && lItems[tk].dropped);
+        document.querySelectorAll('.grid-row.g-focus[data-ticker="' + tk + '"], .grid-row.g-day[data-ticker="' + tk + '"]').forEach(row => {
+          row.setAttribute('data-row-dropped', isDropped ? '1' : '0');
+          row.style.opacity = isDropped ? '0.62' : '';
+        });
+      });
+    }
+    if (ledgerSameDay && tick.ledger.upd_hm) {
       document.querySelectorAll('[data-ledger-upd]').forEach(el => {
         el.textContent = '已核验 ' + tick.ledger.upd_hm;
       });
     }
   }
+  syncBuyButtons();
+  syncLeverageOptions(tick);
   if (tick.paper && tick.paper.eval_hm) {
     const pe = document.getElementById('paperEvalChip');
     if (pe) pe.textContent = '自动撮合中 · ' + tick.paper.eval_hm;
@@ -1224,32 +1504,45 @@ function applyLiveTick(tick) {
   }
   const rp = document.getElementById('liveRadarPanel');
   const rl = document.getElementById('liveRadarList');
-  if (rp && rl && Array.isArray(tick.alerts) && tick.alerts.length > 0) {
-    rp.style.display = '';
-    const pc = document.getElementById('livePhaseChip');
-    if (pc) pc.textContent = tick.phase_label || '监听中';
-    const rt = document.getElementById('liveRadarTs');
-    if (rt) rt.textContent = tick.bj_hms || '';
-    rl.innerHTML = tick.alerts.slice(0, 6).map(a => {
-      const hm = String(a.at || '').slice(11, 16) || '刚刚';
-      const div = document.createElement('div');
-      div.className = 'radar-feed-card';
-      div.innerHTML = '<div class="rf-head"><span class="rf-ts tnum"></span><span class="rf-title"></span></div><div class="rf-body"></div>';
-      div.querySelector('.rf-ts').textContent = hm;
-      div.querySelector('.rf-title').textContent = a.title || '';
-      div.querySelector('.rf-body').textContent = a.body || '';
-      return div.outerHTML;
-    }).join('');
+  if (rp && rl && Array.isArray(tick.alerts)) {
+    if (tick.alerts.length === 0) {
+      rl.innerHTML = '';
+      rp.style.display = 'none';
+    } else {
+      rp.style.display = '';
+      const pc = document.getElementById('livePhaseChip');
+      if (pc) pc.textContent = tick.phase_label || '监听中';
+      const rt = document.getElementById('liveRadarTs');
+      if (rt) rt.textContent = tick.bj_hms || '';
+      rl.innerHTML = tick.alerts.slice(0, 6).map(a => {
+        const mdhm = String(a.at || '').replace('T', ' ').slice(5, 16) || '刚刚';
+        const div = document.createElement('div');
+        div.className = 'radar-feed-card';
+        div.innerHTML = '<div class="rf-head"><span class="rf-ts tnum"></span><span class="rf-title"></span></div><div class="rf-body"></div>';
+        div.querySelector('.rf-ts').textContent = mdhm;
+        div.querySelector('.rf-title').textContent = a.title || '';
+        div.querySelector('.rf-body').textContent = a.body || '';
+        return div.outerHTML;
+      }).join('');
+    }
   }
 }
 async function fetchLiveTick(manual) {
   try {
     const res = await fetch(LIVE_TICK_URL + '?_t=' + Date.now(), { cache: 'no-store' });
-    if (!res.ok) return;
+    if (!res.ok) {
+      window.__liveHeartbeatOk = false;
+      revokeAllLeverageOptions();
+      syncBuyButtons('实时安全阀心跳拉取失败，暂缓复制买单');
+      return;
+    }
     const tick = await res.json();
     applyLiveTick(tick);
     if (manual) showToast('已同步 30 秒实时行情 (' + (tick.bj_hms || '') + ')');
   } catch (e) {
+    window.__liveHeartbeatOk = false;
+    revokeAllLeverageOptions();
+    syncBuyButtons('实时心跳连接异常，暂缓复制买单');
     const badge = document.getElementById('liveBadge');
     if (badge && (!window.__lastTickMs || Date.now() - window.__lastTickMs > 5 * 60 * 1000)) {
       badge.textContent = '静态快照(离线)';
@@ -1275,6 +1568,14 @@ enforceValveFreshness();
 setInterval(() => { updateTzClock(); if (!document.hidden) fetchLiveTick(false); }, 30000);
 setInterval(() => { if (!document.hidden) loadUsHoldings(); }, 60000);
 setInterval(() => { enforceValveFreshness(); }, 15000);
+setInterval(() => { sweepStructBadges(); }, 5000);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) {
+    sweepStructBadges();
+    enforceValveFreshness();
+    fetchLiveTick(false);
+  }
+});
 (function() {
   const forcedTheme = new URLSearchParams(window.location.search).get('theme');
   const hasForcedTheme = forcedTheme === 'light' || forcedTheme === 'dark';

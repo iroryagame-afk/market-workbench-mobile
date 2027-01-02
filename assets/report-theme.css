@@ -556,6 +556,10 @@ html[data-theme="light"][data-hero-style="c"] .metric-strip {
   box-shadow: none;
   overflow: visible;
 }
+html[data-theme="light"][data-hero-style="b"] .metric-strip.metric-embedded,
+html[data-theme="light"][data-hero-style="c"] .metric-strip.metric-embedded {
+  padding: 12px 14px;
+}
 html[data-theme="light"][data-hero-style="b"] .metric-cell {
   background: rgba(255, 255, 255, 0.74);
   border: 1px solid rgba(255, 255, 255, 0.76) !important;

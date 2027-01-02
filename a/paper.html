@@ -301,9 +301,19 @@ body {
 /* ==========================================================================
    5. Bento Panels & Data Lists
    ========================================================================== */
-.ov-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
-.ov-pairs { display: flex; flex-direction: column; gap: 14px; }
-.ov-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; align-items: stretch; }
+.page-stack { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.page-stack > .panel, .page-stack > section { margin: 0 !important; }
+.overview-spine { max-width: 1120px; }
+.ov-us-inline {
+  display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap;
+  padding: 10px 15px; border-bottom: 1px solid var(--border-subtle);
+  background: color-mix(in srgb, var(--bg-elevated) 55%, var(--bg-surface));
+}
+@media (min-width: 1024px) { .ov-us-inline { padding: 11px 22px; } }
+.metric-embedded { margin: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; background: transparent !important; }
+.ov-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.ov-pairs { display: flex; flex-direction: column; gap: 16px; }
+.ov-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: stretch; }
 .ov-pair > .panel { height: 100%; }
 .ov-pair > .panel > .panel-body { flex: 1; }
 .ov-pair > .panel > .dual-split { flex: 1; align-items: stretch; }
@@ -745,13 +755,17 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
   .ech-col { padding: 16px 22px; border-bottom: none; border-right: 1px solid var(--border-subtle); }
   .ech-col:last-child { border-right: none; }
   .ech-others { padding: 12px 22px; }
-  .bento-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 22px; align-items: start; }
+  .bento-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+  .bento-grid > .panel { height: 100%; }
   .span-8 { grid-column: span 8; } .span-4 { grid-column: span 4; }
   .span-6 { grid-column: span 6; } .span-12 { grid-column: span 12; }
-  .dg-grid { grid-template-columns: 1.45fr 1fr; align-items: start; gap: 18px; }
-  .sim-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-  .sim-grid-chart { grid-template-columns: 1.35fr 1fr; align-items: start; gap: 16px; }
-  .radar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .dg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 16px; }
+  .dg-grid > .panel, .dg-grid > .sub-card { height: 100%; }
+  .sim-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 16px; }
+  .sim-grid-2 > .panel, .sim-grid-2 > .sub-card { height: 100%; }
+  .sim-grid-chart { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 16px; }
+  .sim-grid-chart > .panel, .sim-grid-chart > .sub-card { height: 100%; }
+  .radar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 16px; }
   .stat-row { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 }
 
@@ -825,7 +839,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 08:36</span>
+          <span>更新 08:56</span>
           <span>·</span>
           <span>手机端只读</span>
         </div>
@@ -869,7 +883,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
               <b style="font-size:14px">新策略模拟盘（B 盘）</b>
               <div class="muted small">10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损</div>
             </div>
-            <span class="chip chip-ok">B 盘 · 2027-01-02 08:36</span>
+            <span class="chip chip-ok">B 盘 · 2027-01-02 08:56</span>
           </div>
           <div class="stat-row" style="margin-bottom:0">
             <div class="stat-cell"><div class="lbl">模拟总净值</div><div class="val mono">100,000.00</div></div>
@@ -1078,13 +1092,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T08:36:19+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T08:56:16+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T08:36:19+08:00');
+    const ts = Date.parse('2027-01-02T08:56:16+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T08:36:19+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T08:56:16+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');

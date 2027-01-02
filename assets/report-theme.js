@@ -207,6 +207,13 @@
     if (typeof originalSetTheme === 'function') originalSetTheme(next);
     document.documentElement.setAttribute('data-theme', next);
     try { localStorage.setItem('mw_theme_v2', next); } catch (e) {}
+    try {
+      var url = new URL(window.location.href);
+      if (url.searchParams.has('theme')) {
+        url.searchParams.set('theme', next);
+        window.history.replaceState(null, '', url.toString());
+      }
+    } catch (e) {}
     syncThemeControls();
   };
 
