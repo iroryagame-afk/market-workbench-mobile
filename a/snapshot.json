@@ -280,7 +280,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T11:16:01+08:00",
+  "generated_at": "2027-01-02T11:18:31+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -297,8 +297,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-01 21:55 ET",
-    "updated_at": "2027-01-02T10:55:03+08:00"
+    "ny_time": "2027-01-01 22:18 ET",
+    "updated_at": "2027-01-02T11:18:05+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -556,9 +556,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 11:12:07",
+    "at": "2027-01-02 11:17:10",
     "p0_count": 3,
-    "other_count": 56
+    "other_count": 57
   },
   "market_temp": {
     "status": "ok",
@@ -758,7 +758,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "11:16",
+      "updated_hm": "11:18",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4634,8 +4634,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 11:16",
-      "updated": "2027-01-02T11:16:00+08:00",
+      "asof": "2027-01-02 11:18",
+      "updated": "2027-01-02T11:18:29+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,

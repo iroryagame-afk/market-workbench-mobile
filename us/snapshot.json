@@ -1,7 +1,7 @@
 {
   "schema_version": "us-workbench/v1",
-  "generated_at": "2027-01-02T10:55:03+08:00",
-  "ny_time": "2027-01-01 21:55 ET",
+  "generated_at": "2027-01-02T11:18:05+08:00",
+  "ny_time": "2027-01-01 22:18 ET",
   "trade_date": "2026-12-31",
   "safety_valve": {
     "state": "DEFENSIVE",
@@ -47,7 +47,7 @@
       "vix9d": 15.28,
       "ratio_vix3m": 0.8934,
       "ratio_vix9d": 0.8638,
-      "age_min": 1780.0,
+      "age_min": 1803.1,
       "mkt_day": "2026-12-31"
     },
     "qqq_spy": {
@@ -59,8 +59,8 @@
       "label": "QQQ vs SPY -1.06pp（同步观察）"
     },
     "summary": "防守停开（暂停新开仓）：SPY(723.41) 尚未站稳 MA21 确认位(723.52)。保留原始候选观察与持仓风控提醒。",
-    "evaluated_at": "2027-01-02T10:55:03+08:00",
-    "valid_until": "2027-01-02T11:55:03+08:00"
+    "evaluated_at": "2027-01-02T11:18:05+08:00",
+    "valid_until": "2027-01-02T12:18:05+08:00"
   },
   "indices": [
     {
@@ -2245,7 +2245,7 @@
   "active_discovery": {
     "scanned_total": 235,
     "matched_total": 13,
-    "updated_at_bj": "10:55",
+    "updated_at_bj": "11:18",
     "phase": "closed",
     "phase_label": "休市静默（夜盘关闭）",
     "counts": {
@@ -3868,7 +3868,7 @@
       ]
     },
     "jinmei_sync": {
-      "checked_at": "2027-01-02 10:55",
+      "checked_at": "2027-01-02 11:18",
       "last_sync_at": "2026-12-31 13:00",
       "sync_schedule_bj": "每日 22:05–22:20 盘前定版",
       "current_tickers": [
@@ -4400,9 +4400,9 @@
   },
   "event_intel": {
     "available": true,
-    "session_label": "实时事件池 · 更新 01-02 10:19",
-    "brief_date": "01-02 10:19",
-    "brief_age_hours": 0.6,
+    "session_label": "实时事件池 · 更新 01-02 11:13",
+    "brief_date": "01-02 11:13",
+    "brief_age_hours": 0.1,
     "is_stale_brief": false,
     "headline": "",
     "formal_candidates": [
@@ -4540,7 +4540,7 @@
     ],
     "event_selection": {
       "status": "ok",
-      "published": "2027-01-02 10:19",
+      "published": "2027-01-02 11:13",
       "major_events": [
         {
           "event_id": "EVT-20261228-006",
@@ -4552,16 +4552,29 @@
           "is_reversed": false,
           "within_24h": true,
           "major_time": "2027-01-02 07:17",
-          "latest_time": "2027-01-02 09:59",
-          "latest_step": "伊媒称前核谈判代表贾利利身亡及科威特军方说明拦截",
-          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9340192.d.html",
+          "latest_time": "2027-01-02 11:08",
+          "latest_step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
+          "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
           "source_host": "finance.sina.cn",
           "formal_count": 0,
           "impact": {
-            "benefit": [],
-            "damage": [],
-            "watch": [],
-            "invalidate": []
+            "benefit": [
+              "康菲石油COP可能受益于非海湾原油溢价"
+            ],
+            "damage": [
+              "达美航空DAL面临航油成本风险",
+              "空运绕飞和保险成本可能上升，未核到油港停装、海峡新增封航、撤单或替代采购",
+              "若承保费用上升，炼厂、航空成本承压"
+            ],
+            "watch": [
+              "航运净受益未知",
+              "若能源设施遇袭或海湾装船受到限制，亚洲炼厂可能转买非海湾原油，远距离运输需求上升，但出口量下降也会抵消油运收益"
+            ],
+            "invalidate": [
+              "复航且出口稳定则持续冲击减弱",
+              "若通航稳定或谈判恢复，断供推演弱化",
+              "若打击限于军事目标且航运恢复，持续供应冲击假设失效"
+            ]
           },
           "timeline": [
             {
@@ -4581,9 +4594,9 @@
               "is_latest": false
             },
             {
-              "time_str": "09:59",
-              "step": "伊媒称前核谈判代表贾利利身亡及科威特军方说明拦截",
-              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9340192.d.html",
+              "time_str": "11:08",
+              "step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
+              "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
               "host": "finance.sina.cn",
               "is_major": false,
               "is_latest": true
@@ -4607,9 +4620,15 @@
           "formal_count": 0,
           "impact": {
             "benefit": [],
-            "damage": [],
-            "watch": [],
-            "invalidate": []
+            "damage": [
+              "通用汽车（GM）、福特（F）面临潜在合规成本，未确认受制裁或销量损失"
+            ],
+            "watch": [
+              "具体对象、产品、税率和实施日期尚未公布，暂不把任何一家企业列为受益股"
+            ],
+            "invalidate": [
+              "若措施范围有限、设过渡期或双方协商缓和，替代需求可能不出现"
+            ]
           },
           "timeline": [
             {
@@ -4647,9 +4666,15 @@
           "formal_count": 0,
           "impact": {
             "benefit": [],
-            "damage": [],
-            "watch": [],
-            "invalidate": []
+            "damage": [
+              "丰田加拿大工厂生产北美版RAV4，丰田（TM）存在潜在成本压力，需核对输美数量及可扣除价值"
+            ],
+            "watch": [
+              "美国本地材料及零部件供应商有机会获得订单，但也可能只增加原产地申报"
+            ],
+            "invalidate": [
+              "若豁免扩大、税基较小或谈判改变执行条件，成本冲击将减弱"
+            ]
           },
           "timeline": [
             {
@@ -4679,9 +4704,17 @@
           "formal_count": 0,
           "impact": {
             "benefit": [],
-            "damage": [],
-            "watch": [],
-            "invalidate": []
+            "damage": [
+              "Oculis（美股 OCS）干眼症药物关键试验失败，盘后跌约16.5%",
+              "Oculis干眼症注册试验PREDICT-1未达到主要及关键次要终点",
+              "美股直接受损为Oculis"
+            ],
+            "watch": [
+              "该药尚未上市，竞争对手没有可直接承接的存量销售"
+            ],
+            "invalidate": [
+              "若完整数据支持新试验设计，或其他管线取得进展，负面影响可能缩小"
+            ]
           },
           "timeline": [
             {
@@ -4710,10 +4743,18 @@
           "source_host": "www.dfc.gov",
           "formal_count": 0,
           "impact": {
-            "benefit": [],
-            "damage": [],
-            "watch": [],
-            "invalidate": []
+            "benefit": [
+              "若交割后恢复满负荷并供应非俄来源的柴油等燃料，欧洲进口需求和柴油溢价可能下降，燃料用户受益"
+            ],
+            "damage": [
+              "向欧洲出口柴油的炼厂可能承压"
+            ],
+            "watch": [
+              "美股未核到可量化的上市公司受益或受损敞口"
+            ],
+            "invalidate": [
+              "审批失败、资产被接管或原料替换成本上升均可能阻断传导"
+            ]
           },
           "timeline": [
             {
@@ -4744,8 +4785,12 @@
           "impact": {
             "benefit": [],
             "damage": [],
-            "watch": [],
-            "invalidate": []
+            "watch": [
+              "美股无可核验的受益或受损标的"
+            ],
+            "invalidate": [
+              "若订单缩减或回款延迟则下调判断"
+            ]
           },
           "timeline": [
             {
@@ -4804,9 +4849,9 @@
         {
           "kind": "hour",
           "kind_label": "小时监控",
-          "slot": "2027-01-02 10:00",
+          "slot": "2027-01-02 11:00",
           "state": "当日场次",
-          "asof_hm": "10:19:39",
+          "asof_hm": "11:13:42",
           "count_label": "小时静默",
           "candidates": []
         }
@@ -4917,8 +4962,8 @@
   "leverage_options": {
     "schema_version": "us-opt-01/v1",
     "session_day": "2027-01-01",
-    "evaluated_at": "2027-01-02T10:55:03+08:00",
-    "valid_until": "2027-01-02T10:56:33+08:00",
+    "evaluated_at": "2027-01-02T11:18:05+08:00",
+    "valid_until": "2027-01-02T11:19:35+08:00",
     "baseline_revision": "46ded3746922",
     "macro_gate": {
       "passed": false,
@@ -4934,7 +4979,7 @@
         "vix_unavailable:offhours_ref",
         "vix_age_missing_or_gt_300s",
         "macro_calendar_unverified",
-        "outside_regular_window:closed_21:55"
+        "outside_regular_window:closed_22:18"
       ]
     },
     "macro_ref_gate": {
@@ -4975,7 +5020,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_21:55",
+          "outside_regular_window:closed_22:18",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "setup_branch_not_met",
@@ -5006,7 +5051,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_21:55",
+          "outside_regular_window:closed_22:18",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5038,7 +5083,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_21:55",
+          "outside_regular_window:closed_22:18",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5071,7 +5116,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_21:55",
+          "outside_regular_window:closed_22:18",
           "stock_rs20_out_of_range",
           "dist_ma21_out_of_range",
           "opening_gap_missing_or_gt_3pct",
@@ -5104,7 +5149,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_21:55",
+          "outside_regular_window:closed_22:18",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5137,7 +5182,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_21:55",
+          "outside_regular_window:closed_22:18",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5171,7 +5216,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_21:55",
+          "outside_regular_window:closed_22:18",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
           "below_entry_trigger",
@@ -5205,7 +5250,7 @@
           "vix_unavailable:offhours_ref",
           "vix_age_missing_or_gt_300s",
           "macro_calendar_unverified",
-          "outside_regular_window:closed_21:55",
+          "outside_regular_window:closed_22:18",
           "day_chg_out_of_range",
           "opening_gap_missing_or_gt_3pct",
           "baseline_not_buy_now",
@@ -5719,7 +5764,7 @@
   },
   "shadow_summary": {
     "available": true,
-    "health_at": "2027-01-02T10:54:13.701021+08:00",
+    "health_at": "2027-01-02T11:15:14.804890+08:00",
     "faults": 2,
     "slot_faults": 2,
     "start_day": "2026-12-29",
@@ -5847,7 +5892,7 @@
       "win_count": 0,
       "win_rate": null
     },
-    "updated_at": "2027-01-02T10:54:57+08:00",
+    "updated_at": "2027-01-02T11:15:28+08:00",
     "schema_version": "us-paper/v2",
     "engine_active": true,
     "engine_status_label": "自动撮合运行中",
@@ -5861,7 +5906,7 @@
     ],
     "spy_gate": "防守停开（暂停新开仓·保留风控观察）",
     "risk_state": "DEFENSIVE",
-    "last_eval_bj": "2027-01-02 10:54",
+    "last_eval_bj": "2027-01-02 11:15",
     "b_candidates_next": [
       {
         "code": "SKYY",
@@ -5901,6 +5946,34 @@
     ]
   },
   "news_wire": [
+    {
+      "time": "01-02 11:08",
+      "title": "霍尔木兹海峡油轮通航风险：伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
+      "summary": "核设施已列入此前报道的目标。北京时间11:08:12出现具体地点报道，11:09:36伊方称无辐射污染风险未独立确认损失。最高领袖伤亡未获确认",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "bear",
+      "impact_label": "利空",
+      "stars": 2,
+      "entities": []
+    },
+    {
+      "time": "01-02 10:30",
+      "title": "网络交易小程序平台合规经营指引：三部门印发报道明确经营者信息至少每六个月更新核验",
+      "summary": "北京时间10:30:31可见央视报道快讯非签发时刻。2026年9月公开征询意见后转为印发报道，正式文件和执行日期待核",
+      "tag": "全球催化",
+      "is_formal": false,
+      "is_major": false,
+      "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrp4863822.d.html",
+      "source_host": "finance.sina.cn",
+      "impact": "neutral",
+      "impact_label": "中性",
+      "stars": 2,
+      "entities": []
+    },
     {
       "time": "01-02 09:59",
       "title": "霍尔木兹海峡油轮通航风险：伊媒称前核谈判代表贾利利身亡及科威特军方说明拦截",
@@ -6258,43 +6331,6 @@
       "source_host": "finance.sina.cn",
       "impact": "bear",
       "impact_label": "利空",
-      "stars": 2,
-      "entities": []
-    },
-    {
-      "time": "01-01 12:30",
-      "title": "蔚来季度交付：2026年第四季度交付104150辆",
-      "summary": "北京时间1月1日12:30公司发布12月35581辆，全年404451辆",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://www.globenewswire.com/news-release/2027/01/01/3428966/0/en/nio-inc-provides-december-fourth-quarter-and-full-year-2026-delivery-update.html",
-      "source_host": "www.globenewswire.com",
-      "impact": "bull",
-      "impact_label": "利好",
-      "stars": 3,
-      "entities": [
-        {
-          "label": "NIO",
-          "copy": "NIO"
-        },
-        {
-          "label": "09866.HK",
-          "copy": ""
-        }
-      ]
-    },
-    {
-      "time": "01-01 12:24",
-      "title": "西物院中性束离子源研发：最高加速电压122千伏及最高引出束流54安报道",
-      "summary": "北京时间1月1日12:24:35报道研发实际时刻待核",
-      "tag": "全球催化",
-      "is_formal": false,
-      "is_major": false,
-      "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhchsh4268276.d.html",
-      "source_host": "finance.sina.cn",
-      "impact": "neutral",
-      "impact_label": "中性",
       "stars": 2,
       "entities": []
     }
