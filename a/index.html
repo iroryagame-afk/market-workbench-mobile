@@ -967,7 +967,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
           <div class="m-sub tnum">共 8 条主线 · 涨停 5 只</div>
         </div>
       </div>
-      <div class="vol-lamp-foot micro tnum"><div class="vol-lamp-foot-row"><div class="vol-lamp-foot-l"><span class="muted fw-600">沪深两市量能水位（不含北交所）</span><span class="chip chip-blue">缩量观察区（防假日缩量效应）</span><span>截至 12-31 收盘：当日 1.31万亿 · 5日均 1.22万亿 ÷ 60日峰 2.32万亿（11-30） = 52.4%（萎缩 47.6%）</span></div><a class="more-link" href="themes.html#review-tools">ETF与量能详情 →</a></div><div class="vol-lamp-foot-exp muted">解读：水位在 45%–55% 缩量观察区（尚未到 ≤45% 真正地量）；且 12-31 临近连续休市，节前观望易拉低成交额，勿误判地量抄底，仅作情绪参考（不影响风控总闸）。</div></div>
+      <div class="vol-lamp-foot micro tnum"><div class="vol-lamp-foot-row"><div class="vol-lamp-foot-l"><span class="muted fw-600">沪深两市量能水位（不含北交所）</span><span class="chip chip-blue">缩量观察区（防假日缩量效应）</span><span>截至 12-31 收盘：当日 1.31万亿 · 5日均 1.22万亿 ÷ 60日峰 2.32万亿（11-30） = 52.4%（萎缩 47.6%）</span></div><a class="more-link" href="themes.html#review-tools">ETF与量能详情 →</a></div><details class="vol-lamp-guide" style="margin-top:4px"><summary class="muted micro" style="cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:4px;color:var(--accent, #2563eb);font-weight:600">▸ 怎么看 / 何时买？（点开速查）</summary><div class="micro" style="margin-top:6px;padding:8px 10px;border-radius:8px;background:var(--bg-surface, rgba(15,23,42,0.03));border:1px solid var(--border-subtle);line-height:1.6;color:var(--text-secondary)"><div><b>当前状态：</b>水位在 45%–55% 缩量观察区（尚未到 ≤45% 真正地量）；且 12-31 临近连续休市，节前观望易拉低成交额，勿误判地量抄底，仅作情绪参考（不影响风控总闸）。</div><div style="margin-top:4px"><b>何时买（没有固定几天必买）：</b>① <b>别在缩量时左侧抢跑</b>（缩量后仍可能继续阴跌，地量后还有地量）；② <b>等放量拐头</b>（节后资金回流、成交额重新放大，且上方大盘风控总闸放行）；③ <b>按策略买点分批进</b>（结合行业 ETF 持续强度，等核心选股或红利低吸位真正亮「买」再动手）。</div><div class="muted" style="margin-top:4px"><b>三档水位：</b>&gt;55% 常规量能 ｜ 45%–55% 缩量观察区 ｜ ≤45% 地量磨底提示（按当前60日峰值 2.32万亿算，5日均量需缩到 ≤1.04万亿 才进真正地量区）；长假前2交易日自动标“防假日缩量/假地量”降级，只做情绪温度参考。</div></div></details></div>
     </section>
       
       
@@ -1188,13 +1188,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T18:17:29+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T18:17:59+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T18:17:29+08:00');
+    const ts = Date.parse('2027-01-02T18:17:59+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T18:17:29+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T18:17:59+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
