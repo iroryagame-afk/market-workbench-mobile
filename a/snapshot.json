@@ -1096,7 +1096,7 @@
       ]
     }
   },
-  "generated_at": "2027-01-02T20:29:02+08:00",
+  "generated_at": "2027-01-02T20:36:31+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -1113,8 +1113,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-02 07:05 ET",
-    "updated_at": "2027-01-02T20:05:05+08:00"
+    "ny_time": "2027-01-02 07:36 ET",
+    "updated_at": "2027-01-02T20:36:12+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -1372,9 +1372,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 20:24:09",
+    "at": "2027-01-02 20:34:18",
     "p0_count": 3,
-    "other_count": 57
+    "other_count": 58
   },
   "market_temp": {
     "status": "ok",
@@ -1574,7 +1574,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "20:29",
+      "updated_hm": "20:36",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -1606,64 +1606,6 @@
       "label": "沪指 3610.97 ≥ MA20 3607.60 · 首日站上(轻仓低吸试探)"
     },
     "mainline_scoops": [
-      {
-        "code": "SZ.300166",
-        "name": "东方国信",
-        "sector": "电子身份证",
-        "concepts": [
-          "电子身份证",
-          "IT服务概念",
-          "华为欧拉"
-        ],
-        "legs": [
-          "龙头带后排"
-        ],
-        "score": 77.2,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
-          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.62%",
-          "成交 5.2 亿 · 拒绝追高尾巴"
-        ],
-        "horizon_code": "short",
-        "horizon_label": "短线 · 1–3天",
-        "signal_time": "2026-12-31",
-        "close_px": 9.99,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 9.39,
-        "target_px": 10.99,
-        "tp1_px": 10.49,
-        "buy_low": 9.79,
-        "buy_high": 10.04,
-        "buy_rule_hint": "",
-        "upside_pct": 10.0,
-        "risk_pct": null,
-        "activity_mult": null,
-        "swing_status": "回踩买区",
-        "defense_note": "短线防守止损 9.39（破当日低点/回撤-6%止损）",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "wash",
-        "vol_label": "当日放量跟随(2.3x)",
-        "vol_note": "成交 5.2亿 · 量比 2.26x · 换手 5.6%",
-        "score_100": 76,
-        "grade": "A",
-        "pos_pct": "单票 5%",
-        "pos_split": "",
-        "falsification_note": "跌破防守位 9.39，或所属主线龙头走弱、其余成员停止跟随扩散",
-        "second_tranche_rule": "单笔轻仓低吸试错，主线走弱即放弃加仓",
-        "score_breakdown": {
-          "vol": 24,
-          "struct": 20,
-          "mainline": 20,
-          "risk": 12,
-          "cap_note": "弱市封顶85"
-        }
-      },
       {
         "code": "SH.600602",
         "name": "云赛智联",
@@ -1776,239 +1718,68 @@
           "risk": 12,
           "cap_note": "弱市封顶85"
         }
+      },
+      {
+        "code": "SZ.300166",
+        "name": "东方国信",
+        "sector": "电子身份证",
+        "concepts": [
+          "电子身份证",
+          "IT服务概念",
+          "华为欧拉"
+        ],
+        "legs": [
+          "龙头带后排"
+        ],
+        "score": 71.2,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "龙头 吉大正元(3连板高标) 封板带动 · 未封板 +6.62%",
+          "成交 5.2 亿 · 拒绝追高尾巴"
+        ],
+        "horizon_code": "short",
+        "horizon_label": "短线 · 1–3天",
+        "signal_time": "2026-12-31",
+        "close_px": 9.99,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 9.39,
+        "target_px": 10.99,
+        "tp1_px": 10.49,
+        "buy_low": 9.79,
+        "buy_high": 10.04,
+        "buy_rule_hint": "",
+        "upside_pct": 10.0,
+        "risk_pct": null,
+        "activity_mult": null,
+        "swing_status": "回踩买区",
+        "defense_note": "短线防守止损 9.39（破当日低点/回撤-6%止损）",
+        "policy_tag": null,
+        "vol_state": "wash",
+        "vol_label": "当日放量跟随(2.3x)",
+        "vol_note": "成交 5.2亿 · 量比 2.26x · 换手 5.6%",
+        "score_100": 71,
+        "grade": "B+",
+        "pos_pct": "单票 5%",
+        "pos_split": "",
+        "falsification_note": "跌破防守位 9.39，或所属主线龙头走弱、其余成员停止跟随扩散",
+        "second_tranche_rule": "单笔轻仓低吸试错，主线走弱即放弃加仓",
+        "score_breakdown": {
+          "vol": 24,
+          "struct": 20,
+          "mainline": 15,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
       }
     ],
     "low_breakouts": [],
     "core_top3": [],
     "reserve_pool": [
-      {
-        "code": "SZ.000988",
-        "name": "华工科技",
-        "sector": "超节点",
-        "concepts": [
-          "超节点",
-          "光芯片",
-          "光通信"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 62.1,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
-          "缠论day 笔二买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-30",
-        "close_px": 59.58,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 57.53,
-        "target_px": 72.14,
-        "tp1_px": 65.86,
-        "buy_low": 58.09,
-        "buy_high": 59.76,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 21.1,
-        "risk_pct": 3.4,
-        "activity_mult": 1.05,
-        "swing_status": "回踩买区",
-        "defense_note": "守 57.53 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.55倍 · 涨/跌量比 0.77倍",
-        "score_100": 65,
-        "grade": "B+",
-        "pos_pct": "单票 5%",
-        "pos_split": "",
-        "falsification_note": "有效跌破防守位 57.53 或触发放量破位",
-        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
-        "score_breakdown": {
-          "vol": 14,
-          "struct": 24,
-          "mainline": 15,
-          "risk": 12,
-          "cap_note": "弱市封顶85"
-        }
-      },
-      {
-        "code": "SZ.300308",
-        "name": "中际旭创",
-        "sector": "光芯片",
-        "concepts": [
-          "光芯片",
-          "光通信",
-          "F5G"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 62.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 364.79,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 359.0,
-        "target_px": 427.34,
-        "tp1_px": 396.06,
-        "buy_low": 361.15,
-        "buy_high": 365.88,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 17.1,
-        "risk_pct": 1.6,
-        "activity_mult": 1.25,
-        "swing_status": "回踩买区",
-        "defense_note": "守 359.00 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.81倍 · 涨/跌量比 1.06倍",
-        "score_100": 65,
-        "grade": "B+",
-        "pos_pct": "单票 5%",
-        "pos_split": "",
-        "falsification_note": "有效跌破防守位 359.00 或触发放量破位",
-        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
-        "score_breakdown": {
-          "vol": 14,
-          "struct": 24,
-          "mainline": 15,
-          "risk": 12,
-          "cap_note": "弱市封顶85"
-        }
-      },
-      {
-        "code": "SZ.300548",
-        "name": "长芯博创",
-        "sector": "光纤概念",
-        "concepts": [
-          "光纤概念",
-          "光通信",
-          "F5G"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 59.0,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 98.44,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 92.49,
-        "target_px": 132.0,
-        "tp1_px": 115.22,
-        "buy_low": 95.98,
-        "buy_high": 98.74,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 34.1,
-        "risk_pct": 6.0,
-        "activity_mult": 1.28,
-        "swing_status": "守线持有",
-        "defense_note": "守 92.49 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 0.75倍 · 涨/跌量比 0.76倍",
-        "score_100": 65,
-        "grade": "B+",
-        "pos_pct": "单票 5%",
-        "pos_split": "",
-        "falsification_note": "有效跌破防守位 92.49 或触发放量破位",
-        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
-        "score_breakdown": {
-          "vol": 14,
-          "struct": 24,
-          "mainline": 15,
-          "risk": 12,
-          "cap_note": "弱市封顶85"
-        }
-      },
-      {
-        "code": "SZ.300720",
-        "name": "海川智能",
-        "sector": "芯片概念",
-        "concepts": [
-          "芯片概念",
-          "半导体设备概念",
-          "工业自动化"
-        ],
-        "legs": [
-          "腿2·缠论/低位"
-        ],
-        "score": 59.5,
-        "asof_verified": true,
-        "shadow_only_reason": null,
-        "evidences": [
-          "政策/新闻催化(AI算力与国产芯片)：三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，",
-          "缠论day 笔一买（已确认）"
-        ],
-        "horizon_code": "swing",
-        "horizon_label": "波段 · 数天–数周",
-        "signal_time": "2026-12-28",
-        "close_px": 33.04,
-        "live_px": null,
-        "live_pct": null,
-        "live_time": "",
-        "intraday_flag": "",
-        "intraday_note": "",
-        "defense_px": 32.05,
-        "target_px": 36.34,
-        "tp1_px": 34.69,
-        "buy_low": 32.24,
-        "buy_high": 33.14,
-        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
-        "upside_pct": 10.0,
-        "risk_pct": 3.0,
-        "activity_mult": 2.09,
-        "swing_status": "回踩买区",
-        "defense_note": "守 32.05 结构位",
-        "policy_tag": "AI算力与国产芯片",
-        "vol_state": "neutral",
-        "vol_label": "量能平稳",
-        "vol_note": "近5日量 1.26倍 · 涨/跌量比 1.15倍",
-        "score_100": 65,
-        "grade": "B+",
-        "pos_pct": "单票 5%",
-        "pos_split": "",
-        "falsification_note": "有效跌破防守位 32.05 或触发放量破位",
-        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
-        "score_breakdown": {
-          "vol": 14,
-          "struct": 24,
-          "mainline": 15,
-          "risk": 12,
-          "cap_note": "弱市封顶85"
-        }
-      },
       {
         "code": "SH.603678",
         "name": "火炬电子",
@@ -2054,6 +1825,62 @@
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
         "falsification_note": "有效跌破防守位 25.30 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.000988",
+        "name": "华工科技",
+        "sector": "超节点",
+        "concepts": [
+          "超节点",
+          "光芯片",
+          "光通信"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 56.1,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔二买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-30",
+        "close_px": 59.58,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 57.53,
+        "target_px": 72.14,
+        "tp1_px": 65.86,
+        "buy_low": 58.09,
+        "buy_high": 59.76,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 21.1,
+        "risk_pct": 3.4,
+        "activity_mult": 1.05,
+        "swing_status": "回踩买区",
+        "defense_note": "守 57.53 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.55倍 · 涨/跌量比 0.77倍",
+        "score_100": 55,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "falsification_note": "有效跌破防守位 57.53 或触发放量破位",
         "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
@@ -2170,6 +1997,118 @@
         }
       },
       {
+        "code": "SZ.300308",
+        "name": "中际旭创",
+        "sector": "光芯片",
+        "concepts": [
+          "光芯片",
+          "光通信",
+          "F5G"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 56.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 364.79,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 359.0,
+        "target_px": 427.34,
+        "tp1_px": 396.06,
+        "buy_low": 361.15,
+        "buy_high": 365.88,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 17.1,
+        "risk_pct": 1.6,
+        "activity_mult": 1.25,
+        "swing_status": "回踩买区",
+        "defense_note": "守 359.00 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.81倍 · 涨/跌量比 1.06倍",
+        "score_100": 55,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "falsification_note": "有效跌破防守位 359.00 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.300548",
+        "name": "长芯博创",
+        "sector": "光纤概念",
+        "concepts": [
+          "光纤概念",
+          "光通信",
+          "F5G"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 53.0,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 98.44,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 92.49,
+        "target_px": 132.0,
+        "tp1_px": 115.22,
+        "buy_low": 95.98,
+        "buy_high": 98.74,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 34.1,
+        "risk_pct": 6.0,
+        "activity_mult": 1.28,
+        "swing_status": "守线持有",
+        "defense_note": "守 92.49 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 0.75倍 · 涨/跌量比 0.76倍",
+        "score_100": 55,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "falsification_note": "有效跌破防守位 92.49 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
         "code": "SZ.300679",
         "name": "电连技术",
         "sector": "太赫兹",
@@ -2215,6 +2154,62 @@
         "pos_pct": "0% 仅观察",
         "pos_split": "不开仓",
         "falsification_note": "有效跌破防守位 27.01 或触发放量破位",
+        "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
+        "score_breakdown": {
+          "vol": 14,
+          "struct": 24,
+          "mainline": 5,
+          "risk": 12,
+          "cap_note": "弱市封顶85"
+        }
+      },
+      {
+        "code": "SZ.300720",
+        "name": "海川智能",
+        "sector": "芯片概念",
+        "concepts": [
+          "芯片概念",
+          "半导体设备概念",
+          "工业自动化"
+        ],
+        "legs": [
+          "腿2·缠论/低位"
+        ],
+        "score": 53.5,
+        "asof_verified": true,
+        "shadow_only_reason": null,
+        "evidences": [
+          "缠论day 笔一买（已确认）"
+        ],
+        "horizon_code": "swing",
+        "horizon_label": "波段 · 数天–数周",
+        "signal_time": "2026-12-28",
+        "close_px": 33.04,
+        "live_px": null,
+        "live_pct": null,
+        "live_time": "",
+        "intraday_flag": "",
+        "intraday_note": "",
+        "defense_px": 32.05,
+        "target_px": 36.34,
+        "tp1_px": 34.69,
+        "buy_low": 32.24,
+        "buy_high": 33.14,
+        "buy_rule_hint": "隔夜偏弱仅回踩低吸 · 严禁追高",
+        "upside_pct": 10.0,
+        "risk_pct": 3.0,
+        "activity_mult": 2.09,
+        "swing_status": "回踩买区",
+        "defense_note": "守 32.05 结构位",
+        "policy_tag": null,
+        "vol_state": "neutral",
+        "vol_label": "量能平稳",
+        "vol_note": "近5日量 1.26倍 · 涨/跌量比 1.15倍",
+        "score_100": 55,
+        "grade": "B",
+        "pos_pct": "0% 仅观察",
+        "pos_split": "不开仓",
+        "falsification_note": "有效跌破防守位 32.05 或触发放量破位",
         "second_tranche_rule": "仅观察或按既有仓位纪律执行，不盲目补仓",
         "score_breakdown": {
           "vol": 14,
@@ -3392,12 +3387,6 @@
         ],
         "policy_catalysts": [
           {
-            "theme": "AI算力与国产芯片",
-            "headline": "三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径(H",
-            "time": "2026-12-31T14:30:25+08:00",
-            "url": "https://finance.eastmoney.com/a/202612313969129670.html"
-          },
-          {
             "theme": "量子与网络安全",
             "headline": "辅助入侵爆发式增长，金融行业网络安全警报拉响，创业板金融科技ETF万家标的指数大涨近4%：12月31日，2026年收官日，A股三大指数全线上涨，",
             "time": "2026-12-31T14:38:01+08:00",
@@ -4198,40 +4187,6 @@
         ]
       },
       {
-        "theme": "AI算力与国产芯片",
-        "polarity": "bullish",
-        "headline": "三星计划验证High-NA EUV技术，瞄准2028年DRAM量产：据报道，三星电子正在推进一项战略，计划率先在DRAM生产中引入高数值孔径(High-NA)极紫外(EUV)光刻设备——该设备",
-        "time": "2026-12-31T14:30:25+08:00",
-        "url": "https://finance.eastmoney.com/a/202612313969129670.html",
-        "sectors": [
-          "AI算力",
-          "半导体芯片",
-          "通信设备"
-        ],
-        "matched_stocks": [
-          {
-            "code": "SZ.300166",
-            "name": "东方国信",
-            "bucket": "主线回踩"
-          },
-          {
-            "code": "SZ.000988",
-            "name": "华工科技",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300308",
-            "name": "中际旭创",
-            "bucket": "备选池"
-          },
-          {
-            "code": "SZ.300720",
-            "name": "海川智能",
-            "bucket": "备选池"
-          }
-        ]
-      },
-      {
         "theme": "量子与网络安全",
         "polarity": "bullish",
         "headline": "辅助入侵爆发式增长，金融行业网络安全警报拉响，创业板金融科技ETF万家标的指数大涨近4%：12月31日，2026年收官日，A股三大指数全线上涨，网络安全板块强势拉升，带动金融科技、软件概念集体",
@@ -4296,6 +4251,19 @@
           "人形机器人",
           "具身智能",
           "机器人零部件"
+        ],
+        "matched_stocks": []
+      },
+      {
+        "theme": "锂电与新能源链",
+        "polarity": "bullish",
+        "headline": "上海南港储能柜出口与阿曼交付：南港披露全年1008台及阳光电源190台装船",
+        "time": "2027-01-01T18:33:25+08:00",
+        "url": "https://www.kankanews.com/detail/ebyjZ4aLqy3",
+        "sectors": [
+          "固态电池",
+          "磷酸铁锂",
+          "新能源车链"
         ],
         "matched_stocks": []
       },
@@ -5614,8 +5582,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 20:29",
-      "updated": "2027-01-02T20:29:02+08:00",
+      "asof": "2027-01-02 20:36",
+      "updated": "2027-01-02T20:36:31+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
