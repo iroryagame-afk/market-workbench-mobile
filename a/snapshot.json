@@ -272,7 +272,45 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T16:26:55+08:00",
+  "review_tools": {
+    "market_vol_lamp": {
+      "schema": "a_workbench_market_vol_lamp_v1",
+      "scope": "沪深两市（不含北交所）",
+      "trade_date": "",
+      "status": "missing",
+      "is_stale": true,
+      "lamp_level": "unverified",
+      "label": "数据待核验",
+      "note": "仅作量能温度与情绪参考，不覆盖沪指≥MA20开仓风控门控",
+      "today_trillion": null,
+      "ma5_trillion": null,
+      "peak60_trillion": null,
+      "peak60_day": null,
+      "ma5_peak60_trillion": null,
+      "ratio_pct": null,
+      "shrink_pct": null,
+      "ma5_vs_ma5peak_pct": null,
+      "pre_holiday_caution": false,
+      "pre_holiday_note": "",
+      "aligned_days": 0
+    },
+    "etf_rotation": {
+      "schema": "a_workbench_etf_rotation_v1",
+      "pool_version": "cn_etf_38_v1",
+      "pool_effective_date": "2027-01-02",
+      "pool_size": 38,
+      "trade_date": "",
+      "status": "missing",
+      "is_stale": true,
+      "coverage_count": 0,
+      "coverage_degraded": true,
+      "tiebreak_rule": "单日复权涨幅降序 → 20日量比降序 → 代码升序（严格取前10名）",
+      "unit_val_summary_status": "pending_2000",
+      "unit_val_verified_count": 0,
+      "items": []
+    }
+  },
+  "generated_at": "2027-01-02T16:28:55+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -289,8 +327,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-02 03:20 ET",
-    "updated_at": "2027-01-02T16:20:31+08:00"
+    "ny_time": "2027-01-02 03:28 ET",
+    "updated_at": "2027-01-02T16:28:43+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -750,7 +788,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "16:26",
+      "updated_hm": "16:28",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4711,8 +4749,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "v3 双引擎 · 策略二(低位放量突破)优先 + 策略三(缠论一买底背驰→日线二买) + 沪指≥MA20开关 · 5槽位各20% · -8%初始止损(或0.995×L1) / 浮盈≥8%后峰值回撤-5%止盈 / T+20",
       "status": "ok",
-      "asof": "2027-01-02 16:22",
-      "updated": "2027-01-02T16:22:42+08:00",
+      "asof": "2027-01-02 16:28",
+      "updated": "2027-01-02T16:28:55+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,

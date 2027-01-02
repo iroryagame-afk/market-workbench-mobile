@@ -916,7 +916,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 16:26</span>
+          <span>更新 16:28</span>
           <span>·</span>
           <span>手机端只读</span>
         </div>
@@ -963,7 +963,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
           <div class="panel-title">
             <span>行业 ETF 持续强度与量能（5日/10日）</span>
             <span class="chip chip-muted">盘后净值待20:00更新</span>
-            <span class="muted micro tnum">截至 — · 覆盖 0/38 只（名录 cn_etf_38_v1）</span>
+            <span class="muted micro tnum">截至 — · 覆盖 0/38 只（名录 cn_etf_38_v1） · 覆盖偏低已降级参考</span>
           </div>
           <span class="muted micro">复权涨跌排名 · 盘后正式净值核验溢折价 · 不改主线打分</span>
         </div>
@@ -983,7 +983,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
           </div>
           <div class="empty-box">行业 ETF 复盘数据待采集（每日 15:25 / 20:15 / 20:45 自动更新，不耗富途额度）</div>
           <div class="muted micro" style="margin-top:8px;line-height:1.5">
-            口径说明：Top10 并列排序按「单日复权涨幅降序 → 20日量比降序 → 代码升序」；收益使用前复权，溢折价仅在 20:00 后以当日未复权收盘价 ÷ 同日正式单位净值计算。
+            口径说明：Top10 并列排序按「单日复权涨幅降序 → 20日量比降序 → 代码升序（严格取前10名）」；收益使用前复权，溢折价仅在 20:00 后以当日未复权收盘价 ÷ 同日正式单位净值计算。
           </div>
         </div>
       </section>
@@ -1352,13 +1352,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T16:26:55+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T16:28:55+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T16:26:55+08:00');
+    const ts = Date.parse('2027-01-02T16:28:55+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T16:26:55+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T16:28:55+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
