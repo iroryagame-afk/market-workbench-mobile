@@ -782,9 +782,9 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
           <span>·</span>
-          <span>更新 08:02</span>
+          <span>更新 08:05</span>
           <span>·</span>
-          <span>公网脱敏只读</span>
+          <span>手机端只读</span>
         </div>
       </div>
 
@@ -801,7 +801,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <input id="poolSearch" type="search" placeholder="筛选代码/名称/板块 (/)" oninput="filterPool()">
           </div>
         </div>
-        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-ok">3项策略均已更新至 12-31 收盘</span><span class="muted micro tnum">核验 08:02 · 下次 01-04 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-ok">已更 12-31(0只)</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-ok">已更 12-31</span></span></div></div>
+        <div class="fresh-strip"><div class="fresh-top"><span class="chip chip-ok">3项策略均已更新至 12-31 收盘</span><span class="muted micro tnum">更新于 08:05 · 下次 01-04 09:40 早盘刷新</span></div><div class="fresh-strats"><span class="fresh-item"><span class="muted">主线回踩</span><span class="chip chip-ok">已更 12-31</span></span><span class="fresh-item"><span class="muted">低位突破</span><span class="chip chip-ok">已更 12-31(0只)</span></span><span class="fresh-item"><span class="muted">缠论量价</span><span class="chip chip-ok">已更 12-31</span></span></div></div>
         <div class="panel-body">
           <div class="pool-controls">
             <div class="seg-group" id="poolSeg">
@@ -877,7 +877,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         </article></div>
           </div>
           <div class="pool-block" id="breakouts" data-block="breakout">
-            <div class="pool-section-lbl"><span>策略二 · 低位放量突破 <span class="chip chip-ok">已更 12-31(0只)</span>（非涨停 · 60日分位≤45% · 放量≥1.8x破20日高 · 次日触发-8%止损）</span><span class="tnum">0 只</span></div>
+            <div class="pool-section-lbl"><span>策略二 · 低位放量突破 <span class="chip chip-ok">已更 12-31(0只)</span>（非涨停 · 近3月低位≤45% · 放量≥1.8倍破20日高 · 次日触发-8%止损）</span><span class="tnum">0 只</span></div>
             <div class="ticker-list"><div class="empty-box">当前为空 · 宁缺毋滥，允许 0 只</div></div>
           </div>
           <div class="pool-block" data-block="core">
@@ -885,7 +885,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
             <div class="ticker-list"><div class="empty-box">当前为空 · 宁缺毋滥，允许 0 只</div></div>
           </div>
           <div class="pool-block" id="dividend" data-block="dividend">
-            <div class="pool-section-lbl"><span>策略四 · 红利长仓波段 <span class="chip chip-warn">旧日参考 12-30</span>（70%底仓不设-6%止损 · 30%机动仓 MA20-2%/RSI≤36低吸、MA20+6%/RSI≥72高抛；招行深回踩-3.5%）</span><span class="tnum">8 只</span></div>
+            <div class="pool-section-lbl"><span>策略四 · 红利长仓波段 <span class="chip chip-warn">旧日参考 12-30</span>（70%底仓不设-6%止损 · 30%机动仓 低于20日线2%/RSI≤36低吸、高于20日线6%/RSI≥72高抛；招行深回踩-3.5%）</span><span class="tnum">8 只</span></div>
             <div class="ticker-list">
         <article class="ticker-row" data-group="dividend" data-horizon="swing" data-search="sh.601939 601939 建设银行 国有大行 旧日(底仓持有观望) 均线中枢震荡，躺平吃分红；低吸参考 ≤11.48 · 高抛参考 ≥12.41">
           <div class="ticker-main">
@@ -897,7 +897,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <span class="tnum fw-600 up">+0.85%</span>
                 <span class="chip chip-warn">旧日参考 · 待收盘刷新</span>
               </div>
-              <div class="row-sub muted">国有大行 · 70%底仓+30%机动 · MA20乖离 +1.1% · RSI 53.2 · 60日分位 60%</div>
+              <div class="row-sub muted">国有大行 · 70%底仓+30%机动 · 距20日线 +1.1% · 强弱RSI 53.2 · 近3月位置 60%</div>
               <div class="plan-pills tnum"><span class="px-pill px-now">现价 11.84</span><span class="px-pill px-buy">低吸买点 ≤11.48 (距买点 +3.1%)</span><span class="px-pill px-sell">高抛参考 ≥12.41</span><span class="px-pill px-stop">年线防守 10.02</span></div>
             </div>
           </div>
@@ -919,7 +919,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <span class="tnum fw-600 up">+1.83%</span>
                 <span class="chip chip-warn">旧日参考 · 待收盘刷新</span>
               </div>
-              <div class="row-sub muted">电信运营 · 70%底仓+30%机动 · MA20乖离 +2.0% · RSI 57.8 · 60日分位 78%</div>
+              <div class="row-sub muted">电信运营 · 70%底仓+30%机动 · 距20日线 +2.0% · 强弱RSI 57.8 · 近3月位置 78%</div>
               <div class="plan-pills tnum"><span class="px-pill px-now">现价 106.86</span><span class="px-pill px-buy">低吸买点 ≤102.65 (距买点 +4.1%)</span><span class="px-pill px-sell">高抛参考 ≥111.03</span><span class="px-pill px-stop">年线防守 94.88</span></div>
             </div>
           </div>
@@ -941,7 +941,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <span class="tnum fw-600 up">+1.11%</span>
                 <span class="chip chip-warn">旧日参考 · 待收盘刷新</span>
               </div>
-              <div class="row-sub muted">红利低波指数 · 70%底仓+30%机动 · MA20乖离 +2.2% · RSI 64.8 · 60日分位 100%</div>
+              <div class="row-sub muted">红利低波指数 · 70%底仓+30%机动 · 距20日线 +2.2% · 强弱RSI 64.8 · 近3月位置 100%</div>
               <div class="plan-pills tnum"><span class="px-pill px-now">现价 1.273</span><span class="px-pill px-buy">低吸买点 ≤1.220 (距买点 +4.3%)</span><span class="px-pill px-sell">高抛参考 ≥1.320</span><span class="px-pill px-stop">年线防守 1.186</span></div>
             </div>
           </div>
@@ -963,7 +963,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <span class="tnum fw-600 up">+1.19%</span>
                 <span class="chip chip-warn">旧日参考 · 待收盘刷新</span>
               </div>
-              <div class="row-sub muted">水电公用 · 70%底仓+30%机动 · MA20乖离 +2.2% · RSI 61.7 · 60日分位 81%</div>
+              <div class="row-sub muted">水电公用 · 70%底仓+30%机动 · 距20日线 +2.2% · 强弱RSI 61.7 · 近3月位置 81%</div>
               <div class="plan-pills tnum"><span class="px-pill px-now">现价 31.39</span><span class="px-pill px-buy">低吸买点 ≤30.11 (距买点 +4.3%)</span><span class="px-pill px-sell">高抛参考 ≥32.57</span><span class="px-pill px-stop">年线防守 27.64</span></div>
             </div>
           </div>
@@ -985,7 +985,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <span class="tnum fw-600 up">+1.25%</span>
                 <span class="chip chip-warn">旧日参考 · 待收盘刷新</span>
               </div>
-              <div class="row-sub muted">高速类债 · 70%底仓+30%机动 · MA20乖离 +2.8% · RSI 62.0 · 60日分位 100%</div>
+              <div class="row-sub muted">高速类债 · 70%底仓+30%机动 · 距20日线 +2.8% · 强弱RSI 62.0 · 近3月位置 100%</div>
               <div class="plan-pills tnum"><span class="px-pill px-now">现价 14.57</span><span class="px-pill px-buy">低吸买点 ≤13.89 (距买点 +4.9%)</span><span class="px-pill px-sell">高抛参考 ≥15.03</span><span class="px-pill px-stop">年线防守 12.17</span></div>
             </div>
           </div>
@@ -1007,7 +1007,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <span class="tnum fw-600 up">+2.44%</span>
                 <span class="chip chip-warn">旧日参考 · 待收盘刷新</span>
               </div>
-              <div class="row-sub muted">煤炭红利 · 70%底仓+30%机动 · MA20乖离 +4.4% · RSI 63.2 · 60日分位 97%</div>
+              <div class="row-sub muted">煤炭红利 · 70%底仓+30%机动 · 距20日线 +4.4% · 强弱RSI 63.2 · 近3月位置 97%</div>
               <div class="plan-pills tnum"><span class="px-pill px-now">现价 52.83</span><span class="px-pill px-buy">低吸买点 ≤49.58 (距买点 +6.6%)</span><span class="px-pill px-sell">高抛参考 ≥53.62</span><span class="px-pill px-stop">年线防守 44.85</span></div>
             </div>
           </div>
@@ -1029,7 +1029,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <span class="tnum fw-600 up">+1.94%</span>
                 <span class="chip chip-warn">旧日参考 · 待收盘刷新</span>
               </div>
-              <div class="row-sub muted">国有大行 · 70%底仓+30%机动 · MA20乖离 +5.0% · RSI 65.5 · 60日分位 89%</div>
+              <div class="row-sub muted">国有大行 · 70%底仓+30%机动 · 距20日线 +5.0% · 强弱RSI 65.5 · 近3月位置 89%</div>
               <div class="plan-pills tnum"><span class="px-pill px-now">现价 7.89</span><span class="px-pill px-buy">低吸买点 ≤7.36 (距买点 +7.2%)</span><span class="px-pill px-sell">高抛参考 ≥7.96</span><span class="px-pill px-stop">年线防守 6.78</span></div>
             </div>
           </div>
@@ -1051,7 +1051,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
                 <span class="tnum fw-600 up">+1.21%</span>
                 <span class="chip chip-warn">旧日参考 · 待收盘刷新</span>
               </div>
-              <div class="row-sub muted">股份行零售 · 70%底仓+30%机动(深回踩) · MA20乖离 +5.3% · RSI 72.4 · 60日分位 100%</div>
+              <div class="row-sub muted">股份行零售 · 70%底仓+30%机动(深回踩) · 距20日线 +5.3% · 强弱RSI 72.4 · 近3月位置 100%</div>
               <div class="plan-pills tnum"><span class="px-pill px-now">现价 45.29</span><span class="px-pill px-buy">低吸买点 ≤41.51 (距买点 +9.1%)</span><span class="px-pill px-sell">高抛参考 ≥45.59</span><span class="px-pill px-stop">年线防守 39.42</span></div>
             </div>
           </div>
@@ -1065,8 +1065,8 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
         </article></div>
           </div>
           <div class="pool-block" id="megacap" data-block="megacap">
-            <div class="pool-section-lbl"><span>策略五 · 全市场大中军放量启动 <span class="chip chip-muted">影子观察 · 0%仓位</span>（沪深 5,219 只扫描 · 北交所暂未覆盖 · 仅样本外跟踪，不入正式买入与模拟盘）</span><span class="tnum">9 只</span></div>
-            <div class="ticker-list"><article class="ticker-row" data-cat="megacap" data-search="盛屯矿业 600711 工业金属"><div class="ticker-main"><span class="ticker-rank tnum">#1</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">盛屯矿业</span><button type="button" class="code-btn" data-copy="600711">600711</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·85分</span><span class="tnum fw-600 up">+8.73%</span><span class=muted>工业金属</span></div><div class="row-sub muted tnum">现价 8.22 · 成交 14.1亿 · 量比 4.07x · 换手 5.6% · 流值 254亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 7.64</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中兴通讯 000063 通信设备"><div class="ticker-main"><span class="ticker-rank tnum">#2</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中兴通讯</span><button type="button" class="code-btn" data-copy="000063">000063</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·83分</span><span class="tnum fw-600 up">+4.41%</span><span class=muted>通信设备</span></div><div class="row-sub muted tnum">现价 28.19 · 成交 26.7亿 · 量比 2.69x · 换手 2.4% · 流值 1135亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 26.67</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="铜陵有色 000630 工业金属"><div class="ticker-main"><span class="ticker-rank tnum">#3</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">铜陵有色</span><button type="button" class="code-btn" data-copy="000630">000630</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·82分</span><span class="tnum fw-600 up">+7.75%</span><span class=muted>工业金属</span></div><div class="row-sub muted tnum">现价 4.59 · 成交 16.4亿 · 量比 3.96x · 换手 3.3% · 流值 512亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 4.27</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="浪潮信息 000977 计算机设备"><div class="ticker-main"><span class="ticker-rank tnum">#4</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">浪潮信息</span><button type="button" class="code-btn" data-copy="000977">000977</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+4.11%</span><span class=muted>计算机设备</span></div><div class="row-sub muted tnum">现价 46.58 · 成交 25.4亿 · 量比 2.00x · 换手 3.8% · 流值 683亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 44.11</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="科大讯飞 002230 软件开发"><div class="ticker-main"><span class="ticker-rank tnum">#5</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">科大讯飞</span><button type="button" class="code-btn" data-copy="002230">002230</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+5.32%</span><span class=muted>软件开发</span></div><div class="row-sub muted tnum">现价 36.99 · 成交 19.2亿 · 量比 1.94x · 换手 2.3% · 流值 841亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 34.90</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="紫光国微 002049 半导体"><div class="ticker-main"><span class="ticker-rank tnum">#6</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">紫光国微</span><button type="button" class="code-btn" data-copy="002049">002049</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.15%</span><span class=muted>半导体</span></div><div class="row-sub muted tnum">现价 56.58 · 成交 18.3亿 · 量比 1.94x · 换手 3.9% · 流值 477亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 52.68</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中国软件 600536 it服务ⅱ"><div class="ticker-main"><span class="ticker-rank tnum">#7</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中国软件</span><button type="button" class="code-btn" data-copy="600536">600536</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.89%</span><span class=muted>IT服务Ⅱ</span></div><div class="row-sub muted tnum">现价 33.20 · 成交 16.0亿 · 量比 2.07x · 换手 5.8% · 流值 280亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 30.89</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="鼎捷数智 300378 软件开发"><div class="ticker-main"><span class="ticker-rank tnum">#8</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">鼎捷数智</span><button type="button" class="code-btn" data-copy="300378">300378</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+13.67%</span><span class=muted>软件开发</span></div><div class="row-sub muted tnum">现价 41.16 · 成交 13.3亿 · 量比 1.80x · 换手 12.6% · 流值 111亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 38.28</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中矿资源 002738 小金属"><div class="ticker-main"><span class="ticker-rank tnum">#9</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中矿资源</span><button type="button" class="code-btn" data-copy="002738">002738</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.71%</span><span class=muted>小金属</span></div><div class="row-sub muted tnum">现价 34.50 · 成交 12.6亿 · 量比 2.05x · 换手 5.2% · 流值 245亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">0% 影子观察</span><span class="muted micro tnum">参考防守 32.09</span></div></div></article></div>
+            <div class="pool-section-lbl"><span>策略五 · 全市场大中军放量启动 <span class="chip chip-muted">试跑观察 · 只看不买</span>（沪深 5,219 只扫描 · 北交所暂未覆盖 · 仅记录跟踪，不入正式买入与模拟盘）</span><span class="tnum">9 只</span></div>
+            <div class="ticker-list"><article class="ticker-row" data-cat="megacap" data-search="盛屯矿业 600711 工业金属"><div class="ticker-main"><span class="ticker-rank tnum">#1</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">盛屯矿业</span><button type="button" class="code-btn" data-copy="600711">600711</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·85分</span><span class="tnum fw-600 up">+8.73%</span><span class=muted>工业金属</span></div><div class="row-sub muted tnum">现价 8.22 · 成交 14.1亿 · 量比 4.07x · 换手 5.6% · 流值 254亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 7.64</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中兴通讯 000063 通信设备"><div class="ticker-main"><span class="ticker-rank tnum">#2</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中兴通讯</span><button type="button" class="code-btn" data-copy="000063">000063</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·83分</span><span class="tnum fw-600 up">+4.41%</span><span class=muted>通信设备</span></div><div class="row-sub muted tnum">现价 28.19 · 成交 26.7亿 · 量比 2.69x · 换手 2.4% · 流值 1135亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 26.67</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="铜陵有色 000630 工业金属"><div class="ticker-main"><span class="ticker-rank tnum">#3</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">铜陵有色</span><button type="button" class="code-btn" data-copy="000630">000630</button><span class="grade-badge grade-ap tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A+级·82分</span><span class="tnum fw-600 up">+7.75%</span><span class=muted>工业金属</span></div><div class="row-sub muted tnum">现价 4.59 · 成交 16.4亿 · 量比 3.96x · 换手 3.3% · 流值 512亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 4.27</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="浪潮信息 000977 计算机设备"><div class="ticker-main"><span class="ticker-rank tnum">#4</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">浪潮信息</span><button type="button" class="code-btn" data-copy="000977">000977</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+4.11%</span><span class=muted>计算机设备</span></div><div class="row-sub muted tnum">现价 46.58 · 成交 25.4亿 · 量比 2.00x · 换手 3.8% · 流值 683亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 44.11</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="科大讯飞 002230 软件开发"><div class="ticker-main"><span class="ticker-rank tnum">#5</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">科大讯飞</span><button type="button" class="code-btn" data-copy="002230">002230</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+5.32%</span><span class=muted>软件开发</span></div><div class="row-sub muted tnum">现价 36.99 · 成交 19.2亿 · 量比 1.94x · 换手 2.3% · 流值 841亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 34.90</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="紫光国微 002049 半导体"><div class="ticker-main"><span class="ticker-rank tnum">#6</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">紫光国微</span><button type="button" class="code-btn" data-copy="002049">002049</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.15%</span><span class=muted>半导体</span></div><div class="row-sub muted tnum">现价 56.58 · 成交 18.3亿 · 量比 1.94x · 换手 3.9% · 流值 477亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 52.68</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中国软件 600536 it服务ⅱ"><div class="ticker-main"><span class="ticker-rank tnum">#7</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中国软件</span><button type="button" class="code-btn" data-copy="600536">600536</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.89%</span><span class=muted>IT服务Ⅱ</span></div><div class="row-sub muted tnum">现价 33.20 · 成交 16.0亿 · 量比 2.07x · 换手 5.8% · 流值 280亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 30.89</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="鼎捷数智 300378 软件开发"><div class="ticker-main"><span class="ticker-rank tnum">#8</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">鼎捷数智</span><button type="button" class="code-btn" data-copy="300378">300378</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+13.67%</span><span class=muted>软件开发</span></div><div class="row-sub muted tnum">现价 41.16 · 成交 13.3亿 · 量比 1.80x · 换手 12.6% · 流值 111亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 38.28</span></div></div></article><article class="ticker-row" data-cat="megacap" data-search="中矿资源 002738 小金属"><div class="ticker-main"><span class="ticker-rank tnum">#9</span><div class="ticker-id"><div class="ticker-title"><span class="t-name">中矿资源</span><button type="button" class="code-btn" data-copy="002738">002738</button><span class="grade-badge grade-a tnum" title="严格100分制评级（S≥90 / A+≥82 / A≥74 / B+≥65 / B&lt;65）">A级·77分</span><span class="tnum fw-600 up">+6.71%</span><span class=muted>小金属</span></div><div class="row-sub muted tnum">现价 34.50 · 成交 12.6亿 · 量比 2.05x · 换手 5.2% · 流值 245亿</div></div></div><div class="ticker-right"><div class="row-metric"><span class="chip chip-muted">试跑观察 · 不买</span><span class="muted micro tnum">参考防守 32.09</span></div></div></article></div>
           </div>
           <div class="pool-block" data-block="reserve">
             <div class="pool-section-lbl"><span>备选观察池（有缠论买点但量能不足/缩量阴跌/缓存未对齐/或688科创板 · 暂不推荐）</span><span class="tnum">8 只</span></div>
@@ -1363,13 +1363,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T08:02:22+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T08:05:31+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T08:02:22+08:00');
+    const ts = Date.parse('2027-01-02T08:05:31+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T08:02:22+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T08:05:31+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');

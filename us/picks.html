@@ -1,16 +1,33 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="light">
+<html lang="zh-CN" data-theme="light" data-hero-style="a">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="../icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="市场工作台">
-<meta name="theme-color" content="#F5F5F7" id="metaThemeColor">
+<meta name="theme-color" content="#F1F0EB" id="metaThemeColor">
 <title>6 大策略分栏精选 · 美股动态工作台</title>
+<script>
+(function() {
+  const params = new URLSearchParams(window.location.search);
+  const hero = params.get('hero');
+  let heroStyle = (hero === 'a' || hero === 'b' || hero === 'c') ? hero : '';
+  if (!heroStyle) {
+    try {
+      const savedHero = localStorage.getItem('mw_hero_style_v1');
+      heroStyle = (savedHero === 'b' || savedHero === 'c') ? savedHero : 'a';
+    } catch (e) { heroStyle = 'a'; }
+  }
+  document.documentElement.setAttribute('data-hero-style', heroStyle);
+  const previewTheme = params.get('theme');
+  if (previewTheme === 'light' || previewTheme === 'dark') document.documentElement.setAttribute('data-theme', previewTheme);
+})();
+</script>
 <style>
 :root {
   color-scheme: light dark;
@@ -27,7 +44,7 @@
   --duration-fast: 160ms;
 }
 :root, html[data-theme="light"] {
-  --bg-canvas: #F5F5F7; --bg-sidebar: #EFEFF2; --bg-surface: #FFFFFF; --bg-elevated: #F7F7FA; --bg-hover: #EFEFF4;
+  --bg-canvas: #F1F0EB; --bg-sidebar: #EFEFF2; --bg-surface: #FFFFFF; --bg-elevated: #F7F7FA; --bg-hover: #EFEFF4;
   --text-primary: #141416; --text-secondary: #4E4F59; --text-muted: #767885;
   --border-subtle: rgba(20, 20, 22, 0.085); --border-strong: rgba(20, 20, 22, 0.17);
   --accent: #18181B; --accent-contrast: #FAFAFA; --accent-soft: rgba(20, 20, 22, 0.07);
@@ -484,6 +501,7 @@ th.num, td.num { text-align: right; }
       <div class="mob-title"><span class="live-dot"></span><span class="truncate">策略全池</span></div>
       <div class="mob-right">
         <a class="back-pill" href="../a/index.html">A股</a>
+        
         <button type="button" class="refresh-btn" onclick="refreshApp()">刷新</button>
       </div>
     </header>
@@ -1613,14 +1631,72 @@ function setDayTab(bucket, btn) {
     r.style.display = (r.getAttribute('data-dbucket') === bucket) ? '' : 'none';
   });
 }
+function setHeroStyle(style, updateUrl) {
+  const next = (style === 'b' || style === 'c') ? style : 'a';
+  document.documentElement.setAttribute('data-hero-style', next);
+  try { localStorage.setItem('mw_hero_style_v1', next); } catch (e) {}
+  document.querySelectorAll('[data-hero-style-select]').forEach(select => { select.value = next; });
+  const mt = document.getElementById('metaThemeColor');
+  const curTheme = document.documentElement.getAttribute('data-theme') || 'light';
+  if (mt) mt.setAttribute('content', curTheme === 'dark' ? '#0B0F13' : (next === 'c' ? '#F1F4EE' : (next === 'b' ? '#EFF3F4' : '#F1F0EB')));
+  if (updateUrl !== false) {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set('hero', next);
+      url.searchParams.set('theme', curTheme);
+      window.history.replaceState(null, '', url.toString());
+    } catch (e) {}
+    document.documentElement.classList.add('theme-transition');
+    window.clearTimeout(window.__themeTransitionTimer);
+    window.__themeTransitionTimer = window.setTimeout(() => document.documentElement.classList.remove('theme-transition'), 380);
+  }
+}
 function setTheme(theme) {
   const t = theme === 'dark' ? 'dark' : 'light';
   document.documentElement.setAttribute('data-theme', t);
   document.querySelectorAll('[data-set-theme]').forEach(btn => btn.classList.toggle('active', btn.getAttribute('data-set-theme') === t));
+  document.documentElement.classList.add('theme-transition');
+  document.querySelectorAll('.theme-toggle').forEach(btn => {
+    const label = btn.querySelector('.theme-toggle-label');
+    if (label) label.textContent = t === 'dark' ? '浅色' : '深色';
+    btn.setAttribute('aria-label', t === 'dark' ? '切换浅色模式' : '切换深色模式');
+    btn.setAttribute('data-mode', t);
+  });
+  window.clearTimeout(window.__themeTransitionTimer);
+  window.__themeTransitionTimer = window.setTimeout(() => document.documentElement.classList.remove('theme-transition'), 380);
   const mt = document.getElementById('metaThemeColor');
-  if (mt) mt.setAttribute('content', t === 'dark' ? '#09090B' : '#F5F5F7');
+  const curHero = document.documentElement.getAttribute('data-hero-style') || 'a';
+  if (mt) mt.setAttribute('content', t === 'dark' ? '#0B0F13' : (curHero === 'c' ? '#F1F4EE' : (curHero === 'b' ? '#EFF3F4' : '#F1F0EB')));
   try { localStorage.setItem('mw_theme_v2', t); } catch (e) {}
 }
+function toggleMobileTheme() {
+  const current = document.documentElement.getAttribute('data-theme') || 'light';
+  setTheme(current === 'dark' ? 'light' : 'dark');
+}
+(function() {
+  const hero = document.querySelector('.market-hero');
+  const canAnimate = window.matchMedia && window.matchMedia('(prefers-reduced-motion: no-preference)').matches && window.matchMedia('(hover: hover)').matches;
+  if (!hero || !canAnimate) return;
+  let frame = 0;
+  let pointerX = 0;
+  let pointerY = 0;
+  hero.addEventListener('pointermove', event => {
+    if (document.documentElement.getAttribute('data-hero-style') !== 'c') return;
+    const rect = hero.getBoundingClientRect();
+    pointerX = ((event.clientX - rect.left) / rect.width) * 100;
+    pointerY = ((event.clientY - rect.top) / rect.height) * 100;
+    if (frame) return;
+    frame = window.requestAnimationFrame(() => {
+      hero.style.setProperty('--mx', pointerX.toFixed(1) + '%');
+      hero.style.setProperty('--my', pointerY.toFixed(1) + '%');
+      frame = 0;
+    });
+  });
+  hero.addEventListener('pointerleave', () => {
+    hero.style.setProperty('--mx', '78%');
+    hero.style.setProperty('--my', '8%');
+  });
+})();
 const LIVE_TICK_URL = "https://storage.googleapis.com/ai-workspace-2026-market-mobile/market-workbench/us/live_tick.json";
 const VAULT_URL = "https://storage.googleapis.com/ai-workspace-2026-market-mobile/market-workbench/us/vault_us.json";
 const LOCAL_CHECKUP_URL = "";
@@ -2095,8 +2171,13 @@ setInterval(() => { updateTzClock(); if (!document.hidden) fetchLiveTick(false);
 setInterval(() => { if (!document.hidden) loadUsHoldings(); }, 60000);
 setInterval(() => { enforceValveFreshness(); }, 15000);
 (function() {
-  let saved = 'light';
-  try { const s = localStorage.getItem('mw_theme_v2'); if (s === 'dark' || s === 'light') saved = s; } catch (e) {}
+  const forcedTheme = new URLSearchParams(window.location.search).get('theme');
+  const hasForcedTheme = forcedTheme === 'light' || forcedTheme === 'dark';
+  let saved = hasForcedTheme ? forcedTheme : ((window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light');
+  if (!hasForcedTheme) {
+    try { const s = localStorage.getItem('mw_theme_v2'); if (s === 'dark' || s === 'light') saved = s; } catch (e) {}
+  }
+  setHeroStyle(document.documentElement.getAttribute('data-hero-style') || 'a', false);
   setTheme(saved);
 })();
 document.addEventListener('keydown', (e) => {

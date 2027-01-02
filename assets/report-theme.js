@@ -5,19 +5,20 @@
 
   var pageNames = {
     'index': 'DAILY RESEARCH',
+    'overview': 'DAILY RESEARCH',
+    'holdings': 'PORTFOLIO GUARD',
     'themes': 'SECTOR INTELLIGENCE',
     'picks': 'STRATEGY SELECTION',
     'extended': 'OVERNIGHT DESK',
     'paper': 'PAPER REVIEW',
     'news': 'GLOBAL NEWSWIRE',
     'dragon': 'DRAGON LIST',
-    'open': 'SIGNAL REVIEW'
+    'open': 'SIGNAL REVIEW',
+    'board': 'AGENT BOARD'
   };
 
-  var isAShare = /\/a\//.test(window.location.pathname);
-  var isLanding = !isAShare && !/\/us\//.test(window.location.pathname) && (/\/index\.html$/.test(window.location.pathname) || /\/$/.test(window.location.pathname));
-  var hasHeroStyles = isAShare || isLanding;
-  var heroStorageKey = isAShare ? 'mw_a_hero_style_v1' : (isLanding ? 'mw_home_hero_style_v1' : 'mw_hero_style_v1');
+  var isUS = /\/us(?:\/|$)/.test(window.location.pathname);
+  var isAShare = !isUS;
 
   function currentTheme() {
     return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
@@ -26,7 +27,7 @@
   function currentHeroStyle() {
     var style = document.documentElement.getAttribute('data-hero-style');
     if (style === 'a' || style === 'b' || style === 'c') return style;
-    return hasHeroStyles ? 'c' : 'a';
+    return isAShare ? 'c' : 'a';
   }
 
   function syncHeroControls() {
@@ -37,9 +38,10 @@
   }
 
   window.setHeroStyle = function (style, updateUrl) {
-    var next = (style === 'a' || style === 'b') ? style : 'c';
+    var fallback = isAShare ? 'c' : 'a';
+    var next = (style === 'a' || style === 'b' || style === 'c') ? style : fallback;
     document.documentElement.setAttribute('data-hero-style', next);
-    try { localStorage.setItem(heroStorageKey, next); } catch (e) {}
+    try { localStorage.setItem(isAShare ? 'mw_a_hero_style_v1' : 'mw_hero_style_v1', next); } catch (e) {}
     syncHeroControls();
     syncThemeControls();
     if (updateUrl !== false) {
@@ -62,7 +64,7 @@
       var label = button.querySelector('.theme-toggle-label');
       if (label) label.textContent = nextLabel;
     });
-    var meta = document.getElementById('metaThemeColor') || document.getElementById('hubThemeColor');
+    var meta = document.getElementById('metaThemeColor');
     var lightColor = currentHeroStyle() === 'c' ? '#F1F4EE' : (currentHeroStyle() === 'b' ? '#EFF3F4' : '#F1F0EB');
     if (meta) meta.setAttribute('content', theme === 'dark' ? '#0B0F13' : lightColor);
   }
@@ -110,16 +112,6 @@
       var refresh = mobileRight.querySelector('.refresh-btn');
       mobileRight.insertBefore(mobileTheme, refresh || null);
     });
-    if (isLanding) {
-      var oldThemeButton = document.getElementById('hubThemeBtn');
-      if (oldThemeButton) {
-        var landingTheme = document.createElement('span');
-        landingTheme.className = 'theme-seg theme-seg-modern theme-seg-mobile';
-        landingTheme.setAttribute('aria-label', '明暗主题切换');
-        landingTheme.appendChild(themeButton());
-        oldThemeButton.replaceWith(landingTheme);
-      }
-    }
   }
 
   function heroSelect(mobile) {
@@ -145,7 +137,6 @@
   }
 
   function installHeroControls() {
-    if (!hasHeroStyles) return;
     document.querySelectorAll('.side-foot').forEach(function (footer) {
       if (footer.querySelector('[data-hero-style-select]')) return;
       footer.insertBefore(heroSelect(false), footer.querySelector('.theme-seg') || null);
@@ -154,25 +145,18 @@
       if (mobileRight.querySelector('[data-hero-style-select]')) return;
       mobileRight.insertBefore(heroSelect(true), mobileRight.querySelector('.theme-seg') || null);
     });
-    if (isLanding) {
-      var topRight = document.querySelector('.top-right');
-      if (topRight && !topRight.querySelector('[data-hero-style-select]')) {
-        topRight.insertBefore(heroSelect(true), topRight.querySelector('.theme-seg') || null);
-      }
-    }
     syncHeroControls();
   }
 
   function enhanceMasthead() {
     document.body.classList.add('report-theme');
-    if (isLanding) document.body.classList.add('report-landing');
-    var header = document.querySelector('main.page-wrap .page-header') || document.querySelector('main.main .hero');
+    var header = document.querySelector('main.page-wrap .page-header');
     if (!header || !header.querySelector('h1')) return;
-    header.classList.add('page-header', 'report-hero');
-    header.setAttribute('data-market-mark', isAShare ? 'A' : (isLanding ? 'M' : 'US'));
+    header.classList.add('report-hero');
+    header.setAttribute('data-market-mark', isAShare ? 'A' : 'US');
     var pointerFrame = 0;
     header.addEventListener('pointermove', function (event) {
-      if (!hasHeroStyles || currentHeroStyle() !== 'c') return;
+      if (currentHeroStyle() !== 'c') return;
       if (pointerFrame) return;
       pointerFrame = window.requestAnimationFrame(function () {
         var rect = header.getBoundingClientRect();
@@ -187,7 +171,7 @@
     eyebrow.className = 'page-eyebrow';
     eyebrow.setAttribute('aria-hidden', 'true');
     var market = document.createElement('span');
-    market.textContent = isAShare ? 'A SHARE' : (isLanding ? 'DUAL MARKET' : 'US MARKET');
+    market.textContent = isAShare ? 'A SHARE' : 'US MARKET';
     var section = document.createElement('span');
     section.textContent = pageNames[file] || 'RESEARCH NOTE';
     eyebrow.appendChild(market);
@@ -218,5 +202,5 @@
     else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) initial = 'dark';
   } catch (e) {}
   window.setTheme(initial);
-  if (hasHeroStyles) window.setHeroStyle(currentHeroStyle(), false);
+  window.setHeroStyle(currentHeroStyle(), false);
 })();

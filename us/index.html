@@ -470,7 +470,6 @@ th.num, td.num { text-align: right; }
   .row-metric { align-items: flex-start; }
   .row-metric:last-child { align-items: flex-end; }
 }
-
 /* Visual refinement: quiet editorial finance terminal */
 :root, html[data-theme="light"] {
   --bg-canvas: #F1F0EB;
@@ -1034,6 +1033,7 @@ html[data-theme="dark"] .theme-toggle:active .theme-thumb { transform: translate
   html[data-theme="light"][data-hero-style="c"] .market-hero::before { display: none; }
   .theme-thumb, .theme-icon { transition-duration: 0.01ms !important; }
 }
+
 </style>
 </head>
 <body>
@@ -1059,10 +1059,7 @@ html[data-theme="dark"] .theme-toggle:active .theme-thumb { transform: translate
         </select>
       </label>
       <div class="theme-seg theme-seg-modern">
-        <button type="button" class="theme-toggle" onclick="toggleMobileTheme()" aria-label="切换深色模式">
-          <span class="theme-track" aria-hidden="true"><span class="theme-stars"><i></i><i></i><i></i></span><span class="theme-thumb"><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span></span>
-          <span class="theme-toggle-label">深色</span>
-        </button>
+        <button type="button" class="theme-toggle" onclick="toggleMobileTheme()" aria-label="切换深色模式"><span class="theme-track" aria-hidden="true"><span class="theme-stars"><i></i><i></i><i></i></span><span class="theme-thumb"><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span></span><span class="theme-toggle-label">深色</span></button>
       </div>
     </div>
   </aside>
@@ -1080,15 +1077,13 @@ html[data-theme="dark"] .theme-toggle:active .theme-thumb { transform: translate
             <option value="c">C 织纹</option>
           </select>
         </label>
-        <button type="button" class="theme-toggle" id="mobThemeBtn" onclick="toggleMobileTheme()" aria-label="切换深色模式">
-          <span class="theme-track" aria-hidden="true"><span class="theme-stars"><i></i><i></i><i></i></span><span class="theme-thumb"><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span></span>
-          <span class="theme-toggle-label">深色</span>
-        </button>
+        <button type="button" class="theme-toggle" id="mobThemeBtn" onclick="toggleMobileTheme()" aria-label="切换深色模式"><span class="theme-track" aria-hidden="true"><span class="theme-stars"><i></i><i></i><i></i></span><span class="theme-thumb"><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span></span><span class="theme-toggle-label">深色</span></button>
         <button type="button" class="refresh-btn" onclick="refreshApp()">刷新</button>
       </div>
     </header>
 
     <main class="page-wrap">
+      
     <section class="market-hero" aria-label="美股市场概览">
       <div class="hero-mark" aria-hidden="true">US</div>
       <div class="page-header">
@@ -1104,8 +1099,7 @@ html[data-theme="dark"] .theme-toggle:active .theme-thumb { transform: translate
           <span>美股交易日 2026-12-31</span>
         </div>
       </div>
-      
-    <section class="metric-strip metric-4">
+      <section class="metric-strip metric-4">
         <div class="metric-cell">
           <div class="m-top"><span>标普500 (SPY)</span><span class="chip chip-warn" data-live-ma21-chip="SPY" data-ma21="721.36">待站稳 MA21</span></div>
           <div class="m-val tnum"><span data-live-px="SPY">723.41</span> <span data-live-chg="SPY" class="neu" style="font-size:var(--text-base)">0.00%</span> <span class="src-pill src-close" data-live-src="SPY">昨收</span></div>
@@ -1649,11 +1643,14 @@ function setHeroStyle(style, updateUrl) {
   document.documentElement.setAttribute('data-hero-style', next);
   try { localStorage.setItem('mw_hero_style_v1', next); } catch (e) {}
   document.querySelectorAll('[data-hero-style-select]').forEach(select => { select.value = next; });
+  const mt = document.getElementById('metaThemeColor');
+  const curTheme = document.documentElement.getAttribute('data-theme') || 'light';
+  if (mt) mt.setAttribute('content', curTheme === 'dark' ? '#0B0F13' : (next === 'c' ? '#F1F4EE' : (next === 'b' ? '#EFF3F4' : '#F1F0EB')));
   if (updateUrl !== false) {
     try {
       const url = new URL(window.location.href);
       url.searchParams.set('hero', next);
-      url.searchParams.set('theme', document.documentElement.getAttribute('data-theme') || 'light');
+      url.searchParams.set('theme', curTheme);
       window.history.replaceState(null, '', url.toString());
     } catch (e) {}
     document.documentElement.classList.add('theme-transition');
@@ -1675,7 +1672,8 @@ function setTheme(theme) {
   window.clearTimeout(window.__themeTransitionTimer);
   window.__themeTransitionTimer = window.setTimeout(() => document.documentElement.classList.remove('theme-transition'), 380);
   const mt = document.getElementById('metaThemeColor');
-  if (mt) mt.setAttribute('content', t === 'dark' ? '#0B0F13' : '#F1F0EB');
+  const curHero = document.documentElement.getAttribute('data-hero-style') || 'a';
+  if (mt) mt.setAttribute('content', t === 'dark' ? '#0B0F13' : (curHero === 'c' ? '#F1F4EE' : (curHero === 'b' ? '#EFF3F4' : '#F1F0EB')));
   try { localStorage.setItem('mw_theme_v2', t); } catch (e) {}
 }
 function toggleMobileTheme() {
