@@ -26,7 +26,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="市场工作台">
 <meta name="theme-color" content="#F5F5F7" id="metaThemeColor">
-<title>实时信号与复盘 · A 股动态工作台</title>
+<title>盘中信号 · A 股动态工作台</title>
 <style>
 /* ==========================================================================
    1. Design Tokens (web-style-design: Bento Grid + Linear Light/Dark)
@@ -196,10 +196,15 @@ body {
 }
 .mkt-btn:hover { color: var(--text-primary); }
 .mkt-btn.active { background: var(--accent-soft); color: var(--text-primary); font-weight: 600; }
-.side-nav { display: flex; flex-direction: column; gap: 3px; }
+.side-nav { display: flex; flex-direction: column; gap: 2px; }
+.nav-group-lbl {
+  padding: 12px 10px 4px; font-size: 11px; font-weight: 600;
+  color: var(--text-muted); letter-spacing: 0.03em; user-select: none;
+}
+.nav-group-lbl:first-child { padding-top: 2px; }
 .nav-link {
   display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-secondary);
-  padding: 9px 10px; border-radius: var(--radius-sm); font-size: var(--text-sm); font-weight: 500;
+  padding: 8px 10px; border-radius: var(--radius-sm); font-size: var(--text-sm); font-weight: 500;
   transition: background var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
 }
 .nav-link:hover { background: var(--bg-hover); color: var(--text-primary); }
@@ -210,6 +215,13 @@ body {
 .nav-txt { flex: 1; }
 .nav-count { font-size: var(--text-xs); color: var(--text-muted); font-weight: 500; }
 .nav-link.active .nav-count { color: var(--text-secondary); }
+.nav-badge {
+  min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
+  font-size: 11px; font-weight: 700; line-height: 1;
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.nav-badge-red { background: #dc2626; color: #ffffff; }
+.nav-badge-amber { background: #d97706; color: #ffffff; }
 
 .side-foot {
   border-top: 1px solid var(--border-subtle); padding: 14px 4px 0;
@@ -710,7 +722,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
 .mobile-dock a {
   text-decoration: none; color: var(--text-muted);
   display: flex; flex-direction: column; align-items: center; gap: 3px;
-  padding: 7px 2px; border-radius: 10px; font-size: 11px; font-weight: 500;
+  padding: 7px 1px; border-radius: 10px; font-size: 10px; font-weight: 500; white-space: nowrap;
 }
 .mobile-dock a.active { color: var(--text-primary); background: var(--accent-soft); font-weight: 600; }
 .mobile-dock svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.75; }
@@ -806,7 +818,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
       </div>
       <div class="mkt-row"><a class="mkt-btn" href="../index.html">总入口</a><a class="mkt-btn active" href="./index.html">A 股</a><a class="mkt-btn" href="../us/index.html">美股</a></div>
       <nav class="side-nav" aria-label="主导航">
-        <a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">总览首页</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></span><span class="nav-txt">主线梯队</span><span class="nav-count tnum">8</span></a><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">策略精选池</span><span class="nav-count tnum">11</span></a><a class="nav-link" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热点擒龙</span><span class="nav-count tnum">15</span></a><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易双盘</span><span class="nav-count tnum">A/B</span></a><a class="nav-link active" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">实时信号与复盘</span><span class="nav-count tnum">12</span></a>
+        <div class="nav-group-lbl">市场决策</div><a class="nav-link" href="index.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="nav-txt">看盘总览</span></a><div class="nav-group-lbl">持仓与选股</div><a class="nav-link" href="picks.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></span><span class="nav-txt">策略选股</span></a><div class="nav-group-lbl">盘中跟踪</div><a class="nav-link active" href="open.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="nav-txt">盘中信号</span></a><a class="nav-link" href="themes.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg></span><span class="nav-txt">题材主线</span></a><a class="nav-link" href="dragon.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span><span class="nav-txt">热门龙头</span></a><div class="nav-group-lbl">模拟与工具</div><a class="nav-link" href="paper.html"><span class="nav-ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><span class="nav-txt">模拟交易</span></a>
       </nav>
     </div>
     <div class="side-foot">
@@ -825,7 +837,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
   <div class="main-col">
     <header class="mob-bar">
       <a class="back-pill" href="../index.html">总入口</a>
-      <div class="mob-title"><span class="live-dot"></span><span>实时信号与复盘</span></div>
+      <div class="mob-title"><span class="live-dot"></span><span>盘中信号</span></div>
       <div class="mob-right">
         <button type="button" class="refresh-btn" onclick="refreshApp()" aria-label="刷新数据">刷新</button>
         <div class="theme-seg" style="width:auto">
@@ -842,8 +854,8 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
       </div>
       <div class="page-header">
         <div>
-          <h1>实时信号与复盘</h1>
-          <p>盘中异动雷达、买卖信号流、开盘确认、历史复盘与全球电讯</p>
+          <h1>盘中信号</h1>
+          <p>实时异动雷达、买卖信号流、开盘确认、历史复盘与全球电讯</p>
         </div>
         <div class="hdr-meta tnum">
           <span>2027-01-02</span>
@@ -1321,7 +1333,7 @@ summary { cursor: pointer; font-size: var(--text-xs); font-weight: 500; color: v
 </div>
 
 <nav class="mobile-dock" aria-label="手机底部导航">
-  <a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>总览</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>梯队</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span>精选</span></a><a class="" href="dragon.html"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>擒龙</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>模拟</span></a><a class="active" href="open.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>复盘</span></a>
+  <a class="" href="index.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>看盘总览</span></a><a class="" href="picks.html"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span>策略选股</span></a><a class="active" href="open.html"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>盘中信号</span></a><a class="" href="themes.html"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 12l10 5 10-5"/><path d="M2 17l10 5 10-5"/></svg><span>题材主线</span></a><a class="" href="dragon.html"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg><span>热门龙头</span></a><a class="" href="paper.html"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><span>模拟交易</span></a>
 </nav>
 
 <div id="toast" class="toast"></div>
@@ -1451,13 +1463,13 @@ if ('serviceWorker' in navigator) {
   function updateBanner() {
     if (!banner || !txt) return;
     if (!navigator.onLine) {
-      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T09:19:21+08:00），请勿据此下单';
+      txt.textContent = '当前离线 · 显示本机缓存旧快照（2027-01-02T09:19:58+08:00），请勿据此下单';
       banner.classList.add('show');
       return;
     }
-    const ts = Date.parse('2027-01-02T09:19:21+08:00');
+    const ts = Date.parse('2027-01-02T09:19:58+08:00');
     if (!isNaN(ts) && (Date.now() - ts) > 24 * 3600 * 1000) {
-      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T09:19:21+08:00），点右侧刷新获取最新数据';
+      txt.textContent = '快照已超过 24 小时（生成于 2027-01-02T09:19:58+08:00），点右侧刷新获取最新数据';
       banner.classList.add('show');
     } else {
       banner.classList.remove('show');
