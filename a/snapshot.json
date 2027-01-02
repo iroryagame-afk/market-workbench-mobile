@@ -181,38 +181,6 @@
         ]
       },
       {
-        "event_id": "EVT-20261231-010",
-        "unlinked": false,
-        "topic": "美国精炼铜进口关税",
-        "headline": "白宫确认2027年15%及2028年30%",
-        "type_label": "关税与反制",
-        "is_systemic": true,
-        "is_reversed": false,
-        "within_24h": false,
-        "major_time": "2026-12-31 10:39",
-        "latest_time": "2026-12-31 10:39",
-        "latest_step": "",
-        "source_url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-        "source_host": "www.whitehouse.gov",
-        "formal_count": 1,
-        "impact": {
-          "benefit": [],
-          "damage": [],
-          "watch": [],
-          "invalidate": []
-        },
-        "timeline": [
-          {
-            "time_str": "12-31 10:39",
-            "step": "白宫确认2027年15%及2028年30%",
-            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-            "host": "www.whitehouse.gov",
-            "is_major": true,
-            "is_latest": true
-          }
-        ]
-      },
-      {
         "event_id": "EVT-20270101-005",
         "unlinked": false,
         "topic": "Oculis干眼症PREDICT-1注册试验",
@@ -278,7 +246,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T10:25:43+08:00",
+  "generated_at": "2027-01-02T10:55:18+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -295,8 +263,8 @@
       "已触发高抛区标的（如红利超买）逢高更果断兑现 30% 机动仓"
     ],
     "trade_date": "2026-12-31",
-    "ny_time": "2027-01-01 21:24 ET",
-    "updated_at": "2027-01-02T10:24:22+08:00"
+    "ny_time": "2027-01-01 21:55 ET",
+    "updated_at": "2027-01-02T10:55:03+08:00"
   },
   "session_stage": {
     "code": "rest_day",
@@ -554,7 +522,7 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 10:21:26",
+    "at": "2027-01-02 10:51:51",
     "p0_count": 3,
     "other_count": 56
   },
@@ -756,7 +724,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "10:25",
+      "updated_hm": "10:55",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -4632,8 +4600,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 10:25",
-      "updated": "2027-01-02T10:25:41+08:00",
+      "asof": "2027-01-02 10:55",
+      "updated": "2027-01-02T10:55:16+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
