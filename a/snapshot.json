@@ -3,7 +3,7 @@
   "privacy_notice": "已严格脱敏：不含任何个人持仓(A仓)、成本、止损、股数、私人自选分组、本机路径或内网端口",
   "public_event_picks": {
     "status": "ok",
-    "published": "2027-01-02 12:15",
+    "published": "2027-01-02 13:20",
     "slots": [
       {
         "kind": "cn",
@@ -52,10 +52,10 @@
       {
         "kind": "hour",
         "kind_label": "小时监控",
-        "slot": "2027-01-02 12:00",
-        "state": "当日场次",
-        "asof_hm": "12:15:55",
-        "count_label": "小时静默",
+        "slot": "",
+        "state": "数据待更新",
+        "asof_hm": "",
+        "count_label": "待更新",
         "candidates": []
       }
     ],
@@ -64,35 +64,28 @@
         "event_id": "EVT-20261228-006",
         "unlinked": false,
         "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "特朗普确认美以联合打击且伊朗向以色列发射导弹两国关闭领空",
+        "headline": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
         "type_label": "地缘冲击",
         "is_systemic": true,
         "is_reversed": false,
         "within_24h": true,
-        "major_time": "2027-01-02 07:17",
-        "latest_time": "2027-01-02 11:08",
-        "latest_step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
-        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
+        "major_time": "2027-01-02 12:57",
+        "latest_time": "2027-01-02 12:57",
+        "latest_step": "",
+        "source_url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
         "source_host": "finance.sina.cn",
         "formal_count": 0,
         "impact": {
           "benefit": [
-            "A股中国海油，油价上升且产量稳定才可能受益"
+            "油轮运价可能上行，装货量也可能下降，船东净受益不确定",
+            "三地公司敞口，供跟踪 - A股与港股｜中国海油 600938／00883国内产量占比较高，若实现油价持续上升，现有上游产量可能受益"
           ],
           "damage": [
-            "中国国航面临绕飞和航油压力，取决于实际航路、套保与票价转嫁",
-            "炼厂、航空成本承压",
-            "空运绕飞和保险成本可能上升，未核到油港停装、海峡新增封航、撤单或替代采购"
+            "中国国航 601111和国泰航空 00293面临燃油成本压力，取决于对冲及票价转嫁",
+            "未证实具体能源设施受损"
           ],
-          "watch": [
-            "航运净受益未知",
-            "A股暂无可核实直接受益或受损映射"
-          ],
-          "invalidate": [
-            "复航且出口稳定则持续冲击减弱",
-            "若通航稳定或谈判恢复，断供推演弱化",
-            "若打击限于军事目标且航运恢复，持续供应冲击假设失效"
-          ]
+          "watch": [],
+          "invalidate": []
         },
         "timeline": [
           {
@@ -112,11 +105,11 @@
             "is_latest": false
           },
           {
-            "time_str": "11:08",
-            "step": "伊方称福尔多遇袭并称无辐射污染风险，迪拜始发值机受限待核",
-            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0727352.d.html",
+            "time_str": "12:57",
+            "step": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
+            "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html",
             "host": "finance.sina.cn",
-            "is_major": false,
+            "is_major": true,
             "is_latest": true
           }
         ]
@@ -272,7 +265,7 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T13:00:51+08:00",
+  "generated_at": "2027-01-02T13:21:06+08:00",
   "trade_date": "2027-01-02",
   "overnight_us": {
     "status": "ok",
@@ -548,9 +541,9 @@
   },
   "system_health": {
     "status": "ok",
-    "at": "2027-01-02 12:58:34",
+    "at": "2027-01-02 13:18:51",
     "p0_count": 3,
-    "other_count": 58
+    "other_count": 57
   },
   "market_temp": {
     "status": "ok",
@@ -750,7 +743,7 @@
       "headline": "4日操作参考 · 适用 2027-01-04（基于 12-31 收盘）",
       "overall_state": "ready",
       "overall_label": "3项策略均已更新至 12-31 收盘",
-      "updated_hm": "13:00",
+      "updated_hm": "13:21",
       "next_update": "01-04 09:40 早盘刷新",
       "strategies": {
         "scoop": {
@@ -3205,7 +3198,7 @@
     ]
   },
   "policy_catalysts": {
-    "published": "2027-01-02T12:15:55+08:00",
+    "published": "2027-01-02T13:20:47+08:00",
     "count": 7,
     "items": [
       {
@@ -3390,8 +3383,26 @@
   },
   "external_radar": {
     "rule": "外部资讯参考（全球财经电讯只读旁证，不自动选股、不插队、不写组）",
-    "global_news_published": "2027-01-02T12:15:55+08:00",
+    "global_news_published": "2027-01-02T13:20:47+08:00",
     "global_news": [
+      {
+        "topic": "龙芯3B6600研发及商业化",
+        "headline": "龙芯3B6600研发及商业化：回片后公开展示及性能主张",
+        "detail": "",
+        "step": "回片后公开展示及性能主张",
+        "time": "2027-01-02T12:05:36+08:00",
+        "major": false,
+        "url": "https://www.ithome.com/1/050/931.htm"
+      },
+      {
+        "topic": "霍尔木兹海峡油轮通航风险",
+        "headline": "霍尔木兹海峡油轮通航风险：全球重大资讯监控｜2027年1月2日13时（北京时间） **伊朗革命卫队据报宣布，今晚21:30起禁止油轮停靠波斯湾及阿曼湾石油码头，并威胁…",
+        "detail": "** 风险已从海峡通行扩大到装船环节，尤其要看阿联酋富查伊拉；尚未证实码头停装、原油减产或海峡全面封航",
+        "step": "伊方宣布自1月2日21时30分起禁止油轮停靠波斯湾与阿曼湾石油码头",
+        "time": "2027-01-02T12:57:21+08:00",
+        "major": true,
+        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxi9756578.d.html"
+      },
       {
         "topic": "谷歌Pixel 11系列零售调价",
         "headline": "谷歌Pixel 11系列零售调价：美区部分高容量版本涨价最高350美元",
@@ -3427,15 +3438,6 @@
         "time": "2027-01-02T11:33:00+08:00",
         "major": false,
         "url": "https://finance.eastmoney.com/a/202701023969952730.html"
-      },
-      {
-        "topic": "霍尔木兹海峡油轮通航风险",
-        "headline": "霍尔木兹海峡油轮通航风险：阿联酋航空官网确认暂停迪拜始发值机，部分航班受扰及伊朗铁路停运报道",
-        "detail": "",
-        "step": "阿联酋航空官网确认暂停迪拜始发值机，部分航班受扰及伊朗铁路停运报道",
-        "time": "2027-01-02T07:01:00+08:00",
-        "major": false,
-        "url": "https://www.emirates.com/english/help/travel-updates/"
       },
       {
         "topic": "网络交易小程序平台合规经营指引",
@@ -3490,15 +3492,6 @@
         "time": "2027-01-02T02:00:00+08:00",
         "major": false,
         "url": "https://www.globenewswire.com/news-release/2027/01/01/3429019/0/en/opendoor-launches-rails-the-ai-infrastructure-for-title-for-enterprises-and-developers.html"
-      },
-      {
-        "topic": "美国众议院先进模型开发暂停倡议传闻",
-        "headline": "美国众议院先进模型开发暂停倡议传闻：北京时间1月2日00:03:31新浪市场消息，00:06:13采集，未核得讲话原文或正式提案",
-        "detail": "线索 此前政策框架 此前权利框架不能证明暂停开发；24小时查本人声明，7天查新国会提案范围，30天查是否有约束力",
-        "step": "市场消息称杰弗里斯呼吁暂停先进模型开发待核",
-        "time": "2027-01-02T00:03:31+08:00",
-        "major": false,
-        "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhekcv9599249.d.html"
       }
     ]
   },
@@ -4626,8 +4619,8 @@
       "label": "新策略模拟盘（B 盘）",
       "subtitle": "10万本金 · 重点最多3只 · 单票30% · -6%止损 / +6%移保本 / T+5时间止损",
       "status": "ok",
-      "asof": "2027-01-02 13:00",
-      "updated": "2027-01-02T13:00:49+08:00",
+      "asof": "2027-01-02 13:21",
+      "updated": "2027-01-02T13:21:04+08:00",
       "sim_initial": 100000.0,
       "sim_nav": 100000.0,
       "sim_cash": 100000.0,
